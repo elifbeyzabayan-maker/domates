@@ -72,3 +72,9 @@ export const toolVersion = (name: 'ffprobe' | 'ffmpeg') => {
   const [cmd, prefix] = resolveTool(name);
   return execFileSync(cmd, [...prefix, '-version'], {encoding: 'utf8'}).split('\n')[0];
 };
+
+/** WAV → MP3 (44.1 kHz, 192 kbps, ses seviyesi normalize). */
+export const encodeMp3 = (input: string, output: string) => {
+  const r = run('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-y', '-i', input, '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11', '-ar', '44100', '-b:a', '192k', output]);
+  if (r.status !== 0) throw new Error(`ffmpeg mp3 dönüştürme başarısız: ${r.stderr}`);
+};

@@ -2,7 +2,7 @@
   "id": "example",
   "title": "Görünmeyen Üretim Hattı",
   "language": "tr",
-  "voice": {"provider": "fish-audio"},
+  "voice": {"provider": "espeak", "espeakVoice": "tr+m3", "speed": 0.95},
   "scenes": [
     {
       "id": "s01",

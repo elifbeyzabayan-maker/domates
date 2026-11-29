@@ -8,7 +8,7 @@ export const buildCredits = (
   assets: AssetManifest,
   sources: Source[],
   claims: Claim[],
-  opts: {sceneIds?: Set<string>; voice: boolean},
+  opts: {sceneIds?: Set<string>; voice: string | null},
 ): string => {
   const {sceneIds} = opts;
   const scenes = scenario.scenes.filter((s) => !sceneIds || sceneIds.has(s.id));
@@ -33,6 +33,6 @@ export const buildCredits = (
     }
     lines.push('');
   }
-  if (opts.voice) lines.push('Seslendirme: Fish Audio ile üretilmiştir.');
+  if (opts.voice) lines.push(`Seslendirme: ${opts.voice}`);
   return lines.join('\n') + '\n';
 };

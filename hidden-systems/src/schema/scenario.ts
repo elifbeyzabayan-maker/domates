@@ -74,9 +74,15 @@ export const shortSchema = z.object({
 });
 
 export const voiceSchema = z.object({
-  provider: z.literal('fish-audio'),
+  /**
+   * fish-audio → ücretli, yüksek kalite (API anahtarı gerekir)
+   * espeak     → ücretsiz, yerel (eSpeak NG), robotik ses — taslak ve deneme için
+   */
+  provider: z.enum(['fish-audio', 'espeak']),
   /** Fish Audio ses modeli kimliği. Boşsa FISH_AUDIO_VOICE_ID kullanılır. */
   referenceId: z.string().optional(),
+  /** eSpeak NG ses adı (ör. "tr", "tr+m3", "tr+f3"). Varsayılan "tr+m3". */
+  espeakVoice: z.string().optional(),
   /** Konuşma hızı (1 = normal). */
   speed: z.number().min(0.5).max(2).optional(),
 });

@@ -8,12 +8,28 @@ Tek bir senaryo JSON'undan hem 1920x1080 ana video hem de 1080x1920 Shorts üret
 ```bash
 cd hidden-systems
 npm install
-cp .env.example .env   # FISH_AUDIO_API_KEY ve FISH_AUDIO_VOICE_ID girin
+cp .env.example .env   # yalnızca Fish Audio kullanılacaksa: FISH_AUDIO_API_KEY, FISH_AUDIO_VOICE_ID
 npm run test:render    # 10 sn test videosu → out/_test/test.mp4
 ```
 
 Remotion ilk render'da kendi Chrome Headless Shell'ini indirir. Ağ kısıtlıysa
 `.env` içinde `REMOTION_BROWSER_EXECUTABLE` ile mevcut bir Chromium yolunu verin.
+
+## Seslendirme sağlayıcıları
+
+`scenario.json` içindeki `voice.provider` ile seçilir:
+
+| Sağlayıcı | Maliyet | Kalite | Gereksinim |
+|---|---|---|---|
+| `espeak` (eSpeak NG) | Ücretsiz, yerel | Robotik — taslak/deneme için | `apt-get install espeak-ng` (macOS: `brew install espeak-ng`) |
+| `fish-audio` | Ücretli API | Doğal, ses klonlama | `.env`: `FISH_AUDIO_API_KEY`, `FISH_AUDIO_VOICE_ID` |
+
+```jsonc
+"voice": {"provider": "espeak", "espeakVoice": "tr+m3", "speed": 0.95}
+"voice": {"provider": "fish-audio", "referenceId": "<ses-id>"}
+```
+
+Sağlayıcı, ses veya hız değişince ilgili sesler otomatik olarak "güncel değil" sayılır ve `voice` yeniden üretir.
 
 ## Üretim akışı
 
@@ -22,7 +38,7 @@ npm run hs -- research denizalti-kablolari --title "Okyanusun Altındaki İntern
 #   → research/sources.json, research/claims.json doldurulur
 npm run hs -- script denizalti-kablolari     # taslak senaryo + doğrulama
 #   → scenario.json düzenlenir, görseller assets/ altına + assets/manifest.json'a
-npm run hs -- voice denizalti-kablolari      # Fish Audio (değişmeyen sahneler atlanır)
+npm run hs -- voice denizalti-kablolari      # seslendirme (değişmeyen sahneler atlanır)
 npm run hs -- render denizalti-kablolari     # ana video + .srt + credits + QC
 npm run hs -- shorts denizalti-kablolari     # tüm Shorts + QC
 npm run hs -- status                         # tüm projelerin durumu
@@ -38,7 +54,7 @@ npm run hs -- studio denizalti-kablolari     # Remotion Studio ile önizleme
 | Kaynak doğrulama | `sources.json`: her kaynakta URL, yayın tarihi (`YYYY[-MM[-DD]]` veya `"undated"` → uyarı), erişim tarihi, tür |
 | İçerik doğruluğu | Sahneler `claimIds` ile `claims.json`'a bağlanır. `unverified` iddia veya kaynağı olmayan iddia → hata; `disputed` → uyarı; iddiasız anlatım → uyarı |
 | Görsel lisansları | Kullanılan her görsel `assets/manifest.json`'da olmalı; lisansa göre `sourceUrl`/atıf zorunlu. Render `credits.txt` üretir |
-| Tekrar üretim | Ses: metin + ses kimliği + model + hız özeti (`audio/manifest.json`). Render: props + dosya özetleri + `src/` kodu (`out/<slug>/render-cache.json`) |
+| Tekrar üretim | Ses: metin + sağlayıcı + ses + model/sürüm + hız özeti (`audio/manifest.json`). Render: props + dosya özetleri + `src/` kodu (`out/<slug>/render-cache.json`) |
 | Kalite kontrol | Her render sonrası: çözünürlük, FPS, süre (±0,5 sn), ses kanalı, anlatım sırasında >1,5 sn sessizlik, altyazı kapsaması → `qc-*.json` |
 
 Not: Doğruluk kontrolü iddia ↔ kaynak bağını zorunlu kılar; iddianın kendisinin doğru olduğunu

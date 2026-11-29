@@ -6,8 +6,7 @@ import {audioManifestSchema, emptyAudioManifest, type AudioManifest} from '../..
 import {claimsFileSchema, sourcesFileSchema, type Claim, type Source} from '../../src/schema/research';
 import {scenarioSchema, type Scenario} from '../../src/schema/scenario';
 import {SHORT_MAX_SECONDS, buildShortTimeline, timelineDuration, FPS} from '../../src/lib/timing';
-import {voiceHash} from './voice-hash';
-import {fishConfig} from './env';
+import {voiceHash, voiceSettings} from './voice-hash';
 import {CliError, Issues} from './log';
 import {projectPaths, readJson, type ProjectPaths} from './paths';
 
@@ -143,14 +142,13 @@ export type AudioState = 'fresh' | 'missing' | 'stale';
 export const audioStatus = (p: Project): {sceneId: string; state: AudioState}[] => {
   const s = p.scenario;
   if (!s) return [];
-  const cfg = fishConfig();
-  const referenceId = s.voice?.referenceId ?? cfg.defaultVoiceId ?? '';
+  const settings = voiceSettings(s, {allowMissingVoiceId: true});
   return s.scenes
     .filter((sc) => sc.narration)
     .map((sc) => {
       const entry = p.audio.scenes[sc.id];
       if (!entry || !existsSync(join(p.paths.dir, entry.file))) return {sceneId: sc.id, state: 'missing' as const};
-      const h = voiceHash({text: sc.narration!, referenceId, model: cfg.model, speed: s.voice?.speed});
+      const h = voiceHash(sc.narration!, settings);
       return {sceneId: sc.id, state: entry.hash === h ? ('fresh' as const) : ('stale' as const)};
     });
 };

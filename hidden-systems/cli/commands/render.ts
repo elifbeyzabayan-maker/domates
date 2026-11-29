@@ -12,6 +12,10 @@ import {printQc, runQc} from '../lib/qc';
 import {isUpToDate, markRendered, render, renderKey, type RenderJob} from '../lib/renderer';
 import {mainCues, mainWindows, shortCues, shortWindows} from '../lib/subtitles';
 import {writeText} from '../lib/paths';
+import {providerLabel} from '../lib/voice-hash';
+
+const voiceCredit = (scenario: Scenario, used: boolean) =>
+  used ? providerLabel(scenario.voice?.provider ?? 'fish-audio') : null;
 
 export type RenderOptions = {draft?: boolean; force?: boolean; only?: string};
 
@@ -69,7 +73,7 @@ export const renderMain = async (slug: string, opts: RenderOptions) => {
   writeText(p.paths.mainSrt, toSrt(mainCues(timeline)));
   writeText(
     p.paths.credits,
-    buildCredits(scenario, p.assets!, p.sources ?? [], p.claims ?? [], {voice: Object.keys(audio.scenes).length > 0}),
+    buildCredits(scenario, p.assets!, p.sources ?? [], p.claims ?? [], {voice: voiceCredit(scenario, Object.keys(audio.scenes).length > 0)}),
   );
   log.ok(`Altyazı: ${p.paths.mainSrt}`);
   log.ok(`Kaynakça/atıflar: ${p.paths.credits}`);
@@ -114,7 +118,7 @@ export const renderShorts = async (slug: string, opts: RenderOptions) => {
       join(p.paths.shortsDir, `${short.id}-credits.txt`),
       buildCredits(scenario, p.assets!, p.sources ?? [], p.claims ?? [], {
         sceneIds: ids,
-        voice: [...ids].some((id) => audio.scenes[id]),
+        voice: voiceCredit(scenario, [...ids].some((id) => audio.scenes[id])),
       }),
     );
 

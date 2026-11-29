@@ -24,6 +24,8 @@ Belgesel tarzı YouTube kanalı için Remotion + TypeScript video üretim hattı
 - Her görsel `assets/manifest.json`'da lisansıyla kayıtlı olmalı. Lisansı bilinmeyen görsel kullanma.
 
 ## Maliyet
+- Seslendirme sağlayıcıları: `espeak` (ücretsiz, yerel, robotik) ve `fish-audio` (ücretli). Kod: `cli/lib/espeak.ts`, `cli/lib/fish-audio.ts`;
+  sağlayıcı seçimi ve önbellek özeti `cli/lib/voice-hash.ts`.
 - Fish Audio ücretlidir. `voice` önce `--dry-run` ile çalıştırılabilir; `--force` yalnızca gerektiğinde.
 - `.env` asla commit edilmez.
 

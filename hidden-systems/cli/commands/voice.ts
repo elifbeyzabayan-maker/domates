@@ -1,15 +1,15 @@
 import {existsSync, mkdirSync, writeFileSync} from 'node:fs';
 import {join} from 'node:path';
-import {fishConfig} from '../lib/env';
+import {synthesizeEspeak} from '../lib/espeak';
 import {synthesize} from '../lib/fish-audio';
 import {CliError, Issues, log} from '../lib/log';
 import {audioDuration} from '../lib/media';
 import {loadProject} from '../lib/project';
 import {writeJson} from '../lib/paths';
-import {voiceHash} from '../lib/voice-hash';
+import {providerLabel, voiceHash, voiceSettings} from '../lib/voice-hash';
 
 /**
- * voice <slug> — her anlatımlı sahne için Fish Audio ile ses üretir.
+ * voice <slug> — her anlatımlı sahne için seçili sağlayıcıyla (Fish Audio / eSpeak NG) ses üretir.
  * Metin + ses ayarları değişmediyse (hash aynıysa) istek atılmaz.
  */
 export const voice = async (slug: string, opts: {force?: boolean; dryRun?: boolean; scene?: string}) => {
@@ -19,9 +19,13 @@ export const voice = async (slug: string, opts: {force?: boolean; dryRun?: boole
     issues.print('Senaryo');
     return false;
   }
-  const cfg = fishConfig();
-  const referenceId = p.scenario.voice?.referenceId ?? cfg.defaultVoiceId ?? (opts.dryRun ? '' : undefined);
-  if (referenceId === undefined) throw new CliError('Ses kimliği yok: scenario.json voice.referenceId veya FISH_AUDIO_VOICE_ID tanımlayın');
+  let settings;
+  try {
+    settings = voiceSettings(p.scenario, {allowMissingVoiceId: opts.dryRun});
+  } catch (e) {
+    throw new CliError((e as Error).message);
+  }
+  log.info(`Sağlayıcı: ${providerLabel(settings.provider)} · ses: ${settings.voiceId || '(tanımsız)'} · ${settings.model}`);
 
   const scenes = p.scenario.scenes.filter((s) => s.narration && (!opts.scene || s.id === opts.scene));
   if (opts.scene && scenes.length === 0) throw new CliError(`Anlatımlı sahne bulunamadı: ${opts.scene}`);
@@ -36,7 +40,7 @@ export const voice = async (slug: string, opts: {force?: boolean; dryRun?: boole
 
   for (const scene of scenes) {
     const text = scene.narration!;
-    const hash = voiceHash({text, referenceId, model: cfg.model, speed: p.scenario.voice?.speed});
+    const hash = voiceHash(text, settings);
     const file = `audio/${scene.id}.mp3`;
     const abs = join(p.paths.dir, file);
     const entry = p.audio.scenes[scene.id];
@@ -51,7 +55,10 @@ export const voice = async (slug: string, opts: {force?: boolean; dryRun?: boole
       continue;
     }
     log.info(`  ${scene.id}: üretiliyor (${text.length} karakter)…`);
-    const audio = await synthesize({text, referenceId, speed: p.scenario.voice?.speed});
+    const audio =
+      settings.provider === 'espeak'
+        ? synthesizeEspeak(text, settings.voiceId, settings.speed)
+        : await synthesize({text, referenceId: settings.voiceId, speed: settings.speed});
     writeFileSync(abs, audio);
     p.audio.scenes[scene.id] = {
       file,
@@ -66,6 +73,6 @@ export const voice = async (slug: string, opts: {force?: boolean; dryRun?: boole
 
   log.step('Ses özeti');
   if (opts.dryRun) log.info(`  Kuru çalıştırma: ${scenes.length - skipped} sahne, ${chars} karakter üretilecekti`);
-  else log.ok(`${generated} sahne üretildi, ${skipped} sahne önbellekten (${chars} karakter gönderildi)`);
+  else log.ok(`${generated} sahne üretildi, ${skipped} sahne önbellekten (${chars} karakter)`);
   return true;
 };
