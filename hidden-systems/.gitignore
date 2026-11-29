@@ -1,0 +1,6 @@
+node_modules/
+out/
+.env
+# Üretilen ses dosyaları yeniden üretilebilir; manifest önbellek olarak commit edilir.
+projects/*/audio/*.mp3
+projects/*/audio/*.wav

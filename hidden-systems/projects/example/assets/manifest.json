@@ -1,0 +1,16 @@
+{
+  "assets": [
+    {
+      "file": "assets/images/fractal.jpg",
+      "license": "own",
+      "author": "Hidden Systems",
+      "notes": "ffmpeg mandelbrot filtresiyle üretildi"
+    },
+    {
+      "file": "assets/images/pattern.jpg",
+      "license": "own",
+      "author": "Hidden Systems",
+      "notes": "ffmpeg gradients + drawgrid filtreleriyle üretildi"
+    }
+  ]
+}

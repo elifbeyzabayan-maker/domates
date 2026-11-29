@@ -1,0 +1,54 @@
+import React from 'react';
+import {AbsoluteFill, useCurrentFrame, useVideoConfig} from 'remotion';
+import type {Cue} from '../lib/captions';
+import {colors, fonts, unitFor} from '../theme';
+
+export type CaptionPosition = 'top' | 'center' | 'bottom';
+
+/** Sahnenin başına göre zamanlanmış altyazıyı gösterir. */
+export const Captions: React.FC<{
+  cues: Cue[];
+  position?: CaptionPosition;
+  size?: 'normal' | 'large';
+  /** Altyazı alanının dikey sınırları (ör. split düzeninde alt yarı) */
+  area?: {top: string; bottom: string};
+}> = ({cues, position = 'bottom', size = 'normal', area}) => {
+  const frame = useCurrentFrame();
+  const {fps, width, height} = useVideoConfig();
+  const t = frame / fps;
+  const cue = cues.find((c) => t >= c.start && t < c.end);
+  if (!cue) return null;
+
+  const u = unitFor(width, height);
+  const fontSize = (size === 'large' ? 64 : 44) * u;
+  const justify = position === 'top' ? 'flex-start' : position === 'center' ? 'center' : 'flex-end';
+
+  return (
+    <AbsoluteFill
+      style={{
+        ...(area ? {top: area.top, bottom: area.bottom, height: 'auto'} : {}),
+        justifyContent: justify,
+        alignItems: 'center',
+        padding: `${90 * u}px ${70 * u}px`,
+      }}
+    >
+      <div
+        style={{
+          fontFamily: fonts.sans,
+          fontSize,
+          fontWeight: 600,
+          lineHeight: 1.3,
+          color: colors.text,
+          textAlign: 'center',
+          backgroundColor: size === 'large' ? undefined : colors.captionBg,
+          textShadow: size === 'large' ? '0 4px 24px rgba(0,0,0,0.8)' : undefined,
+          padding: `${12 * u}px ${24 * u}px`,
+          borderRadius: 8 * u,
+          maxWidth: '92%',
+        }}
+      >
+        {cue.text}
+      </div>
+    </AbsoluteFill>
+  );
+};

@@ -1,0 +1,22 @@
+{
+  "sources": [
+    {
+      "id": "src-remotion-docs",
+      "url": "https://www.remotion.dev/docs/",
+      "title": "Remotion Documentation",
+      "publisher": "Remotion",
+      "publishedAt": "undated",
+      "accessedAt": "2026-11-29",
+      "type": "documentation"
+    },
+    {
+      "id": "src-fish-audio",
+      "url": "https://fish.audio/",
+      "title": "Fish Audio",
+      "publisher": "Fish Audio",
+      "publishedAt": "undated",
+      "accessedAt": "2026-11-29",
+      "type": "documentation"
+    }
+  ]
+}

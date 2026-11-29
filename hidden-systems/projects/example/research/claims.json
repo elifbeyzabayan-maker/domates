@@ -1,0 +1,22 @@
+{
+  "claims": [
+    {
+      "id": "c-remotion-react",
+      "text": "Remotion, videoları React bileşenleriyle programatik olarak oluşturmayı sağlar.",
+      "sourceIds": ["src-remotion-docs"],
+      "status": "supported"
+    },
+    {
+      "id": "c-fish-tts",
+      "text": "Fish Audio, metinden konuşma (TTS) üreten bir servistir.",
+      "sourceIds": ["src-fish-audio"],
+      "status": "supported"
+    },
+    {
+      "id": "c-ornek-dogrulanmamis",
+      "text": "Doğrulanmamış örnek iddia — senaryoda kullanılamaz.",
+      "sourceIds": [],
+      "status": "unverified"
+    }
+  ]
+}

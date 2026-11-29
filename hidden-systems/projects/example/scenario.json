@@ -1,0 +1,70 @@
+{
+  "id": "example",
+  "title": "Görünmeyen Üretim Hattı",
+  "language": "tr",
+  "voice": {"provider": "fish-audio"},
+  "scenes": [
+    {
+      "id": "s01",
+      "type": "title",
+      "onScreenText": "Görünmeyen Üretim Hattı",
+      "durationInSeconds": 4,
+      "visual": {"kind": "image", "src": "assets/images/pattern.jpg", "motion": "zoom-out"}
+    },
+    {
+      "id": "s02",
+      "type": "narration",
+      "narration": "Bu kanaldaki her video kod ile üretiliyor. Remotion, sahneleri React bileşenleri olarak tanımlamamızı sağlıyor.",
+      "claimIds": ["c-remotion-react"],
+      "onScreenText": "Kod ile video",
+      "visual": {"kind": "image", "src": "assets/images/fractal.jpg", "motion": "zoom-in", "focus": {"x": 0.62, "y": 0.5}}
+    },
+    {
+      "id": "s03",
+      "type": "image",
+      "narration": "Anlatım sesi Fish Audio ile üretiliyor. Metin değişmedikçe ses yeniden üretilmiyor.",
+      "claimIds": ["c-fish-tts"],
+      "onScreenText": "Seslendirme",
+      "visual": {"kind": "image", "src": "assets/images/pattern.jpg", "motion": "pan-left", "focus": {"x": 0.5, "y": 0.3}}
+    },
+    {
+      "id": "s04",
+      "type": "quote",
+      "onScreenText": "Görünmeyen sistemler, görünür sonuçlar üretir.",
+      "attribution": "Hidden Systems",
+      "durationInSeconds": 4,
+      "visual": {"kind": "color"}
+    },
+    {
+      "id": "s05",
+      "type": "narration",
+      "narration": "Bir sonraki videoda görüşmek üzere.",
+      "visual": {"kind": "image", "src": "assets/images/fractal.jpg", "motion": "zoom-out"}
+    }
+  ],
+  "shorts": [
+    {
+      "id": "short-01",
+      "title": "Kod ile video",
+      "hook": "Bu video kodla yapıldı",
+      "layout": "center-crop",
+      "segments": [
+        {"sceneId": "s02", "focus": {"x": 0.65, "y": 0.5}},
+        {"sceneId": "s03", "trimEnd": 0.5}
+      ]
+    },
+    {
+      "id": "short-02",
+      "title": "Seslendirme",
+      "layout": "split",
+      "segments": [{"sceneId": "s03"}, {"sceneId": "s04", "trimStart": 1}]
+    },
+    {
+      "id": "short-03",
+      "title": "Alıntı",
+      "layout": "text-focus",
+      "captionPosition": "center",
+      "segments": [{"sceneId": "s02"}]
+    }
+  ]
+}

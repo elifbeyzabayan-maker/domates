@@ -1,0 +1,38 @@
+import {z} from 'zod';
+
+export const licenseSchema = z.enum([
+  'CC0',
+  'public-domain',
+  'CC-BY-4.0',
+  'CC-BY-SA-4.0',
+  'Pexels',
+  'Unsplash',
+  'Pixabay',
+  'licensed-stock',
+  'own',
+  'AI-generated',
+]);
+
+/** Atıf zorunlu lisanslar */
+export const ATTRIBUTION_REQUIRED = new Set(['CC-BY-4.0', 'CC-BY-SA-4.0']);
+/** Kaynak URL'si gerekmeyen lisanslar */
+export const NO_SOURCE_NEEDED = new Set(['own', 'AI-generated']);
+
+export const assetSchema = z.object({
+  /** Proje klasörüne göre yol, ör. "assets/images/cable.jpg" */
+  file: z.string().min(1),
+  sourceUrl: z.url().optional(),
+  author: z.string().optional(),
+  license: licenseSchema,
+  /** Açıklamaya yazılacak atıf metni */
+  attribution: z.string().optional(),
+  /** AI-generated için kullanılan araç / prompt notu, licensed-stock için lisans no. vb. */
+  notes: z.string().optional(),
+});
+
+export const assetManifestSchema = z.object({
+  assets: z.array(assetSchema),
+});
+
+export type Asset = z.infer<typeof assetSchema>;
+export type AssetManifest = z.infer<typeof assetManifestSchema>;

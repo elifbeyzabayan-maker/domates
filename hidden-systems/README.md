@@ -1,0 +1,73 @@
+# Hidden Systems — Video Üretim Hattı
+
+Hidden Systems belgesel YouTube kanalı için Remotion + TypeScript tabanlı üretim altyapısı.
+Tek bir senaryo JSON'undan hem 1920x1080 ana video hem de 1080x1920 Shorts üretilir.
+
+## Kurulum
+
+```bash
+cd hidden-systems
+npm install
+cp .env.example .env   # FISH_AUDIO_API_KEY ve FISH_AUDIO_VOICE_ID girin
+npm run test:render    # 10 sn test videosu → out/_test/test.mp4
+```
+
+Remotion ilk render'da kendi Chrome Headless Shell'ini indirir. Ağ kısıtlıysa
+`.env` içinde `REMOTION_BROWSER_EXECUTABLE` ile mevcut bir Chromium yolunu verin.
+
+## Üretim akışı
+
+```bash
+npm run hs -- research denizalti-kablolari --title "Okyanusun Altındaki İnternet"
+#   → research/sources.json, research/claims.json doldurulur
+npm run hs -- script denizalti-kablolari     # taslak senaryo + doğrulama
+#   → scenario.json düzenlenir, görseller assets/ altına + assets/manifest.json'a
+npm run hs -- voice denizalti-kablolari      # Fish Audio (değişmeyen sahneler atlanır)
+npm run hs -- render denizalti-kablolari     # ana video + .srt + credits + QC
+npm run hs -- shorts denizalti-kablolari     # tüm Shorts + QC
+npm run hs -- status                         # tüm projelerin durumu
+npm run hs -- studio denizalti-kablolari     # Remotion Studio ile önizleme
+```
+
+`--draft` sesi olmayan sahnelerle (sessiz) render'a izin verir. `--force` önbelleği yok sayar.
+
+## Kurallar (CLI bunları zorunlu kılar)
+
+| Kural | Nasıl |
+|---|---|
+| Kaynak doğrulama | `sources.json`: her kaynakta URL, yayın tarihi (`YYYY[-MM[-DD]]` veya `"undated"` → uyarı), erişim tarihi, tür |
+| İçerik doğruluğu | Sahneler `claimIds` ile `claims.json`'a bağlanır. `unverified` iddia veya kaynağı olmayan iddia → hata; `disputed` → uyarı; iddiasız anlatım → uyarı |
+| Görsel lisansları | Kullanılan her görsel `assets/manifest.json`'da olmalı; lisansa göre `sourceUrl`/atıf zorunlu. Render `credits.txt` üretir |
+| Tekrar üretim | Ses: metin + ses kimliği + model + hız özeti (`audio/manifest.json`). Render: props + dosya özetleri + `src/` kodu (`out/<slug>/render-cache.json`) |
+| Kalite kontrol | Her render sonrası: çözünürlük, FPS, süre (±0,5 sn), ses kanalı, anlatım sırasında >1,5 sn sessizlik, altyazı kapsaması → `qc-*.json` |
+
+Not: Doğruluk kontrolü iddia ↔ kaynak bağını zorunlu kılar; iddianın kendisinin doğru olduğunu
+insan editör kontrol etmelidir.
+
+## Klasör yapısı
+
+```
+src/                Remotion (kompozisyonlar, sahneler, bileşenler, şema)
+  schema/           Zod şemaları: scenario, research, assets, audio
+  compositions/     Main (1920x1080), Short (1080x1920), Test (10 sn)
+  scenes/           SceneView + başlık / alıntı / lower-third
+  components/       Visual (Ken Burns, odak noktası), Captions, FilmOverlay
+  lib/              timing (süre hesabı), captions (altyazı bölme + SRT)
+cli/                Komutlar ve yardımcılar (Fish Audio, QC, render önbelleği)
+projects/<slug>/    research/ · scenario.json · audio/ · assets/{images,video,animations}
+out/<slug>/         main.mp4 · main.srt · credits.txt · qc-main.json · shorts/
+```
+
+## Senaryo: içerik ve kurgu ayrımı
+
+- `scenes[]` içeriktir: anlatım, görsel, ekrandaki metin, iddialar.
+- `shorts[]` kurgudur: hangi sahneler, ne kadar kırpılacak (`trimStart`/`trimEnd`), dikey düzen
+  (`center-crop` | `split` | `text-focus`), altyazı konumu, sahne başına odak noktası (`focus`), kanca cümlesi (`hook`).
+
+Sahne süresi: ses varsa ses süresi + 0,5 sn; yoksa `durationInSeconds`; o da yoksa metinden tahmin.
+
+Örnek: `projects/example/`.
+
+## Lisans notu
+
+Remotion bireyler ve en fazla 3 çalışanlı şirketler için ücretsizdir; daha büyük ekipler şirket lisansı almalıdır.
