@@ -31,9 +31,9 @@ const page = (mime: string, license: string, width = 4000) => ({
   imageinfo: [
     {
       url: 'https://upload.wikimedia.org/a/Map.svg',
-      thumburl: 'https://upload.wikimedia.org/thumb/a/Map.svg/2560px-Map.svg.png',
-      thumbwidth: 2560,
-      thumbheight: 1440,
+      thumburl: 'https://upload.wikimedia.org/thumb/a/Map.svg/3840px-Map.svg.png',
+      thumbwidth: 3840,
+      thumbheight: 2160,
       width,
       height: 2250,
       mime,
@@ -52,7 +52,7 @@ test('Commons: SVG harita raster küçük resim olarak indirilir, atıf hazırla
   const c = mapPage(page('image/svg+xml', 'cc-by-sa-4.0'))!;
   assert.equal(c.downloadUrl.endsWith('.png'), true);
   assert.equal(c.ext, 'png');
-  assert.equal(c.width, 2560);
+  assert.equal(c.width, 3840);
   assert.equal(c.license, 'CC-BY-SA-4.0');
   assert.equal(c.author, 'Jane Doe');
   assert.equal(c.attribution, 'Jane Doe / Wikimedia Commons / CC BY-SA 4.0');

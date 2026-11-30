@@ -1,0 +1,146 @@
+{
+  "id": "dltest",
+  "title": "Görünmeyen Üretim Hattı",
+  "language": "tr",
+  "voice": {
+    "provider": "espeak",
+    "espeakVoice": "tr+m3",
+    "speed": 0.95
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "type": "title",
+      "onScreenText": "Görünmeyen Üretim Hattı",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/pipeline.png",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "Üretim hattının genel şeması: araştırmadan Shorts'a kadar adımlar",
+      "visualKeywords": [
+        "video production pipeline diagram"
+      ]
+    },
+    {
+      "id": "s02",
+      "type": "narration",
+      "narration": "Bu kanaldaki her video kod ile üretiliyor. Remotion, sahneleri React bileşenleri olarak tanımlamamızı sağlıyor.",
+      "claimIds": [
+        "c-remotion-react"
+      ],
+      "onScreenText": "Kod ile video",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/code.png",
+        "motion": "pan-right",
+        "focus": {
+          "x": 0.3,
+          "y": 0.45
+        }
+      },
+      "visualBrief": "Bir sahneyi tanımlayan gerçek React/TypeScript kodu",
+      "visualKeywords": [
+        "React code editor",
+        "TypeScript code"
+      ]
+    },
+    {
+      "id": "s03",
+      "type": "image",
+      "narration": "Bu örnekteki anlatım sesi, açık kaynaklı eSpeak NG ile üretildi. Metin değişmedikçe ses yeniden üretilmiyor.",
+      "claimIds": [
+        "c-espeak-tts"
+      ],
+      "onScreenText": "Seslendirme",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/waveform.png",
+        "motion": "zoom-in",
+        "focus": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "visualBrief": "Bu sahnenin kendi anlatım sesinin dalga formu",
+      "visualKeywords": [
+        "audio waveform",
+        "voice waveform"
+      ]
+    },
+    {
+      "id": "s04",
+      "type": "quote",
+      "onScreenText": "Görünmeyen sistemler, görünür sonuçlar üretir.",
+      "attribution": "Hidden Systems",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "color"
+      }
+    },
+    {
+      "id": "s05",
+      "type": "narration",
+      "narration": "Bir sonraki videoda görüşmek üzere.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/pipeline.png",
+        "motion": "pan-left",
+        "focus": {
+          "x": 0.85,
+          "y": 0.5
+        }
+      },
+      "visualBrief": "Üretim hattının son adımları: render ve Shorts",
+      "visualKeywords": [
+        "video render"
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "id": "short-01",
+      "title": "Kod ile video",
+      "hook": "Bu video kodla yapıldı",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "s02",
+          "focus": {
+            "x": 0.25,
+            "y": 0.45
+          }
+        },
+        {
+          "sceneId": "s03",
+          "trimEnd": 0.5
+        }
+      ]
+    },
+    {
+      "id": "short-02",
+      "title": "Seslendirme",
+      "layout": "split",
+      "segments": [
+        {
+          "sceneId": "s03"
+        },
+        {
+          "sceneId": "s04",
+          "trimStart": 1
+        }
+      ]
+    },
+    {
+      "id": "short-03",
+      "title": "Alıntı",
+      "layout": "text-focus",
+      "segments": [
+        {
+          "sceneId": "s02"
+        }
+      ]
+    }
+  ]
+}
