@@ -7,10 +7,11 @@ Tek bir senaryo JSON'undan hem 1920x1080 ana video hem de 1080x1920 Shorts üret
 
 ```bash
 cd hidden-systems
-npm install
-cp .env.example .env   # yalnızca Fish Audio kullanılacaksa: FISH_AUDIO_API_KEY, FISH_AUDIO_VOICE_ID
-npm run test:render    # 10 sn test videosu → out/_test/test.mp4
+bash scripts/setup.sh  # npm ci + eSpeak NG + .env + testler + 10 sn test render
 ```
+
+Elle kurulum: `npm install`, `cp .env.example .env`, `npm test`, `npm run test:render`.
+Fish Audio kullanılacaksa `.env` içine `FISH_AUDIO_API_KEY` ve `FISH_AUDIO_VOICE_ID` girin.
 
 Remotion ilk render'da kendi Chrome Headless Shell'ini indirir. Ağ kısıtlıysa
 `.env` içinde `REMOTION_BROWSER_EXECUTABLE` ile mevcut bir Chromium yolunu verin.
@@ -38,6 +39,7 @@ npm run hs -- research denizalti-kablolari --title "Okyanusun Altındaki İntern
 #   → research/sources.json, research/claims.json doldurulur
 npm run hs -- script denizalti-kablolari     # taslak senaryo + doğrulama
 #   → scenario.json düzenlenir, görseller assets/ altına + assets/manifest.json'a
+npm run hs -- visuals denizalti-kablolari    # sahne sahne görsel listesi (out/<slug>/shot-list.md)
 npm run hs -- voice denizalti-kablolari      # seslendirme (değişmeyen sahneler atlanır)
 npm run hs -- render denizalti-kablolari     # ana video + .srt + credits + QC
 npm run hs -- shorts denizalti-kablolari     # tüm Shorts + QC
@@ -53,6 +55,7 @@ npm run hs -- studio denizalti-kablolari     # Remotion Studio ile önizleme
 |---|---|
 | Kaynak doğrulama | `sources.json`: her kaynakta URL, yayın tarihi (`YYYY[-MM[-DD]]` veya `"undated"` → uyarı), erişim tarihi, tür |
 | İçerik doğruluğu | Sahneler `claimIds` ile `claims.json`'a bağlanır. `unverified` iddia veya kaynağı olmayan iddia → hata; `disputed` → uyarı; iddiasız anlatım → uyarı |
+| Görsel seçimi | Anlatımlı her sahnede `visualBrief` (ekranda ne görünmeli) yazılır; her görselin manifestte `depicts` (gerçekte ne gösteriyor) alanı zorunlu. `visuals` ikisini yan yana listeler, eksikleri uyarır |
 | Görsel lisansları | Kullanılan her görsel `assets/manifest.json`'da olmalı; lisansa göre `sourceUrl`/atıf zorunlu. Render `credits.txt` üretir |
 | Tekrar üretim | Ses: metin + sağlayıcı + ses + model/sürüm + hız özeti (`audio/manifest.json`). Render: props + dosya özetleri + `src/` kodu (`out/<slug>/render-cache.json`) |
 | Kalite kontrol | Her render sonrası: çözünürlük, FPS, süre (±0,5 sn), ses kanalı, anlatım sırasında >1,5 sn sessizlik, altyazı kapsaması → `qc-*.json` |
@@ -83,6 +86,11 @@ out/<slug>/         main.mp4 · main.srt · credits.txt · qc-main.json · short
 Sahne süresi: ses varsa ses süresi + 0,5 sn; yoksa `durationInSeconds`; o da yoksa metinden tahmin.
 
 Örnek: `projects/example/`.
+
+## Tipografi ve altyazı
+
+- Yazı tipleri projeyle gelir (Inter, Playfair Display — OFL-1.1, `@fontsource`); render her makinede aynı görünür.
+- Altyazılar varsayılan olarak alttadır. Shorts'ta YouTube arayüzünün kapladığı alttaki %20'nin üstünde kalır.
 
 ## Lisans notu
 

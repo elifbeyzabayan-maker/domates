@@ -3,7 +3,7 @@
 Belgesel tarzı YouTube kanalı için Remotion + TypeScript video üretim hattı. Ayrıntılar: README.md.
 
 ## Komutlar
-- `npm run typecheck` — her değişiklikten sonra çalıştır.
+- `npm run typecheck` ve `npm test` — her değişiklikten sonra çalıştır.
 - `npm run test:render` — render hattını 10 sn'lik test videosuyla doğrular.
 - `npm run hs -- <research|script|voice|render|shorts|qc|status|studio> <slug>`
 
@@ -22,12 +22,20 @@ Belgesel tarzı YouTube kanalı için Remotion + TypeScript video üretim hattı
 - `unverified` iddialar senaryoda kullanılamaz; `disputed` olanlar temkinli dille anlatılır.
 - Kaynak, tarih veya iddia uydurma. Bilinmiyorsa `unverified` bırak ya da kullanıcıya sor.
 - Her görsel `assets/manifest.json`'da lisansıyla kayıtlı olmalı. Lisansı bilinmeyen görsel kullanma.
+- Görseller sahnenin konusuna göre seçilir: önce anlatımdan `visualBrief` yaz, sonra buna uyan görseli bul;
+  manifestteki `depicts` görselin gerçekte ne gösterdiğini dürüstçe anlatmalı. Konuyla ilgisiz "dolgu" görsel kullanma.
+- Anlatım, kullanılan araçlar/sağlayıcılar hakkında doğru olmalı (ör. ses eSpeak NG ile üretildiyse "Fish Audio" deme).
 
 ## Maliyet
 - Seslendirme sağlayıcıları: `espeak` (ücretsiz, yerel, robotik) ve `fish-audio` (ücretli). Kod: `cli/lib/espeak.ts`, `cli/lib/fish-audio.ts`;
   sağlayıcı seçimi ve önbellek özeti `cli/lib/voice-hash.ts`.
 - Fish Audio ücretlidir. `voice` önce `--dry-run` ile çalıştırılabilir; `--force` yalnızca gerektiğinde.
 - `.env` asla commit edilmez.
+
+## Tasarım
+- Yazı tipleri `src/theme/fonts.ts` içinde yüklenir (@fontsource, Türkçe için latin-ext dahil). Yeni ağırlık/stil
+  kullanacaksan oraya ekle; yoksa tarayıcı yedek yazı tipine düşer.
+- Altyazılar varsayılan altta; Shorts'ta alttaki %20 YouTube arayüzü için boş bırakılır (`Captions.tsx`).
 
 ## Bilinen sınırlamalar
 - Altyazı zamanlaması kelime düzeyinde hizalanmış değil; cümle/parça bazında, karakter sayısıyla orantılı.
