@@ -1,0 +1,206 @@
+{
+  "sources": [
+    {
+      "id": "src-wiki-blockage",
+      "url": "https://en.wikipedia.org/wiki/2021_Suez_Canal_obstruction",
+      "title": "2021 Suez Canal obstruction",
+      "publisher": "Wikipedia",
+      "publishedAt": "undated",
+      "accessedAt": "2026-11-30",
+      "type": "other",
+      "notes": "Genel zaman çizelgesi; birincil kaynaklarla eşleştirildi"
+    },
+    {
+      "id": "src-bloomberg-wind-2021",
+      "url": "https://www.bloomberg.com/news/articles/2021-03-27/how-a-desert-wind-in-suez-canal-blew-global-trade-off-course",
+      "title": "How a Desert Wind Blew $10 Billion of Global Trade Off Course",
+      "publisher": "Bloomberg",
+      "publishedAt": "2021-03-27",
+      "accessedAt": "2026-11-30",
+      "type": "news"
+    },
+    {
+      "id": "src-freightwaves-sandstorm-2021",
+      "url": "https://www.freightwaves.com/news/sandstorm-winds-blamed-for-container-ship-fiasco-in-suez-canal",
+      "title": "Sandstorm, winds blamed for container ship fiasco in Suez Canal",
+      "publisher": "FreightWaves",
+      "publishedAt": "2021-03-24",
+      "accessedAt": "2026-11-30",
+      "type": "news"
+    },
+    {
+      "id": "src-aljazeera-96bn-2021",
+      "url": "https://www.aljazeera.com/economy/2021/3/25/suez-blockage-seen-halting-9-6-billion-a-day-of-ship-traffic",
+      "title": "Suez Canal blockage halts $9.6bn a day of ship traffic",
+      "publisher": "Al Jazeera",
+      "publishedAt": "2021-03-25",
+      "accessedAt": "2026-11-30",
+      "type": "news",
+      "notes": "Lloyd's List tahmini; mal değeri, doğrudan kayıp değil"
+    },
+    {
+      "id": "src-porteconomics-blockage",
+      "url": "https://porteconomicsmanagement.org/suez-canal-blockage-2021/",
+      "title": "Blockage of the Suez Canal, March 2021",
+      "publisher": "Port Economics, Management and Policy",
+      "publishedAt": "undated",
+      "accessedAt": "2026-11-30",
+      "type": "academic",
+      "notes": "430'dan fazla gemi bekledi; kuyruk 3 Nisan'da eridi"
+    },
+    {
+      "id": "src-npr-refloat-2021",
+      "url": "https://www.npr.org/2021/03/29/982174644/ever-given-partially-afloat-as-salvage-teams-race-to-reopen-suez-canal",
+      "title": "Ever Given Partially Afloat As Salvage Teams Race To Reopen Suez Canal",
+      "publisher": "NPR",
+      "publishedAt": "2021-03-29",
+      "accessedAt": "2026-11-30",
+      "type": "news"
+    },
+    {
+      "id": "src-aljazeera-refloat-2021",
+      "url": "https://www.aljazeera.com/news/2021/3/29/traffic-in-suez-canal-resumes-after-stranded-ship-refloated",
+      "title": "Traffic in Suez Canal resumes after stranded ship refloated",
+      "publisher": "Al Jazeera",
+      "publishedAt": "2021-03-29",
+      "accessedAt": "2026-11-30",
+      "type": "news"
+    },
+    {
+      "id": "src-gma-dredging-2021",
+      "url": "https://www.goodmorningamerica.com/news/story/engineers-start-refloat-ship-stuck-egypts-suez-canal-76743668",
+      "title": "Engineers start to refloat ship stuck in Egypt's Suez Canal",
+      "publisher": "ABC News / Good Morning America",
+      "publishedAt": "2021-03-28",
+      "accessedAt": "2026-11-30",
+      "type": "news",
+      "notes": "~30.000 m³ kum; 11 liman römorkörü + 2 açık deniz römorkörü"
+    },
+    {
+      "id": "src-pbs-release-2021",
+      "url": "https://www.pbs.org/newshour/world/suez-canal-releases-hulking-ever-given-vessel-after-settlement-deal",
+      "title": "Suez Canal releases hulking Ever Given vessel after settlement deal",
+      "publisher": "PBS NewsHour (AP)",
+      "publishedAt": "2021-07-07",
+      "accessedAt": "2026-11-30",
+      "type": "news"
+    },
+    {
+      "id": "src-npr-release-2021",
+      "url": "https://www.npr.org/2021/07/07/1013840787/the-ever-given-has-set-sail-from-the-suez-canal-months-after-it-blocked-the-wate",
+      "title": "The Ever Given has set sail from the Suez Canal months after it blocked the waterway",
+      "publisher": "NPR",
+      "publishedAt": "2021-07-07",
+      "accessedAt": "2026-11-30",
+      "type": "news"
+    },
+    {
+      "id": "src-atlanticcouncil-suez",
+      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/a-lifeline-under-threat-why-the-suez-canals-security-matters-for-the-world/",
+      "title": "A lifeline under threat: Why the Suez Canal's security matters for the world",
+      "publisher": "Atlantic Council",
+      "publishedAt": "undated",
+      "accessedAt": "2026-11-30",
+      "type": "report",
+      "notes": "Küresel ticaretin %12–15'i, konteyner trafiğinin ~%30'u"
+    },
+    {
+      "id": "src-unctad-2024",
+      "url": "https://unctad.org/news/red-sea-black-sea-and-panama-canal-unctad-raises-alarm-global-trade-disruptions",
+      "title": "Red Sea, Black Sea and Panama Canal: UNCTAD raises alarm on global trade disruptions",
+      "publisher": "UNCTAD",
+      "publishedAt": "2024-01-26",
+      "accessedAt": "2026-11-30",
+      "type": "government",
+      "notes": "Süveyş geçişleri zirveye göre %42 düştü; 2023'te küresel ticaretin %12–15'i"
+    },
+    {
+      "id": "src-mfat-suez-2021",
+      "url": "https://www.mfat.govt.nz/en/trade/mfat-market-reports/market-reports-africa/the-importance-of-the-suez-canal-to-global-trade-18-april-2021/",
+      "title": "The Importance of the Suez Canal to Global Trade",
+      "publisher": "New Zealand Ministry of Foreign Affairs and Trade",
+      "publishedAt": "2021-04-18",
+      "accessedAt": "2026-11-30",
+      "type": "government",
+      "notes": "193 km; Kasım 1869'da açıldı"
+    },
+    {
+      "id": "src-transportgeography-idealx",
+      "url": "https://transportgeography.org/contents/chapter1/the-setting-of-global-transportation-systems/idealx-first-containeriship-1956/",
+      "title": "First Containership, Ideal-X, 1956",
+      "publisher": "The Geography of Transport Systems (Rodrigue)",
+      "publishedAt": "undated",
+      "accessedAt": "2026-11-30",
+      "type": "academic"
+    },
+    {
+      "id": "src-rmg-container",
+      "url": "https://www.rmg.co.uk/stories/ocean/unexpected-history-shipping-container",
+      "title": "The unexpected history of the shipping container",
+      "publisher": "Royal Museums Greenwich",
+      "publishedAt": "undated",
+      "accessedAt": "2026-11-30",
+      "type": "report",
+      "notes": "Ideal X: 26 Nisan 1956, Newark → Houston, 58 konteyner"
+    },
+    {
+      "id": "src-trb-container",
+      "url": "https://onlinepubs.trb.org/onlinepubs/trnews/trnews246containerrevolution.pdf",
+      "title": "The Container Revolution",
+      "publisher": "Transportation Research Board (TR News)",
+      "publishedAt": "undated",
+      "accessedAt": "2026-11-30",
+      "type": "academic",
+      "notes": "Yükleme maliyeti ton başına ~5,83 $ → ~0,16 $"
+    },
+    {
+      "id": "src-aljazeera-convoy-2021",
+      "url": "https://www.aljazeera.com/news/2021/3/24/ships-diverted-to-old-channel-as-giant-ship-blocks-suez-canal",
+      "title": "Suez Canal: Ships being diverted to old channel",
+      "publisher": "Al Jazeera",
+      "publishedAt": "2021-03-24",
+      "accessedAt": "2026-11-30",
+      "type": "news",
+      "notes": "Ever Given 15 gemilik kuzey konvoyunda; güney konvoyu da bloke"
+    },
+    {
+      "id": "src-kn-convoy-2024",
+      "url": "https://mykn.kuehne-nagel.com/news/article/passage-through-the-suez-canal-13-Sep-2024",
+      "title": "Passage through the Suez Canal",
+      "publisher": "Kuehne+Nagel",
+      "publishedAt": "2024-09-13",
+      "accessedAt": "2026-11-30",
+      "type": "report",
+      "notes": "Günde tipik olarak üç konvoy; Büyük Acı Göl'de karşılaşma"
+    },
+    {
+      "id": "src-unctad-rml-everg",
+      "url": "https://resilientmaritimelogistics.unctad.org/fr/node/298",
+      "title": "Event: Operational accident/Canal obstruction, 2021",
+      "publisher": "UNCTAD Resilient Maritime Logistics",
+      "publishedAt": "undated",
+      "accessedAt": "2026-11-30",
+      "type": "government",
+      "notes": "Rotterdam ve Antwerp'te üç ay ek sıkışıklık"
+    },
+    {
+      "id": "src-seatrade-crunch-2021",
+      "url": "https://www.seatrade-maritime.com/containers/crunch-at-european-ports-after-suez-unblocking",
+      "title": "Crunch at European ports after Suez unblocking",
+      "publisher": "Seatrade Maritime News",
+      "publishedAt": "2021",
+      "accessedAt": "2026-11-30",
+      "type": "news"
+    },
+    {
+      "id": "src-ing-everg-2021",
+      "url": "https://think.ing.com/articles/ever-given-leaves-supply-chain-disruption-in-its-wake",
+      "title": "Ever Given leaves supply chain disruption in its wake",
+      "publisher": "ING Think",
+      "publishedAt": "2021",
+      "accessedAt": "2026-11-30",
+      "type": "report",
+      "notes": "Baskılar pandemi döneminde zaten vardı"
+    }
+  ]
+}
