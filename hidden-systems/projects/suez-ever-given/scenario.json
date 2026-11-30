@@ -167,7 +167,9 @@
       "type": "narration",
       "narration": "Start with the canal itself. It's about a hundred and ninety-three kilometres of water cut straight through the desert, and it opened in November 1869.",
       "visual": {
-        "kind": "color"
+        "kind": "image",
+        "src": "assets/images/loc-2017656987.jpg",
+        "motion": "zoom-in"
       },
       "visualBrief": "Süveyş Kanalı'nın tarihî fotoğrafı (19. yy sonu / 20. yy başı)",
       "visualKeywords": [
@@ -404,7 +406,9 @@
       "type": "narration",
       "narration": "But a canal alone doesn't explain why the world panicked in 2021. For that, you need something much smaller. A metal box.",
       "visual": {
-        "kind": "color"
+        "kind": "image",
+        "src": "assets/images/loc-2016794860.jpg",
+        "motion": "zoom-in"
       },
       "visualBrief": "Eski liman, yük gemisi",
       "visualKeywords": [
@@ -433,7 +437,8 @@
         "kind": "stat",
         "from": "$5.83",
         "value": "$0.16",
-        "label": "cost to load a ton of cargo"
+        "label": "cost to load a ton of cargo",
+        "background": "assets/images/loc-2016794860.jpg"
       },
       "visualBrief": "Rakam kartı: 5,83 $ → 0,16 $ (arka planda eski usul yükleme fotoğrafı)",
       "visualKeywords": [
@@ -449,7 +454,9 @@
       "type": "narration",
       "narration": "When moving things becomes that cheap, distance stops mattering so much. Making everything close to home stops making sense. And slowly, the world rearranged itself around the box.",
       "visual": {
-        "kind": "color"
+        "kind": "image",
+        "src": "assets/images/loc-2020721086.jpg",
+        "motion": "zoom-in"
       },
       "visualBrief": "Konteyner limanı",
       "visualKeywords": [
@@ -506,7 +513,9 @@
       "type": "narration",
       "narration": "Many factories no longer keep warehouses full of parts just in case. They order what they need so it arrives shortly before they need it. It's cheaper, it frees up cash, and most of the time it works beautifully.",
       "visual": {
-        "kind": "color"
+        "kind": "image",
+        "src": "assets/images/loc-2016817039.jpg",
+        "motion": "zoom-in"
       },
       "visualBrief": "Fabrika / montaj hattı",
       "visualKeywords": [
@@ -518,7 +527,9 @@
       "type": "narration",
       "narration": "The catch is simple. A system with no spare room has no room for surprises.",
       "visual": {
-        "kind": "color"
+        "kind": "image",
+        "src": "assets/images/loc-2017879833.jpg",
+        "motion": "zoom-in"
       },
       "visualBrief": "Sıkışık konteyner istifi",
       "visualKeywords": [
@@ -707,7 +718,8 @@
       "visual": {
         "kind": "stat",
         "value": "400+",
-        "label": "ships left waiting"
+        "label": "ships left waiting",
+        "background": "assets/images/nasa-PIA24553.jpg"
       },
       "visualBrief": "Rakam kartı: 400+ gemi (arka planda bekleyen gemiler)",
       "visualKeywords": [
@@ -736,7 +748,9 @@
       "type": "narration",
       "narration": "Freeing the ship took dredgers, diggers and more than a dozen tugboats. Crews pulled around thirty thousand cubic metres of sand out from under the bow.",
       "visual": {
-        "kind": "color"
+        "kind": "image",
+        "src": "assets/images/loc-2010645973.jpg",
+        "motion": "zoom-in"
       },
       "visualBrief": "Römorkörler / kurtarma",
       "visualKeywords": [
@@ -912,7 +926,9 @@
       "type": "narration",
       "narration": "Cheap boxes. Giant ships. Tight schedules. A few narrow passages. Each choice made sense on its own. Together, they made the world incredibly efficient, and surprisingly fragile.",
       "visual": {
-        "kind": "color"
+        "kind": "image",
+        "src": "assets/images/loc-2017880859.jpg",
+        "motion": "zoom-in"
       },
       "visualBrief": "Konteyner gemisi / liman",
       "visualKeywords": [
@@ -924,7 +940,9 @@
       "type": "narration",
       "narration": "None of this was a secret to the people who run global shipping. Building in slack costs money. Extra ships, extra warehouses, extra routes. In a business where margins are thin, the cheapest option usually wins. Right up until the day it doesn't.",
       "visual": {
-        "kind": "color"
+        "kind": "image",
+        "src": "assets/images/loc-2017880469.jpg",
+        "motion": "zoom-in"
       },
       "visualBrief": "Liman vinçleri, konteyner istifleri",
       "visualKeywords": [
@@ -1172,7 +1190,9 @@
       "type": "narration",
       "narration": "So the next time something you ordered shows up a few days late, or a price creeps up for no obvious reason, think about the box it came in.",
       "visual": {
-        "kind": "color"
+        "kind": "image",
+        "src": "assets/images/loc-2016632870.jpg",
+        "motion": "zoom-in"
       },
       "visualBrief": "Konteyner limanı",
       "visualKeywords": [
