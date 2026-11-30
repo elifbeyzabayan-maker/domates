@@ -12,7 +12,7 @@ import {printQc, runQc} from '../lib/qc';
 import {isUpToDate, markRendered, render, renderKey, type RenderJob} from '../lib/renderer';
 import {mainCues, mainWindows, shortCues, shortWindows} from '../lib/subtitles';
 import {writeText} from '../lib/paths';
-import {providerLabel} from '../lib/voice-hash';
+import {providerLabel, voiceSettings} from '../lib/voice-hash';
 
 const voiceCredit = (scenario: Scenario, used: boolean) =>
   used ? providerLabel(scenario.voice?.provider ?? 'fish-audio') : null;
@@ -25,6 +25,9 @@ const prepare = (slug: string, opts: RenderOptions) => {
   const p = loadProject(slug, issues);
   validateResearch(p, issues);
   validateScenario(p, issues);
+  if (p.scenario?.voice?.provider === 'espeak' && voiceSettings(p.scenario).model.endsWith('missing')) {
+    issues.error('espeak-ng kurulu değil — sesler doğrulanamıyor. Kurulum: bash scripts/setup.sh (veya apt-get install espeak-ng)');
+  }
   for (const a of audioStatus(p)) {
     if (a.state === 'fresh') continue;
     const msg =

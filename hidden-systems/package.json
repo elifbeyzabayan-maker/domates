@@ -8,7 +8,8 @@
     "hs": "tsx cli/index.ts",
     "studio": "remotion studio src/index.ts --public-dir=projects/example",
     "typecheck": "tsc --noEmit",
-    "test:render": "tsx cli/index.ts render-test"
+    "test:render": "tsx cli/index.ts render-test",
+    "test": "tsx --test test/*.test.ts"
   },
   "dependencies": {
     "@fontsource/inter": "5.3.0",
