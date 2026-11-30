@@ -78,14 +78,27 @@ export const mapLocResult = (r: LocResult): AssetCandidate | null => {
   };
 };
 
-/** Öğe sayfasından hak durumunu okur; yalnızca açıkça kısıtlamasızsa true. */
+/**
+ * Hak metni açıkça kısıtlamasız mı? LoC iki ifade kullanır:
+ * "No known restrictions on publication" ve (FSA/OWI negatifleri için)
+ * "... are in the public domain and are free to use and reuse".
+ */
+export const isLocRightsOk = (text: string) =>
+  /no known restrictions/i.test(text) || /\bin the public domain and (are )?free to use and reuse\b/i.test(text);
+
+/** Öğe sayfasından hak durumunu okur; yalnızca açıkça kısıtlamasızsa true. 5xx'te 3 kez dener. */
 export const verifyLocRights = async (itemJsonUrl: string): Promise<{ok: boolean; text: string}> => {
-  const res = await fetch(itemJsonUrl, {headers: {'User-Agent': UA}, signal: AbortSignal.timeout(120_000)});
-  if (!res.ok) return {ok: false, text: `HTTP ${res.status}`};
+  let res: Response | undefined;
+  for (let attempt = 0; attempt < 3; attempt++) {
+    res = await fetch(itemJsonUrl, {headers: {'User-Agent': UA}, signal: AbortSignal.timeout(120_000)});
+    if (res.status < 500) break;
+    await new Promise((r) => setTimeout(r, 3000 * (attempt + 1)));
+  }
+  if (!res || !res.ok) return {ok: false, text: `HTTP ${res?.status ?? '?'}`};
   const data = (await res.json()) as {item?: {rights_advisory?: string[] | string; rights?: string[] | string}};
   const raw = data.item?.rights_advisory ?? data.item?.rights ?? '';
   const text = (Array.isArray(raw) ? raw.join(' ') : raw).trim();
-  return {ok: /no known restrictions/i.test(text), text: text || 'hak bilgisi yok'};
+  return {ok: isLocRightsOk(text), text: text || 'hak bilgisi yok'};
 };
 
 export const searchLoc = async ({query, kind, limit}: SearchOptions): Promise<AssetCandidate[]> => {

@@ -89,7 +89,7 @@ test('Pexels: fotoğraf eşleme ve açıklama', () => {
   assert.equal(c.description, 'port cranes');
 });
 
-import {iiifDownloadUrl, iiifFullSize, largestStorageJpg, mapLocResult} from '../cli/lib/sources/loc';
+import {iiifDownloadUrl, iiifFullSize, largestStorageJpg, mapLocResult, isLocRightsOk} from '../cli/lib/sources/loc';
 import {mapNasaItem, pickNasaImage} from '../cli/lib/sources/nasa';
 
 test('NASA: orijinal makul boyuttaysa onu, çok büyükse en büyük alternatifi seçer', () => {
@@ -133,4 +133,12 @@ test('LoC: IIIF yoksa en büyük düz jpg; erişimi kısıtlı öğe elenir; hak
   const c = mapLocResult(r)!;
   assert.equal(c.downloadUrl, 'https://tile.loc.gov/storage-services/service/pnp/x/1v.jpg');
   assert.equal(c.verifyRightsAt, 'https://www.loc.gov/item/123/?fo=json');
+});
+
+test('LoC hak metni: yalnızca açıkça kısıtlamasız ifadeler kabul edilir', () => {
+  assert.ok(isLocRightsOk('No known restrictions on publication.'));
+  assert.ok(isLocRightsOk('<p>The contents of the Library of Congress Farm Security Administration/Office of War Information Black-and-White Negatives are in the public domain and are free to use and reuse.</p>'));
+  assert.ok(!isLocRightsOk('Rights status not evaluated.'));
+  assert.ok(!isLocRightsOk('Publication may be restricted. For information see "New York World-Telegram & the Sun..."'));
+  assert.ok(!isLocRightsOk('This item may be in the public domain; rights status not determined.'));
 });
