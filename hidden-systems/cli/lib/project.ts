@@ -4,7 +4,7 @@ import type {ZodType} from 'zod';
 import {ATTRIBUTION_REQUIRED, NO_SOURCE_NEEDED, assetManifestSchema, type AssetManifest} from '../../src/schema/assets';
 import {audioManifestSchema, emptyAudioManifest, type AudioManifest} from '../../src/schema/audio';
 import {claimsFileSchema, sourcesFileSchema, type Claim, type Source} from '../../src/schema/research';
-import {scenarioSchema, type Scenario} from '../../src/schema/scenario';
+import {scenarioSchema, visualSrc, type Scenario} from '../../src/schema/scenario';
 import {SHORT_MAX_SECONDS, buildShortTimeline, timelineDuration, FPS} from '../../src/lib/timing';
 import {voiceHash, voiceSettings} from './voice-hash';
 import {CliError, Issues} from './log';
@@ -123,9 +123,10 @@ export const validateScenario = (p: Project, issues: Issues) => {
     if (needsVisual && (!v || v.kind === 'color')) {
       issues.warn(`Sahne ${scene.id}: konuyla ilgili görsel atanmamış (düz renk arka plan) — npm run hs -- visuals ${p.slug}`);
     }
-    if (!v || v.kind === 'color') continue;
-    if (!existsSync(join(p.paths.dir, v.src))) issues.error(`Sahne ${scene.id}: görsel dosyası yok: ${v.src}`);
-    if (!manifest.has(v.src)) issues.error(`Sahne ${scene.id}: ${v.src} assets/manifest.json içinde kayıtlı değil (lisans bilgisi yok)`);
+    const src = visualSrc(v);
+    if (!src) continue;
+    if (!existsSync(join(p.paths.dir, src))) issues.error(`Sahne ${scene.id}: görsel dosyası yok: ${src}`);
+    if (!manifest.has(src)) issues.error(`Sahne ${scene.id}: ${src} assets/manifest.json içinde kayıtlı değil (lisans bilgisi yok)`);
   }
 
   // Shorts

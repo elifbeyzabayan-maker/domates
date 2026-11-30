@@ -14,6 +14,9 @@ export const focusSchema = z.object({
   y: z.number().min(0).max(1),
 });
 
+/** [boylam, enlem] */
+const lonLat = z.tuple([z.number().min(-180).max(180), z.number().min(-90).max(90)]);
+
 export const motionSchema = z.enum(['zoom-in', 'zoom-out', 'pan-left', 'pan-right', 'none']);
 
 export const visualSchema = z.discriminatedUnion('kind', [
@@ -35,7 +38,52 @@ export const visualSchema = z.discriminatedUnion('kind', [
     kind: z.literal('color'),
     color: z.string().optional(),
   }),
+  /** Animasyonlu dünya haritası (Natural Earth, kamu malı). Koordinatlar [boylam, enlem]. */
+  z.object({
+    kind: z.literal('map'),
+    /** Kameranın baktığı nokta ve yakınlık (1 = tüm dünya). Başlangıç → bitiş arası yavaşça geçilir. */
+    view: z.object({center: lonLat, zoom: z.number().min(1).max(40)}).optional(),
+    viewEnd: z.object({center: lonLat, zoom: z.number().min(1).max(40)}).optional(),
+    routes: z
+      .array(
+        z.object({
+          points: z.array(lonLat).min(2),
+          color: z.enum(['accent', 'alert', 'muted']).optional(),
+          /** Sahne süresinin hangi oranında çizilmeye başlasın/bitsin (0–1) */
+          drawFrom: z.number().min(0).max(1).optional(),
+          drawTo: z.number().min(0).max(1).optional(),
+        }),
+      )
+      .optional(),
+    markers: z
+      .array(
+        z.object({
+          at: lonLat,
+          label: z.string().optional(),
+          color: z.enum(['accent', 'alert', 'muted']).optional(),
+          pulse: z.boolean().optional(),
+        }),
+      )
+      .optional(),
+  }),
+  /** Büyük rakam kartı (ör. "6 DAYS"). İsteğe bağlı karartılmış arka plan görseli. */
+  z.object({
+    kind: z.literal('stat'),
+    value: z.string().min(1),
+    /** Önceki değer (üstü çizili gösterilir, ör. "$5.83" → "$0.16") */
+    from: z.string().optional(),
+    label: z.string().optional(),
+    background: z.string().optional(),
+  }),
 ]);
+
+/** Görselin kullandığı dosya (lisans kaydı gereken), yoksa undefined. */
+export const visualSrc = (v: z.infer<typeof visualSchema> | undefined): string | undefined => {
+  if (!v) return undefined;
+  if (v.kind === 'image' || v.kind === 'video') return v.src;
+  if (v.kind === 'stat') return v.background;
+  return undefined;
+};
 
 export const sceneSchema = z.object({
   id,

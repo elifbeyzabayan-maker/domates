@@ -1,6 +1,6 @@
 import type {AssetManifest} from '../../src/schema/assets';
 import type {Claim, Source} from '../../src/schema/research';
-import type {Scenario} from '../../src/schema/scenario';
+import {visualSrc, type Scenario} from '../../src/schema/scenario';
 
 /** YouTube açıklamasına yapıştırılacak kaynakça ve görsel atıfları. */
 export const buildCredits = (
@@ -12,7 +12,7 @@ export const buildCredits = (
 ): string => {
   const {sceneIds} = opts;
   const scenes = scenario.scenes.filter((s) => !sceneIds || sceneIds.has(s.id));
-  const usedFiles = new Set(scenes.flatMap((s) => (s.visual && s.visual.kind !== 'color' ? [s.visual.src] : [])));
+  const usedFiles = new Set(scenes.flatMap((s) => visualSrc(s.visual) ?? []));
   const usedClaims = new Set(scenes.flatMap((s) => s.claimIds ?? []));
   const usedSources = new Set(claims.filter((c) => usedClaims.has(c.id)).flatMap((c) => c.sourceIds));
 

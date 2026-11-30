@@ -3,6 +3,8 @@ import {AbsoluteFill, Img, OffthreadVideo, interpolate, staticFile, useCurrentFr
 import type {Focus, Motion, Visual as VisualSpec} from '../schema/scenario';
 import {colors} from '../theme';
 import {FPS} from '../lib/timing';
+import {StatCard} from './StatCard';
+import {WorldMap} from './WorldMap';
 
 const motionTransform = (motion: Motion, p: number) => {
   switch (motion) {
@@ -32,6 +34,8 @@ export const Visual: React.FC<{
   dim?: number;
 }> = ({visual, durationInFrames, focus, blur = 0, dim = 0.25}) => {
   const frame = useCurrentFrame();
+  if (visual?.kind === 'map') return <WorldMap visual={visual} durationInFrames={durationInFrames} />;
+  if (visual?.kind === 'stat') return <StatCard visual={visual} durationInFrames={durationInFrames} />;
   const p = Math.min(1, Math.max(0, frame / Math.max(1, durationInFrames)));
   const f = focus ?? (visual && 'focus' in visual ? visual.focus : undefined) ?? {x: 0.5, y: 0.5};
   const position = `${f.x * 100}% ${f.y * 100}%`;

@@ -1,5 +1,6 @@
 import {existsSync} from 'node:fs';
 import {join} from 'node:path';
+import {visualSrc} from '../../src/schema/scenario';
 import {Issues, log} from '../lib/log';
 import {loadProject} from '../lib/project';
 import {writeText} from '../lib/paths';
@@ -31,11 +32,13 @@ export const visuals = async (slug: string) => {
 
   for (const scene of p.scenario.scenes) {
     const v = scene.visual;
-    const src = v && v.kind !== 'color' ? v.src : null;
+    const src = visualSrc(v) ?? null;
+    const generated = v && (v.kind === 'map' || v.kind === 'stat') && !src;
     const asset = src ? assets.get(src) : undefined;
     const needs = (scene.type === 'narration' || scene.type === 'image') && Boolean(scene.narration);
     let state: string;
-    if (!src) state = needs ? '❌ görsel yok' : '— düz arka plan';
+    if (generated) state = `✅ kod ile üretilen ${v!.kind === 'map' ? 'harita (Natural Earth, kamu malı)' : 'rakam kartı'}`;
+    else if (!src) state = needs ? '❌ görsel yok' : '— düz arka plan';
     else if (!existsSync(join(p.paths.dir, src))) state = '❌ dosya yok';
     else if (!asset) state = '❌ lisans kaydı yok';
     else state = '✅ atanmış — brif ile "gösterdiği" alanını karşılaştırın';

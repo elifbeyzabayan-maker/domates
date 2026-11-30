@@ -1,7 +1,7 @@
 import {existsSync, readdirSync} from 'node:fs';
 import {join} from 'node:path';
 import {ATTRIBUTION_REQUIRED, type Asset} from '../../src/schema/assets';
-import type {Scenario} from '../../src/schema/scenario';
+import {visualSrc, type Scenario} from '../../src/schema/scenario';
 import {CliError, Issues, log} from '../lib/log';
 import {loadProject} from '../lib/project';
 import {PROJECTS_DIR, OUT_DIR, readJson, writeJson, writeText} from '../lib/paths';
@@ -159,7 +159,8 @@ export const assetsLibrary = async () => {
     const p = loadProject(slug, new Issues());
     const usedIn = new Map<string, string[]>();
     for (const s of p.scenario?.scenes ?? []) {
-      if (s.visual && s.visual.kind !== 'color') usedIn.set(s.visual.src, [...(usedIn.get(s.visual.src) ?? []), s.id]);
+      const src = visualSrc(s.visual);
+      if (src) usedIn.set(src, [...(usedIn.get(src) ?? []), s.id]);
     }
     for (const a of p.assets?.assets ?? []) {
       const needsAttr = ATTRIBUTION_REQUIRED.has(a.license);
