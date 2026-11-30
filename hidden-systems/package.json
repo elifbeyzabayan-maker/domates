@@ -10,7 +10,7 @@
     "typecheck": "tsc --noEmit",
     "test:render": "tsx cli/index.ts render-test",
     "test": "tsx --test test/*.test.ts",
-    "tts-lab": "tsx tts-lab/lab.ts"
+    "tts-lab": "tsx --use-env-proxy --disable-warning=UNDICI-EHPA tts-lab/lab.ts"
   },
   "dependencies": {
     "@fontsource/inter": "5.3.0",
