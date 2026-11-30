@@ -85,8 +85,11 @@ export const voiceSchema = z.object({
   /**
    * fish-audio → ücretli, yüksek kalite (API anahtarı gerekir)
    * espeak     → ücretsiz, yerel (eSpeak NG), robotik ses — taslak ve deneme için
+   * elevenlabs → ücretli abonelik (kredi), doğal anlatıcı sesleri
    */
-  provider: z.enum(['fish-audio', 'espeak']),
+  provider: z.enum(['fish-audio', 'espeak', 'elevenlabs']),
+  /** ElevenLabs ses kimliği (voice_id). Boşsa ELEVENLABS_VOICE_ID kullanılır. */
+  voiceId: z.string().optional(),
   /** Fish Audio ses modeli kimliği. Boşsa FISH_AUDIO_VOICE_ID kullanılır. */
   referenceId: z.string().optional(),
   /** eSpeak NG ses adı (ör. "tr", "tr+m3", "tr+f3"). Varsayılan "tr+m3". */

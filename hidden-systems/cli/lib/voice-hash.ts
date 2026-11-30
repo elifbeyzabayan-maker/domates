@@ -5,7 +5,7 @@ import {sha256} from './hash';
 
 /** Sesi belirleyen ayarlar. Bunlardan biri değişirse ses yeniden üretilir. */
 export type VoiceSettings = {
-  provider: 'fish-audio' | 'espeak';
+  provider: 'fish-audio' | 'espeak' | 'elevenlabs';
   /** Fish: referenceId, eSpeak: ses adı */
   voiceId: string;
   /** Fish: model adı, eSpeak: program sürümü */
@@ -16,6 +16,13 @@ export type VoiceSettings = {
 export const voiceSettings = (scenario: Scenario, opts: {allowMissingVoiceId?: boolean} = {}): VoiceSettings => {
   const v = scenario.voice ?? {provider: 'fish-audio' as const};
   const speed = v.speed ?? 1;
+  if (v.provider === 'elevenlabs') {
+    const voiceId = v.voiceId ?? process.env.ELEVENLABS_VOICE_ID?.trim() ?? '';
+    if (!voiceId && !opts.allowMissingVoiceId) {
+      throw new Error('ElevenLabs ses kimliği yok: scenario.json voice.voiceId veya ELEVENLABS_VOICE_ID tanımlayın');
+    }
+    return {provider: 'elevenlabs', voiceId, model: process.env.ELEVENLABS_MODEL?.trim() || 'eleven_v4', speed};
+  }
   if (v.provider === 'espeak') {
     return {provider: 'espeak', voiceId: v.espeakVoice ?? DEFAULT_ESPEAK_VOICE, model: `espeak-ng-${safeEspeakVersion()}`, speed};
   }
@@ -39,4 +46,4 @@ export const voiceHash = (text: string, s: VoiceSettings) =>
   sha256(JSON.stringify({v: 2, text: text.trim(), ...s, format: 'mp3'}));
 
 export const providerLabel = (p: VoiceSettings['provider']) =>
-  p === 'espeak' ? 'eSpeak NG (sentetik ses)' : 'Fish Audio';
+  p === 'espeak' ? 'eSpeak NG (sentetik ses)' : p === 'elevenlabs' ? 'ElevenLabs' : 'Fish Audio';

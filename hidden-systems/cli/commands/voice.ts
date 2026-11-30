@@ -1,5 +1,6 @@
 import {existsSync, mkdirSync, writeFileSync} from 'node:fs';
 import {join} from 'node:path';
+import {synthesizeElevenLabs} from '../lib/elevenlabs';
 import {synthesizeEspeak} from '../lib/espeak';
 import {synthesize} from '../lib/fish-audio';
 import {CliError, Issues, log} from '../lib/log';
@@ -38,6 +39,8 @@ export const voice = async (slug: string, opts: {force?: boolean; dryRun?: boole
   let skipped = 0;
   let chars = 0;
 
+  const narrated = p.scenario.scenes.filter((s) => s.narration);
+  let creditsUsed = 0;
   for (const scene of scenes) {
     const text = scene.narration!;
     const hash = voiceHash(text, settings);
@@ -55,10 +58,25 @@ export const voice = async (slug: string, opts: {force?: boolean; dryRun?: boole
       continue;
     }
     log.info(`  ${scene.id}: üretiliyor (${text.length} karakter)…`);
-    const audio =
-      settings.provider === 'espeak'
-        ? synthesizeEspeak(text, settings.voiceId, settings.speed)
-        : await synthesize({text, referenceId: settings.voiceId, speed: settings.speed});
+    let audio: Buffer;
+    if (settings.provider === 'espeak') {
+      audio = synthesizeEspeak(text, settings.voiceId, settings.speed);
+    } else if (settings.provider === 'elevenlabs') {
+      const i = narrated.findIndex((s) => s.id === scene.id);
+      const r = await synthesizeElevenLabs({
+        text,
+        voiceId: settings.voiceId,
+        model: settings.model,
+        languageCode: p.scenario.language,
+        speed: settings.speed,
+        previousText: narrated[i - 1]?.narration,
+        nextText: narrated[i + 1]?.narration,
+      });
+      audio = r.audio;
+      creditsUsed += r.characterCost ?? text.length;
+    } else {
+      audio = await synthesize({text, referenceId: settings.voiceId, speed: settings.speed});
+    }
     writeFileSync(abs, audio);
     p.audio.scenes[scene.id] = {
       file,
@@ -73,6 +91,6 @@ export const voice = async (slug: string, opts: {force?: boolean; dryRun?: boole
 
   log.step('Ses özeti');
   if (opts.dryRun) log.info(`  Kuru çalıştırma: ${scenes.length - skipped} sahne, ${chars} karakter üretilecekti`);
-  else log.ok(`${generated} sahne üretildi, ${skipped} sahne önbellekten (${chars} karakter)`);
+  else log.ok(`${generated} sahne üretildi, ${skipped} sahne önbellekten (${chars} karakter${creditsUsed ? `, ~${creditsUsed} kredi` : ''})`);
   return true;
 };
