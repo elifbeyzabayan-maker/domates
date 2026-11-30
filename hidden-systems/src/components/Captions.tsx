@@ -22,6 +22,10 @@ export const Captions: React.FC<{
   const u = unitFor(width, height);
   const fontSize = (size === 'large' ? 64 : 44) * u;
   const justify = position === 'top' ? 'flex-start' : position === 'center' ? 'center' : 'flex-end';
+  // Dikey videoda YouTube Shorts arayüzü alttaki ~%20'yi kaplar; altyazı onun üstünde kalır.
+  const vertical = height > width;
+  const bottomPad = vertical && !area ? height * 0.2 : 90 * u;
+  const topPad = vertical && !area ? height * 0.12 : 90 * u;
 
   return (
     <AbsoluteFill
@@ -29,7 +33,7 @@ export const Captions: React.FC<{
         ...(area ? {top: area.top, bottom: area.bottom, height: 'auto'} : {}),
         justifyContent: justify,
         alignItems: 'center',
-        padding: `${90 * u}px ${70 * u}px`,
+        padding: `${topPad}px ${70 * u}px ${bottomPad}px`,
       }}
     >
       <div

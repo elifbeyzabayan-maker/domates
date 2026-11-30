@@ -69,6 +69,7 @@ export const shortSchema = z.object({
   /** İlk saniyelerde ekranda beliren kanca cümlesi. */
   hook: z.string().optional(),
   layout: z.enum(['center-crop', 'split', 'text-focus']),
+  /** Varsayılan: bottom (Shorts arayüzünün üstünde güvenli alanda). */
   captionPosition: z.enum(['top', 'center', 'bottom']).optional(),
   segments: z.array(shortSegmentSchema).min(1),
 });

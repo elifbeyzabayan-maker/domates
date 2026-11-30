@@ -53,7 +53,8 @@ export const SceneView: React.FC<{
     return null;
   })();
 
-  const textDim = scene.type === 'title' || scene.type === 'quote' ? 0.55 : 0.2;
+  // Başlık/alıntı sahnelerinde metin öne çıksın diye arka plan daha çok karartılır
+  const textDim = scene.type === 'title' || scene.type === 'quote' ? 0.78 : 0.2;
 
   let body: React.ReactNode;
   if (layout === 'split') {
@@ -64,7 +65,7 @@ export const SceneView: React.FC<{
           <Visual visual={scene.visual} durationInFrames={durationInFrames} focus={focus} dim={textDim} />
           {text}
         </AbsoluteFill>
-        <Captions cues={cues} position="center" size="large" area={{top: '56%', bottom: '0%'}} />
+        <Captions cues={cues} position={captionPosition ?? 'bottom'} size="large" area={{top: '56%', bottom: '14%'}} />
       </AbsoluteFill>
     );
   } else if (layout === 'text-focus') {
@@ -72,7 +73,7 @@ export const SceneView: React.FC<{
       <AbsoluteFill>
         <Visual visual={scene.visual} durationInFrames={durationInFrames} focus={focus} blur={height / 60} dim={0.6} />
         {text}
-        <Captions cues={cues} position={captionPosition ?? 'center'} size="large" />
+        <Captions cues={cues} position={captionPosition ?? 'bottom'} size="large" />
       </AbsoluteFill>
     );
   } else {
@@ -82,7 +83,7 @@ export const SceneView: React.FC<{
         {text}
         <Captions
           cues={cues}
-          position={captionPosition ?? (layout === 'center-crop' ? 'center' : 'bottom')}
+          position={captionPosition ?? 'bottom'}
           size={layout === 'main' ? 'normal' : 'large'}
         />
       </AbsoluteFill>
