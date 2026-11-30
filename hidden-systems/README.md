@@ -96,6 +96,9 @@ npm run hs -- assets add <slug> --scene s03 --source commons --pick 2 --depicts 
 npm run hs -- assets library   # tüm projelerin telif tablosu → out/asset-library.csv
 ```
 
+**Öncelik: kamu malı kaynaklar.** Varsayılan kaynak NASA; sonra Library of Congress. Pexels ve Wikimedia
+Commons kodda duruyor ama şu an kullanılmıyor (Pexels: anahtar öneki sorunu; Wikimedia: bulut IP'sinde indirme sınırlaması).
+
 | Kaynak | İçerik | Anahtar | Lisans |
 |---|---|---|---|
 | Pexels | Güncel fotoğraf + video | `PEXELS_API_KEY` (ücretsiz) | Pexels License — atıf zorunlu değil |

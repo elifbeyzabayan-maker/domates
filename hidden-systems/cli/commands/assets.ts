@@ -41,7 +41,7 @@ const loadScenario = (slug: string) => {
 };
 
 /**
- * assets search <slug> --scene <id> [--source pexels|commons] [--kind image|video] [--query "..."] [--limit 8]
+ * assets search <slug> --scene <id> [--source nasa|loc|pexels|commons] [--kind image|video] [--query "..."] [--limit 8]
  * Sorgu verilmezse sahnenin visualKeywords alanının ilki kullanılır.
  */
 export const assetsSearch = async (
@@ -50,7 +50,8 @@ export const assetsSearch = async (
 ) => {
   const p = loadScenario(slug);
   const scene = findScene(p.scenario!, opts.scene);
-  const source = (opts.source ?? 'pexels') as AssetSource;
+  // Varsayılan: kamu malı kaynak (NASA)
+  const source = (opts.source ?? 'nasa') as AssetSource;
   if (!SOURCES[source]) throw new CliError(`Kaynak: ${Object.keys(SOURCES).join(', ')}`);
   const kind = opts.kind === 'video' ? 'video' : 'image';
   const query = opts.query ?? scene.visualKeywords?.[0];
@@ -85,7 +86,7 @@ export const assetsAdd = async (
 ) => {
   const p = loadScenario(slug);
   const scene = findScene(p.scenario!, opts.scene);
-  const source = (opts.source ?? 'pexels') as AssetSource;
+  const source = (opts.source ?? 'nasa') as AssetSource;
   const file = candidatesFile(slug, scene.id, source);
   if (!existsSync(file)) throw new CliError(`Önce arama yapın: npm run hs -- assets search ${slug} --scene ${scene.id} --source ${source}`);
   const {results} = readJson(file) as {results: AssetCandidate[]};
