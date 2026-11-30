@@ -87,6 +87,24 @@ Sahne süresi: ses varsa ses süresi + 0,5 sn; yoksa `durationInSeconds`; o da y
 
 Örnek: `projects/example/`.
 
+## Görsel kaynakları (Pexels + Wikimedia Commons)
+
+```bash
+npm run hs -- assets search <slug> --scene s03 --source pexels --kind video   # adaylar
+npm run hs -- assets search <slug> --scene s03 --source commons --query "Suez Canal map"
+npm run hs -- assets add <slug> --scene s03 --source commons --pick 2 --depicts "…" --assign
+npm run hs -- assets library   # tüm projelerin telif tablosu → out/asset-library.csv
+```
+
+| Kaynak | İçerik | Anahtar | Lisans |
+|---|---|---|---|
+| Pexels | Güncel fotoğraf + video | `PEXELS_API_KEY` (ücretsiz) | Pexels License — atıf zorunlu değil |
+| Wikimedia Commons | Tarihî fotoğraf, harita, kamu malı arşiv (NASA, LoC kopyaları) | Gerekmez | Yalnızca PD, CC0, CC BY, CC BY-SA kabul edilir; NC/ND elenir |
+
+`add` dosyayı indirir ve `assets/manifest.json`'a kaynak URL, yazar, lisans, atıf metni, indirme tarihi ve
+varsa kısıtlamaları (ör. ticari marka, kişilik hakkı) yazar. `depicts` kaynağın açıklamasından gelir —
+görsele bakıp `--depicts` ile doğrulayın. Tanınabilir kişi/marka içeren görüntülerde ek izin gerekebilir.
+
 ## Tipografi ve altyazı
 
 - Yazı tipleri projeyle gelir (Inter, Playfair Display — OFL-1.1, `@fontsource`); render her makinede aynı görünür.

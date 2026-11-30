@@ -4,6 +4,7 @@
  *   npm run hs -- <komut> [slug] [seçenekler]
  */
 import {parseArgs} from 'node:util';
+import {assetsAdd, assetsLibrary, assetsSearch} from './commands/assets';
 import {qcOnly, renderMain, renderShorts} from './commands/render';
 import {renderTest} from './commands/render-test';
 import {research} from './commands/research';
@@ -23,6 +24,11 @@ Kullanım: npm run hs -- <komut> <slug> [seçenekler]
 Komutlar:
   research <slug> [--title "..."]   Proje iskeletini kurar / araştırmayı doğrular
   script   <slug> [--title "..."]   Taslak senaryo üretir / senaryoyu doğrular
+  assets search <slug> --scene <id> [--source pexels|commons] [--kind image|video] [--query "..."]
+                                    Sahne için aday görsel/video arar (lisansı uygun olanlar)
+  assets add <slug> --scene <id> --source <src> --pick <no> [--depicts "..."] [--assign]
+                                    Adayı indirir, lisansını manifeste yazar; --assign sahneye atar
+  assets library                    Tüm projelerin görsel/telif tablosu (out/asset-library.csv)
   visuals  <slug>                   Sahne sahne görsel listesi (brif, atanmış görsel, lisans, arama)
   voice    <slug> [--force] [--dry-run] [--scene <id>]
                                     Fish Audio ile seslendirme (değişmeyenler atlanır)
@@ -51,6 +57,13 @@ const main = async () => {
       'dry-run': {type: 'boolean'},
       scene: {type: 'string'},
       only: {type: 'string'},
+      source: {type: 'string'},
+      kind: {type: 'string'},
+      query: {type: 'string'},
+      limit: {type: 'string'},
+      pick: {type: 'string'},
+      depicts: {type: 'string'},
+      assign: {type: 'boolean'},
       help: {type: 'boolean', short: 'h'},
     },
   });
@@ -65,6 +78,13 @@ const main = async () => {
       return research(assertSlug(slugArg), {title: values.title});
     case 'script':
       return script(assertSlug(slugArg), {title: values.title});
+    case 'assets': {
+      const [, sub, slug] = positionals;
+      if (sub === 'library') return assetsLibrary();
+      if (sub === 'search') return assetsSearch(assertSlug(slug), values);
+      if (sub === 'add') return assetsAdd(assertSlug(slug), values);
+      throw new CliError('Kullanım: assets search|add <slug> … veya assets library');
+    }
     case 'visuals':
       return visuals(assertSlug(slugArg));
     case 'voice':

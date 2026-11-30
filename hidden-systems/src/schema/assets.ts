@@ -3,7 +3,13 @@ import {z} from 'zod';
 export const licenseSchema = z.enum([
   'CC0',
   'public-domain',
+  'CC-BY-2.0',
+  'CC-BY-2.5',
+  'CC-BY-3.0',
   'CC-BY-4.0',
+  'CC-BY-SA-2.0',
+  'CC-BY-SA-2.5',
+  'CC-BY-SA-3.0',
   'CC-BY-SA-4.0',
   'Pexels',
   'Unsplash',
@@ -13,8 +19,8 @@ export const licenseSchema = z.enum([
   'AI-generated',
 ]);
 
-/** Atıf zorunlu lisanslar */
-export const ATTRIBUTION_REQUIRED = new Set(['CC-BY-4.0', 'CC-BY-SA-4.0']);
+/** Atıf zorunlu lisanslar (tüm CC BY / CC BY-SA sürümleri) */
+export const ATTRIBUTION_REQUIRED = new Set(licenseSchema.options.filter((l) => l.startsWith('CC-BY')));
 /** Kaynak URL'si gerekmeyen lisanslar */
 export const NO_SOURCE_NEEDED = new Set(['own', 'AI-generated']);
 
