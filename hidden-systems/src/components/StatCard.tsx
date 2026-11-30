@@ -17,6 +17,11 @@ export const StatCard: React.FC<{visual: StatSpec; durationInFrames: number}> = 
   const strike = interpolate(frame, [14, 26], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   const zoom = interpolate(frame, [0, durationInFrames], [1.05, 1.15]);
   const vertical = height > width;
+  // En uzun kelime kadrajın %88'ine sığsın (dikey formatta "WITHOUT" gibi uzun kelimeler taşmasın).
+  // 0.75: kalın serif (W, M geniş) büyük harflerin yaklaşık genişlik/em oranı.
+  const longestWord = Math.max(1, ...visual.value.split(/\s+/).map((w) => w.length));
+  const maxText = width * 0.88;
+  const valueSize = Math.min((hasFrom ? 190 : 260) * u, maxText / (longestWord * 0.75));
 
   return (
     <AbsoluteFill style={{backgroundColor: colors.background, overflow: 'hidden'}}>
@@ -37,8 +42,8 @@ export const StatCard: React.FC<{visual: StatSpec; durationInFrames: number}> = 
         {hasFrom ? (
           <div style={{fontFamily: fonts.sans, fontSize: 90 * u, color: colors.accent, opacity: enter}}>{vertical ? '↓' : '→'}</div>
         ) : null}
-        <div style={{textAlign: 'center', opacity: enter, transform: `scale(${interpolate(enter, [0, 1], [0.85, 1])})`}}>
-          <div style={{fontFamily: fonts.serif, fontWeight: 700, fontSize: (hasFrom ? 190 : 260) * u, lineHeight: 1, color: colors.text}}>
+        <div style={{textAlign: 'center', maxWidth: maxText, opacity: enter, transform: `scale(${interpolate(enter, [0, 1], [0.85, 1])})`}}>
+          <div style={{fontFamily: fonts.serif, fontWeight: 700, fontSize: valueSize, lineHeight: 1, color: colors.text}}>
             {visual.value}
           </div>
           {visual.label ? (
