@@ -1,0 +1,156 @@
+{
+  "id": "fine-is-a-price",
+  "title": "The Fine That Made Parents More Late",
+  "language": "en",
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "nPczCjzI2devNBz1zQrb"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "type": "narration",
+      "narration": "In Haifa, Israel, ten day-care centres had the same small problem. Some parents picked their kids up late.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017817168.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Kreş / küçük çocuklar, eski fotoğraf",
+      "visualKeywords": [
+        "nursery school children"
+      ],
+      "claimIds": [
+        "c-setup"
+      ]
+    },
+    {
+      "id": "s02",
+      "type": "narration",
+      "narration": "So in six of them, researchers tried the obvious fix. More than ten minutes late? A three-dollar fine.",
+      "visual": {
+        "kind": "stat",
+        "value": "$3",
+        "label": "fine per child · more than 10 minutes late"
+      },
+      "visualBrief": "Rakam kartı: $3 ceza",
+      "visualKeywords": [
+        "clock"
+      ],
+      "claimIds": [
+        "c-fine"
+      ]
+    },
+    {
+      "id": "s03",
+      "type": "narration",
+      "narration": "Lateness didn't drop. It rose, to about twice what it had been.",
+      "visual": {
+        "kind": "stat",
+        "value": "2×",
+        "label": "late pickups after the fine",
+        "background": "assets/images/loc-2017727292.jpg"
+      },
+      "visualBrief": "Rakam kartı: 2×",
+      "claimIds": [
+        "c-rise"
+      ]
+    },
+    {
+      "id": "s04",
+      "type": "narration",
+      "narration": "In the centres with no fine, nothing changed.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017815730.jpg",
+        "motion": "pan-right"
+      },
+      "visualBrief": "Çocuklar oyun oynarken",
+      "visualKeywords": [
+        "children playing nursery"
+      ],
+      "claimIds": [
+        "c-control"
+      ]
+    },
+    {
+      "id": "s05",
+      "type": "narration",
+      "narration": "Here's the hidden part. Before, being late meant letting a teacher down. The fine turned that guilt into a price. And a price, you can just pay.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017727289.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Para / bozuk para",
+      "visualKeywords": [
+        "coins money"
+      ],
+      "claimIds": [
+        "c-norm"
+      ]
+    },
+    {
+      "id": "s06",
+      "type": "narration",
+      "narration": "Then the fine was dropped. Lateness stayed high. The guilt never came back.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017727292.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Boş kreş / bekleyen çocuk",
+      "visualKeywords": [
+        "child waiting"
+      ],
+      "claimIds": [
+        "c-removed"
+      ]
+    },
+    {
+      "id": "s07",
+      "type": "narration",
+      "narration": "Put a price on a behaviour, and you change what it means.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017817168.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "Saat",
+      "visualKeywords": [
+        "clock"
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "id": "short-01",
+      "title": "The Fine That Made Parents More Late",
+      "hook": "They added a fine. Lateness doubled.",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "s01"
+        },
+        {
+          "sceneId": "s02"
+        },
+        {
+          "sceneId": "s03"
+        },
+        {
+          "sceneId": "s04"
+        },
+        {
+          "sceneId": "s05"
+        },
+        {
+          "sceneId": "s06"
+        },
+        {
+          "sceneId": "s07"
+        }
+      ]
+    }
+  ]
+}

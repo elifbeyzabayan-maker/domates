@@ -1,0 +1,67 @@
+{
+  "claims": [
+    {
+      "id": "c-lat",
+      "text": "In 2010 the Los Angeles Times revealed the salaries of officials in Bell, California, an investigation that won the 2011 Pulitzer Prize for Public Service.",
+      "sourceIds": [
+        "src-pulitzer-lat",
+        "src-wiki-bell"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-salaries",
+      "text": "Bell's city manager, Robert Rizzo, was paid $787,637 a year (about $800,000), and four of the five part-time council members were paid close to $100,000 a year.",
+      "sourceIds": [
+        "src-huffpost-rizzo",
+        "src-npr-bell-2010",
+        "src-wiki-bell"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-size",
+      "text": "Bell had a population of under 40,000; council members in a city that size would normally be paid about $400 a month.",
+      "sourceIds": [
+        "src-npr-bell-2010",
+        "src-motherjones-bell"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-charter",
+      "text": "Bell became a charter city in a 2005 vote, which exempted it from a new state law capping council pay; the measure passed with 336 votes in favour and 54 against.",
+      "sourceIds": [
+        "src-wiki-bell",
+        "src-npr-bell-2010"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-arrests",
+      "text": "In September 2010, eight current and former Bell officials were arrested on corruption charges; the book's author notes the salaries themselves appear to have been legal.",
+      "sourceIds": [
+        "src-wt-arrests",
+        "src-jia-interview"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-handbook",
+      "text": "Bruce Bueno de Mesquita and Alastair Smith's The Dictator's Handbook opens with the Bell scandal to explain how leaders hold power.",
+      "sourceIds": [
+        "src-jia-interview"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-theory",
+      "text": "In selectorate theory, a leader who depends on a small winning coalition keeps power mainly by handing out private rewards to that coalition, rather than public goods for everyone; a small coalition also makes its members more loyal, because they risk losing those rewards.",
+      "sourceIds": [
+        "src-wiki-selectorate",
+        "src-jia-interview"
+      ],
+      "status": "supported"
+    }
+  ]
+}

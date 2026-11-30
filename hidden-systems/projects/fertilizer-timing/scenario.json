@@ -1,0 +1,180 @@
+{
+  "id": "fertilizer-timing",
+  "title": "Why Being Poor Makes You Stay Poor",
+  "language": "en",
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "nPczCjzI2devNBz1zQrb"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "type": "narration",
+      "narration": "In western Kenya, researchers tested fertilizer on farmers' own maize fields. Used right, it paid back about seventy percent a year.",
+      "visual": {
+        "kind": "map",
+        "view": {
+          "center": [
+            34.1,
+            0.46
+          ],
+          "zoom": 3
+        },
+        "viewEnd": {
+          "center": [
+            34.1,
+            0.46
+          ],
+          "zoom": 9
+        },
+        "markers": [
+          {
+            "at": [
+              34.1,
+              0.46
+            ],
+            "label": "Busia, western Kenya",
+            "color": "alert",
+            "pulse": true
+          }
+        ]
+      },
+      "visualBrief": "Harita: Batı Kenya, Busia işareti",
+      "visualKeywords": [
+        "Kenya Lake Victoria farmland"
+      ],
+      "claimIds": [
+        "c-returns"
+      ]
+    },
+    {
+      "id": "s02",
+      "type": "narration",
+      "narration": "Yet in a typical season, only one farmer in four bought any.",
+      "visual": {
+        "kind": "stat",
+        "value": "1 in 4",
+        "label": "farmers who used fertilizer in a typical season",
+        "background": "assets/images/loc-2017795987.jpg"
+      },
+      "visualBrief": "Rakam kartı: 4 çiftçiden 1",
+      "claimIds": [
+        "c-base"
+      ]
+    },
+    {
+      "id": "s03",
+      "type": "narration",
+      "narration": "The reason was timing. Farmers have cash right after the harvest. Fertilizer is needed months later.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017877690.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Mısır hasadı",
+      "visualKeywords": [
+        "corn harvest"
+      ],
+      "claimIds": [
+        "c-timing"
+      ]
+    },
+    {
+      "id": "s04",
+      "type": "narration",
+      "narration": "By then, the money has often gone somewhere else.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017821453.jpg",
+        "motion": "pan-right"
+      },
+      "visualBrief": "Mısır tarlası",
+      "visualKeywords": [
+        "corn field farmer"
+      ],
+      "claimIds": [
+        "c-timing"
+      ]
+    },
+    {
+      "id": "s05",
+      "type": "narration",
+      "narration": "So researchers tried something tiny. Right after harvest, they offered a fertilizer voucher at the normal price, with free delivery later.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017716916.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Gübre çuvalı / tarla",
+      "visualKeywords": [
+        "fertilizer bags"
+      ],
+      "claimIds": [
+        "c-safi"
+      ]
+    },
+    {
+      "id": "s06",
+      "type": "narration",
+      "narration": "Fertilizer use jumped sixty-nine percent. The same offer, made a few months later, did almost nothing.",
+      "visual": {
+        "kind": "stat",
+        "value": "+69%",
+        "label": "fertilizer use after a harvest-time offer",
+        "background": "assets/images/loc-2017717029.jpg"
+      },
+      "visualBrief": "Rakam kartı: +69%",
+      "claimIds": [
+        "c-effect"
+      ]
+    },
+    {
+      "id": "s07",
+      "type": "narration",
+      "narration": "Being poor isn't only having less. It's about when money arrives, and how fast it disappears.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017796008.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "Çiftçi / tarla",
+      "visualKeywords": [
+        "farmer field"
+      ],
+      "claimIds": [
+        "c-poor-econ"
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "id": "short-01",
+      "title": "Why Being Poor Makes You Stay Poor",
+      "hook": "A 70% return. Most farmers skipped it.",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "s01"
+        },
+        {
+          "sceneId": "s02"
+        },
+        {
+          "sceneId": "s03"
+        },
+        {
+          "sceneId": "s04"
+        },
+        {
+          "sceneId": "s05"
+        },
+        {
+          "sceneId": "s06"
+        },
+        {
+          "sceneId": "s07"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "id": "bell-loyalty",
+  "title": "Why Loyalty Beats Talent",
+  "language": "en",
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "nPczCjzI2devNBz1zQrb"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "type": "narration",
+      "narration": "In 2010, reporters exposed what officials in Bell, California, were paying themselves.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017794104.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Kaliforniya küçük şehir / belediye binası",
+      "visualKeywords": [
+        "city hall California"
+      ],
+      "claimIds": [
+        "c-lat"
+      ]
+    },
+    {
+      "id": "s02",
+      "type": "narration",
+      "narration": "The city manager: seven hundred and eighty-seven thousand dollars a year. Council members: nearly a hundred thousand.",
+      "visual": {
+        "kind": "stat",
+        "value": "$787,637",
+        "label": "city manager's yearly pay · Bell, California, 2010"
+      },
+      "visualBrief": "Rakam kartı: $787,637",
+      "claimIds": [
+        "c-salaries"
+      ]
+    },
+    {
+      "id": "s03",
+      "type": "narration",
+      "narration": "Normal pay for a council that size: about four hundred dollars a month.",
+      "visual": {
+        "kind": "stat",
+        "value": "$400",
+        "label": "normal monthly council pay for a city that size"
+      },
+      "visualBrief": "Rakam kartı: $400 / ay",
+      "claimIds": [
+        "c-size"
+      ]
+    },
+    {
+      "id": "s04",
+      "type": "narration",
+      "narration": "How? In 2005, a vote freed Bell from a new state cap on council pay. Just three hundred and thirty-six people voted yes.",
+      "visual": {
+        "kind": "stat",
+        "value": "336",
+        "label": "votes that freed Bell from the pay cap · 2005",
+        "background": "assets/images/loc-2017802531.jpg"
+      },
+      "visualBrief": "Rakam kartı: 336 oy (arka planda kasaba toplantısı)",
+      "visualKeywords": [
+        "ballot box voting"
+      ],
+      "claimIds": [
+        "c-charter"
+      ]
+    },
+    {
+      "id": "s05",
+      "type": "narration",
+      "narration": "The Dictator's Handbook opens with this town. Its lesson: count how few people a leader depends on.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017865297.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Toplantı masası / küçük grup",
+      "visualKeywords": [
+        "council meeting"
+      ],
+      "claimIds": [
+        "c-handbook",
+        "c-theory"
+      ]
+    },
+    {
+      "id": "s06",
+      "type": "narration",
+      "narration": "When that circle is small, rewarding insiders beats serving everyone. And insiders stay loyal. They have the most to lose.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017802529.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Kapalı kapı / koridor",
+      "visualKeywords": [
+        "closed door office"
+      ],
+      "claimIds": [
+        "c-theory"
+      ]
+    },
+    {
+      "id": "s07",
+      "type": "narration",
+      "narration": "Eight Bell officials were later arrested for corruption. Keep the circle small, and loyalty becomes the job.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017732180.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "Adliye / mahkeme binası",
+      "visualKeywords": [
+        "courthouse"
+      ],
+      "claimIds": [
+        "c-arrests"
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "id": "short-01",
+      "title": "Why Loyalty Beats Talent",
+      "hook": "$787,637 a year. For a city manager.",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "s01"
+        },
+        {
+          "sceneId": "s02"
+        },
+        {
+          "sceneId": "s03"
+        },
+        {
+          "sceneId": "s04"
+        },
+        {
+          "sceneId": "s05"
+        },
+        {
+          "sceneId": "s06"
+        },
+        {
+          "sceneId": "s07"
+        }
+      ]
+    }
+  ]
+}

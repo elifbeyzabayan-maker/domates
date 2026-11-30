@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "scenes": {
+    "s01": {
+      "file": "audio/s01.mp3",
+      "hash": "d4364343f2abcbffc2df8b59797caad93eb1b69d5d28654bddd20184ef5776f5",
+      "durationInSeconds": 6.844,
+      "createdAt": "2026-11-30T19:21:29.190Z"
+    },
+    "s02": {
+      "file": "audio/s02.mp3",
+      "hash": "812ac7066c889c18bc2e8a2f9090b80cd8fb523f52389680f0774f27b4b1e50f",
+      "durationInSeconds": 7.236,
+      "createdAt": "2026-11-30T19:21:31.189Z"
+    },
+    "s03": {
+      "file": "audio/s03.mp3",
+      "hash": "9805cad5c375a2cd9c4d779fcaa2494a40fd0bb2725c1821e09b414247abbb5a",
+      "durationInSeconds": 5.146,
+      "createdAt": "2026-11-30T19:21:32.893Z"
+    },
+    "s04": {
+      "file": "audio/s04.mp3",
+      "hash": "bc3eb9e9e22a3edb7b33ac7a7ea527ff409568c28cea71623f891777eb62baf6",
+      "durationInSeconds": 3.239,
+      "createdAt": "2026-11-30T19:21:34.153Z"
+    },
+    "s05": {
+      "file": "audio/s05.mp3",
+      "hash": "06e6303a4fa1453a6d351c3b3283c0575def0b4f5864703a673bb379c8a6ecff",
+      "durationInSeconds": 10.266,
+      "createdAt": "2026-11-30T19:21:36.955Z"
+    },
+    "s06": {
+      "file": "audio/s06.mp3",
+      "hash": "ff4670959a77ce12107b659c0cdc3011b1d45494422932b2901dd334d2dd772a",
+      "durationInSeconds": 5.486,
+      "createdAt": "2026-11-30T19:21:38.872Z"
+    },
+    "s07": {
+      "file": "audio/s07.mp3",
+      "hash": "9c1e6cb7ed19b827dd9578297b3375c3f743337af694cc2e1b7e9dbf4226488c",
+      "durationInSeconds": 3.553,
+      "createdAt": "2026-11-30T19:21:40.276Z"
+    }
+  }
+}

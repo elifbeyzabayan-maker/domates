@@ -1,0 +1,59 @@
+{
+  "sources": [
+    {
+      "id": "src-nber-w9413",
+      "url": "https://www.nber.org/papers/w9413",
+      "title": "Rotten Apples: An Investigation of the Prevalence and Predictors of Teacher Cheating (Jacob & Levitt)",
+      "publisher": "NBER",
+      "publishedAt": "2003-01",
+      "accessedAt": "2026-11-30",
+      "type": "academic",
+      "notes": "QJE 118(3), 2003"
+    },
+    {
+      "id": "src-nber-digest",
+      "url": "https://www.nber.org/digest/jul03/do-incentives-cause-teachers-cheat",
+      "title": "Do Incentives Cause Teachers to Cheat?",
+      "publisher": "NBER Digest",
+      "publishedAt": "2003-07",
+      "accessedAt": "2026-11-30",
+      "type": "report"
+    },
+    {
+      "id": "src-nber-w9414",
+      "url": "https://nber.org/papers/w9414",
+      "title": "Catching Cheating Teachers: The Results of an Unusual Experiment in Implementing Theory",
+      "publisher": "NBER",
+      "publishedAt": "2003-01",
+      "accessedAt": "2026-11-30",
+      "type": "academic"
+    },
+    {
+      "id": "src-ednext-catch",
+      "url": "https://www.educationnext.org/tocatchacheat/",
+      "title": "To Catch a Cheat",
+      "publisher": "Education Next",
+      "publishedAt": "undated",
+      "accessedAt": "2026-11-30",
+      "type": "news"
+    },
+    {
+      "id": "src-ednext-highstakes",
+      "url": "https://www.educationnext.org/highstakesinchicago/",
+      "title": "High Stakes in Chicago",
+      "publisher": "Education Next",
+      "publishedAt": "undated",
+      "accessedAt": "2026-11-30",
+      "type": "report"
+    },
+    {
+      "id": "src-booth-curve",
+      "url": "https://www.chicagobooth.edu/review/cheating-curve",
+      "title": "The Cheating Curve",
+      "publisher": "Chicago Booth Review",
+      "publishedAt": "undated",
+      "accessedAt": "2026-11-30",
+      "type": "news"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "sources": [
+    {
+      "id": "src-harford-sample",
+      "url": "https://www.logobook.ru/af/11135941/4698/0349119856_sample.pdf",
+      "title": "The Undercover Economist (Tim Harford), chapter 1 sample",
+      "publisher": "Abacus / Little, Brown",
+      "publishedAt": "2006",
+      "accessedAt": "2026-11-30",
+      "type": "book"
+    },
+    {
+      "id": "src-oup-blog",
+      "url": "https://blog.oup.com/2005/12/location_locati/",
+      "title": "Location, location, location",
+      "publisher": "OUPblog (Oxford University Press)",
+      "publishedAt": "2005-12",
+      "accessedAt": "2026-11-30",
+      "type": "other"
+    },
+    {
+      "id": "src-wiki-undercover",
+      "url": "https://en.wikipedia.org/wiki/The_Undercover_Economist",
+      "title": "The Undercover Economist",
+      "publisher": "Wikipedia",
+      "publishedAt": "undated",
+      "accessedAt": "2026-11-30",
+      "type": "other"
+    }
+  ]
+}
