@@ -97,7 +97,7 @@
     },
     {
       "id": "c-bed-sheets",
-      "text": "In Chapter 6, after the pigs move into the farmhouse beds, Clover asks Muriel to read the Fourth Commandment; it now reads 'No animal shall sleep in a bed with sheets.' Squealer explains that the rule was always against sheets, a human invention.",
+      "text": "In Chapter 6, after the pigs move into the farmhouse beds, Clover asks Muriel the goat to read the Fourth Commandment; it now reads 'No animal shall sleep in a bed with sheets.' Clover does not remember anything about sheets. Squealer explains that the rule was always against sheets, a human invention.",
       "sourceIds": [
         "src-litcharts-ch6",
         "src-shmoop-rules"
@@ -116,7 +116,7 @@
     },
     {
       "id": "c-ladder-paint",
-      "text": "In Chapter 8, around midnight, the animals find a broken ladder at the foot of the barn wall with the commandments, and Squealer sprawled beside it with a lantern, a paintbrush and an overturned pot of white paint. None of the animals could work out what it meant, except Benjamin, who said nothing.",
+      "text": "In Chapter 8, around midnight, the animals find a broken ladder at the foot of the barn wall with the commandments, and Squealer sprawled beside it with a lantern, a paintbrush and an overturned pot of white paint. None of the animals could work out what it meant, except Benjamin the donkey, who said nothing.",
       "sourceIds": [
         "src-orwell-af-ch08",
         "src-sparknotes-ch8",
@@ -145,7 +145,7 @@
     },
     {
       "id": "c-boxer-van",
-      "text": "In Chapter 9 the injured Boxer is taken away in a van that Benjamin reads as belonging to a horse slaughterer; Squealer later claims the vet had bought the van and not yet repainted it.",
+      "text": "In Chapter 9 the injured Boxer is taken away in a van that Benjamin reads as belonging to a horse slaughterer; Squealer later claims the vet had bought the van and not yet repainted it, and the animals are relieved.",
       "sourceIds": [
         "src-litcharts-boxer-death",
         "src-sparknotes-ch9"
@@ -173,7 +173,7 @@
     },
     {
       "id": "c-single-commandment",
-      "text": "In Chapter 10 the wall holds only a single Commandment: 'All animals are equal, but some animals are more equal than others.'",
+      "text": "In Chapter 10, Benjamin reads the wall for Clover: it holds only a single Commandment, 'All animals are equal, but some animals are more equal than others.'",
       "sourceIds": [
         "src-orwell-af-ch10",
         "src-sparknotes-ch10",
@@ -187,6 +187,25 @@
       "sourceIds": [
         "src-interestinglit-quotes",
         "src-sparknotes-ch10"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-allies",
+      "text": "When the book was being offered to publishers in 1944, the Soviet Union under Stalin was Britain's wartime ally, which made a satire of it politically awkward.",
+      "sourceIds": [
+        "src-wiki-af",
+        "src-penguin-af",
+        "src-ucl-cape-letter"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-cart-horses",
+      "text": "Boxer and Clover are the farm's two cart-horses.",
+      "sourceIds": [
+        "src-litcharts-boxer",
+        "src-litcharts-ch6"
       ],
       "status": "supported"
     }

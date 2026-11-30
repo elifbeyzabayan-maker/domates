@@ -1,0 +1,736 @@
+{
+  "id": "animal-farm-seven-commandments",
+  "title": "Seven Rules, Seven Rewrites",
+  "language": "en",
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "nPczCjzI2devNBz1zQrb"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "type": "narration",
+      "narration": "One sentence from a short book, published in 1945, explains how power can change hands without anyone noticing. It was painted on the wall of a barn.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017791869.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Ahır duvarı, beyaz boyalı tahta duvar",
+      "visualKeywords": [
+        "barn wall",
+        "painted barn"
+      ],
+      "claimIds": [
+        "c-published-1945",
+        "c-single-commandment"
+      ]
+    },
+    {
+      "id": "s02",
+      "type": "narration",
+      "narration": "At first, that wall held seven rules. The book calls them an unalterable law. A promise that would never change.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017774097.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "Eski ahır, kırsal çiftlik",
+      "visualKeywords": [
+        "old barn farm"
+      ],
+      "claimIds": [
+        "c-seven-commandments"
+      ]
+    },
+    {
+      "id": "s03",
+      "type": "narration",
+      "narration": "By the end of the story, only one rule is left. And it says almost the opposite of what the seven once meant.",
+      "visual": {
+        "kind": "stat",
+        "value": "1",
+        "label": "rule left on the barn wall",
+        "from": "7",
+        "background": "assets/images/loc-2017815600.jpg"
+      },
+      "visualBrief": "Rakam kartı: 7 → 1",
+      "claimIds": [
+        "c-single-commandment"
+      ]
+    },
+    {
+      "id": "s04",
+      "type": "narration",
+      "narration": "Nobody tore the wall down. Nobody announced a new order. The words were simply changed. A few at a time.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017791859.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Boya fırçası / boya kovası, ahır duvarı",
+      "visualKeywords": [
+        "paint brush barn",
+        "painting a sign"
+      ],
+      "claimIds": [
+        "c-bed-sheets",
+        "c-kill-without-cause",
+        "c-alcohol-excess"
+      ]
+    },
+    {
+      "id": "s05",
+      "type": "title",
+      "durationInSeconds": 5,
+      "visual": {
+        "kind": "color"
+      },
+      "visualBrief": "Başlık kartı",
+      "onScreenText": "Seven Rules, Seven Rewrites"
+    },
+    {
+      "id": "s06",
+      "type": "narration",
+      "narration": "This is George Orwell's Animal Farm. You may have read it at school, as a story about talking pigs. But underneath, it describes a system. A way to change the rules without ever admitting the rules have changed.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017753656.jpg",
+        "motion": "pan-right"
+      },
+      "visualBrief": "Domuzlar, çiftlik",
+      "visualKeywords": [
+        "pigs farm"
+      ]
+    },
+    {
+      "id": "s07",
+      "type": "narration",
+      "narration": "So here's the question. How do you rewrite the laws of a community in plain sight, while the people living under them help you do it? The answer is on that barn wall.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017778761.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Ahır, çiftlik hayvanları",
+      "visualKeywords": [
+        "barn animals farmyard"
+      ]
+    },
+    {
+      "id": "s08",
+      "type": "narration",
+      "narration": "By the summer of 1944, Orwell had a finished manuscript. And almost nobody wanted to publish it.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017694250.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Daktilo/yazı makinesi, 1940'lar yazar",
+      "visualKeywords": [
+        "typewriter 1940s writer"
+      ],
+      "claimIds": [
+        "c-rejected",
+        "c-cape-ministry"
+      ]
+    },
+    {
+      "id": "s09",
+      "type": "narration",
+      "narration": "Victor Gollancz turned it down. So did Faber and Faber, where the poet T.S. Eliot wrote that the pigs were far more intelligent than the other animals, and therefore the best qualified to run the farm.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017698702.jpg",
+        "motion": "pan-left"
+      },
+      "visualBrief": "1940'lar Londra yayınevi / kitapçı",
+      "visualKeywords": [
+        "London bookshop 1940s",
+        "publisher office"
+      ],
+      "claimIds": [
+        "c-rejected",
+        "c-eliot"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "narration",
+      "narration": "Jonathan Cape came close to taking it. Then, in June 1944, after a conversation with an official at the Ministry of Information, Cape said no. The fable resembled the Soviet Union far too closely.",
+      "visual": {
+        "kind": "stat",
+        "value": "JUNE 1944",
+        "label": "Jonathan Cape turns the book down"
+      },
+      "visualBrief": "Rakam kartı: Haziran 1944",
+      "visualKeywords": [
+        "London 1944",
+        "wartime London"
+      ],
+      "claimIds": [
+        "c-cape-ministry"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "narration",
+      "narration": "At the time, Britain and the Soviet Union were allies in a world war. A satire of Stalin's state was awkward for everyone.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017857538.jpg",
+        "motion": "pan-right"
+      },
+      "visualBrief": "Savaş dönemi müttefik posteri / Londra",
+      "visualKeywords": [
+        "allies poster world war"
+      ],
+      "claimIds": [
+        "c-allies"
+      ]
+    },
+    {
+      "id": "s12",
+      "type": "narration",
+      "narration": "Secker and Warburg finally published it on the seventeenth of August, 1945. The first edition was four thousand five hundred copies. Orwell called it A Fairy Story.",
+      "visual": {
+        "kind": "stat",
+        "value": "4,500",
+        "label": "copies in the first edition · August 1945",
+        "background": "assets/images/loc-2017764870.jpg"
+      },
+      "visualBrief": "Rakam kartı: 4,500 kopya",
+      "claimIds": [
+        "c-published-1945",
+        "c-fairy-story"
+      ]
+    },
+    {
+      "id": "s13",
+      "type": "narration",
+      "narration": "Two years later, he explained what he was after. He wanted to expose the Soviet myth, in a story almost anyone could understand. But the story outgrew its target. What it really maps is a mechanism.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017764870.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Kitap/matbaa, baskı",
+      "visualKeywords": [
+        "printing press books"
+      ],
+      "claimIds": [
+        "c-orwell-intent"
+      ]
+    },
+    {
+      "id": "s14",
+      "type": "narration",
+      "narration": "On the farm, the animals drive out the farmer, Mr Jones. The pigs then boil their ideas down to seven commandments, painted on the wall of the big barn.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017809628.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Çiftçi ve çiftlik evi",
+      "visualKeywords": [
+        "farmhouse",
+        "farmer"
+      ],
+      "claimIds": [
+        "c-seven-commandments"
+      ]
+    },
+    {
+      "id": "s15",
+      "type": "narration",
+      "narration": "Whatever goes upon two legs is an enemy. Whatever goes upon four legs, or has wings, is a friend. No animal shall wear clothes. No animal shall sleep in a bed.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017816916.jpg",
+        "motion": "pan-right"
+      },
+      "visualBrief": "Ahır duvarı / çiftlik hayvanları",
+      "visualKeywords": [
+        "farm animals barnyard"
+      ],
+      "claimIds": [
+        "c-seven-commandments"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "narration",
+      "narration": "No animal shall drink alcohol. No animal shall kill any other animal. And the seventh: all animals are equal.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017753655.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "Çiftlik hayvanları bir arada",
+      "visualKeywords": [
+        "horses cows pigs farm"
+      ],
+      "claimIds": [
+        "c-seven-commandments"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "narration",
+      "narration": "Soon after, Snowball shrinks the whole list into one slogan anyone can remember. Four legs good, two legs bad. Keep that slogan in mind. It comes back.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017735242.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Koyun sürüsü",
+      "visualKeywords": [
+        "flock of sheep"
+      ],
+      "claimIds": [
+        "c-four-legs"
+      ]
+    },
+    {
+      "id": "s18",
+      "type": "narration",
+      "narration": "The first rewrite is about beds. The pigs move into the farmhouse, and start sleeping in the farmer's beds.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017763325.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Çiftlik evi yatak odası, yatak",
+      "visualKeywords": [
+        "farmhouse bedroom bed"
+      ],
+      "claimIds": [
+        "c-bed-sheets"
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "narration",
+      "narration": "Clover, an old cart-horse, is sure there was a rule against that. She asks Muriel the goat to read the fourth commandment aloud.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017809228.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Yük atı",
+      "visualKeywords": [
+        "work horse",
+        "draft horse"
+      ],
+      "claimIds": [
+        "c-bed-sheets",
+        "c-cart-horses"
+      ]
+    },
+    {
+      "id": "s20",
+      "type": "narration",
+      "narration": "It says: no animal shall sleep in a bed with sheets. Clover doesn't remember anything about sheets. But there they are. And Squealer, the pigs' spokesman, explains that the rule was always about sheets. Sheets are a human invention.",
+      "visual": {
+        "kind": "stat",
+        "value": "WITH SHEETS",
+        "label": "No animal shall sleep in a bed … with sheets",
+        "background": "assets/images/loc-2017763325.jpg"
+      },
+      "visualBrief": "Rakam kartı: WITH SHEETS",
+      "claimIds": [
+        "c-bed-sheets"
+      ]
+    },
+    {
+      "id": "s21",
+      "type": "narration",
+      "narration": "Squealer is the engine of this system. The other animals say he could turn black into white. And whenever someone hesitates, he has one question ready. Surely, comrades, you do not want Jones back?",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017817589.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Domuz yakın plan",
+      "visualKeywords": [
+        "pig close up"
+      ],
+      "claimIds": [
+        "c-squealer-black-white",
+        "c-jones-back"
+      ]
+    },
+    {
+      "id": "s22",
+      "type": "narration",
+      "narration": "Notice what that question does. It never defends the change. It turns any doubt about the change into a vote for the old enemy.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017753656.jpg",
+        "motion": "pan-left"
+      },
+      "visualBrief": "Domuz, çit arkası",
+      "visualKeywords": [
+        "pig pen"
+      ]
+    },
+    {
+      "id": "s23",
+      "type": "narration",
+      "narration": "The second rewrite comes after blood. Napoleon, now the farm's ruler, has animals executed. And the sixth commandment said no animal shall kill any other animal.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017781241.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Karanlık ahır içi",
+      "visualKeywords": [
+        "barn interior dark"
+      ],
+      "claimIds": [
+        "c-kill-without-cause"
+      ]
+    },
+    {
+      "id": "s24",
+      "type": "narration",
+      "narration": "When the animals check the wall, it now reads: no animal shall kill any other animal without cause. Somehow, they decide, those last two words had slipped from their memory.",
+      "visual": {
+        "kind": "stat",
+        "value": "WITHOUT CAUSE",
+        "label": "No animal shall kill any other animal … without cause",
+        "background": "assets/images/loc-2017781241.jpg"
+      },
+      "visualBrief": "Rakam kartı: WITHOUT CAUSE",
+      "claimIds": [
+        "c-kill-without-cause"
+      ]
+    },
+    {
+      "id": "s25",
+      "type": "narration",
+      "narration": "Then, one night, around midnight, there's a crash in the yard. At the foot of the barn wall lies a broken ladder. Squealer is sprawled beside it, with a lantern, a paintbrush, and an overturned pot of white paint.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017791776.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Gece ahır, fener, merdiven",
+      "visualKeywords": [
+        "lantern barn night",
+        "ladder barn"
+      ],
+      "claimIds": [
+        "c-ladder-paint"
+      ]
+    },
+    {
+      "id": "s26",
+      "type": "narration",
+      "narration": "None of the animals can work out what it means. Only Benjamin, the old donkey, seems to understand. And he says nothing.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017844220.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Eşek",
+      "visualKeywords": [
+        "donkey"
+      ],
+      "claimIds": [
+        "c-ladder-paint"
+      ]
+    },
+    {
+      "id": "s27",
+      "type": "narration",
+      "narration": "A few days later, the fifth commandment reads: no animal shall drink alcohol to excess.",
+      "visual": {
+        "kind": "stat",
+        "value": "TO EXCESS",
+        "label": "No animal shall drink alcohol … to excess",
+        "background": "assets/images/loc-2017791776.jpg"
+      },
+      "visualBrief": "Rakam kartı: TO EXCESS",
+      "claimIds": [
+        "c-alcohol-excess"
+      ]
+    },
+    {
+      "id": "s28",
+      "type": "narration",
+      "narration": "Look at the pattern. The pigs almost never erase a rule. They add two words. The old rule still seems to stand, and anyone who remembers it differently is left doubting their own memory.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017818828.jpg",
+        "motion": "pan-left"
+      },
+      "visualBrief": "Ahır duvarı, yıpranmış boya",
+      "visualKeywords": [
+        "weathered barn wall"
+      ],
+      "claimIds": [
+        "c-bed-sheets",
+        "c-kill-without-cause",
+        "c-alcohol-excess"
+      ]
+    },
+    {
+      "id": "s29",
+      "type": "narration",
+      "narration": "A system like this needs one more thing: someone who will keep working, whatever happens. On this farm, that's Boxer, the cart-horse.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017809226.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Pulluk çeken at",
+      "visualKeywords": [
+        "horse plowing field"
+      ],
+      "claimIds": [
+        "c-boxer-mottos",
+        "c-cart-horses"
+      ]
+    },
+    {
+      "id": "s30",
+      "type": "narration",
+      "narration": "Boxer has two mottos. The first: I will work harder. The second, after Snowball is driven off the farm: Napoleon is always right.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017809227.jpg",
+        "motion": "pan-right"
+      },
+      "visualBrief": "Çalışan at, tarla",
+      "visualKeywords": [
+        "horses working farm"
+      ],
+      "claimIds": [
+        "c-boxer-mottos"
+      ]
+    },
+    {
+      "id": "s31",
+      "type": "narration",
+      "narration": "Together they make the ideal worker for this system. The first motto absorbs every hardship. The second removes every doubt.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017808706.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "Yorgun at",
+      "visualKeywords": [
+        "tired horse"
+      ]
+    },
+    {
+      "id": "s32",
+      "type": "narration",
+      "narration": "When Boxer is finally worn out and injured, he's taken away in a van. Benjamin reads the lettering on its side. It belongs to a horse slaughterer.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017741873.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "1930-40'lar kapalı kamyonet / at taşıma aracı",
+      "visualKeywords": [
+        "horse van",
+        "delivery van 1930s"
+      ],
+      "claimIds": [
+        "c-boxer-van"
+      ]
+    },
+    {
+      "id": "s33",
+      "type": "narration",
+      "narration": "Afterwards, Squealer has an explanation ready. The vet, he says, had bought the van and simply hadn't repainted it yet. And the animals are relieved.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017741873.jpg",
+        "motion": "pan-left"
+      },
+      "visualBrief": "Çiftlik yolu, uzaklaşan araç",
+      "visualKeywords": [
+        "country road truck"
+      ],
+      "claimIds": [
+        "c-boxer-van"
+      ]
+    },
+    {
+      "id": "s34",
+      "type": "narration",
+      "narration": "Then come the last rewrites. The pigs walk on their hind legs. They carry whips. They wear Mr Jones's clothes. Three more commandments gone, without changing a single letter.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017735745.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Eski kıyafetler, şapka ve ceket",
+      "visualKeywords": [
+        "farmer clothes hat coat"
+      ],
+      "claimIds": [
+        "c-pigs-clothes"
+      ]
+    },
+    {
+      "id": "s35",
+      "type": "narration",
+      "narration": "The first time the pigs appear upright, the animals might have protested. But the sheep start bleating a new version of the old slogan. Four legs good, two legs better.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017823428.jpg",
+        "motion": "pan-right"
+      },
+      "visualBrief": "Meleyen koyunlar",
+      "visualKeywords": [
+        "sheep flock bleating"
+      ],
+      "claimIds": [
+        "c-sheep-better",
+        "c-four-legs"
+      ]
+    },
+    {
+      "id": "s36",
+      "type": "narration",
+      "narration": "Clover asks Benjamin to read the wall for her. All the commandments are gone, except one.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017791869.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "Ahır duvarı",
+      "visualKeywords": [
+        "barn wall"
+      ],
+      "claimIds": [
+        "c-single-commandment"
+      ]
+    },
+    {
+      "id": "s37",
+      "type": "quote",
+      "narration": "All animals are equal. But some animals are more equal than others.",
+      "visual": {
+        "kind": "color"
+      },
+      "visualBrief": "Alıntı kartı",
+      "onScreenText": "ALL ANIMALS ARE EQUAL\nBUT SOME ANIMALS ARE MORE EQUAL THAN OTHERS",
+      "attribution": "Animal Farm, Chapter X",
+      "claimIds": [
+        "c-single-commandment"
+      ]
+    },
+    {
+      "id": "s38",
+      "type": "narration",
+      "narration": "So what keeps Animal Farm alive isn't the pigs. It's the method. Change the words, not the wall. Let people doubt their own memory. Make every question sound like disloyalty. And give the hardest workers a motto instead of an answer.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017815600.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "Çiftlik, gün batımı",
+      "visualKeywords": [
+        "farm sunset"
+      ]
+    },
+    {
+      "id": "s39",
+      "type": "narration",
+      "narration": "Remember the question from the start? How do you rewrite the rules in plain sight? Orwell's answer is quiet. You do it slowly. And you let everyone else do the forgetting.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017823298.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Boş ahır",
+      "visualKeywords": [
+        "empty barn"
+      ]
+    },
+    {
+      "id": "s40",
+      "type": "narration",
+      "narration": "The book's last scene shows where that leads. The animals outside look from pig to man, and from man to pig, and from pig to man again. But already, it's impossible to say which is which.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017776121.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Çiftlik evi penceresi, gece ışığı",
+      "visualKeywords": [
+        "farmhouse window night"
+      ],
+      "claimIds": [
+        "c-final-line"
+      ]
+    },
+    {
+      "id": "s41",
+      "type": "narration",
+      "narration": "So here's a question for you. Which rule around you has quietly gained a few extra words? Tell us in the comments.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017774097.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "Ahır duvarı",
+      "visualKeywords": [
+        "barn"
+      ]
+    },
+    {
+      "id": "s42",
+      "type": "title",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "color"
+      },
+      "onScreenText": "HIDDEN SYSTEMS"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "short-01",
+      "title": "The Rule That Gained Two Words",
+      "hook": "Two words. One rewrite.",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "s18"
+        },
+        {
+          "sceneId": "s19"
+        },
+        {
+          "sceneId": "s20"
+        }
+      ]
+    },
+    {
+      "id": "short-02",
+      "title": "The Night of the Broken Ladder",
+      "hook": "What was Squealer doing at midnight?",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "s24"
+        },
+        {
+          "sceneId": "s25"
+        },
+        {
+          "sceneId": "s26"
+        },
+        {
+          "sceneId": "s27"
+        }
+      ]
+    }
+  ]
+}
