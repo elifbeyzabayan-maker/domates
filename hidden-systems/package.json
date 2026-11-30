@@ -5,7 +5,7 @@
   "description": "Hidden Systems belgesel YouTube kanalı için Remotion tabanlı video üretim altyapısı",
   "type": "module",
   "scripts": {
-    "hs": "tsx cli/index.ts",
+    "hs": "tsx --use-env-proxy --disable-warning=UNDICI-EHPA cli/index.ts",
     "studio": "remotion studio src/index.ts --public-dir=projects/example",
     "typecheck": "tsc --noEmit",
     "test:render": "tsx cli/index.ts render-test",
