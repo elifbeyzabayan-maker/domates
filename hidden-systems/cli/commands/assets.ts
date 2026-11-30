@@ -7,11 +7,18 @@ import {loadProject} from '../lib/project';
 import {PROJECTS_DIR, OUT_DIR, readJson, writeJson, writeText} from '../lib/paths';
 import {searchCommons} from '../lib/sources/commons';
 import {download} from '../lib/sources/download';
+import {searchLoc, verifyLocRights} from '../lib/sources/loc';
+import {searchNasa} from '../lib/sources/nasa';
 import {searchPexels} from '../lib/sources/pexels';
 import type {AssetCandidate} from '../lib/sources/types';
 
-export type AssetSource = 'pexels' | 'commons';
-const SOURCES: Record<AssetSource, typeof searchPexels> = {pexels: searchPexels, commons: searchCommons};
+export type AssetSource = 'pexels' | 'commons' | 'nasa' | 'loc';
+const SOURCES: Record<AssetSource, typeof searchPexels> = {
+  pexels: searchPexels,
+  commons: searchCommons,
+  nasa: searchNasa,
+  loc: searchLoc,
+};
 
 const candidatesFile = (slug: string, sceneId: string, source: AssetSource) =>
   join(OUT_DIR, slug, 'candidates', `${sceneId}-${source}.json`);
@@ -44,7 +51,7 @@ export const assetsSearch = async (
   const p = loadScenario(slug);
   const scene = findScene(p.scenario!, opts.scene);
   const source = (opts.source ?? 'pexels') as AssetSource;
-  if (!SOURCES[source]) throw new CliError(`Kaynak: pexels veya commons`);
+  if (!SOURCES[source]) throw new CliError(`Kaynak: ${Object.keys(SOURCES).join(', ')}`);
   const kind = opts.kind === 'video' ? 'video' : 'image';
   const query = opts.query ?? scene.visualKeywords?.[0];
   if (!query) throw new CliError(`Sorgu yok: --query verin ya da sahne ${scene.id} için visualKeywords yazın`);
@@ -60,9 +67,10 @@ export const assetsSearch = async (
     log.info(`    ${c.description.slice(0, 140)}`);
     log.info(`    ${c.pageUrl}`);
     if (c.restrictions) log.warn(`    Kısıtlama: ${c.restrictions}`);
-    if (c.width < 1920 && c.kind === 'image') log.warn('    1920 px altında — tam ekranda bulanık görünebilir');
+    if (c.width < 1024 && c.kind === 'image') log.warn('    1024 px altında — tam ekranda bulanık görünebilir');
+    if (c.verifyRightsAt) log.info('    Hak durumu eklenirken kaynağın sayfasından doğrulanacak');
   });
-  if (!results.length) log.warn('Sonuç yok (Commons\'ta lisansı uygun olmayanlar elendi)');
+  if (!results.length) log.warn('Sonuç yok (lisansı/erişimi uygun olmayanlar elenir)');
   else log.info(`\nEklemek için: npm run hs -- assets add ${slug} --scene ${scene.id} --source ${source} --pick <no> [--assign]`);
   return true;
 };
@@ -85,6 +93,15 @@ export const assetsAdd = async (
   const c = results[n - 1];
   if (!c) throw new CliError(`--pick 1..${results.length} arasında olmalı`);
 
+  let rightsNote: string | null = null;
+  if (c.verifyRightsAt) {
+    log.info('Hak durumu doğrulanıyor…');
+    const rights = await verifyLocRights(c.verifyRightsAt);
+    if (!rights.ok) throw new CliError(`Kullanılamaz — hak durumu: "${rights.text.slice(0, 200)}"`);
+    log.ok(`Hak durumu: ${rights.text.slice(0, 120)}`);
+    rightsNote = `hak durumu (kaynaktan): ${rights.text}`;
+  }
+
   const rel = `assets/${c.kind === 'video' ? 'video' : 'images'}/${c.source}-${c.sourceId}.${c.ext}`;
   const {bytes, skipped} = await download(c.downloadUrl, join(p.paths.dir, rel));
   log.ok(`${skipped ? 'Zaten var' : 'İndirildi'}: ${rel} (${(bytes / 1e6).toFixed(1)} MB)`);
@@ -102,6 +119,7 @@ export const assetsAdd = async (
       `indirildi: ${new Date().toISOString().slice(0, 10)}`,
       `${c.width}x${c.height}${c.durationSeconds ? `, ${c.durationSeconds} sn` : ''}`,
       opts.depicts ? null : 'depicts kaynağın açıklamasından alındı — doğrulayın',
+      rightsNote,
       c.restrictions ? `KISITLAMA: ${c.restrictions}` : null,
     ]
       .filter(Boolean)

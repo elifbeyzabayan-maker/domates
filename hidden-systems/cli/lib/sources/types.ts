@@ -5,7 +5,7 @@ export type License = z.infer<typeof licenseSchema>;
 
 /** Bir görsel kaynağından dönen aday (henüz indirilmemiş). */
 export type AssetCandidate = {
-  source: 'pexels' | 'wikimedia-commons';
+  source: 'pexels' | 'wikimedia-commons' | 'nasa' | 'loc';
   sourceId: string;
   kind: 'image' | 'video';
   /** Kaynaktaki sayfa (lisans/atıf için) */
@@ -26,6 +26,8 @@ export type AssetCandidate = {
   description: string;
   /** Telif dışı kısıtlamalar (ör. Commons: trademarked, personality rights) — elle kontrol edilmeli */
   restrictions?: string;
+  /** Lisans/hak durumu indirme sırasında kaynağın kendi sayfasından doğrulanmalı (ör. Library of Congress) */
+  verifyRightsAt?: string;
 };
 
 export type SearchOptions = {

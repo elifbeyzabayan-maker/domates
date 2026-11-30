@@ -24,7 +24,7 @@ Belgesel tarzı YouTube kanalı için Remotion + TypeScript video üretim hattı
 - Her görsel `assets/manifest.json`'da lisansıyla kayıtlı olmalı. Lisansı bilinmeyen görsel kullanma.
 - Görseller sahnenin konusuna göre seçilir: önce anlatımdan `visualBrief` yaz, sonra buna uyan görseli bul;
   manifestteki `depicts` görselin gerçekte ne gösterdiğini dürüstçe anlatmalı. Konuyla ilgisiz "dolgu" görsel kullanma.
-- Görsel bulmak için `assets search/add` kullan (Pexels, Wikimedia Commons). Commons'ta yalnızca ticari kullanıma
+- Görsel bulmak için `assets search/add` kullan (Pexels, Wikimedia Commons, NASA, Library of Congress). Commons'ta yalnızca ticari kullanıma
   uygun lisanslar kabul edilir; `add` sonrası `depicts`'i görsele bakarak doğrula, kısıtlama uyarılarını kullanıcıya bildir.
 - Anlatım, kullanılan araçlar/sağlayıcılar hakkında doğru olmalı (ör. ses eSpeak NG ile üretildiyse "Fish Audio" deme).
 

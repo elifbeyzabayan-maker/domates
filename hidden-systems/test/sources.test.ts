@@ -88,3 +88,49 @@ test('Pexels: fotoğraf eşleme ve açıklama', () => {
   assert.equal(c.license, 'Pexels');
   assert.equal(c.description, 'port cranes');
 });
+
+import {iiifDownloadUrl, iiifFullSize, largestStorageJpg, mapLocResult} from '../cli/lib/sources/loc';
+import {mapNasaItem, pickNasaImage} from '../cli/lib/sources/nasa';
+
+test('NASA: orijinal makul boyuttaysa onu, çok büyükse en büyük alternatifi seçer', () => {
+  const links = [
+    {href: 'a~orig.jpg', rel: 'canonical', render: 'image', width: 9000, height: 6000},
+    {href: 'a~large.jpg', rel: 'alternate', render: 'image', width: 1920, height: 1280},
+    {href: 'a~medium.jpg', rel: 'alternate', render: 'image', width: 1280, height: 853},
+  ];
+  assert.equal(pickNasaImage(links)!.href, 'a~large.jpg');
+  assert.equal(pickNasaImage([{...links[0], width: 5000}])!.href, 'a~orig.jpg');
+});
+
+test('NASA: telif bildirimi olan öğe elenir; diğerleri kamu malı + kısıtlama notu', () => {
+  const item = (description: string) => ({
+    href: 'x',
+    data: [{nasa_id: 'iss1', title: 'Suez', description, center: 'JSC', media_type: 'image'}],
+    links: [{href: 'iss1~orig.jpg', rel: 'canonical', render: 'image', width: 3000, height: 2000}],
+  });
+  assert.equal(mapNasaItem(item('Photo © Someone')), null);
+  const c = mapNasaItem(item('Suez Canal from the ISS'))!;
+  assert.equal(c.license, 'public-domain');
+  assert.equal(c.pageUrl, 'https://images.nasa.gov/details/iss1');
+  assert.ok(c.restrictions?.includes('NASA'));
+});
+
+test('LoC: IIIF tam boyut ve 3840 kutu adresi', () => {
+  const u = 'https://tile.loc.gov/image-services/iiif/service:pnp:highsm:12068/full/pct:50/0/default.jpg#h=2204&w=1734';
+  assert.deepEqual(iiifFullSize(u), {width: 3468, height: 4408});
+  assert.equal(iiifDownloadUrl(u), 'https://tile.loc.gov/image-services/iiif/service:pnp:highsm:12068/full/!3840,3840/0/default.jpg');
+});
+
+test('LoC: IIIF yoksa en büyük düz jpg; erişimi kısıtlı öğe elenir; hak doğrulaması zorunlu', () => {
+  const urls = [
+    'https://tile.loc.gov/storage-services/service/pnp/x/1_150px.jpg#h=80&w=150',
+    'https://tile.loc.gov/storage-services/service/pnp/x/1r.jpg#h=340&w=640',
+    'https://tile.loc.gov/storage-services/service/pnp/x/1v.jpg#h=544&w=1024',
+  ];
+  assert.equal(largestStorageJpg(urls)!.width, 1024);
+  const r = {id: 'i', url: 'https://www.loc.gov/item/123/', title: 'Switchboard', image_url: urls};
+  assert.equal(mapLocResult({...r, access_restricted: true}), null);
+  const c = mapLocResult(r)!;
+  assert.equal(c.downloadUrl, 'https://tile.loc.gov/storage-services/service/pnp/x/1v.jpg');
+  assert.equal(c.verifyRightsAt, 'https://www.loc.gov/item/123/?fo=json');
+});

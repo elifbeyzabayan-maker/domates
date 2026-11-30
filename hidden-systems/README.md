@@ -87,7 +87,7 @@ Sahne süresi: ses varsa ses süresi + 0,5 sn; yoksa `durationInSeconds`; o da y
 
 Örnek: `projects/example/`.
 
-## Görsel kaynakları (Pexels + Wikimedia Commons)
+## Görsel kaynakları (Pexels, Wikimedia Commons, NASA, Library of Congress)
 
 ```bash
 npm run hs -- assets search <slug> --scene s03 --source pexels --kind video   # adaylar
@@ -99,7 +99,9 @@ npm run hs -- assets library   # tüm projelerin telif tablosu → out/asset-lib
 | Kaynak | İçerik | Anahtar | Lisans |
 |---|---|---|---|
 | Pexels | Güncel fotoğraf + video | `PEXELS_API_KEY` (ücretsiz) | Pexels License — atıf zorunlu değil |
-| Wikimedia Commons | Tarihî fotoğraf, harita, kamu malı arşiv (NASA, LoC kopyaları) | Gerekmez | Yalnızca PD, CC0, CC BY, CC BY-SA kabul edilir; NC/ND elenir |
+| Wikimedia Commons | Tarihî fotoğraf, harita, kamu malı arşiv | Gerekmez (`WIKIMEDIA_CONTACT` zorunlu) | Yalnızca PD, CC0, CC BY, CC BY-SA kabul edilir; NC/ND elenir |
+| NASA (`--source nasa`) | Uydu/uzay görüntüleri, Dünya gözlemi | Gerekmez | Kamu malı; NASA logosu ve onay iması yasak; © içeren açıklamalar elenir |
+| Library of Congress (`--source loc`) | Tarihî fotoğraflar, sanayi, şehirler | Gerekmez (yavaş olabilir) | `add` sırasında öğe sayfasından hak durumu okunur; yalnızca "No known restrictions" kabul edilir. Çoğu görsel ≤1024 px |
 
 `add` dosyayı indirir ve `assets/manifest.json`'a kaynak URL, yazar, lisans, atıf metni, indirme tarihi ve
 varsa kısıtlamaları (ör. ticari marka, kişilik hakkı) yazar. `depicts` kaynağın açıklamasından gelir —
