@@ -116,6 +116,13 @@ export const validateScenario = (p: Project, issues: Issues) => {
   }
   for (const scene of s.scenes) {
     const v = scene.visual;
+    const needsVisual = (scene.type === 'narration' || scene.type === 'image') && scene.narration;
+    if (needsVisual && !scene.visualBrief) {
+      issues.warn(`Sahne ${scene.id}: visualBrief yok — ekranda ne görünmesi gerektiğini anlatımın konusuna göre yazın`);
+    }
+    if (needsVisual && (!v || v.kind === 'color')) {
+      issues.warn(`Sahne ${scene.id}: konuyla ilgili görsel atanmamış (düz renk arka plan) — npm run hs -- visuals ${p.slug}`);
+    }
     if (!v || v.kind === 'color') continue;
     if (!existsSync(join(p.paths.dir, v.src))) issues.error(`Sahne ${scene.id}: görsel dosyası yok: ${v.src}`);
     if (!manifest.has(v.src)) issues.error(`Sahne ${scene.id}: ${v.src} assets/manifest.json içinde kayıtlı değil (lisans bilgisi yok)`);

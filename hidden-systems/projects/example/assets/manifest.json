@@ -1,16 +1,25 @@
 {
   "assets": [
     {
-      "file": "assets/images/fractal.jpg",
+      "file": "assets/images/pipeline.png",
       "license": "own",
       "author": "Hidden Systems",
-      "notes": "ffmpeg mandelbrot filtresiyle üretildi"
+      "depicts": "Altı adımlı üretim hattı şeması: Araştırma → Senaryo → Ses → Render → Shorts → Kontrol",
+      "notes": "HTML olarak çizilip Chromium ile ekran görüntüsü alındı"
     },
     {
-      "file": "assets/images/pattern.jpg",
+      "file": "assets/images/code.png",
       "license": "own",
       "author": "Hidden Systems",
-      "notes": "ffmpeg gradients + drawgrid filtreleriyle üretildi"
+      "depicts": "Kod editöründe src/scenes/TitleScene.tsx dosyasının (başlık sahnesi bileşeni) gerçek kaynak kodu",
+      "notes": "Projenin kendi kaynak kodu; HTML + Chromium ekran görüntüsü"
+    },
+    {
+      "file": "assets/images/waveform.png",
+      "license": "own",
+      "author": "Hidden Systems",
+      "depicts": "s03 sahnesinin kendi anlatım sesinin (audio/s03.mp3) dalga formu",
+      "notes": "ffmpeg showwavespic filtresiyle üretildi"
     }
   ]
 }

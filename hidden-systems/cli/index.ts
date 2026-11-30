@@ -10,6 +10,7 @@ import {research} from './commands/research';
 import {script} from './commands/script';
 import {status} from './commands/status';
 import {studio} from './commands/studio';
+import {visuals} from './commands/visuals';
 import {voice} from './commands/voice';
 import {loadEnv} from './lib/env';
 import {CliError, log} from './lib/log';
@@ -22,6 +23,7 @@ Kullanım: npm run hs -- <komut> <slug> [seçenekler]
 Komutlar:
   research <slug> [--title "..."]   Proje iskeletini kurar / araştırmayı doğrular
   script   <slug> [--title "..."]   Taslak senaryo üretir / senaryoyu doğrular
+  visuals  <slug>                   Sahne sahne görsel listesi (brif, atanmış görsel, lisans, arama)
   voice    <slug> [--force] [--dry-run] [--scene <id>]
                                     Fish Audio ile seslendirme (değişmeyenler atlanır)
   render   <slug> [--draft] [--force]
@@ -63,6 +65,8 @@ const main = async () => {
       return research(assertSlug(slugArg), {title: values.title});
     case 'script':
       return script(assertSlug(slugArg), {title: values.title});
+    case 'visuals':
+      return visuals(assertSlug(slugArg));
     case 'voice':
       return voice(assertSlug(slugArg), {force: values.force, dryRun: values['dry-run'], scene: values.scene});
     case 'render':

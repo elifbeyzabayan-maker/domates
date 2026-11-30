@@ -45,6 +45,13 @@ export const sceneSchema = z.object({
   /** Ses yoksa kullanılacak süre. Ses varsa sesin süresi esas alınır. */
   durationInSeconds: z.number().positive().optional(),
   visual: visualSchema.optional(),
+  /**
+   * Görsel brif: bu sahnede ekranda NE görünmeli? Anlatımın konusundan türetilir
+   * (ör. "Okyanus tabanına kablo döşeyen gemi"). Görsel seçimi buna göre yapılır.
+   */
+  visualBrief: z.string().optional(),
+  /** Görsel ararken kullanılacak anahtar kelimeler (Türkçe ve İngilizce). */
+  visualKeywords: z.array(z.string()).optional(),
   /** Ekranda görünen metin (başlık, alıntı, lower-third). */
   onScreenText: z.string().optional(),
   /** quote tipi için alıntı sahibi. */

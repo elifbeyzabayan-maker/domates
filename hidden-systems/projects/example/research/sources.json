@@ -10,12 +10,12 @@
       "type": "documentation"
     },
     {
-      "id": "src-fish-audio",
-      "url": "https://fish.audio/",
-      "title": "Fish Audio",
-      "publisher": "Fish Audio",
+      "id": "src-espeak-ng",
+      "url": "https://github.com/espeak-ng/espeak-ng",
+      "title": "eSpeak NG",
+      "publisher": "eSpeak NG projesi",
       "publishedAt": "undated",
-      "accessedAt": "2026-11-29",
+      "accessedAt": "2026-11-30",
       "type": "documentation"
     }
   ]

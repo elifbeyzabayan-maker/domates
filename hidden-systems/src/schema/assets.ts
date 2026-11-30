@@ -24,6 +24,8 @@ export const assetSchema = z.object({
   sourceUrl: z.url().optional(),
   author: z.string().optional(),
   license: licenseSchema,
+  /** Görselin gerçekte ne gösterdiği — sahnenin visualBrief'i ile karşılaştırılır. */
+  depicts: z.string().min(1),
   /** Açıklamaya yazılacak atıf metni */
   attribution: z.string().optional(),
   /** AI-generated için kullanılan araç / prompt notu, licensed-stock için lisans no. vb. */
