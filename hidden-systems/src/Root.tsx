@@ -5,6 +5,9 @@ import type {ShortProps, VideoProps} from './compositions/props';
 import {ShortVideo, calculateShortMetadata} from './compositions/ShortVideo';
 import {TestComposition} from './compositions/TestComposition';
 import {FPS, MAIN_SIZE, SHORT_SIZE, TEST_DURATION_FRAMES} from './lib/timing';
+import {loadFonts} from './theme/fonts';
+
+loadFonts();
 
 const emptyVideo: VideoProps = {scenario: null, audio: null};
 const emptyShort: ShortProps = {scenario: null, audio: null, shortId: null};

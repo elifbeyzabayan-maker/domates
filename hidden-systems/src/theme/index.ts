@@ -8,9 +8,10 @@ export const colors = {
   captionBg: 'rgba(8, 10, 13, 0.72)',
 } as const;
 
+/** Dosyaları projede (src/theme/fonts.ts); yedekler yalnızca yükleme başarısız olursa. */
 export const fonts = {
-  sans: "Inter, 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif",
-  serif: "'Playfair Display', Georgia, 'Times New Roman', 'Liberation Serif', serif",
+  sans: "Inter, Arial, sans-serif",
+  serif: "'Playfair Display', Georgia, serif",
 } as const;
 
 export const BRAND = 'HIDDEN SYSTEMS';
