@@ -16,16 +16,20 @@ export const buildCredits = (
   const usedClaims = new Set(scenes.flatMap((s) => s.claimIds ?? []));
   const usedSources = new Set(claims.filter((c) => usedClaims.has(c.id)).flatMap((c) => c.sourceIds));
 
+  const en = scenario.language.toLowerCase().startsWith('en');
+  const t = en
+    ? {sources: 'SOURCES', images: 'IMAGES', undated: 'n.d.', voice: 'Narration'}
+    : {sources: 'KAYNAKLAR', images: 'GÖRSELLER', undated: 'tarihsiz', voice: 'Seslendirme'};
   const lines: string[] = [];
   const srcList = sources.filter((s) => usedSources.has(s.id));
   if (srcList.length) {
-    lines.push('KAYNAKLAR');
-    for (const s of srcList) lines.push(`- ${s.title} — ${s.publisher} (${s.publishedAt === 'undated' ? 'tarihsiz' : s.publishedAt}). ${s.url}`);
+    lines.push(t.sources);
+    for (const s of srcList) lines.push(`- ${s.title} — ${s.publisher} (${s.publishedAt === 'undated' ? t.undated : s.publishedAt}). ${s.url}`);
     lines.push('');
   }
   const assetList = assets.assets.filter((a) => usedFiles.has(a.file) && a.license !== 'own');
   if (assetList.length) {
-    lines.push('GÖRSELLER');
+    lines.push(t.images);
     for (const a of assetList) {
       const who = a.attribution ?? a.author ?? '';
       const parts = [who, a.license, a.sourceUrl].filter(Boolean);
@@ -33,6 +37,6 @@ export const buildCredits = (
     }
     lines.push('');
   }
-  if (opts.voice) lines.push(`Seslendirme: ${opts.voice}`);
+  if (opts.voice) lines.push(`${t.voice}: ${opts.voice}`);
   return lines.join('\n') + '\n';
 };
