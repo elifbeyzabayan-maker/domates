@@ -1,3 +1,4 @@
+import {env} from '../env';
 import type {AssetCandidate, License, SearchOptions} from './types';
 
 /**
@@ -6,8 +7,20 @@ import type {AssetCandidate, License, SearchOptions} from './types';
  * NC (ticari olmayan), ND (türev yasak), GFDL-only ve bilinmeyen lisanslar elenir.
  */
 const API = 'https://commons.wikimedia.org/w/api.php';
-/** Wikimedia, istemcinin kendini tanıtmasını ister; kişisel bilgi içermez. */
-export const USER_AGENT = 'HiddenSystemsAssetFetcher/0.1 (documentary production tool; Node.js)';
+/**
+ * Wikimedia, istemcinin kendini ve bir iletişim adresini (URL veya e-posta) tanıtmasını şart koşar;
+ * iletişim bilgisi olmayan isteklere 429 döner. Adres .env içindeki WIKIMEDIA_CONTACT'tan okunur.
+ * https://meta.wikimedia.org/wiki/User-Agent_policy
+ */
+export const userAgent = () => {
+  const contact = env('WIKIMEDIA_CONTACT');
+  if (!contact) {
+    throw new Error(
+      'WIKIMEDIA_CONTACT tanımlı değil (.env). Wikimedia isteklerde bir iletişim adresi (URL veya e-posta) ister.',
+    );
+  }
+  return `HiddenSystemsAssetFetcher/0.1 (${contact}) Node.js`;
+};
 const MAX_WIDTH = 2560;
 
 type Meta = Record<string, {value: string} | undefined>;
@@ -98,7 +111,7 @@ export const searchCommons = async ({query, kind, limit}: SearchOptions): Promis
     iiprop: 'url|size|mime|extmetadata',
     iiurlwidth: String(MAX_WIDTH),
   });
-  const res = await fetch(`${API}?${params}`, {headers: {'User-Agent': USER_AGENT}});
+  const res = await fetch(`${API}?${params}`, {headers: {'User-Agent': userAgent()}});
   if (!res.ok) throw new Error(`Wikimedia Commons HTTP ${res.status}: ${(await res.text()).slice(0, 300)}`);
   const data = (await res.json()) as {query?: {pages?: Record<string, Page & {index?: number}>}};
   const pages = Object.values(data.query?.pages ?? {}).sort((a, b) => (a.index ?? 0) - (b.index ?? 0));
