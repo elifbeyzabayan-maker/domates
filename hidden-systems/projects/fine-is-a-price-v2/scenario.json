@@ -1,0 +1,158 @@
+{
+  "id": "fine-is-a-price-v2",
+  "title": "The Fine That Made Parents More Late",
+  "language": "en",
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "nPczCjzI2devNBz1zQrb"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "type": "narration",
+      "narration": "They fined parents for being late. Lateness doubled.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017817168.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Kreşte çocuklar",
+      "claimIds": [
+        "c-fine",
+        "c-rise"
+      ]
+    },
+    {
+      "id": "s02",
+      "type": "narration",
+      "narration": "Ten day-care centres in Haifa, Israel.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017815730.jpg",
+        "motion": "pan-right"
+      },
+      "visualBrief": "Kreş bahçesi",
+      "claimIds": [
+        "c-setup"
+      ]
+    },
+    {
+      "id": "s03",
+      "type": "narration",
+      "narration": "Six of them added a three-dollar fine for late pickups.",
+      "visual": {
+        "kind": "stat",
+        "value": "$3",
+        "label": "fine per child · 10+ minutes late"
+      },
+      "visualBrief": "Rakam kartı: $3",
+      "claimIds": [
+        "c-fine"
+      ]
+    },
+    {
+      "id": "s04",
+      "type": "narration",
+      "narration": "Late pickups didn't fall. They roughly doubled.",
+      "visual": {
+        "kind": "stat",
+        "value": "2×",
+        "label": "late pickups after the fine",
+        "background": "assets/images/loc-2017727292.jpg"
+      },
+      "visualBrief": "Rakam kartı: 2×",
+      "claimIds": [
+        "c-rise"
+      ]
+    },
+    {
+      "id": "s05",
+      "type": "narration",
+      "narration": "Why? Before, being late meant guilt.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017727289.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Battaniyeli çocuk",
+      "claimIds": [
+        "c-norm"
+      ]
+    },
+    {
+      "id": "s06",
+      "type": "narration",
+      "narration": "The fine turned guilt into a price. And a price, you just pay.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017727292.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Kreş yatakları",
+      "claimIds": [
+        "c-norm"
+      ]
+    },
+    {
+      "id": "s07",
+      "type": "narration",
+      "narration": "When the fine was removed, lateness stayed high.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017815730.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "Kreş bahçesi",
+      "claimIds": [
+        "c-removed"
+      ]
+    },
+    {
+      "id": "s08",
+      "type": "narration",
+      "narration": "Put a price on a behaviour, and you change what it means.",
+      "visual": {
+        "kind": "stat",
+        "value": "PRICE",
+        "label": "what the fine turned guilt into",
+        "from": "GUILT"
+      },
+      "visualBrief": "Rakam kartı: GUILT → PRICE"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "short-01",
+      "title": "The Fine That Made Parents More Late",
+      "hook": "Fines made it WORSE.",
+      "layout": "center-crop",
+      "captionPosition": "bottom",
+      "segments": [
+        {
+          "sceneId": "s01"
+        },
+        {
+          "sceneId": "s02"
+        },
+        {
+          "sceneId": "s03"
+        },
+        {
+          "sceneId": "s04"
+        },
+        {
+          "sceneId": "s05"
+        },
+        {
+          "sceneId": "s06"
+        },
+        {
+          "sceneId": "s07"
+        },
+        {
+          "sceneId": "s08"
+        }
+      ]
+    }
+  ]
+}

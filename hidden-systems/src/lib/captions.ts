@@ -9,7 +9,7 @@
 export type Cue = {text: string; start: number; end: number};
 
 export const MAIN_CAPTION_CHARS = 64;
-export const SHORT_CAPTION_CHARS = 34;
+export const SHORT_CAPTION_CHARS = 24;
 
 const greedy = (words: string[], limit: number): string[] => {
   const out: string[] = [];

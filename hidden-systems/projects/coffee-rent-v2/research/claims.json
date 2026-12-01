@@ -1,0 +1,47 @@
+{
+  "claims": [
+    {
+      "id": "c-waterloo",
+      "text": "In The Undercover Economist, Tim Harford describes a coffee bar at the exit of London's Waterloo station, which he says sees about seventy-four million passengers a year.",
+      "sourceIds": [
+        "src-harford-sample",
+        "src-oup-blog"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-harford-book",
+      "text": "Tim Harford's The Undercover Economist was published in 2005.",
+      "sourceIds": [
+        "src-wiki-undercover"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-rent",
+      "text": "Harford argues that a prime site is scarce, so coffee companies compete for it; if the rent left a large profit, a rival would offer the landlord more, so rent rises until most of the location's extra value goes to the landlord, not the coffee bar.",
+      "sourceIds": [
+        "src-harford-sample",
+        "src-oup-blog"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-landlord",
+      "text": "At Waterloo, the landlord of the station concourse was Network Rail.",
+      "sourceIds": [
+        "src-harford-sample"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-scarcity",
+      "text": "Harford's conclusion is that scarcity, rented out by whoever owns it, explains much of the high price, rather than large profits for the coffee company.",
+      "sourceIds": [
+        "src-oup-blog",
+        "src-harford-sample"
+      ],
+      "status": "supported"
+    }
+  ]
+}

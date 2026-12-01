@@ -1,0 +1,185 @@
+{
+  "id": "fertilizer-timing-v2",
+  "title": "Why Being Poor Makes You Stay Poor",
+  "language": "en",
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "nPczCjzI2devNBz1zQrb"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "type": "narration",
+      "narration": "A seventy percent return a year. Most farmers still said no.",
+      "visual": {
+        "kind": "stat",
+        "value": "70%",
+        "label": "yearly return on fertilizer",
+        "background": "assets/images/loc-2017795987.jpg"
+      },
+      "visualBrief": "Rakam kartı: 70%",
+      "claimIds": [
+        "c-returns",
+        "c-base"
+      ]
+    },
+    {
+      "id": "s02",
+      "type": "narration",
+      "narration": "Western Kenya. Fertilizer tested on farmers' own maize fields.",
+      "visual": {
+        "kind": "map",
+        "view": {
+          "center": [
+            34.1,
+            0.46
+          ],
+          "zoom": 3
+        },
+        "viewEnd": {
+          "center": [
+            34.1,
+            0.46
+          ],
+          "zoom": 9
+        },
+        "markers": [
+          {
+            "at": [
+              34.1,
+              0.46
+            ],
+            "label": "Busia, western Kenya",
+            "color": "alert",
+            "pulse": true
+          }
+        ]
+      },
+      "visualBrief": "Harita: Busia",
+      "claimIds": [
+        "c-returns"
+      ]
+    },
+    {
+      "id": "s03",
+      "type": "narration",
+      "narration": "Yet only about one farmer in four used it.",
+      "visual": {
+        "kind": "stat",
+        "value": "1 in 4",
+        "label": "farmers using fertilizer in a typical season",
+        "background": "assets/images/loc-2017821453.jpg"
+      },
+      "visualBrief": "Rakam kartı: 1 in 4",
+      "claimIds": [
+        "c-base"
+      ]
+    },
+    {
+      "id": "s04",
+      "type": "narration",
+      "narration": "The problem was timing. Cash comes at harvest. Fertilizer is needed months later.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017877690.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Mısır hasadı",
+      "claimIds": [
+        "c-timing"
+      ]
+    },
+    {
+      "id": "s05",
+      "type": "narration",
+      "narration": "By then, the money is often gone.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017796008.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Tarla",
+      "claimIds": [
+        "c-timing"
+      ]
+    },
+    {
+      "id": "s06",
+      "type": "narration",
+      "narration": "So researchers offered a voucher right after harvest, with delivery later.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017716916.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Gübre çuvalı",
+      "claimIds": [
+        "c-safi"
+      ]
+    },
+    {
+      "id": "s07",
+      "type": "narration",
+      "narration": "Fertilizer use jumped sixty-nine percent.",
+      "visual": {
+        "kind": "stat",
+        "value": "+69%",
+        "label": "after a harvest-time offer",
+        "background": "assets/images/loc-2017717029.jpg"
+      },
+      "visualBrief": "Rakam kartı: +69%",
+      "claimIds": [
+        "c-effect"
+      ]
+    },
+    {
+      "id": "s08",
+      "type": "narration",
+      "narration": "Poverty isn't only having less. It's when the money arrives.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017717029.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "Gübre kamyonu",
+      "claimIds": [
+        "c-poor-econ"
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "id": "short-01",
+      "title": "Why Being Poor Makes You Stay Poor",
+      "hook": "70% return. Most said no.",
+      "layout": "center-crop",
+      "captionPosition": "bottom",
+      "segments": [
+        {
+          "sceneId": "s01"
+        },
+        {
+          "sceneId": "s02"
+        },
+        {
+          "sceneId": "s03"
+        },
+        {
+          "sceneId": "s04"
+        },
+        {
+          "sceneId": "s05"
+        },
+        {
+          "sceneId": "s06"
+        },
+        {
+          "sceneId": "s07"
+        },
+        {
+          "sceneId": "s08"
+        }
+      ]
+    }
+  ]
+}
