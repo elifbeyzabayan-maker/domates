@@ -18,9 +18,11 @@ Kullanıcının kararı (1 Aralık 2026). Yeni oturumlar bu planı ve `episode-w
 - **15 Short** (iki günde bir), 30–40 sn. Mümkün olanlar uzun videonun senaryosundan `shorts[]` ile kesilir (ek ses kredisi yok).
 
 ## Kredi bütçesi (ElevenLabs Starter, 40.000/ay)
-- Ölçülen: 7,5 dk uzun video = 6.014 karakter = 2.407 kredi (~0,4 kredi/karakter). 10 dk ≈ 3.250 kredi.
-- Short (v2, ~450 karakter) ≈ 100–110 kredi.
-- Plan: 2 kanal × (4 × 3.250 + 15 × 105) ≈ **29.200 kredi/ay**; ~10.000 yedek (düzeltme, ses denemesi).
+- Ölçülen: Animal Farm (7,5 dk, 6.014 karakter) = 2.407 kredi; Dust Bowl (7:51, 6.539 karakter) ≈ 3.600 kredi
+  (sayaç geç güncellendi; gerçek oran ~0,55 kredi/karakter). Tahminlerde **~0,55 kredi/karakter** kullan.
+- 8 dk uzun video ≈ 3.600 kredi; 10 dk ≈ 4.500 kredi. Short (v2, ~450 karakter) ≈ 250 kredi; uzun videodan kesilen Short = 0.
+- Plan (8 dk uzun videolarla): 2 kanal × 4 × 3.600 ≈ **28.800 kredi/ay**; Short'lar uzun videolardan kesilir.
+  10 dk'lık videolarla 2 kanal × 4 × 4.500 = 36.000 → yedek kalmaz; bu yüzden hedef uzunluk 8 dk.
 - Kullanıcı bu aylık bütçeyi onayladı. Bütçe dışı her harcama (ses denemesi, yeniden seslendirme, ek video) için **önce tutar söylenir, onay beklenir**.
 - Her partiden sonra harcanan krediyi ve kalan kotayı raporla.
 
