@@ -4,7 +4,7 @@ import type {ShortProps, VideoProps} from '../../src/compositions/props';
 import {toSrt} from '../../src/lib/captions';
 import {FPS, MAIN_SIZE, SHORT_SIZE, buildShortTimeline, buildTimeline, timelineDuration} from '../../src/lib/timing';
 import type {AudioManifest} from '../../src/schema/audio';
-import {visualSrc, type Scenario, type ShortSpec} from '../../src/schema/scenario';
+import {visualSrcs, type Scenario, type ShortSpec} from '../../src/schema/scenario';
 import {buildCredits} from '../lib/credits';
 import {CliError, Issues, log} from '../lib/log';
 import {audioStatus, freshAudioManifest, loadProject, validateResearch, validateScenario, type Project} from '../lib/project';
@@ -45,7 +45,7 @@ const prepare = (slug: string, opts: RenderOptions) => {
 };
 
 const inputFiles = (scenario: Scenario, audio: AudioManifest, sceneIds: Set<string>) => [
-  ...scenario.scenes.flatMap((s) => (sceneIds.has(s.id) ? (visualSrc(s.visual) ?? []) : [])),
+  ...scenario.scenes.flatMap((s) => (sceneIds.has(s.id) ? visualSrcs(s.visual) : [])),
   ...Object.entries(audio.scenes).flatMap(([id, e]) => (sceneIds.has(id) ? [e.file] : [])),
 ];
 

@@ -88,6 +88,30 @@ ffmpeg -i main.mp4 -c:v libx264 -crf 27 -vf scale=1280:-2 -c:a aac -b:a 128k -mo
 - `script.md`: senaryodan okunur metin (sahne id + görsel türü + anlatım) ve en altta kaynak listesi.
 - Kullanıcıya gönder (SendUserFile): `upload-1080p-small.mp4`, `thumbnail.png`, `youtube-description.txt`, `script.md`.
 
+## Yazım kuralları (2 Aralık 2026 öz-değerlendirmesinden)
+- **Uzun videolar da sürprizle açılır.** İlk 10 saniyede olayın en çarpıcı anı ya da çelişkisi; bağlam (tarih, yer) sonra gelir.
+  Kötü: "On the afternoon of April the fourteenth, 1935, …"  İyi: "At four in the afternoon, the sun went out over Oklahoma."
+- **Yasak kalıplar** (kanal genelinde tekrar ediyordu; YouTube'un seri üretim kuralı tekrar eden şablonlara bakar):
+  "So here's the question", "Remember the question from the start?", "Tell us in the comments", "Which brings us",
+  "Here's the hidden part", "The hidden system isn't X. It's Y." Her video kendi soru ve kapanış cümlesini bulur.
+- **Açılış, soru ve kapanış yapısı videodan videoya değişir:** soru ile, sahne ile, rakamla ya da alıntıyla açılabilir.
+  Kapanış bazen soru, bazen tek cümlelik sonuç, bazen bir sonraki bölüme köprü.
+- **Short'a kesilecek sahneler bağımsız açılır.** "So", "Then", "That day", "Which…" gibi önceki sahneye dayanan
+  kelimelerle başlayan sahne Short'un ilk sahnesi olamaz; gerekirse `trimStart` ile ilk cümle atlanır.
+- **Görsel tempo:** Bir görsel ~6 saniyeden uzun ekranda kalmaz; uzun sahnelerde `visual.more` ile 2–3 görsel kullanılır.
+  Rakam kartı oranı %20'yi geçmez.
+- **Uzunluk:** Uzun video ~8 dk (~1.150 kelime). Kredi oranı ~0,55 kredi/karakter (`docs/kanal-plani.md`).
+
+## Ses ve son aşama (master)
+```bash
+npm run hs -- master <slug>          # main-master.mp4 + shorts/<id>-master.mp4
+```
+- Müzik kodla üretilir (lisans yok): `sound.music` = `documentary` (Kanal 1) | `curious` (Kanal 2) | `none`.
+- Efektler: rakam kartı → hit, harita → whoosh (otomatik); sahneye `sfx: "wind" | "rumble"` eklenebilir, `"none"` kapatır.
+- Ses −14 LUFS'a (YouTube hedefi) normalleştirilir. **Yüklenecek dosya her zaman `*-master.mp4`.**
+- Short'larda sahne sonu sessizliği kısaltmak için segmentlere `trimEnd: 0.35` verilir.
+- Ana videonun son sahnesi 20 sn'lik bitiş kartıdır (YouTube bitiş ekranı öğeleri için).
+
 ## 7. Kayıt
 - Her mantıksal adımı ayrı commit et ve push et (`out/` ve mp3'ler git dışında).
 - Bitince kullanıcıya: süre, harcanan kredi, QC sonucu, bilinen eksikler (ör. olayın kendi fotoğrafı yoksa) raporla.

@@ -5,6 +5,7 @@
  */
 import {parseArgs} from 'node:util';
 import {assetsAdd, assetsLibrary, assetsSearch} from './commands/assets';
+import {master} from './commands/master';
 import {qcOnly, renderMain, renderShorts} from './commands/render';
 import {renderTest} from './commands/render-test';
 import {research} from './commands/research';
@@ -36,6 +37,8 @@ Komutlar:
                                     1920x1080 ana videoyu render eder + kalite kontrol
   shorts   <slug> [--only <id>] [--draft] [--force]
                                     1080x1920 Shorts render eder + kalite kontrol
+  master   <slug> [--only main|shorts|<short-id>]
+                                    Müzik + efekt ekler, sesi −14 LUFS'a getirir (*-master.mp4)
   qc       <slug> [--draft]         Mevcut çıktılar için kalite kontrolü yeniden çalıştırır
   status   [slug]                   Projelerin aşama durumu
   studio   <slug>                   Remotion Studio'yu bu projeyle açar
@@ -93,6 +96,8 @@ const main = async () => {
       return renderMain(assertSlug(slugArg), {draft: values.draft, force: values.force});
     case 'shorts':
       return renderShorts(assertSlug(slugArg), {draft: values.draft, force: values.force, only: values.only});
+    case 'master':
+      return master(assertSlug(slugArg), {only: values.only});
     case 'qc':
       return qcOnly(assertSlug(slugArg), {draft: values.draft});
     case 'status':

@@ -32,7 +32,7 @@ export const Visual: React.FC<{
   focus?: Focus;
   blur?: number;
   dim?: number;
-}> = ({visual, durationInFrames, focus, blur = 0, dim = 0.25}) => {
+}> = ({visual, durationInFrames, focus, blur = 0, dim = 0.12}) => {
   const frame = useCurrentFrame();
   if (visual?.kind === 'map') return <WorldMap visual={visual} durationInFrames={durationInFrames} />;
   if (visual?.kind === 'stat') return <StatCard visual={visual} durationInFrames={durationInFrames} />;
@@ -45,19 +45,48 @@ export const Visual: React.FC<{
   if (!visual || visual.kind === 'color') {
     content = <AbsoluteFill style={{backgroundColor: visual?.color ?? colors.background}} />;
   } else if (visual.kind === 'image') {
+    // Birden fazla görsel: sahne süresi eşit dilimlere bölünür, dilimler arası çapraz geçiş.
+    // Her dilim kendi hareketini alır (sırayla değişir), böylece uzun sahneler durağan kalmaz.
+    const srcs = [visual.src, ...(visual.more ?? [])];
+    const n = srcs.length;
+    const slice = durationInFrames / n;
+    const fade = Math.min(15, slice / 3);
+    const base = visual.motion ?? 'zoom-in';
+    const cycle: Motion[] = [base, base === 'zoom-in' ? 'pan-right' : 'zoom-in', 'zoom-out', 'pan-left'];
     content = (
-      <Img
-        src={staticFile(visual.src)}
-        style={{
-          width: '100%',
-          height: '100%',
-          objectFit: 'cover',
-          objectPosition: position,
-          transformOrigin: position,
-          transform: motionTransform(visual.motion ?? 'zoom-in', p),
-          filter,
-        }}
-      />
+      <>
+        {srcs.map((src, i) => {
+          const start = i * slice;
+          const end = start + slice;
+          const local = Math.min(1, Math.max(0, (frame - start) / Math.max(1, slice)));
+          const opacity =
+            n === 1
+              ? 1
+              : interpolate(frame, [start - fade, start, end - fade, end], [i === 0 ? 1 : 0, 1, 1, i === n - 1 ? 1 : 0], {
+                  extrapolateLeft: 'clamp',
+                  extrapolateRight: 'clamp',
+                });
+          if (opacity <= 0) return null;
+          return (
+            <Img
+              key={src + i}
+              src={staticFile(src)}
+              style={{
+                position: 'absolute',
+                inset: 0,
+                width: '100%',
+                height: '100%',
+                objectFit: 'cover',
+                objectPosition: position,
+                transformOrigin: position,
+                transform: motionTransform(n === 1 ? base : cycle[i % cycle.length], n === 1 ? p : local),
+                filter,
+                opacity,
+              }}
+            />
+          );
+        })}
+      </>
     );
   } else {
     content = (

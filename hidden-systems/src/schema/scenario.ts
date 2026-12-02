@@ -24,6 +24,11 @@ export const visualSchema = z.discriminatedUnion('kind', [
     kind: z.literal('image'),
     /** Proje klasörüne göre yol, ör. "assets/images/cable.jpg" */
     src: z.string().min(1),
+    /**
+     * Aynı sahnede sırayla gösterilecek ek görseller (en fazla 4). Sahne süresi eşit bölünür,
+     * görseller arası yumuşak geçiş yapılır. Her biri manifestte lisansıyla kayıtlı olmalı.
+     */
+    more: z.array(z.string().min(1)).max(4).optional(),
     motion: motionSchema.optional(),
     focus: focusSchema.optional(),
   }),
@@ -77,7 +82,16 @@ export const visualSchema = z.discriminatedUnion('kind', [
   }),
 ]);
 
-/** Görselin kullandığı dosya (lisans kaydı gereken), yoksa undefined. */
+/** Görselin kullandığı tüm dosyalar (lisans kaydı gereken). */
+export const visualSrcs = (v: z.infer<typeof visualSchema> | undefined): string[] => {
+  if (!v) return [];
+  if (v.kind === 'image') return [v.src, ...(v.more ?? [])];
+  if (v.kind === 'video') return [v.src];
+  if (v.kind === 'stat') return v.background ? [v.background] : [];
+  return [];
+};
+
+/** Görselin ana dosyası (lisans kaydı gereken), yoksa undefined. */
 export const visualSrc = (v: z.infer<typeof visualSchema> | undefined): string | undefined => {
   if (!v) return undefined;
   if (v.kind === 'image' || v.kind === 'video') return v.src;
@@ -106,6 +120,11 @@ export const sceneSchema = z.object({
   attribution: z.string().optional(),
   /** Bu sahnenin dayandığı iddialar (research/claims.json). */
   claimIds: z.array(z.string()).optional(),
+  /**
+   * Ses efekti (`master` adımında eklenir). Verilmezse: rakam kartı → hit, harita → whoosh, diğerleri → yok.
+   * wind/rumble sahne boyunca sürer; hit/whoosh sahne başında çalar. "none" otomatik efekti kapatır.
+   */
+  sfx: z.enum(['none', 'hit', 'whoosh', 'wind', 'rumble']).optional(),
 });
 
 export const shortSegmentSchema = z.object({
@@ -146,11 +165,22 @@ export const voiceSchema = z.object({
   speed: z.number().min(0.5).max(2).optional(),
 });
 
+/** Arka plan müziği ve efekt ayarları (`master` adımı). Müzik kodla üretilir; harici dosya/lisans yok. */
+export const soundSchema = z.object({
+  /** documentary: koyu, alçak ambiyans · curious: hafif, meraklı ritim · none: müzik yok */
+  music: z.enum(['documentary', 'curious', 'none']).default('documentary'),
+  /** Müziğin konuşmaya göre seviyesi (dB, negatif). Varsayılan −18. */
+  musicLevelDb: z.number().min(-40).max(-6).optional(),
+  /** Otomatik ve sahne efektleri açık mı. */
+  sfx: z.boolean().default(true),
+});
+
 export const scenarioSchema = z.object({
   id,
   title: z.string().min(1),
   language: z.string().default('tr'),
   voice: voiceSchema.optional(),
+  sound: soundSchema.optional(),
   scenes: z.array(sceneSchema).min(1),
   shorts: z.array(shortSchema).default([]),
 });
@@ -162,3 +192,4 @@ export type Scene = z.infer<typeof sceneSchema>;
 export type ShortSpec = z.infer<typeof shortSchema>;
 export type ShortSegment = z.infer<typeof shortSegmentSchema>;
 export type Scenario = z.infer<typeof scenarioSchema>;
+export type Sound = z.infer<typeof soundSchema>;
