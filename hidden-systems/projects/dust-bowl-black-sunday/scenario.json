@@ -43,7 +43,8 @@
       ],
       "claimIds": [
         "c-path"
-      ]
+      ],
+      "sfx": "rumble"
     },
     {
       "id": "s03",
@@ -60,7 +61,8 @@
       ],
       "claimIds": [
         "c-darkness"
-      ]
+      ],
+      "sfx": "wind"
     },
     {
       "id": "s04",
@@ -305,7 +307,8 @@
       "claimIds": [
         "c-grass",
         "c-drought"
-      ]
+      ],
+      "sfx": "wind"
     },
     {
       "id": "s17",
@@ -322,7 +325,8 @@
       ],
       "claimIds": [
         "c-drought"
-      ]
+      ],
+      "sfx": "wind"
     },
     {
       "id": "s17b",
@@ -339,7 +343,8 @@
       ],
       "visualKeywords": [
         "dust storm house Oklahoma"
-      ]
+      ],
+      "sfx": "wind"
     },
     {
       "id": "s17c",
@@ -356,7 +361,8 @@
       ],
       "visualKeywords": [
         "dust mask children school 1935"
-      ]
+      ],
+      "sfx": "wind"
     },
     {
       "id": "s18",
@@ -506,7 +512,7 @@
             -101.6,
             36.0
           ],
-          "zoom": 22
+          "zoom": 30
         },
         "routes": [
           {
@@ -560,7 +566,7 @@
             -101.6,
             36.0
           ],
-          "zoom": 26
+          "zoom": 34
         }
       },
       "visualBrief": "Harita: fırtınanın yolu",
@@ -938,11 +944,26 @@
     {
       "id": "s39",
       "type": "title",
-      "durationInSeconds": 4,
+      "durationInSeconds": 20,
       "visual": {
-        "kind": "color"
+        "kind": "map",
+        "view": {
+          "center": [
+            -100,
+            38
+          ],
+          "zoom": 2.2
+        },
+        "viewEnd": {
+          "center": [
+            -100,
+            38
+          ],
+          "zoom": 2.6
+        }
       },
-      "onScreenText": "HIDDEN SYSTEMS"
+      "onScreenText": "HIDDEN SYSTEMS",
+      "visualBrief": "Bitiş kartı (YouTube bitiş ekranı alanı)"
     }
   ],
   "shorts": [
@@ -953,16 +974,20 @@
       "layout": "center-crop",
       "segments": [
         {
-          "sceneId": "s01"
+          "sceneId": "s01",
+          "trimEnd": 0.35
         },
         {
-          "sceneId": "s02"
+          "sceneId": "s02",
+          "trimEnd": 0.35
         },
         {
-          "sceneId": "s03"
+          "sceneId": "s03",
+          "trimEnd": 0.35
         },
         {
-          "sceneId": "s04"
+          "sceneId": "s04",
+          "trimEnd": 0.35
         }
       ]
     },
@@ -973,16 +998,20 @@
       "layout": "center-crop",
       "segments": [
         {
-          "sceneId": "s18"
+          "sceneId": "s18",
+          "trimEnd": 0.35
         },
         {
-          "sceneId": "s19"
+          "sceneId": "s19",
+          "trimEnd": 0.35
         },
         {
-          "sceneId": "s20"
+          "sceneId": "s20",
+          "trimEnd": 0.35
         },
         {
-          "sceneId": "s21"
+          "sceneId": "s21",
+          "trimEnd": 0.35
         }
       ]
     },
@@ -993,16 +1022,20 @@
       "layout": "center-crop",
       "segments": [
         {
-          "sceneId": "s24"
+          "sceneId": "s24",
+          "trimEnd": 0.35
         },
         {
-          "sceneId": "s25"
+          "sceneId": "s25",
+          "trimEnd": 0.35
         },
         {
-          "sceneId": "s26"
+          "sceneId": "s26",
+          "trimEnd": 0.35
         },
         {
-          "sceneId": "s27"
+          "sceneId": "s27",
+          "trimEnd": 0.35
         }
       ]
     },
@@ -1013,15 +1046,23 @@
       "layout": "center-crop",
       "segments": [
         {
-          "sceneId": "s28"
+          "sceneId": "s28",
+          "trimEnd": 0.35,
+          "trimStart": 4.45
         },
         {
-          "sceneId": "s29"
+          "sceneId": "s29",
+          "trimEnd": 0.35
         },
         {
-          "sceneId": "s30"
+          "sceneId": "s30",
+          "trimEnd": 0.35
         }
       ]
     }
-  ]
+  ],
+  "sound": {
+    "music": "documentary",
+    "sfx": true
+  }
 }

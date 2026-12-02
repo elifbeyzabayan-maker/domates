@@ -687,11 +687,12 @@
     {
       "id": "s42",
       "type": "title",
-      "durationInSeconds": 4,
+      "durationInSeconds": 20,
       "visual": {
         "kind": "color"
       },
-      "onScreenText": "HIDDEN SYSTEMS"
+      "onScreenText": "HIDDEN SYSTEMS",
+      "visualBrief": "Bitiş kartı (YouTube bitiş ekranı alanı)"
     }
   ],
   "shorts": [
@@ -702,13 +703,16 @@
       "layout": "center-crop",
       "segments": [
         {
-          "sceneId": "s18"
+          "sceneId": "s18",
+          "trimEnd": 0.35
         },
         {
-          "sceneId": "s19"
+          "sceneId": "s19",
+          "trimEnd": 0.35
         },
         {
-          "sceneId": "s20"
+          "sceneId": "s20",
+          "trimEnd": 0.35
         }
       ]
     },
@@ -719,18 +723,23 @@
       "layout": "center-crop",
       "segments": [
         {
-          "sceneId": "s24"
+          "sceneId": "s25",
+          "trimEnd": 0.35,
+          "trimStart": 0.68
         },
         {
-          "sceneId": "s25"
+          "sceneId": "s26",
+          "trimEnd": 0.35
         },
         {
-          "sceneId": "s26"
-        },
-        {
-          "sceneId": "s27"
+          "sceneId": "s27",
+          "trimEnd": 0.35
         }
       ]
     }
-  ]
+  ],
+  "sound": {
+    "music": "documentary",
+    "sfx": true
+  }
 }
