@@ -8,8 +8,9 @@ Kullanıcının kararı (1 Aralık 2026). Yeni oturumlar bu planı ve `episode-w
 |---|---|---|
 | Konu | Tarihi dönüm noktaları: isimli tek bir olay + arkasındaki gizli sistem | Günlük hayatın gizli kuralları: fiyatlar, teşvikler, davranış deneyleri |
 | Konu havuzu | "100 Dönüm Noktası" listesi (★ 20 öncelikli) | Kreş cezası, kahve/kira, öğretmen hilesi, Bell, gübre (v2 Short'lar hazır) |
-| Ses | ElevenLabs Brian (`nPczCjzI2devNBz1zQrb`), `eleven_v4` | Farklı bir ses (ör. Chris `iP95p4xoKVk53GoZ742B`); kullanıcı seçecek |
+| Ses | ElevenLabs Brian (`nPczCjzI2devNBz1zQrb`), `eleven_v4` | ElevenLabs **Chris** (`iP95p4xoKVk53GoZ742B`), `eleven_v4` — kullanıcı seçti (2 Aralık 2026) |
 | Dil | İngilizce | İngilizce |
+| Müzik (`sound.music`) | `documentary` | `curious` |
 
 İki kanal aynı görünmemeli (YouTube "inauthentic content" kuralı kanal düzeyinde): farklı ses, farklı açılış kalıbı, farklı başlık dili.
 
