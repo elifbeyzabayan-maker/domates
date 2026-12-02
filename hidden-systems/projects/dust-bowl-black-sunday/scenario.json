@@ -14,7 +14,10 @@
       "visual": {
         "kind": "image",
         "src": "assets/images/loc-2017770620.jpg",
-        "motion": "zoom-in"
+        "motion": "zoom-in",
+        "more": [
+          "assets/images/loc-2017760347.jpg"
+        ]
       },
       "visualBrief": "Oklahoma kırsalı, açık gökyüzü",
       "visualKeywords": [
@@ -53,7 +56,10 @@
       "visual": {
         "kind": "image",
         "src": "assets/images/loc-2017760350.jpg",
-        "motion": "zoom-in"
+        "motion": "zoom-in",
+        "more": [
+          "assets/images/loc-2017768823.jpg"
+        ]
       },
       "visualBrief": "Toz fırtınası içinde insanlar",
       "visualKeywords": [
@@ -127,7 +133,10 @@
       "visual": {
         "kind": "image",
         "src": "assets/images/loc-2017760365.jpg",
-        "motion": "zoom-out"
+        "motion": "zoom-out",
+        "more": [
+          "assets/images/loc-2017760364.jpg"
+        ]
       },
       "visualBrief": "Çatlamış toprak",
       "visualKeywords": [
@@ -141,7 +150,10 @@
       "visual": {
         "kind": "image",
         "src": "assets/images/loc-2017770642.jpg",
-        "motion": "pan-right"
+        "motion": "pan-right",
+        "more": [
+          "assets/images/loc-2017766886.jpg"
+        ]
       },
       "visualBrief": "Ova, yerleşimciler",
       "visualKeywords": [
@@ -264,7 +276,10 @@
       "visual": {
         "kind": "image",
         "src": "assets/images/loc-2017740175.jpg",
-        "motion": "pan-left"
+        "motion": "pan-left",
+        "more": [
+          "assets/images/loc-2017765259.jpg"
+        ]
       },
       "visualBrief": "Sürülmüş geniş tarla",
       "visualKeywords": [
@@ -335,7 +350,10 @@
       "visual": {
         "kind": "image",
         "src": "assets/images/loc-2017760322.jpg",
-        "motion": "zoom-in"
+        "motion": "zoom-in",
+        "more": [
+          "assets/images/loc-2017760329.jpg"
+        ]
       },
       "visualBrief": "Toz dolmuş ev",
       "claimIds": [
@@ -353,7 +371,10 @@
       "visual": {
         "kind": "image",
         "src": "assets/images/loc-2017768824.jpg",
-        "motion": "zoom-in"
+        "motion": "zoom-in",
+        "more": [
+          "assets/images/loc-2017760357.jpg"
+        ]
       },
       "visualBrief": "Maske, okul",
       "claimIds": [
@@ -666,7 +687,11 @@
       "visual": {
         "kind": "image",
         "src": "assets/images/loc-2017783761.jpg",
-        "motion": "zoom-in"
+        "motion": "zoom-in",
+        "more": [
+          "assets/images/loc-2017740479.jpg",
+          "assets/images/loc-2017740471.jpg"
+        ]
       },
       "visualBrief": "Yolda göçmenler",
       "visualKeywords": [
@@ -714,7 +739,10 @@
       "visual": {
         "kind": "image",
         "src": "assets/images/loc-2017761239.jpg",
-        "motion": "zoom-out"
+        "motion": "zoom-out",
+        "more": [
+          "assets/images/loc-2017761238.jpg"
+        ]
       },
       "visualBrief": "Washington Capitol",
       "visualKeywords": [
@@ -731,7 +759,10 @@
       "visual": {
         "kind": "image",
         "src": "assets/images/loc-2017759523.jpg",
-        "motion": "pan-left"
+        "motion": "pan-left",
+        "more": [
+          "assets/images/loc-2017760340.jpg"
+        ]
       },
       "visualBrief": "Kongre / ifade",
       "visualKeywords": [
@@ -860,7 +891,10 @@
       "visual": {
         "kind": "image",
         "src": "assets/images/loc-2017760358.jpg",
-        "motion": "zoom-in"
+        "motion": "zoom-in",
+        "more": [
+          "assets/images/loc-2017760327.jpg"
+        ]
       },
       "visualBrief": "Buğday tarlası",
       "visualKeywords": [

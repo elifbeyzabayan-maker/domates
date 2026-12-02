@@ -96,7 +96,10 @@
       "visual": {
         "kind": "image",
         "src": "assets/images/loc-2017753656.jpg",
-        "motion": "pan-right"
+        "motion": "pan-right",
+        "more": [
+          "assets/images/loc-2017817587.jpg"
+        ]
       },
       "visualBrief": "Domuzlar, çiftlik",
       "visualKeywords": [
@@ -110,7 +113,10 @@
       "visual": {
         "kind": "image",
         "src": "assets/images/loc-2017778761.jpg",
-        "motion": "zoom-in"
+        "motion": "zoom-in",
+        "more": [
+          "assets/images/loc-2017778797.jpg"
+        ]
       },
       "visualBrief": "Ahır, çiftlik hayvanları",
       "visualKeywords": [
@@ -212,7 +218,10 @@
       "visual": {
         "kind": "image",
         "src": "assets/images/loc-2017764870.jpg",
-        "motion": "zoom-in"
+        "motion": "zoom-in",
+        "more": [
+          "assets/images/loc-2017764867.jpg"
+        ]
       },
       "visualBrief": "Kitap/matbaa, baskı",
       "visualKeywords": [
@@ -247,7 +256,10 @@
       "visual": {
         "kind": "image",
         "src": "assets/images/loc-2017816916.jpg",
-        "motion": "pan-right"
+        "motion": "pan-right",
+        "more": [
+          "assets/images/loc-2017816874.jpg"
+        ]
       },
       "visualBrief": "Ahır duvarı / çiftlik hayvanları",
       "visualKeywords": [
@@ -281,7 +293,10 @@
       "visual": {
         "kind": "image",
         "src": "assets/images/loc-2017735242.jpg",
-        "motion": "zoom-in"
+        "motion": "zoom-in",
+        "more": [
+          "assets/images/loc-2017777745.jpg"
+        ]
       },
       "visualBrief": "Koyun sürüsü",
       "visualKeywords": [
@@ -349,7 +364,10 @@
       "visual": {
         "kind": "image",
         "src": "assets/images/loc-2017817589.jpg",
-        "motion": "zoom-in"
+        "motion": "zoom-in",
+        "more": [
+          "assets/images/loc-2017790474.jpg"
+        ]
       },
       "visualBrief": "Domuz yakın plan",
       "visualKeywords": [
@@ -381,7 +399,10 @@
       "visual": {
         "kind": "image",
         "src": "assets/images/loc-2017781241.jpg",
-        "motion": "zoom-in"
+        "motion": "zoom-in",
+        "more": [
+          "assets/images/loc-2017764757.jpg"
+        ]
       },
       "visualBrief": "Karanlık ahır içi",
       "visualKeywords": [
@@ -500,7 +521,10 @@
       "visual": {
         "kind": "image",
         "src": "assets/images/loc-2017809227.jpg",
-        "motion": "pan-right"
+        "motion": "pan-right",
+        "more": [
+          "assets/images/loc-2017809247.jpg"
+        ]
       },
       "visualBrief": "Çalışan at, tarla",
       "visualKeywords": [
@@ -517,7 +541,10 @@
       "visual": {
         "kind": "image",
         "src": "assets/images/loc-2017808706.jpg",
-        "motion": "zoom-out"
+        "motion": "zoom-out",
+        "more": [
+          "assets/images/loc-2017808698.jpg"
+        ]
       },
       "visualBrief": "Yorgun at",
       "visualKeywords": [
@@ -583,7 +610,10 @@
       "visual": {
         "kind": "image",
         "src": "assets/images/loc-2017823428.jpg",
-        "motion": "pan-right"
+        "motion": "pan-right",
+        "more": [
+          "assets/images/loc-2017725163.jpg"
+        ]
       },
       "visualBrief": "Meleyen koyunlar",
       "visualKeywords": [
@@ -632,7 +662,10 @@
       "visual": {
         "kind": "image",
         "src": "assets/images/loc-2017815600.jpg",
-        "motion": "zoom-out"
+        "motion": "zoom-out",
+        "more": [
+          "assets/images/loc-2017774097.jpg"
+        ]
       },
       "visualBrief": "Çiftlik, gün batımı",
       "visualKeywords": [
