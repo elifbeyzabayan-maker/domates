@@ -5,7 +5,7 @@ export type License = z.infer<typeof licenseSchema>;
 
 /** Bir görsel kaynağından dönen aday (henüz indirilmemiş). */
 export type AssetCandidate = {
-  source: 'pexels' | 'wikimedia-commons' | 'nasa' | 'loc';
+  source: 'pexels' | 'wikimedia-commons' | 'nasa' | 'loc' | 'archive';
   sourceId: string;
   kind: 'image' | 'video';
   /** Kaynaktaki sayfa (lisans/atıf için) */

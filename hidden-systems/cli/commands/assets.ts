@@ -5,6 +5,7 @@ import {visualSrc, type Scenario} from '../../src/schema/scenario';
 import {CliError, Issues, log} from '../lib/log';
 import {loadProject} from '../lib/project';
 import {PROJECTS_DIR, OUT_DIR, readJson, writeJson, writeText} from '../lib/paths';
+import {searchArchive} from '../lib/sources/archive';
 import {searchCommons} from '../lib/sources/commons';
 import {download} from '../lib/sources/download';
 import {searchLoc, verifyLocRights} from '../lib/sources/loc';
@@ -12,12 +13,13 @@ import {searchNasa} from '../lib/sources/nasa';
 import {searchPexels} from '../lib/sources/pexels';
 import type {AssetCandidate} from '../lib/sources/types';
 
-export type AssetSource = 'pexels' | 'commons' | 'nasa' | 'loc';
+export type AssetSource = 'pexels' | 'commons' | 'nasa' | 'loc' | 'archive';
 const SOURCES: Record<AssetSource, typeof searchPexels> = {
   pexels: searchPexels,
   commons: searchCommons,
   nasa: searchNasa,
   loc: searchLoc,
+  archive: searchArchive,
 };
 
 const candidatesFile = (slug: string, sceneId: string, source: AssetSource) =>
@@ -41,7 +43,7 @@ const loadScenario = (slug: string) => {
 };
 
 /**
- * assets search <slug> --scene <id> [--source nasa|loc|pexels|commons] [--kind image|video] [--query "..."] [--limit 8]
+ * assets search <slug> --scene <id> [--source nasa|loc|archive|pexels|commons] [--kind image|video] [--query "..."] [--limit 8]
  * Sorgu verilmezse sahnenin visualKeywords alanının ilki kullanılır.
  */
 export const assetsSearch = async (

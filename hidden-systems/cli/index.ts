@@ -25,7 +25,7 @@ Kullanım: npm run hs -- <komut> <slug> [seçenekler]
 Komutlar:
   research <slug> [--title "..."]   Proje iskeletini kurar / araştırmayı doğrular
   script   <slug> [--title "..."]   Taslak senaryo üretir / senaryoyu doğrular
-  assets search <slug> --scene <id> [--source nasa|loc|pexels|commons] [--kind image|video] [--query "..."]
+  assets search <slug> --scene <id> [--source nasa|loc|archive|pexels|commons] [--kind image|video] [--query "..."]
                                     Sahne için aday görsel/video arar (lisansı uygun olanlar)
   assets add <slug> --scene <id> --source <src> --pick <no> [--depicts "..."] [--assign]
                                     Adayı indirir, lisansını manifeste yazar; --assign sahneye atar
