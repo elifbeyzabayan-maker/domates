@@ -10,7 +10,7 @@
     {
       "id": "s01",
       "type": "narration",
-      "narration": "On the afternoon of April the fourteenth, 1935, the people of the Oklahoma Panhandle were enjoying something they hadn't seen in weeks. A calm, sunny Sunday.",
+      "narration": "One Sunday afternoon in 1935, the sun went out over the Oklahoma Panhandle. That morning had been calm and sunny. The first good day people there had seen in weeks.",
       "visual": {
         "kind": "image",
         "src": "assets/images/loc-2017770620.jpg",
@@ -24,13 +24,14 @@
         "Oklahoma farm 1930s"
       ],
       "claimIds": [
-        "c-date"
+        "c-date",
+        "c-darkness"
       ]
     },
     {
       "id": "s02",
       "type": "narration",
-      "narration": "Then, a little before four o'clock, a wall appeared on the northern horizon. Black, and rolling toward them.",
+      "narration": "It was April the fourteenth. A little before four o'clock, a wall appeared on the northern horizon. Black, and rolling toward them.",
       "visual": {
         "kind": "image",
         "src": "assets/images/loc-2017760339.jpg",
@@ -129,7 +130,7 @@
     {
       "id": "s07",
       "type": "narration",
-      "narration": "But drought alone doesn't lift a sky's worth of soil off the ground. So here's the question. Where did all that dust come from? And why did the answer end up changing how a whole country treats its land?",
+      "narration": "But drought alone doesn't lift a sky's worth of soil off the ground. Where did all that dust come from? And why did the answer end up changing how a whole country treats its land?",
       "visual": {
         "kind": "image",
         "src": "assets/images/loc-2017760365.jpg",
@@ -525,7 +526,7 @@
     {
       "id": "s22",
       "type": "narration",
-      "narration": "Which brings us back to Black Sunday. The storm hit the town of Beaver around four in the afternoon. Boise City around a quarter past five. Amarillo, in Texas, at about twenty past seven.",
+      "narration": "On Black Sunday itself, the storm kept a kind of timetable. It hit the town of Beaver around four in the afternoon. Boise City around a quarter past five. Amarillo, in Texas, at about twenty past seven.",
       "visual": {
         "kind": "map",
         "view": {
@@ -964,7 +965,7 @@
     {
       "id": "s38",
       "type": "narration",
-      "narration": "What other system is quietly running under your feet right now? Tell us in the comments.",
+      "narration": "Next time you see a long line of trees running across open farmland, look again. It may be one of those windbreaks, still doing its job.",
       "visual": {
         "kind": "image",
         "src": "assets/images/loc-2017760331.jpg",
@@ -973,6 +974,9 @@
       "visualBrief": "Ova",
       "visualKeywords": [
         "Great Plains"
+      ],
+      "claimIds": [
+        "c-shelterbelt"
       ]
     },
     {
