@@ -1,0 +1,49 @@
+{
+  "assets": [
+    {
+      "file": "assets/images/loc-2016815573.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2016815573/",
+      "author": "detroit publishing co.",
+      "license": "public-domain",
+      "depicts": "Passengers in the train concourse of Union Station, Washington, D.C. (Detroit Publishing Co., c. 1910); not Waterloo",
+      "attribution": "detroit publishing co. / Library of Congress",
+      "notes": "kaynak: loc #2016815573; indirildi: 2026-11-30; 1024x816; hak durumu (kaynaktan): No known restrictions on publication.; hires: master TIFF (https://tile.loc.gov/storage-services/master/pnp/det/4a20000/4a23000/4a23900/4a23931u.tif) kırpıldı → 3200x2738"
+    },
+    {
+      "file": "assets/images/loc-2016811280.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2016811280/",
+      "author": "detroit publishing co.",
+      "license": "public-domain",
+      "depicts": "The vast train concourse of Union Station, Washington, D.C. (Detroit Publishing Co., c. 1905)",
+      "attribution": "detroit publishing co. / Library of Congress",
+      "notes": "kaynak: loc #2016811280; indirildi: 2026-11-30; 1024x822; hak durumu (kaynaktan): No known restrictions on publication.; hires: master TIFF (https://tile.loc.gov/storage-services/master/pnp/det/4a20000/4a20000/4a20000/4a20013u.tif) kırpıldı → 3200x2574"
+    },
+    {
+      "file": "assets/images/loc-2016824066.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2016824066/",
+      "author": "Library of Congress",
+      "license": "public-domain",
+      "depicts": "Union Station concourse, Washington, D.C. (photo, 1921)",
+      "attribution": "Library of Congress / Library of Congress",
+      "notes": "kaynak: loc #2016824066; indirildi: 2026-11-30; 1024x825; hak durumu (kaynaktan): No known restrictions on publication. For more information, see National Photo Company Collection - Rights and Restrictions Information https://www.loc.gov/rr/print/res/275_npco.html; hires: master TIFF (https://tile.loc.gov/storage-services/master/pnp/npcc/30300/30392u.tif) kırpıldı → 3200x2323"
+    },
+    {
+      "file": "assets/images/loc-2016811813.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2016811813/",
+      "author": "detroit publishing co.",
+      "license": "public-domain",
+      "depicts": "Train concourse, Union Station, Washington, D.C. (Detroit Publishing Co., c. 1905)",
+      "attribution": "detroit publishing co. / Library of Congress",
+      "notes": "kaynak: loc #2016811813; indirildi: 2026-11-30; 1024x811; hak durumu (kaynaktan): No known restrictions on publication.; hires: master TIFF (https://tile.loc.gov/storage-services/master/pnp/det/4a10000/4a18000/4a18700/4a18758u.tif) kırpıldı → 3200x2566"
+    },
+    {
+      "file": "assets/images/loc-2016824062.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2016824062/",
+      "author": "Library of Congress",
+      "license": "public-domain",
+      "depicts": "Union Station concourse with gates, Washington, D.C. (photo, 1921)",
+      "attribution": "Library of Congress / Library of Congress",
+      "notes": "kaynak: loc #2016824062; indirildi: 2026-11-30; 1024x834; hak durumu (kaynaktan): No known restrictions on publication. For more information, see National Photo Company Collection - Rights and Restrictions Information https://www.loc.gov/rr/print/res/275_npco.html; hires: master TIFF (https://tile.loc.gov/storage-services/master/pnp/npcc/30300/30388u.tif) kırpıldı → 3200x2578"
+    }
+  ]
+}

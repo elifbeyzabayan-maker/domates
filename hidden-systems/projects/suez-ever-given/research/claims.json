@@ -1,0 +1,153 @@
+{
+  "claims": [
+    {
+      "id": "c-grounding-date",
+      "text": "On 23 March 2021, the container ship Ever Given ran aground in the Suez Canal and blocked it in both directions.",
+      "sourceIds": [
+        "src-wiki-blockage",
+        "src-bloomberg-wind-2021",
+        "src-porteconomics-blockage"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-ship-size",
+      "text": "The Ever Given is about 400 metres long, nearly 60 metres wide, and can carry around 20,000 containers (TEU).",
+      "sourceIds": [
+        "src-wiki-blockage",
+        "src-bloomberg-wind-2021"
+      ],
+      "status": "supported",
+      "notes": "Genişlik 59 m"
+    },
+    {
+      "id": "c-wind-sandstorm",
+      "text": "On the morning of the grounding, strong winds and a sandstorm hit the area; the ship's charterer said it deviated from its course due to suspected sudden strong wind.",
+      "sourceIds": [
+        "src-freightwaves-sandstorm-2021",
+        "src-bloomberg-wind-2021"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-cause-debated",
+      "text": "The exact cause was disputed: the canal authority's chief also suggested human error might have played a role.",
+      "sourceIds": [
+        "src-wiki-blockage"
+      ],
+      "status": "disputed",
+      "notes": "Nedeni kesinleştirme; 'rüzgâr suçlandı ama tartışma sürdü' de"
+    },
+    {
+      "id": "c-six-days",
+      "text": "The canal was blocked for six days; the ship was refloated on 29 March 2021 and traffic resumed that evening.",
+      "sourceIds": [
+        "src-npr-refloat-2021",
+        "src-aljazeera-refloat-2021",
+        "src-porteconomics-blockage"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-ships-waiting",
+      "text": "More than 400 ships ended up waiting at the two ends of the canal, and the backlog was not cleared until 3 April.",
+      "sourceIds": [
+        "src-porteconomics-blockage"
+      ],
+      "status": "supported",
+      "notes": "Tek kaynak (akademik); '400'den fazla' yuvarla"
+    },
+    {
+      "id": "c-96bn-per-day",
+      "text": "Lloyd's List estimated that about 9.6 billion dollars' worth of goods was held up for every day the canal was closed — a measure of trade delayed, not money lost.",
+      "sourceIds": [
+        "src-aljazeera-96bn-2021"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-salvage",
+      "text": "Salvage teams dredged around 30,000 cubic metres of sand and used more than a dozen tugboats; the peak of a high tide helped pull the bow free.",
+      "sourceIds": [
+        "src-gma-dredging-2021",
+        "src-aljazeera-refloat-2021"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-seizure",
+      "text": "Egypt seized the ship on 13 April 2021, initially demanding about 916 million dollars in compensation; it was released on 7 July 2021 after a settlement whose terms were not disclosed.",
+      "sourceIds": [
+        "src-pbs-release-2021",
+        "src-npr-release-2021"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-suez-share",
+      "text": "Roughly 12 to 15 percent of world trade, and about 30 percent of global container traffic, passes through the Suez Canal.",
+      "sourceIds": [
+        "src-atlanticcouncil-suez",
+        "src-unctad-2024"
+      ],
+      "status": "supported",
+      "notes": "Uzun süredir tekrarlanan tahminler; 'roughly' ile"
+    },
+    {
+      "id": "c-suez-opened",
+      "text": "The Suez Canal, about 193 kilometres long, opened in November 1869.",
+      "sourceIds": [
+        "src-mfat-suez-2021"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-ideal-x",
+      "text": "In April 1956, Malcom McLean's converted tanker Ideal X sailed from Newark to Houston carrying 58 containers — the voyage usually credited with proving container shipping.",
+      "sourceIds": [
+        "src-rmg-container",
+        "src-transportgeography-idealx"
+      ],
+      "status": "supported",
+      "notes": "İlk konteyner gemisi değildi; 'proving' ifadesi doğru"
+    },
+    {
+      "id": "c-loading-cost",
+      "text": "McLean calculated that loading cargo the old way cost about 5.83 dollars a ton, while containers brought it down to roughly 16 cents a ton.",
+      "sourceIds": [
+        "src-trb-container",
+        "src-transportgeography-idealx"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-red-sea-2024",
+      "text": "After attacks on ships in the Red Sea in late 2023, many shipping lines diverted around Africa's Cape of Good Hope; by early 2024 UNCTAD estimated Suez Canal transits had fallen 42 percent from their peak.",
+      "sourceIds": [
+        "src-unctad-2024"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-convoys",
+      "text": "Ships pass through the Suez Canal in scheduled convoys, and long stretches are a single lane; the Ever Given was fifth in a northbound convoy of fifteen ships when it grounded, and a southbound convoy was blocked too.",
+      "sourceIds": [
+        "src-aljazeera-convoy-2021",
+        "src-kn-convoy-2024",
+        "src-wiki-blockage"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-europe-wave",
+      "text": "When the canal reopened, the delayed ships arrived in clusters; ports such as Rotterdam and Antwerp saw extra congestion for months, on top of strains the pandemic had already created.",
+      "sourceIds": [
+        "src-unctad-rml-everg",
+        "src-seatrade-crunch-2021",
+        "src-ing-everg-2021"
+      ],
+      "status": "supported",
+      "notes": "'aylar' — UNCTAD üç ay diyor; Ever Given tek neden değil, hızlandırıcı"
+    }
+  ]
+}

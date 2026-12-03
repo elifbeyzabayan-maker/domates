@@ -1,0 +1,59 @@
+{
+  "claims": [
+    {
+      "id": "c-setup",
+      "text": "Gneezy and Rustichini studied 10 private day-care centres in Haifa, Israel, over 20 weeks; some parents arrived late to collect their children.",
+      "sourceIds": [
+        "src-gr-jls-2000",
+        "src-gr-repec",
+        "src-freak-abc"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-fine",
+      "text": "In six of the centres a fine was introduced for parents arriving more than 10 minutes late; Freakonomics gives the amount as $3 per child per incident. Four centres served as controls.",
+      "sourceIds": [
+        "src-gr-jls-2000",
+        "src-freak-abc"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-rise",
+      "text": "After the fine was introduced, late arrivals rose significantly, settling at roughly twice the pre-fine level.",
+      "sourceIds": [
+        "src-gr-repec",
+        "src-freak-abc",
+        "src-freak-blog-2013"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-control",
+      "text": "Lateness did not change in the control centres.",
+      "sourceIds": [
+        "src-freak-abc"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-norm",
+      "text": "The authors' interpretation: the fine changed how parents perceived the situation, turning a social obligation into a price for a service.",
+      "sourceIds": [
+        "src-gr-jls-2000",
+        "src-ffjc"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-removed",
+      "text": "The fine was removed at the start of the 17th week; after removal, lateness did not fall back.",
+      "sourceIds": [
+        "src-gr-repec",
+        "src-gr-jls-2000"
+      ],
+      "status": "supported"
+    }
+  ]
+}

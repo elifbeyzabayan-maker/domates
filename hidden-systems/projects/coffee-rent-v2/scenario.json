@@ -1,0 +1,173 @@
+{
+  "id": "coffee-rent-v2",
+  "title": "Why Your Coffee Is So Expensive",
+  "language": "en",
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "iP95p4xoKVk53GoZ742B"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "type": "narration",
+      "narration": "That pricey station coffee? Most of the extra isn't going to the coffee company.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2016815573.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "İstasyon kalabalığı",
+      "claimIds": [
+        "c-rent",
+        "c-scarcity"
+      ]
+    },
+    {
+      "id": "s02",
+      "type": "narration",
+      "narration": "Economist Tim Harford looked at a coffee bar in London's Waterloo station.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2016811280.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "İstasyon salonu",
+      "claimIds": [
+        "c-waterloo"
+      ]
+    },
+    {
+      "id": "s03",
+      "type": "narration",
+      "narration": "About seventy-four million passengers a year walk past it.",
+      "visual": {
+        "kind": "stat",
+        "value": "74M",
+        "label": "passengers a year at Waterloo (Harford, 2005)",
+        "background": "assets/images/loc-2016824066.jpg"
+      },
+      "visualBrief": "Rakam kartı: 74M",
+      "claimIds": [
+        "c-waterloo"
+      ]
+    },
+    {
+      "id": "s04",
+      "type": "narration",
+      "narration": "That spot is scarce, so coffee companies bid for it.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2016811813.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "İstasyon",
+      "claimIds": [
+        "c-rent"
+      ]
+    },
+    {
+      "id": "s05",
+      "type": "narration",
+      "narration": "Offer too little, and a rival offers the landlord more.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2016824062.jpg",
+        "motion": "pan-left"
+      },
+      "visualBrief": "İstasyon kapıları",
+      "claimIds": [
+        "c-rent"
+      ]
+    },
+    {
+      "id": "s06",
+      "type": "narration",
+      "narration": "So the rent climbs, until the landlord takes most of the extra.",
+      "visual": {
+        "kind": "stat",
+        "value": "RENT",
+        "label": "where the extra money goes",
+        "background": "assets/images/loc-2016811813.jpg"
+      },
+      "visualBrief": "Rakam kartı: RENT",
+      "claimIds": [
+        "c-rent"
+      ]
+    },
+    {
+      "id": "s07",
+      "type": "narration",
+      "narration": "At Waterloo, that was Network Rail.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2016824066.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "İstasyon salonu",
+      "claimIds": [
+        "c-landlord"
+      ]
+    },
+    {
+      "id": "s08",
+      "type": "narration",
+      "narration": "You're not paying for the coffee. You're paying for the spot.",
+      "visual": {
+        "kind": "stat",
+        "value": "LOCATION",
+        "label": "what you're really paying for"
+      },
+      "visualBrief": "Rakam kartı: LOCATION",
+      "claimIds": [
+        "c-scarcity"
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "id": "short-01",
+      "title": "Why Your Coffee Is So Expensive",
+      "hook": "You're not paying for the coffee.",
+      "layout": "center-crop",
+      "captionPosition": "bottom",
+      "segments": [
+        {
+          "sceneId": "s01",
+          "trimEnd": 0.35
+        },
+        {
+          "sceneId": "s02",
+          "trimEnd": 0.35
+        },
+        {
+          "sceneId": "s03",
+          "trimEnd": 0.35
+        },
+        {
+          "sceneId": "s04",
+          "trimEnd": 0.35
+        },
+        {
+          "sceneId": "s05",
+          "trimEnd": 0.35
+        },
+        {
+          "sceneId": "s06",
+          "trimEnd": 0.35
+        },
+        {
+          "sceneId": "s07",
+          "trimEnd": 0.35
+        },
+        {
+          "sceneId": "s08",
+          "trimEnd": 0.35
+        }
+      ]
+    }
+  ],
+  "sound": {
+    "music": "curious",
+    "sfx": true
+  }
+}

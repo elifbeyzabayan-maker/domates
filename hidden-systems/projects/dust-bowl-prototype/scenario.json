@@ -1,0 +1,263 @@
+{
+  "id": "dust-bowl-prototype",
+  "title": "The Day the Sky Went Black",
+  "language": "en",
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "nPczCjzI2devNBz1zQrb"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "type": "narration",
+      "narration": "On the afternoon of April the fourteenth, 1935, the people of the Oklahoma Panhandle were enjoying something they hadn't seen in weeks. A calm, sunny Sunday.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017770620.jpg",
+        "motion": "zoom-in",
+        "more": [
+          "assets/images/loc-2017760347.jpg"
+        ]
+      },
+      "visualBrief": "Oklahoma kırsalı, açık gökyüzü",
+      "visualKeywords": [
+        "Oklahoma farm 1930s"
+      ],
+      "claimIds": [
+        "c-date"
+      ],
+      "onScreenText": "Oklahoma Panhandle · April 14, 1935"
+    },
+    {
+      "id": "s02",
+      "type": "narration",
+      "narration": "Then, a little before four o'clock, a wall appeared on the northern horizon. Black, and rolling toward them.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017760339.jpg",
+        "motion": "zoom-in",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45
+        },
+        "more": [
+          "assets/images/loc-2017760340.jpg"
+        ]
+      },
+      "visualBrief": "Yaklaşan toz bulutu",
+      "visualKeywords": [
+        "dust storm approaching"
+      ],
+      "claimIds": [
+        "c-path"
+      ],
+      "sfx": "rumble",
+      "overlay": "dust"
+    },
+    {
+      "id": "s03",
+      "type": "narration",
+      "narration": "Within minutes, afternoon became night. People who were caught outside couldn't see their own hands. One account described it simply as impenetrable gloom.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017760350.jpg",
+        "motion": "zoom-in",
+        "more": [
+          "assets/images/loc-2017768823.jpg",
+          "assets/images/loc-2017768824.jpg"
+        ]
+      },
+      "visualBrief": "Toz fırtınası içinde insanlar",
+      "visualKeywords": [
+        "dust storm Oklahoma"
+      ],
+      "claimIds": [
+        "c-darkness"
+      ],
+      "sfx": "wind",
+      "overlay": "dust"
+    },
+    {
+      "id": "s04",
+      "type": "narration",
+      "narration": "They would call it Black Sunday. And the next day, a news report gave the whole region a new name. The Dust Bowl.",
+      "visual": {
+        "kind": "stat",
+        "value": "DUST BOWL",
+        "label": "the name that appeared on April 15, 1935",
+        "background": "assets/images/loc-2017759523.jpg"
+      },
+      "visualBrief": "Rakam kartı: DUST BOWL",
+      "claimIds": [
+        "c-name"
+      ]
+    },
+    {
+      "id": "s05",
+      "type": "title",
+      "durationInSeconds": 5,
+      "visual": {
+        "kind": "map",
+        "view": {
+          "center": [
+            -100,
+            38
+          ],
+          "zoom": 3
+        },
+        "viewEnd": {
+          "center": [
+            -101.5,
+            36.5
+          ],
+          "zoom": 8
+        }
+      },
+      "visualBrief": "Harita: Oklahoma Panhandle",
+      "onScreenText": "The Day the Sky Went Black"
+    },
+    {
+      "id": "s06",
+      "type": "narration",
+      "narration": "It's easy to remember the Dust Bowl as a natural disaster. A terrible drought, in a terrible decade.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017760349.jpg",
+        "motion": "zoom-in",
+        "more": [
+          "assets/images/loc-2017760364.jpg"
+        ]
+      },
+      "visualBrief": "Kuru tarla",
+      "visualKeywords": [
+        "drought field 1930s"
+      ],
+      "claimIds": [
+        "c-drought"
+      ]
+    },
+    {
+      "id": "s07",
+      "type": "narration",
+      "narration": "But drought alone doesn't lift a sky's worth of soil off the ground. So here's the question. Where did all that dust come from? And why did the answer end up changing how a whole country treats its land?",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017760365.jpg",
+        "motion": "zoom-out",
+        "more": [
+          "assets/images/loc-2017760364.jpg"
+        ]
+      },
+      "visualBrief": "Çatlamış toprak",
+      "visualKeywords": [
+        "eroded soil"
+      ]
+    },
+    {
+      "id": "s08",
+      "type": "narration",
+      "narration": "The story starts long before the storm. After the American Civil War, a series of federal land laws pulled settlers west, onto the Great Plains, with a simple offer. Come here, and farm.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017770642.jpg",
+        "motion": "pan-right",
+        "more": [
+          "assets/images/loc-2017766886.jpg"
+        ]
+      },
+      "visualBrief": "Ova, yerleşimciler",
+      "visualKeywords": [
+        "homestead Great Plains"
+      ],
+      "claimIds": [
+        "c-landacts"
+      ],
+      "onScreenText": "The Great Plains"
+    },
+    {
+      "id": "s09",
+      "type": "narration",
+      "narration": "The Plains were grassland. And that grass had a quiet job. Its deep roots held the soil together, and kept the moisture in.",
+      "visual": {
+        "kind": "map",
+        "view": {
+          "center": [
+            -100,
+            39
+          ],
+          "zoom": 2.6
+        },
+        "viewEnd": {
+          "center": [
+            -100,
+            38
+          ],
+          "zoom": 3.6
+        },
+        "markers": [
+          {
+            "at": [
+              -100,
+              38
+            ],
+            "label": "Great Plains",
+            "color": "accent",
+            "pulse": true
+          }
+        ]
+      },
+      "visualBrief": "Harita: Great Plains",
+      "visualKeywords": [
+        "prairie grass"
+      ],
+      "claimIds": [
+        "c-grass"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "narration",
+      "narration": "Then came wheat. Farmers in the southern and central Plains ploughed around eleven million acres by 1919.",
+      "visual": {
+        "kind": "stat",
+        "value": "11M",
+        "label": "acres ploughed by 1919",
+        "background": "assets/images/loc-2017810109.jpg"
+      },
+      "visualBrief": "Rakam kartı: 11M acres",
+      "claimIds": [
+        "c-acres"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "narration",
+      "narration": "Ten years later, it was around forty million.",
+      "visual": {
+        "kind": "stat",
+        "value": "40M",
+        "label": "acres ploughed by 1929",
+        "background": "assets/images/loc-2017810109.jpg",
+        "from": "11M"
+      },
+      "visualBrief": "Rakam kartı: 11M → 40M",
+      "claimIds": [
+        "c-acres"
+      ]
+    },
+    {
+      "id": "s99",
+      "type": "title",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "color"
+      },
+      "onScreenText": "HIDDEN SYSTEMS"
+    }
+  ],
+  "shorts": [],
+  "sound": {
+    "music": "documentary",
+    "sfx": true
+  }
+}

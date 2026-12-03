@@ -1,0 +1,57 @@
+{
+  "claims": [
+    {
+      "id": "c-1996",
+      "text": "Beginning in 1996, Chicago Public Schools introduced a high-stakes testing and accountability regime.",
+      "sourceIds": [
+        "src-ednext-highstakes",
+        "src-nber-w9413"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-stakes",
+      "text": "Under the policy, low-scoring schools could be put on probation and reconstituted, with staff dismissed or reassigned, and students in grades 3, 6 and 8 had to meet minimum scores to be promoted.",
+      "sourceIds": [
+        "src-ednext-highstakes"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-data",
+      "text": "Brian Jacob and Steven Levitt analysed question-by-question answers for every Chicago student in grades 3–7 from 1993 to 2000.",
+      "sourceIds": [
+        "src-nber-w9413",
+        "src-booth-curve"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-patterns",
+      "text": "Their method looked for unexpected score swings combined with suspicious answer patterns, such as identical blocks of answers across many students, or students getting hard questions right but easy ones wrong.",
+      "sourceIds": [
+        "src-nber-digest",
+        "src-ednext-catch"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-estimate",
+      "text": "They estimated that serious teacher or administrator cheating occurred in at least 4–5 percent of elementary classrooms each year, likely an underestimate. The estimate covers the most egregious type, where teachers systematically alter students' answer forms.",
+      "sourceIds": [
+        "src-nber-w9413",
+        "src-nber-digest"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-retest",
+      "text": "In spring 2002 the district retested classrooms the method flagged; under close monitoring, likely-cheating classrooms saw score declines of more than a full grade equivalent.",
+      "sourceIds": [
+        "src-nber-w9414",
+        "src-ednext-catch"
+      ],
+      "status": "supported"
+    }
+  ]
+}

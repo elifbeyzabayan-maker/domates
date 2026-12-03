@@ -1,0 +1,177 @@
+{
+  "id": "bell-loyalty-v2",
+  "title": "Why Loyalty Beats Talent",
+  "language": "en",
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "iP95p4xoKVk53GoZ742B"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "type": "narration",
+      "narration": "This town paid its city manager seven hundred and eighty-seven thousand dollars a year.",
+      "visual": {
+        "kind": "stat",
+        "value": "$787,637",
+        "label": "city manager's yearly pay",
+        "background": "assets/images/loc-2017794104.jpg"
+      },
+      "visualBrief": "Rakam kartı: $787,637",
+      "claimIds": [
+        "c-salaries"
+      ]
+    },
+    {
+      "id": "s02",
+      "type": "narration",
+      "narration": "Bell, California. Fewer than forty thousand people.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017794104.jpg",
+        "motion": "zoom-in",
+        "focus": {
+          "x": 0.45,
+          "y": 0.6
+        }
+      },
+      "visualBrief": "Belediye binası",
+      "claimIds": [
+        "c-size"
+      ]
+    },
+    {
+      "id": "s03",
+      "type": "narration",
+      "narration": "Council members took nearly a hundred thousand. Normal pay: about four hundred a month.",
+      "visual": {
+        "kind": "stat",
+        "value": "$400",
+        "label": "normal monthly council pay for a city that size"
+      },
+      "visualBrief": "Rakam kartı: $400",
+      "claimIds": [
+        "c-salaries",
+        "c-size"
+      ]
+    },
+    {
+      "id": "s04",
+      "type": "narration",
+      "narration": "How? A 2005 vote lifted the state's pay cap. Only three hundred and thirty-six people voted yes.",
+      "visual": {
+        "kind": "stat",
+        "value": "336",
+        "label": "votes that lifted the pay cap · 2005",
+        "background": "assets/images/loc-2017802531.jpg"
+      },
+      "visualBrief": "Rakam kartı: 336",
+      "claimIds": [
+        "c-charter"
+      ]
+    },
+    {
+      "id": "s05",
+      "type": "narration",
+      "narration": "The Dictator's Handbook opens with this town.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017865297.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Kasaba toplantısı",
+      "claimIds": [
+        "c-handbook"
+      ]
+    },
+    {
+      "id": "s06",
+      "type": "narration",
+      "narration": "Its rule: the fewer people a leader needs, the more it pays to reward insiders.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017802529.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Masa başında küçük grup",
+      "claimIds": [
+        "c-theory"
+      ]
+    },
+    {
+      "id": "s07",
+      "type": "narration",
+      "narration": "Eight Bell officials were later arrested for corruption.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017732180.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "Adliye yazıtı",
+      "claimIds": [
+        "c-arrests"
+      ]
+    },
+    {
+      "id": "s08",
+      "type": "narration",
+      "narration": "Small circle. Loyal circle.",
+      "visual": {
+        "kind": "stat",
+        "value": "SMALL CIRCLE",
+        "label": "why loyalty beats talent"
+      },
+      "visualBrief": "Rakam kartı: SMALL CIRCLE",
+      "claimIds": [
+        "c-theory"
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "id": "short-01",
+      "title": "Why Loyalty Beats Talent",
+      "hook": "$787,637 to run a small town.",
+      "layout": "center-crop",
+      "captionPosition": "bottom",
+      "segments": [
+        {
+          "sceneId": "s01",
+          "trimEnd": 0.35
+        },
+        {
+          "sceneId": "s02",
+          "trimEnd": 0.35
+        },
+        {
+          "sceneId": "s03",
+          "trimEnd": 0.35
+        },
+        {
+          "sceneId": "s04",
+          "trimEnd": 0.35
+        },
+        {
+          "sceneId": "s05",
+          "trimEnd": 0.35
+        },
+        {
+          "sceneId": "s06",
+          "trimEnd": 0.35
+        },
+        {
+          "sceneId": "s07",
+          "trimEnd": 0.35
+        },
+        {
+          "sceneId": "s08",
+          "trimEnd": 0.35
+        }
+      ]
+    }
+  ],
+  "sound": {
+    "music": "curious",
+    "sfx": true
+  }
+}

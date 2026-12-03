@@ -1,0 +1,1102 @@
+{
+  "id": "dust-bowl-black-sunday",
+  "title": "The Day the Sky Went Black",
+  "language": "en",
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "nPczCjzI2devNBz1zQrb"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "type": "narration",
+      "narration": "On the afternoon of April the fourteenth, 1935, the people of the Oklahoma Panhandle were enjoying something they hadn't seen in weeks. A calm, sunny Sunday.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017770620.jpg",
+        "motion": "zoom-in",
+        "more": [
+          "assets/images/loc-2017760347.jpg"
+        ]
+      },
+      "visualBrief": "Oklahoma kırsalı, açık gökyüzü",
+      "visualKeywords": [
+        "Oklahoma farm 1930s"
+      ],
+      "claimIds": [
+        "c-date"
+      ]
+    },
+    {
+      "id": "s02",
+      "type": "narration",
+      "narration": "Then, a little before four o'clock, a wall appeared on the northern horizon. Black, and rolling toward them.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017760339.jpg",
+        "motion": "zoom-in",
+        "focus": {
+          "x": 0.5,
+          "y": 0.45
+        }
+      },
+      "visualBrief": "Yaklaşan toz bulutu",
+      "visualKeywords": [
+        "dust storm approaching"
+      ],
+      "claimIds": [
+        "c-path"
+      ],
+      "sfx": "rumble"
+    },
+    {
+      "id": "s03",
+      "type": "narration",
+      "narration": "Within minutes, afternoon became night. People who were caught outside couldn't see their own hands. One account described it simply as impenetrable gloom.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017760350.jpg",
+        "motion": "zoom-in",
+        "more": [
+          "assets/images/loc-2017768823.jpg"
+        ]
+      },
+      "visualBrief": "Toz fırtınası içinde insanlar",
+      "visualKeywords": [
+        "dust storm Oklahoma"
+      ],
+      "claimIds": [
+        "c-darkness"
+      ],
+      "sfx": "wind"
+    },
+    {
+      "id": "s04",
+      "type": "narration",
+      "narration": "They would call it Black Sunday. And the next day, a news report gave the whole region a new name. The Dust Bowl.",
+      "visual": {
+        "kind": "stat",
+        "value": "DUST BOWL",
+        "label": "the name that appeared on April 15, 1935",
+        "background": "assets/images/loc-2017759523.jpg"
+      },
+      "visualBrief": "Rakam kartı: DUST BOWL",
+      "claimIds": [
+        "c-name"
+      ]
+    },
+    {
+      "id": "s05",
+      "type": "title",
+      "durationInSeconds": 5,
+      "visual": {
+        "kind": "map",
+        "view": {
+          "center": [
+            -100,
+            38
+          ],
+          "zoom": 3
+        },
+        "viewEnd": {
+          "center": [
+            -101.5,
+            36.5
+          ],
+          "zoom": 8
+        }
+      },
+      "visualBrief": "Harita: Oklahoma Panhandle",
+      "onScreenText": "The Day the Sky Went Black"
+    },
+    {
+      "id": "s06",
+      "type": "narration",
+      "narration": "It's easy to remember the Dust Bowl as a natural disaster. A terrible drought, in a terrible decade.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017760349.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Kuru tarla",
+      "visualKeywords": [
+        "drought field 1930s"
+      ],
+      "claimIds": [
+        "c-drought"
+      ]
+    },
+    {
+      "id": "s07",
+      "type": "narration",
+      "narration": "But drought alone doesn't lift a sky's worth of soil off the ground. So here's the question. Where did all that dust come from? And why did the answer end up changing how a whole country treats its land?",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017760365.jpg",
+        "motion": "zoom-out",
+        "more": [
+          "assets/images/loc-2017760364.jpg"
+        ]
+      },
+      "visualBrief": "Çatlamış toprak",
+      "visualKeywords": [
+        "eroded soil"
+      ]
+    },
+    {
+      "id": "s08",
+      "type": "narration",
+      "narration": "The story starts long before the storm. After the American Civil War, a series of federal land laws pulled settlers west, onto the Great Plains, with a simple offer. Come here, and farm.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017770642.jpg",
+        "motion": "pan-right",
+        "more": [
+          "assets/images/loc-2017766886.jpg"
+        ]
+      },
+      "visualBrief": "Ova, yerleşimciler",
+      "visualKeywords": [
+        "homestead Great Plains"
+      ],
+      "claimIds": [
+        "c-landacts"
+      ]
+    },
+    {
+      "id": "s09",
+      "type": "narration",
+      "narration": "The Plains were grassland. And that grass had a quiet job. Its deep roots held the soil together, and kept the moisture in.",
+      "visual": {
+        "kind": "map",
+        "view": {
+          "center": [
+            -100,
+            39
+          ],
+          "zoom": 2.6
+        },
+        "viewEnd": {
+          "center": [
+            -100,
+            38
+          ],
+          "zoom": 3.6
+        },
+        "markers": [
+          {
+            "at": [
+              -100,
+              38
+            ],
+            "label": "Great Plains",
+            "color": "accent",
+            "pulse": true
+          }
+        ]
+      },
+      "visualBrief": "Harita: Great Plains",
+      "visualKeywords": [
+        "prairie grass"
+      ],
+      "claimIds": [
+        "c-grass"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "narration",
+      "narration": "Then came wheat. Farmers in the southern and central Plains ploughed around eleven million acres by 1919.",
+      "visual": {
+        "kind": "stat",
+        "value": "11M",
+        "label": "acres ploughed by 1919",
+        "background": "assets/images/loc-2017810109.jpg"
+      },
+      "visualBrief": "Rakam kartı: 11M acres",
+      "claimIds": [
+        "c-acres"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "narration",
+      "narration": "Ten years later, it was around forty million.",
+      "visual": {
+        "kind": "stat",
+        "value": "40M",
+        "label": "acres ploughed by 1929",
+        "background": "assets/images/loc-2017810109.jpg",
+        "from": "11M"
+      },
+      "visualBrief": "Rakam kartı: 11M → 40M",
+      "claimIds": [
+        "c-acres"
+      ]
+    },
+    {
+      "id": "s12",
+      "type": "narration",
+      "narration": "Tractors made it fast. Single-crop wheat farming made it simple. And for a while, it paid.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017810109.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Traktör çift sürüyor",
+      "visualKeywords": [
+        "tractor plowing wheat"
+      ],
+      "claimIds": [
+        "c-tractors"
+      ]
+    },
+    {
+      "id": "s13",
+      "type": "narration",
+      "narration": "Then the Great Depression hit, and wheat prices fell. And here is where a hidden loop kicks in.",
+      "visual": {
+        "kind": "stat",
+        "value": "↓",
+        "label": "wheat prices once the Depression hit",
+        "background": "assets/images/loc-2017787501.jpg"
+      },
+      "visualBrief": "Rakam kartı: buğday fiyatı düşüşü",
+      "visualKeywords": [
+        "wheat harvest Kansas"
+      ],
+      "claimIds": [
+        "c-prices"
+      ]
+    },
+    {
+      "id": "s14",
+      "type": "narration",
+      "narration": "If each bushel earns you less, the logical thing for one farmer to do is grow more bushels. So many farmers ploughed even more grassland, to make up the difference. Every individual choice made sense. Together, they stripped the land bare.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017740175.jpg",
+        "motion": "pan-left",
+        "more": [
+          "assets/images/loc-2017765259.jpg"
+        ]
+      },
+      "visualBrief": "Sürülmüş geniş tarla",
+      "visualKeywords": [
+        "plowed field Great Plains"
+      ],
+      "claimIds": [
+        "c-prices"
+      ]
+    },
+    {
+      "id": "s15",
+      "type": "narration",
+      "narration": "Now add the missing ingredient. In 1930, a severe drought settled over the southern Plains.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017760352.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Kuru tarla",
+      "visualKeywords": [
+        "drought farm"
+      ],
+      "claimIds": [
+        "c-drought"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "narration",
+      "narration": "With the grass gone and the rain gone, there was nothing left to hold the topsoil down. Just fine, dry dirt, waiting for the wind.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017760354.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Rüzgârla savrulan toprak",
+      "visualKeywords": [
+        "soil blowing"
+      ],
+      "claimIds": [
+        "c-grass",
+        "c-drought"
+      ],
+      "sfx": "wind"
+    },
+    {
+      "id": "s17",
+      "type": "narration",
+      "narration": "By 1931, the dust storms had begun. Farmers called the worst ones black blizzards.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017760257.jpg",
+        "motion": "pan-right"
+      },
+      "visualBrief": "Toz fırtınası",
+      "visualKeywords": [
+        "dust storm Texas"
+      ],
+      "claimIds": [
+        "c-drought"
+      ],
+      "sfx": "wind"
+    },
+    {
+      "id": "s17b",
+      "type": "narration",
+      "narration": "Living inside it was something else. Dust came through the cracks around doors and windows. People hung wet sheets over the windows and still woke up with grit on their pillows.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017760322.jpg",
+        "motion": "zoom-in",
+        "more": [
+          "assets/images/loc-2017760329.jpg"
+        ]
+      },
+      "visualBrief": "Toz dolmuş ev",
+      "claimIds": [
+        "c-pneumonia"
+      ],
+      "visualKeywords": [
+        "dust storm house Oklahoma"
+      ],
+      "sfx": "wind"
+    },
+    {
+      "id": "s17c",
+      "type": "narration",
+      "narration": "Doctors began to see a condition they called dust pneumonia, and people died of it. The Red Cross handed out thousands of dust masks. Schools, hospitals and businesses closed until the air cleared.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017768824.jpg",
+        "motion": "zoom-in",
+        "more": [
+          "assets/images/loc-2017760357.jpg"
+        ]
+      },
+      "visualBrief": "Maske, okul",
+      "claimIds": [
+        "c-pneumonia"
+      ],
+      "visualKeywords": [
+        "dust mask children school 1935"
+      ],
+      "sfx": "wind"
+    },
+    {
+      "id": "s18",
+      "type": "narration",
+      "narration": "In May 1934, a storm lifted soil off the Plains and carried it east. To Chicago. Then to New York, and to Washington.",
+      "visual": {
+        "kind": "map",
+        "view": {
+          "center": [
+            -88,
+            39
+          ],
+          "zoom": 2.4
+        },
+        "routes": [
+          {
+            "points": [
+              [
+                -101,
+                37
+              ],
+              [
+                -95,
+                39
+              ],
+              [
+                -87.6,
+                41.9
+              ],
+              [
+                -80,
+                41
+              ],
+              [
+                -74,
+                40.7
+              ]
+            ],
+            "color": "alert",
+            "drawFrom": 0.05,
+            "drawTo": 0.7
+          },
+          {
+            "points": [
+              [
+                -80,
+                41
+              ],
+              [
+                -77,
+                38.9
+              ]
+            ],
+            "color": "alert",
+            "drawFrom": 0.5,
+            "drawTo": 0.8
+          }
+        ],
+        "markers": [
+          {
+            "at": [
+              -87.6,
+              41.9
+            ],
+            "label": "Chicago",
+            "color": "muted"
+          },
+          {
+            "at": [
+              -74,
+              40.7
+            ],
+            "label": "New York",
+            "color": "muted"
+          },
+          {
+            "at": [
+              -77,
+              38.9
+            ],
+            "label": "Washington",
+            "color": "muted"
+          }
+        ]
+      },
+      "visualBrief": "Harita: tozun doğuya yolculuğu",
+      "claimIds": [
+        "c-may1934"
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "narration",
+      "narration": "The New York Times said the city sat in a half-light, like an eclipse of the sun.",
+      "visual": {
+        "kind": "stat",
+        "value": "HALF-LIGHT",
+        "label": "New York City · May 11, 1934"
+      },
+      "visualBrief": "Rakam kartı: HALF-LIGHT (New York)",
+      "visualKeywords": [
+        "New York skyline 1930s"
+      ],
+      "claimIds": [
+        "c-ny-eclipse"
+      ]
+    },
+    {
+      "id": "s20",
+      "type": "narration",
+      "narration": "And ships around three hundred miles out in the Atlantic found dust settling on their decks.",
+      "visual": {
+        "kind": "stat",
+        "value": "300 mi",
+        "label": "offshore, where ships found Plains dust on deck"
+      },
+      "visualBrief": "Rakam kartı: 300 mil",
+      "claimIds": [
+        "c-may1934"
+      ]
+    },
+    {
+      "id": "s21",
+      "type": "narration",
+      "narration": "The soil of Kansas and Oklahoma was no longer just a local problem. It was falling on the nation's capital.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017761239.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Washington 1930'lar",
+      "visualKeywords": [
+        "Washington D.C. Capitol 1930s"
+      ],
+      "claimIds": [
+        "c-may1934"
+      ]
+    },
+    {
+      "id": "s22",
+      "type": "narration",
+      "narration": "Which brings us back to Black Sunday. The storm hit the town of Beaver around four in the afternoon. Boise City around a quarter past five. Amarillo, in Texas, at about twenty past seven.",
+      "visual": {
+        "kind": "map",
+        "view": {
+          "center": [
+            -101.6,
+            36.0
+          ],
+          "zoom": 30
+        },
+        "routes": [
+          {
+            "points": [
+              [
+                -100.52,
+                36.82
+              ],
+              [
+                -102.5,
+                36.73
+              ],
+              [
+                -101.83,
+                35.22
+              ]
+            ],
+            "color": "alert",
+            "drawFrom": 0.05,
+            "drawTo": 0.85
+          }
+        ],
+        "markers": [
+          {
+            "at": [
+              -100.52,
+              36.82
+            ],
+            "label": "Beaver · 4:00",
+            "color": "alert"
+          },
+          {
+            "at": [
+              -102.5,
+              36.73
+            ],
+            "label": "Boise City · 5:15",
+            "color": "alert"
+          },
+          {
+            "at": [
+              -101.83,
+              35.22
+            ],
+            "label": "Amarillo · 7:20",
+            "color": "alert"
+          }
+        ],
+        "viewEnd": {
+          "center": [
+            -101.6,
+            36.0
+          ],
+          "zoom": 34
+        }
+      },
+      "visualBrief": "Harita: fırtınanın yolu",
+      "claimIds": [
+        "c-path"
+      ]
+    },
+    {
+      "id": "s23",
+      "type": "narration",
+      "narration": "A year later, a young government photographer named Arthur Rothstein captured a farmer and his two sons walking through a dust storm in Cimarron County, Oklahoma. It became one of the defining images of the decade.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017760335.jpg",
+        "motion": "zoom-in",
+        "focus": {
+          "x": 0.45,
+          "y": 0.6
+        }
+      },
+      "visualBrief": "Rothstein fotoğrafı: baba ve oğulları",
+      "visualKeywords": [
+        "Farmer and sons walking in the face of a dust storm"
+      ],
+      "claimIds": [
+        "c-rothstein"
+      ]
+    },
+    {
+      "id": "s23b",
+      "type": "narration",
+      "narration": "In Pampa, Texas, a young musician named Woody Guthrie lived through Black Sunday too. Out of that storm came a song he first called Dusty Old Dust.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017847830.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Pampa, Teksas",
+      "claimIds": [
+        "c-guthrie"
+      ],
+      "visualKeywords": [
+        "Pampa Texas 1930s"
+      ]
+    },
+    {
+      "id": "s23c",
+      "type": "narration",
+      "narration": "He later recorded it on an album called Dust Bowl Ballads, and it became known as So Long, It's Been Good to Know Yuh. The storm had found its way into American music.",
+      "visual": {
+        "kind": "stat",
+        "value": "1940",
+        "label": "Dust Bowl Ballads is released"
+      },
+      "visualBrief": "Rakam kartı: 1940",
+      "claimIds": [
+        "c-guthrie"
+      ]
+    },
+    {
+      "id": "s24",
+      "type": "narration",
+      "narration": "Across the decade, roughly two and a half million people left the Plains states. They were often lumped together under one word. Okies. Whether they came from Oklahoma or not.",
+      "visual": {
+        "kind": "stat",
+        "value": "2.5M",
+        "label": "people who left the Plains states in the 1930s",
+        "background": "assets/images/loc-2017740532.jpg"
+      },
+      "visualBrief": "Rakam kartı: 2.5M",
+      "claimIds": [
+        "c-exodus"
+      ]
+    },
+    {
+      "id": "s25",
+      "type": "narration",
+      "narration": "You probably picture them as ruined farmers, driving west to California. But that picture turns out to be incomplete.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017783815.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Göçmen aile, araba",
+      "visualKeywords": [
+        "migrant family car 1930s"
+      ],
+      "claimIds": [
+        "c-exodus",
+        "c-nber"
+      ]
+    },
+    {
+      "id": "s26",
+      "type": "narration",
+      "narration": "Economists Jason Long and Henry Siu traced migrants through census records. Most of the people who left weren't farmers. Only a minority went to California. And they weren't any more likely to head there than migrants from anywhere else.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017783761.jpg",
+        "motion": "zoom-in",
+        "more": [
+          "assets/images/loc-2017740479.jpg",
+          "assets/images/loc-2017740471.jpg"
+        ]
+      },
+      "visualBrief": "Yolda göçmenler",
+      "visualKeywords": [
+        "migrants highway California"
+      ],
+      "claimIds": [
+        "c-nber"
+      ]
+    },
+    {
+      "id": "s27",
+      "type": "narration",
+      "narration": "The region emptied out, they found, less because more people left, and more because far fewer people arrived.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017770640.jpg",
+        "motion": "pan-right"
+      },
+      "visualBrief": "Terk edilmiş çiftlik",
+      "visualKeywords": [
+        "abandoned farm Dust Bowl"
+      ],
+      "claimIds": [
+        "c-nber"
+      ]
+    },
+    {
+      "id": "s27b",
+      "type": "narration",
+      "narration": "Meanwhile, a few people had seen this coming. Back in 1928, a soil scientist at the Department of Agriculture co-wrote a government circular with a blunt title. Soil Erosion: A National Menace.",
+      "visual": {
+        "kind": "stat",
+        "value": "1928",
+        "label": "Soil Erosion: A National Menace"
+      },
+      "visualBrief": "Rakam kartı: 1928 uyarısı",
+      "claimIds": [
+        "c-bennett1928"
+      ]
+    },
+    {
+      "id": "s28",
+      "type": "narration",
+      "narration": "So where does the hidden system show up? It shows up in Washington. In March 1935, as Congress held hearings on a soil conservation law, dust from the Plains darkened the sky over the city.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017761239.jpg",
+        "motion": "zoom-out",
+        "more": [
+          "assets/images/loc-2017761238.jpg"
+        ]
+      },
+      "visualBrief": "Washington Capitol",
+      "visualKeywords": [
+        "Capitol Washington"
+      ],
+      "claimIds": [
+        "c-washington"
+      ]
+    },
+    {
+      "id": "s29",
+      "type": "narration",
+      "narration": "Testifying that day was the man who had co-written that 1928 warning, Hugh Hammond Bennett. According to the agency he went on to lead, he stretched out his testimony until the dust arrived outside the windows.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017759523.jpg",
+        "motion": "pan-left",
+        "more": [
+          "assets/images/loc-2017760340.jpg"
+        ]
+      },
+      "visualBrief": "Kongre / ifade",
+      "visualKeywords": [
+        "congressional hearing 1930s"
+      ],
+      "claimIds": [
+        "c-bennett",
+        "c-bennett1928"
+      ]
+    },
+    {
+      "id": "s30",
+      "type": "narration",
+      "narration": "Whether or not he timed it, the message landed. On April the twenty-seventh, 1935, thirteen days after Black Sunday, President Roosevelt signed the Soil Conservation Act. Bennett became the first chief of a new Soil Conservation Service.",
+      "visual": {
+        "kind": "stat",
+        "value": "APR 27",
+        "label": "1935 · Soil Conservation Act signed"
+      },
+      "visualBrief": "Rakam kartı: 27 Nisan 1935",
+      "claimIds": [
+        "c-act",
+        "c-date"
+      ]
+    },
+    {
+      "id": "s31",
+      "type": "narration",
+      "narration": "But a federal agency couldn't farm millions of fields. So in 1937, Roosevelt wrote to every state governor with a different idea. Let farmers form their own local soil conservation districts, and run them.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017843731.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Çiftçiler toplantıda",
+      "visualKeywords": [
+        "soil conservation district farmers meeting"
+      ],
+      "claimIds": [
+        "c-districts"
+      ]
+    },
+    {
+      "id": "s32",
+      "type": "narration",
+      "narration": "By 1945, every one of the forty-eight states had passed a law to make that possible.",
+      "visual": {
+        "kind": "stat",
+        "value": "48 / 48",
+        "label": "states with conservation-district laws by 1945"
+      },
+      "visualBrief": "Rakam kartı: 48/48 eyalet",
+      "visualKeywords": [
+        "contour plowing"
+      ],
+      "claimIds": [
+        "c-districts"
+      ]
+    },
+    {
+      "id": "s32b",
+      "type": "narration",
+      "narration": "And the districts taught a different way to farm. Ploughing along the curve of the land instead of straight across it. Building terraces. Planting strips of different crops, so the wind couldn't sweep a whole field at once.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017810109.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "Kontur sürme, teraslar",
+      "claimIds": [
+        "c-techniques"
+      ],
+      "visualKeywords": [
+        "contour farming terraces"
+      ]
+    },
+    {
+      "id": "s32c",
+      "type": "narration",
+      "narration": "Then, in the autumn of 1939, the rain came back to much of the Plains. The drought of the thirties had really been at least four droughts, one after another. But this time, the land had help holding on.",
+      "visual": {
+        "kind": "stat",
+        "value": "1939",
+        "label": "rain returns to much of the Plains"
+      },
+      "visualBrief": "Rakam kartı: 1939",
+      "claimIds": [
+        "c-rain"
+      ],
+      "visualKeywords": [
+        "rain farm field"
+      ]
+    },
+    {
+      "id": "s33",
+      "type": "narration",
+      "narration": "At the same time, a federal program planted about two hundred and twenty million trees, in more than thirty thousand windbreaks, in a zone stretching from the Canadian border down to Texas.",
+      "visual": {
+        "kind": "stat",
+        "value": "220M",
+        "label": "trees in windbreaks, 1935–1942"
+      },
+      "visualBrief": "Rakam kartı: 200M+ ağaç",
+      "claimIds": [
+        "c-shelterbelt"
+      ]
+    },
+    {
+      "id": "s34",
+      "type": "narration",
+      "narration": "Today, there are about three thousand conservation districts across the United States. Most people have never heard of them.",
+      "visual": {
+        "kind": "stat",
+        "value": "~3,000",
+        "label": "conservation districts in the US today"
+      },
+      "visualBrief": "Rakam kartı: ~3,000",
+      "claimIds": [
+        "c-districts-today"
+      ]
+    },
+    {
+      "id": "s35",
+      "type": "narration",
+      "narration": "So, where did the dust come from? Not just from the sky. It came from a price signal. Lower wheat prices told millions of farmers, one by one, to plough a little more.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017760358.jpg",
+        "motion": "zoom-in",
+        "more": [
+          "assets/images/loc-2017760327.jpg"
+        ]
+      },
+      "visualBrief": "Buğday tarlası",
+      "visualKeywords": [
+        "wheat field"
+      ],
+      "claimIds": [
+        "c-prices"
+      ]
+    },
+    {
+      "id": "s36",
+      "type": "narration",
+      "narration": "No single decision caused the Dust Bowl. The system did. And when the dust finally reached the capital, the fix had to be a system too. Thousands of small local decisions, pointed the other way.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017760326.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Rüzgâr kıran ağaç sırası",
+      "visualKeywords": [
+        "windbreak trees farm"
+      ],
+      "claimIds": [
+        "c-districts"
+      ]
+    },
+    {
+      "id": "s37",
+      "type": "narration",
+      "narration": "The grass is still holding the soil down in a lot of those places. It just has help now.",
+      "visual": {
+        "kind": "map",
+        "view": {
+          "center": [
+            -100,
+            38
+          ],
+          "zoom": 3.6
+        },
+        "viewEnd": {
+          "center": [
+            -100,
+            39
+          ],
+          "zoom": 2.2
+        },
+        "markers": [
+          {
+            "at": [
+              -100,
+              38
+            ],
+            "label": "Great Plains",
+            "color": "accent",
+            "pulse": true
+          }
+        ]
+      },
+      "visualBrief": "Harita: Great Plains",
+      "visualKeywords": [
+        "prairie"
+      ],
+      "claimIds": [
+        "c-districts-today"
+      ]
+    },
+    {
+      "id": "s38",
+      "type": "narration",
+      "narration": "What other system is quietly running under your feet right now? Tell us in the comments.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017760331.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Ova",
+      "visualKeywords": [
+        "Great Plains"
+      ]
+    },
+    {
+      "id": "s39",
+      "type": "title",
+      "durationInSeconds": 20,
+      "visual": {
+        "kind": "map",
+        "view": {
+          "center": [
+            -100,
+            38
+          ],
+          "zoom": 2.2
+        },
+        "viewEnd": {
+          "center": [
+            -100,
+            38
+          ],
+          "zoom": 2.6
+        }
+      },
+      "onScreenText": "HIDDEN SYSTEMS",
+      "visualBrief": "Bitiş kartı (YouTube bitiş ekranı alanı)"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "short-01",
+      "title": "The Day the Sky Went Black",
+      "hook": "A sunny Sunday. Then this.",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "s01",
+          "trimEnd": 0.35
+        },
+        {
+          "sceneId": "s02",
+          "trimEnd": 0.35
+        },
+        {
+          "sceneId": "s03",
+          "trimEnd": 0.35
+        },
+        {
+          "sceneId": "s04",
+          "trimEnd": 0.35
+        }
+      ]
+    },
+    {
+      "id": "short-02",
+      "title": "The Dust That Reached New York",
+      "hook": "Kansas dirt. In New York.",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "s18",
+          "trimEnd": 0.35
+        },
+        {
+          "sceneId": "s19",
+          "trimEnd": 0.35
+        },
+        {
+          "sceneId": "s20",
+          "trimEnd": 0.35
+        },
+        {
+          "sceneId": "s21",
+          "trimEnd": 0.35
+        }
+      ]
+    },
+    {
+      "id": "short-03",
+      "title": "The Dust Bowl Myth",
+      "hook": "Most of them weren't farmers.",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "s24",
+          "trimEnd": 0.35
+        },
+        {
+          "sceneId": "s25",
+          "trimEnd": 0.35
+        },
+        {
+          "sceneId": "s26",
+          "trimEnd": 0.35
+        },
+        {
+          "sceneId": "s27",
+          "trimEnd": 0.35
+        }
+      ]
+    },
+    {
+      "id": "short-04",
+      "title": "He Waited for the Dust",
+      "hook": "He stalled until the sky went dark.",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "s28",
+          "trimEnd": 0.35,
+          "trimStart": 4.45
+        },
+        {
+          "sceneId": "s29",
+          "trimEnd": 0.35
+        },
+        {
+          "sceneId": "s30",
+          "trimEnd": 0.35
+        }
+      ]
+    }
+  ],
+  "sound": {
+    "music": "documentary",
+    "sfx": true
+  }
+}

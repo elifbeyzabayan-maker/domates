@@ -1,0 +1,77 @@
+{
+  "sources": [
+    {
+      "id": "src-wiki-bell",
+      "url": "https://en.wikipedia.org/wiki/City_of_Bell_scandal",
+      "title": "City of Bell scandal",
+      "publisher": "Wikipedia",
+      "publishedAt": "undated",
+      "accessedAt": "2026-11-30",
+      "type": "other",
+      "notes": "Birincil haberlerle eşleştirildi"
+    },
+    {
+      "id": "src-huffpost-rizzo",
+      "url": "https://www.huffpost.com/entry/robert-rizzo-bell-city-ma_n_647826",
+      "title": "Robert Rizzo, Bell City Manager, Makes $800k",
+      "publisher": "HuffPost",
+      "publishedAt": "2010-07",
+      "accessedAt": "2026-11-30",
+      "type": "news"
+    },
+    {
+      "id": "src-npr-bell-2010",
+      "url": "https://www.npr.org/2010/08/17/129259145/salary-scandal-in-bell-calif-ripples-across-state",
+      "title": "Salary Scandal In Bell, Calif., Ripples Across State",
+      "publisher": "NPR",
+      "publishedAt": "2010-08-17",
+      "accessedAt": "2026-11-30",
+      "type": "news"
+    },
+    {
+      "id": "src-pulitzer-lat",
+      "url": "https://www.pulitzer.org/winners/los-angeles-times-4",
+      "title": "2011 Pulitzer Prize in Public Service: Los Angeles Times",
+      "publisher": "The Pulitzer Prizes",
+      "publishedAt": "2011",
+      "accessedAt": "2026-11-30",
+      "type": "other"
+    },
+    {
+      "id": "src-wt-arrests",
+      "url": "https://www.washingtontimes.com/news/2010/sep/21/8-arrested-in-california-salary-scandal/",
+      "title": "8 arrested in California salary scandal",
+      "publisher": "The Washington Times (AP)",
+      "publishedAt": "2010-09-21",
+      "accessedAt": "2026-11-30",
+      "type": "news"
+    },
+    {
+      "id": "src-jia-interview",
+      "url": "https://jia.sipa.columbia.edu/news/interview-author-dictators-race-bottom",
+      "title": "Interview with the Author: Dictators' Race to the Bottom",
+      "publisher": "Journal of International Affairs (Columbia SIPA)",
+      "publishedAt": "undated",
+      "accessedAt": "2026-11-30",
+      "type": "interview"
+    },
+    {
+      "id": "src-wiki-selectorate",
+      "url": "https://en.wikipedia.org/wiki/Selectorate_theory",
+      "title": "Selectorate theory",
+      "publisher": "Wikipedia",
+      "publishedAt": "undated",
+      "accessedAt": "2026-11-30",
+      "type": "other"
+    },
+    {
+      "id": "src-motherjones-bell",
+      "url": "https://www.motherjones.com/kevin-drum/2010/07/corruption-paradise/",
+      "title": "Corruption Paradise",
+      "publisher": "Mother Jones",
+      "publishedAt": "2010-07",
+      "accessedAt": "2026-11-30",
+      "type": "news"
+    }
+  ]
+}

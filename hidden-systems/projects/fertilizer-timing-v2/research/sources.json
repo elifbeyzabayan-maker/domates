@@ -1,0 +1,49 @@
+{
+  "sources": [
+    {
+      "id": "src-dkr-aer",
+      "url": "https://economics.mit.edu/sites/default/files/2022-08/Nudging%20Farmers%20to%20Use%20Fertilizer.pdf",
+      "title": "Nudging Farmers to Use Fertilizer: Theory and Experimental Evidence from Kenya (Duflo, Kremer & Robinson), American Economic Review 101(6)",
+      "publisher": "MIT Economics",
+      "publishedAt": "2011",
+      "accessedAt": "2026-11-30",
+      "type": "academic"
+    },
+    {
+      "id": "src-nber-w15131",
+      "url": "https://nber.org/papers/w15131",
+      "title": "Nudging Farmers to Use Fertilizer (NBER working paper 15131)",
+      "publisher": "NBER",
+      "publishedAt": "2009-07",
+      "accessedAt": "2026-11-30",
+      "type": "academic"
+    },
+    {
+      "id": "src-jpal-safi",
+      "url": "https://povertyactionlab.org/node/1466",
+      "title": "Nudging Farmers to Use Fertilizer: Experimental Evidence from Kenya",
+      "publisher": "J-PAL",
+      "publishedAt": "undated",
+      "accessedAt": "2026-11-30",
+      "type": "report"
+    },
+    {
+      "id": "src-dkr-2008",
+      "url": "https://economics.mit.edu/sites/default/files/2022-08/fertilizerjan7_2008_501pm.pdf",
+      "title": "How High Are Rates of Return to Fertilizer? Evidence from Field Experiments in Kenya (Duflo, Kremer & Robinson)",
+      "publisher": "MIT Economics",
+      "publishedAt": "2008",
+      "accessedAt": "2026-11-30",
+      "type": "academic"
+    },
+    {
+      "id": "src-npr-poor-econ",
+      "url": "https://www.npr.org/2011/05/02/135930905/excerpt-poor-economics",
+      "title": "Excerpt: 'Poor Economics' (Banerjee & Duflo)",
+      "publisher": "NPR",
+      "publishedAt": "2011-05-02",
+      "accessedAt": "2026-11-30",
+      "type": "book"
+    }
+  ]
+}

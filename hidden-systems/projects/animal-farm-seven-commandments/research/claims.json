@@ -1,0 +1,213 @@
+{
+  "claims": [
+    {
+      "id": "c-published-1945",
+      "text": "Animal Farm was published in London by Secker & Warburg on 17 August 1945, in a first edition of 4,500 copies.",
+      "sourceIds": [
+        "src-penguin-af",
+        "src-wiki-af",
+        "src-cityam-af"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-fairy-story",
+      "text": "Orwell subtitled the book 'A Fairy Story'; the subtitle was dropped from the first American edition.",
+      "sourceIds": [
+        "src-wiki-af"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-rejected",
+      "text": "Before Secker & Warburg, the manuscript was turned down by several publishers, including Victor Gollancz, Jonathan Cape and Faber & Faber.",
+      "sourceIds": [
+        "src-penguin-af",
+        "src-wiki-af",
+        "src-cityam-af"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-cape-ministry",
+      "text": "In June 1944 Jonathan Cape declined the book after a conversation with an official at the Ministry of Information, citing its close resemblance to events in the Soviet Union.",
+      "sourceIds": [
+        "src-ucl-cape-letter",
+        "src-penguin-af",
+        "src-wiki-af"
+      ],
+      "status": "supported",
+      "notes": "Yetkilinin Peter Smollett olduğu iddiası kesin değil — anlatımda isim verme"
+    },
+    {
+      "id": "c-eliot",
+      "text": "On 13 July 1944, T.S. Eliot, a director at Faber & Faber, rejected the book, writing that the pigs were 'far more intelligent than the other animals, and therefore the best qualified to run the farm'.",
+      "sourceIds": [
+        "src-openculture-eliot",
+        "src-hnn-eliot"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-orwell-intent",
+      "text": "In his 1947 preface to the Ukrainian edition, Orwell wrote that he wanted to expose the Soviet myth in a story that almost anyone could easily understand.",
+      "sourceIds": [
+        "src-orwellfoundation-preface"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-seven-commandments",
+      "text": "In Chapter 2, the pigs reduce their principles to Seven Commandments, which Snowball paints on the barn wall: two legs is an enemy; four legs or wings is a friend; no animal shall wear clothes; no animal shall sleep in a bed; no animal shall drink alcohol; no animal shall kill any other animal; all animals are equal. The text calls them an unalterable law.",
+      "sourceIds": [
+        "src-orwell-af-ch02",
+        "src-litcharts-ch2",
+        "src-shmoop-rules"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-four-legs",
+      "text": "In Chapter 3, Snowball says the Seven Commandments can be reduced to a single maxim: 'Four legs good, two legs bad.'",
+      "sourceIds": [
+        "src-sparknotes-ch3",
+        "src-historyhit-ch10"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-squealer-black-white",
+      "text": "The narrator says of Squealer that the others said 'he could turn black into white'.",
+      "sourceIds": [
+        "src-orwell-af-ch02",
+        "src-savemyexams-quotes",
+        "src-shmoop-squealer"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-jones-back",
+      "text": "Squealer repeatedly silences objections by asking whether the animals want Jones to come back ('Surely, comrades, you do not want Jones back?').",
+      "sourceIds": [
+        "src-shmoop-squealer",
+        "src-wiki-squealer"
+      ],
+      "status": "supported",
+      "notes": "Bölüm numarası kaynaklarda farklı; anlatımda bölüm verme"
+    },
+    {
+      "id": "c-bed-sheets",
+      "text": "In Chapter 6, after the pigs move into the farmhouse beds, Clover asks Muriel the goat to read the Fourth Commandment; it now reads 'No animal shall sleep in a bed with sheets.' Clover does not remember anything about sheets. Squealer explains that the rule was always against sheets, a human invention.",
+      "sourceIds": [
+        "src-litcharts-ch6",
+        "src-shmoop-rules"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-kill-without-cause",
+      "text": "In Chapter 8, after Napoleon's executions, the Sixth Commandment is found to read 'No animal shall kill any other animal without cause'; the animals conclude the last two words had slipped from their memory.",
+      "sourceIds": [
+        "src-orwell-af-ch08",
+        "src-sparknotes-ch8",
+        "src-litcharts-ch8"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-ladder-paint",
+      "text": "In Chapter 8, around midnight, the animals find a broken ladder at the foot of the barn wall with the commandments, and Squealer sprawled beside it with a lantern, a paintbrush and an overturned pot of white paint. None of the animals could work out what it meant, except Benjamin the donkey, who said nothing.",
+      "sourceIds": [
+        "src-orwell-af-ch08",
+        "src-sparknotes-ch8",
+        "src-wiki-squealer"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-alcohol-excess",
+      "text": "A few days later, the Fifth Commandment is found to read 'No animal shall drink alcohol to excess.'",
+      "sourceIds": [
+        "src-orwell-af-ch08",
+        "src-sparknotes-ch8",
+        "src-shmoop-rules"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-boxer-mottos",
+      "text": "Boxer's answer to every setback is 'I will work harder!' (Chapter 3); after Snowball's expulsion he adds a second motto, 'Napoleon is always right' (Chapter 5).",
+      "sourceIds": [
+        "src-litcharts-boxer",
+        "src-shmoop-rules"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-boxer-van",
+      "text": "In Chapter 9 the injured Boxer is taken away in a van that Benjamin reads as belonging to a horse slaughterer; Squealer later claims the vet had bought the van and not yet repainted it, and the animals are relieved.",
+      "sourceIds": [
+        "src-litcharts-boxer-death",
+        "src-sparknotes-ch9"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-pigs-clothes",
+      "text": "In Chapter 10 the pigs walk on their hind legs, carry whips and wear Mr Jones's clothes.",
+      "sourceIds": [
+        "src-sparknotes-ch10",
+        "src-historyhit-ch10",
+        "src-litcharts-ch10"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-sheep-better",
+      "text": "When the pigs first appear walking upright, the sheep drown out any protest by bleating 'Four legs good, two legs better!'",
+      "sourceIds": [
+        "src-historyhit-ch10",
+        "src-litcharts-ch10"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-single-commandment",
+      "text": "In Chapter 10, Benjamin reads the wall for Clover: it holds only a single Commandment, 'All animals are equal, but some animals are more equal than others.'",
+      "sourceIds": [
+        "src-orwell-af-ch10",
+        "src-sparknotes-ch10",
+        "src-shmoop-rules"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-final-line",
+      "text": "The book ends with the animals outside looking from pig to man, and from man to pig, and finding it impossible to say which was which.",
+      "sourceIds": [
+        "src-interestinglit-quotes",
+        "src-sparknotes-ch10"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-allies",
+      "text": "When the book was being offered to publishers in 1944, the Soviet Union under Stalin was Britain's wartime ally, which made a satire of it politically awkward.",
+      "sourceIds": [
+        "src-wiki-af",
+        "src-penguin-af",
+        "src-ucl-cape-letter"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-cart-horses",
+      "text": "Boxer and Clover are the farm's two cart-horses.",
+      "sourceIds": [
+        "src-litcharts-boxer",
+        "src-litcharts-ch6"
+      ],
+      "status": "supported"
+    }
+  ]
+}

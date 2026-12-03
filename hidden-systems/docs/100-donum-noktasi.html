@@ -1,0 +1,203 @@
+<title>100 Dönüm Noktası</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&family=Fraunces:opsz,wght@9..144,600&display=swap">
+<style>
+/* Layout: başlık + üretim planı + filtre çubuğu + kaydırmalı tablo. Hidden Systems paleti (mürekkep + altın). */
+:root{
+  --bg:#f6f5f1; --surface:#ffffff; --fg:#1b2230; --muted:#5b6475; --line:#dcdad2;
+  --accent:#9a6b12; --accent-soft:#f3e7cc; --chip:#eceae3;
+  --display:"Fraunces", Georgia, serif; --body:"IBM Plex Sans", system-ui, -apple-system, sans-serif; --mono:"IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#10141c;--surface:#171d28;--fg:#e7e9ee;--muted:#9aa3b5;--line:#2a3242;--accent:#e0b34f;--accent-soft:#2c2614;--chip:#222a38;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#10141c;--surface:#171d28;--fg:#e7e9ee;--muted:#9aa3b5;--line:#2a3242;--accent:#e0b34f;--accent-soft:#2c2614;--chip:#222a38;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.55;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:2.5rem 4rem}
+main{max-width:1040px;margin:0 auto;display:flex;flex-direction:column;gap:2rem}
+.eyebrow{font-family:var(--mono);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(2rem,5vw,2.8rem);line-height:1.1;margin:.4rem 0 .6rem;text-wrap:balance}
+h2{font-family:var(--display);font-weight:600;font-size:1.45rem;margin:0}
+p{margin:0;max-width:70ch}
+.lede{color:var(--muted);font-size:1.05rem}
+.plan{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.35rem;min-width:0}
+.card .k{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.card .v{font-family:var(--display);font-size:1.5rem;font-variant-numeric:tabular-nums}
+.card p{font-size:.9rem;color:var(--muted)}
+.card.rec{border-color:var(--accent);background:var(--accent-soft)}
+.card.rec .k{color:var(--accent)}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.filters .lbl{font-family:var(--mono);font-size:.72rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-right:.25rem}
+.group{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
+button.chip{font:inherit;font-size:.85rem;border:1px solid var(--line);background:var(--chip);color:var(--fg);border-radius:999px;padding:.25rem .75rem;cursor:pointer}
+button.chip[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+button.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.count{font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:760px;font-size:.92rem}
+th,td{text-align:left;padding:.55rem .75rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--mono);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:500;position:sticky;top:0;background:var(--surface)}
+tr:last-child td{border-bottom:0}
+td.n,td.y{font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--muted)}
+td.t{font-weight:600}
+td.t .star{color:var(--accent);margin-right:.25rem}
+.tag{display:inline-block;font-family:var(--mono);font-size:.68rem;padding:.05rem .45rem;border-radius:999px;border:1px solid var(--line);color:var(--muted);white-space:nowrap;margin:0 .2rem .2rem 0}
+.tag.U{color:var(--accent);border-color:var(--accent)}
+.note{font-size:.85rem;color:var(--muted)}
+footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padding-top:1rem}
+</style>
+
+<main>
+<header>
+  <span class="eyebrow">Hidden Systems · Konu havuzu</span>
+  <h1>Tarihi değiştiren 100 olay ve arkalarındaki sistem</h1>
+  <p class="lede">Her satır tek ve isimli bir olay; yanında o olayın ortaya çıkardığı ya da değiştirdiği gizli sistem var. ★ işaretli 20 olay, hikâyesi ve görsel arşivi en güçlü adaylar.</p>
+</header>
+
+<section style="display:flex;flex-direction:column;gap:1rem" aria-labelledby="plan">
+  <h2 id="plan">Üretim maliyeti</h2>
+  <div class="plan">
+    <div class="card"><span class="k">100 olayın hepsi Short</span><span class="v">~15.000–20.000</span><p>kredi. Bir aylık kotanın (40.000) yarısı kadar.</p></div>
+    <div class="card"><span class="k">100 olayın hepsi uzun video</span><span class="v">~240.000</span><p>kredi. Altı aylık kotanın tamamı; tek seferde mümkün değil.</p></div>
+    <div class="card rec"><span class="k">Önerim</span><span class="v">★ 20 uzun + 80 Short</span><p>Ayda 2 uzun video ve ~16 Short: ayda yaklaşık 7.000 kredi, kotanın beşte biri. Her partiden önce tutar söylenir ve onay beklenir.</p></div>
+  </div>
+  <p class="note">Bu sayfa hiç kredi harcamadı. Yıllar ve "sistem" açıları başlangıç noktası; her olay üretimden önce Süveyş bölümündeki gibi kaynaklarla doğrulanacak. Tartışmalı konular (örneğin 1938 radyo paniği, Lale çılgınlığı) videoda tartışmalı olarak sunulacak.</p>
+</section>
+
+<section style="display:flex;flex-direction:column;gap:.9rem" aria-labelledby="liste">
+  <h2 id="liste">Liste</h2>
+  <div class="filters" role="group" aria-label="Filtreler">
+    <div class="group" id="era"><span class="lbl">Dönem</span></div>
+    <div class="group" id="fmt"><span class="lbl">Format</span></div>
+    <div class="group"><button class="chip" id="star" aria-pressed="false">★ yalnızca öncelikli</button></div>
+    <span class="count" id="count" aria-live="polite"></span>
+  </div>
+  <div class="tbl"><table>
+    <thead><tr><th>#</th><th>Yıl</th><th>Olay</th><th>Gizli sistem açısı</th><th>Görsel</th><th>Format</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table></div>
+</section>
+
+<footer>Görsel sütunu: LoC = Library of Congress arşivi (fotoğraf, gravür, gazete), NASA = uydu ve uzay görüntüleri, Harita / Diyagram = kendi animasyonlarımız. Format: Uzun = 7–10 dk, Short = 30–40 sn.</footer>
+</main>
+
+<script>
+const E={a:"MÖ 49–1517",b:"1519–1799",c:"1800–1901",d:"1903–1947",e:"1948–1989",f:"1992–2021"};
+const D=[
+["a","MÖ 49","Sezar Rubikon'u geçiyor","Roma orduları devlete değil, kendilerine toprak veren generale bağlıydı.","Harita","S",0],
+["a","MÖ 44","Sezar suikastı","Cumhuriyeti kurtarmak için yapılan suikast neden imparatorluğu getirdi?","Harita, LoC","U",1],
+["a","476","Batı Roma'nın sonu","Daralan vergi tabanı ve paralı askere bağımlılık sarmalı.","Harita","U",0],
+["a","1086","Domesday Kitabı","Bir kralın ülkesindeki her şeyi saydırması: devlet envanterinin doğuşu.","LoC","S",0],
+["a","1215","Magna Carta","Kralı sınırlayan ünlü belge ilk hâliyle yalnızca birkaç ay yürürlükte kaldı.","LoC","S",0],
+["a","1347","Kara Ölüm Avrupa'da","İşgücü kıtlığı ücretleri ve feodal düzeni nasıl değiştirdi?","Harita","U",1],
+["a","1453","İstanbul'un fethi","Toplar surların çağını bitirdi; ticaret yolları yön değiştirdi.","Harita, LoC","U",0],
+["a","1450'ler","Gutenberg matbaası","Bilgi üretmenin maliyeti çöktüğünde kim güç kaybetti?","LoC","U",0],
+["a","1492","Kolomb'un ilk yolculuğu","Bitkilerin, hayvanların ve hastalıkların iki yönlü akışı.","Harita","U",0],
+["a","1517","Luther'in 95 tezi","Matbaayla yayılan ilk \"viral\" kampanya.","LoC","S",0],
+["b","1521","Tenochtitlan'ın düşüşü","Birkaç yüz askerin arkasındaki salgın ve yerel ittifaklar.","Harita","U",0],
+["b","1545","Potosí gümüş dağı","Bir dağın gümüşü Avrupa'da fiyatları, Çin'de ticareti değiştirdi.","Harita, LoC","U",1],
+["b","1588","İspanyol Armadası","Fırtınalar, ikmal ve yanlış haritalar.","Harita","S",0],
+["b","1602","Hollanda Doğu Hindistan Şirketi","Hisse senedi ve borsanın doğuşu.","LoC","U",0],
+["b","1637","Lale çılgınlığı","Ünlü balon kayıtlara göre gerçekte ne kadar büyüktü?","LoC","S",0],
+["b","1648","Vestfalya Barışı","Bugünkü egemen devlet sisteminin temeli.","Harita","U",0],
+["b","1666","Büyük Londra Yangını","Yangın sigortası ve ilk itfaiye ekipleri.","LoC","S",0],
+["b","1714","Boylam Yasası","Denizde konumunu bulamayan gemiler ve dev bir ödül.","LoC, Diyagram","U",1],
+["b","1720","Güney Denizi Balonu","Newton'u da batıran spekülasyon.","LoC","S",0],
+["b","1755","Lizbon depremi","Bir şehrin yıkımı modern afet yönetimini nasıl başlattı?","LoC","U",0],
+["b","1769","Watt'ın buhar makinesi patenti","Patent sistemi sanayiyi hızlandırdı mı, yavaşlattı mı?","LoC","S",0],
+["b","1773","Boston Çay Partisi","Tepki, çayı ucuzlatan bir yasaya karşıydı.","LoC","S",1],
+["b","1783","Laki yanardağı","İzlanda'daki bir patlamadan Avrupa'daki kıtlığa uzanan zincir.","NASA, Harita","S",0],
+["b","1789","Bastille baskını","Ekmek fiyatı ve devlet borcu.","LoC","U",0],
+["b","1793","Çırçır makinesi","Emeği azaltacak bir icat köleliği nasıl büyüttü?","LoC","U",1],
+["b","1799","Reşit (Rosetta) Taşı","Bir taş, kayıp bir yazıyı nasıl çözdürdü?","LoC","S",0],
+["c","1815","Tambora patlaması","Ertesi yıl Avrupa ve Amerika'da \"yazsız yıl\".","NASA, LoC","U",1],
+["c","1825","Stockton–Darlington demiryolu","Buharlı demiryolunun başlangıcı.","LoC","S",0],
+["c","1840","Penny Black pulu","Ön ödemeli posta sistemi iletişimi nasıl ucuzlattı?","LoC","S",0],
+["c","1845","İrlanda Büyük Kıtlığı","Tek ürüne bağımlılık ve kıtlık sırasında süren ihracat.","LoC","U",0],
+["c","1848","Kaliforniya altın hücumu","Asıl kim zengin oldu: kazanlar mı, satanlar mı?","LoC","S",1],
+["c","1854","Londra kolerası ve John Snow","Bir harita salgının kaynağını nasıl buldu?","Harita","U",1],
+["c","1858","Londra'nın Büyük Kokusu","Parlamentoyu harekete geçiren koku ve modern kanalizasyon.","LoC","S",0],
+["c","1859","Carrington Olayı","Bir güneş fırtınası telgraf hatlarını yaktı. Bugün olsa?","NASA","U",1],
+["c","1865","Lincoln suikastı","Gizli Servis'in asıl görevi başkanı korumak değildi.","LoC","U",1],
+["c","1866","Atlantik ötesi telgraf kablosu","Haberlerin haftalardan dakikalara inmesi.","LoC, Harita","U",0],
+["c","1869","Süveyş Kanalı'nın açılışı","Dünya ticaret rotalarının yeniden çizilmesi.","NASA, Harita","S",0],
+["c","1869","Kıtalararası demiryolu","Bir ülkenin pazarını ve saatini birleştiren ray.","LoC","S",0],
+["c","1871","Büyük Chicago yangını","Yangından çıkan yapı kuralları ve gökdelenler.","LoC","S",0],
+["c","1876","Telefon patenti yarışı","İki mucit, aynı gün, aynı patent ofisi.","LoC","S",0],
+["c","1883","Krakatoa","Telgraf sayesinde dünyanın anında duyduğu ilk felaket.","NASA, LoC","U",0],
+["c","1883","Standart saat dilimleri","Kuzey Amerika'da iki öğlenin yaşandığı gün.","Harita","S",1],
+["c","1886","Haymarket olayı","1 Mayıs'ın kökeni.","LoC","S",0],
+["c","1888","Kodak kamerası","\"Düğmeye siz basın, gerisini biz hallederiz\": fotoğrafın kitleselleşmesi.","LoC","S",0],
+["c","1889","Johnstown seli","Zenginlerin barajı yıkıldığında sorumluluk kime aitti?","LoC","U",0],
+["c","1893","Chicago Dünya Fuarı","Alternatif akımın doğru akıma karşı zaferi.","LoC","U",0],
+["c","1895","Röntgen ışınları","Vücudun içini görmek tıbbı nasıl değiştirdi?","LoC","S",0],
+["c","1898","USS Maine'in batışı","Gazeteler bir savaşı nasıl kızıştırdı?","LoC","U",0],
+["c","1900","Galveston kasırgası","Uyarılmayan bir şehir ve hava tahmin sisteminin dersleri.","LoC","U",0],
+["c","1901","McKinley suikastı","Gizli Servis'in başkanı korumaya başlaması.","LoC","S",0],
+["d","1903","Wright Kardeşler","İlk uçuş ve ardından gelen patent savaşları.","LoC, NASA","S",0],
+["d","1906","San Francisco depremi","Sigorta ödemeleri 1907 finans krizine nasıl katkı yaptı?","LoC","U",0],
+["d","1907","1907 Paniği","Bir bankacının kurtardığı kriz ve Federal Rezerv'in doğuşu.","LoC","U",1],
+["d","1911","Triangle Shirtwaist yangını","Kilitli kapılar ve iş güvenliği yasaları.","LoC","U",0],
+["d","1912","Titanic","Telsizin gece kapalı olması ve 24 saat nöbet kuralı.","LoC","U",1],
+["d","1914","Saraybosna suikastı","Tek bir suikast ittifak zinciriyle nasıl dünya savaşına dönüştü?","LoC, Harita","U",1],
+["d","1914","Panama Kanalı","Kanalı açan şey kazı değil, sivrisinekle savaştı.","LoC, NASA","U",0],
+["d","1918","İspanyol gribi","Neden \"İspanyol\"? Savaş sansürünün rolü.","LoC","S",1],
+["d","1919","Boston melas seli","Denetimsiz yapılan bir tankın çöküşü.","LoC","S",0],
+["d","1920","ABD'de içki yasağı","Organize suçu büyüten yasa.","LoC","U",0],
+["d","1923","Alman hiperenflasyonu","Para basmak bir ekonomiyi nasıl çökertti?","LoC","U",0],
+["d","1929","Wall Street çöküşü","Kredili hisse alımının zincirleme etkisi.","LoC","U",0],
+["d","1933","ABD Banka Tatili","Bankalar kapandı; mevduat sigortası doğdu.","LoC","S",0],
+["d","1935","Kara Pazar toz fırtınası","Dust Bowl: tarım yöntemi bir bölgeyi nasıl çöle çevirdi?","LoC","U",1],
+["d","1937","Hindenburg","Hidrojen ve helyum ambargosu.","LoC","S",0],
+["d","1938","Dünyaların Savaşı radyo yayını","Ünlü panik gerçekten yaşandı mı?","LoC","S",0],
+["d","1940","Tacoma Narrows köprüsü","Rüzgâr bir köprüyü nasıl sallayarak yıktı?","LoC","S",0],
+["d","1941","Pearl Harbor","Radar uyarısı neden dikkate alınmadı?","LoC","U",0],
+["d","1944","D-Day hava tahmini","Çıkarma tarihini bir meteoroloğun tahmini belirledi.","LoC","U",0],
+["d","1944","Bretton Woods","Doların dünya parası hâline gelişi.","LoC","U",0],
+["d","1946","ENIAC","İlk genel amaçlı elektronik bilgisayar ve onu programlayanlar.","LoC","S",0],
+["d","1947","Hindistan'ın bölünmesi","Milyonları etkileyen sınır birkaç haftada çizildi.","Harita","U",0],
+["e","1948","Berlin Hava İkmali","Bir şehri havadan beslemenin lojistiği.","LoC","U",0],
+["e","1956","Ideal X, ilk konteyner gemisi","Bir kutunun dünya ticaretini değiştirmesi.","LoC","S",0],
+["e","1957","Sputnik","Bir uydu, okullardan NASA'ya kadar neleri değiştirdi?","NASA","U",1],
+["e","1962","Küba Füze Krizi","Nükleer savaşın eşiği ve ardından kurulan kırmızı hat.","LoC, NASA","U",1],
+["e","1963","Kennedy suikastı","Başkan koruma sistemi ve görevi devralma kuralları.","LoC","U",1],
+["e","1965","Kuzeydoğu Karartması","Tek bir rölenin 30 milyon insanı karanlıkta bırakması.","LoC","S",0],
+["e","1967","Apollo 1 yangını","Saf oksijenli kabin ve NASA'nın güvenlik kuralları.","NASA","U",0],
+["e","1969","Ay'a iniş","İniş anında çalan 1202 alarmı.","NASA","U",1],
+["e","1969","ARPANET'in ilk mesajı","İnternetin ilk mesajı neden \"LO\" oldu?","Diyagram","S",0],
+["e","1970","Apollo 13","Kare filtreyi yuvarlak deliğe uydurmak.","NASA","U",0],
+["e","1971","Nixon şoku","Doların altınla bağının kopuşu.","LoC","U",0],
+["e","1972","Watergate","Bir kapı bandından başkanın istifasına giden denetim zinciri.","LoC","U",0],
+["e","1973","Petrol krizi","Hız limitleri, yaz saati ve verimli arabalar.","LoC, NASA","S",0],
+["e","1977","New York karartması","Bir şehrin tek gecede çözülmesi.","LoC","S",0],
+["e","1979","Three Mile Island","Kontrol odasındaki tek bir ışığın yanlış okunması.","LoC, NASA","U",0],
+["e","1983","Stanislav Petrov","Dünyayı nükleer savaştan kurtaran yanlış alarm şüphesi.","Diyagram, NASA","S",1],
+["e","1986","Challenger","Soğuk hava, bir conta ve fırlatma kararı.","NASA","U",1],
+["e","1986","Çernobil","Dünya kazayı İsveç'teki bir alarmdan öğrendi.","NASA, Harita","U",0],
+["e","1987","Kara Pazartesi","Bilgisayarlı alım-satım ve borsa devre kesicileri.","LoC","S",0],
+["e","1989","Berlin Duvarı'nın açılması","Yanlış okunan bir basın notu.","LoC","U",1],
+["f","1992","Kara Çarşamba","Sterlinin döviz sisteminden düşmesi.","Diyagram","S",0],
+["f","2000","Y2K","Beklenen felaket neden yaşanmadı?","Diyagram","S",0],
+["f","2003","Kuzeydoğu Amerika karartması","Bir alarm yazılımının hatası 50 milyon kişiyi etkiledi.","NASA","U",0],
+["f","2003","Columbia","Fırlatmada kopan bir köpük parçası.","NASA","U",0],
+["f","2004","Hint Okyanusu tsunamisi","Uyarı sistemi olmayan bir okyanus.","NASA","U",0],
+["f","2010","Eyjafjallajökull","Bir yanardağ Avrupa'nın hava sahasını kapattı.","NASA","S",0],
+["f","2011","Fukushima","Yedek jeneratörlerin yeri.","NASA","U",0],
+["f","2021","Colonial Pipeline saldırısı","Bir fidye yazılımı benzin kuyruklarına nasıl yol açtı?","Harita","S",0]
+];
+const state={era:null,fmt:null,star:false};
+const rows=document.getElementById('rows'),count=document.getElementById('count');
+function chip(parent,label,key,val){const b=document.createElement('button');b.className='chip';b.textContent=label;b.setAttribute('aria-pressed','false');b.addEventListener('click',()=>{state[key]=state[key]===val?null:val;sync();});b.dataset.key=key;b.dataset.val=val;parent.appendChild(b);}
+const eraBox=document.getElementById('era'),fmtBox=document.getElementById('fmt');
+Object.entries(E).forEach(([k,v])=>chip(eraBox,v,'era',k));
+chip(fmtBox,'Uzun','fmt','U');chip(fmtBox,'Short','fmt','S');
+const starBtn=document.getElementById('star');starBtn.addEventListener('click',()=>{state.star=!state.star;sync();});
+function esc(s){return s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));}
+function sync(){
+  document.querySelectorAll('button.chip[data-key]').forEach(b=>b.setAttribute('aria-pressed',String(state[b.dataset.key]===b.dataset.val)));
+  starBtn.setAttribute('aria-pressed',String(state.star));
+  let n=0,html='';
+  D.forEach((r,i)=>{const [e,y,t,s,v,f,p]=r;if(state.era&&e!==state.era)return;if(state.fmt&&f!==state.fmt)return;if(state.star&&!p)return;n++;
+    html+=`<tr><td class="n">${i+1}</td><td class="y">${esc(y)}</td><td class="t">${p?'<span class="star" aria-label="öncelikli">★</span>':''}${esc(t)}</td><td>${esc(s)}</td><td>${v.split(', ').map(x=>`<span class="tag">${esc(x)}</span>`).join('')}</td><td><span class="tag ${f}">${f==='U'?'Uzun':'Short'}</span></td></tr>`;});
+  rows.innerHTML=html;count.textContent=`${n} olay`;
+}
+sync();
+</script>

@@ -1,0 +1,58 @@
+{
+  "assets": [
+    {
+      "file": "assets/images/loc-2017877690.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2017877690/",
+      "author": "lee, russell",
+      "license": "public-domain",
+      "depicts": "Farmers harvesting corn by hand, Pie Town, New Mexico (FSA colour photo, 1939); US farm, not Kenya",
+      "attribution": "lee, russell / Library of Congress",
+      "notes": "kaynak: loc #2017877690; indirildi: 2026-11-30; 1024x723; hak durumu (kaynaktan): No known restrictions on publication."
+    },
+    {
+      "file": "assets/images/loc-2017795987.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2017795987/",
+      "author": "delano, jack",
+      "license": "public-domain",
+      "depicts": "A field of corn being harvested near Hinesburg, Vermont (FSA photo, 1941); US farm, not Kenya",
+      "attribution": "delano, jack / Library of Congress",
+      "notes": "kaynak: loc #2017795987; indirildi: 2026-11-30; 1024x789; hak durumu (kaynaktan): No known restrictions. For information, see U.S. Farm Security Administration/Office of War Information Black & White Photographs https://www.loc.gov/rr/print/res/071_fsab.html; hires: master TIFF (https://tile.loc.gov/storage-services/master/pnp/fsa/8c06000/8c06800/8c06850u.tif) kırpıldı → 3200x2382"
+    },
+    {
+      "file": "assets/images/loc-2017821453.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2017821453/",
+      "author": "collier, john, jr.",
+      "license": "public-domain",
+      "depicts": "Harvested corn stalks on a farm by the Hudson, New York (FSA photo, 1941)",
+      "attribution": "collier, john, jr. / Library of Congress",
+      "notes": "kaynak: loc #2017821453; indirildi: 2026-11-30; 1024x951; hak durumu (kaynaktan): No known restrictions. For information, see U.S. Farm Security Administration/Office of War Information Black & White Photographs https://www.loc.gov/rr/print/res/071_fsab.html; hires: master TIFF (https://tile.loc.gov/storage-services/master/pnp/fsa/8c33000/8c33500/8c33586u.tif) kırpıldı → 3200x3186"
+    },
+    {
+      "file": "assets/images/loc-2017796008.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2017796008/",
+      "author": "delano, jack",
+      "license": "public-domain",
+      "depicts": "A farmer harvesting corn with a team of horses near Hinesburg, Vermont (FSA photo, 1941); US farm, not Kenya",
+      "attribution": "delano, jack / Library of Congress",
+      "notes": "kaynak: loc #2017796008; indirildi: 2026-11-30; 1024x783; hak durumu (kaynaktan): No known restrictions. For information, see U.S. Farm Security Administration/Office of War Information Black & White Photographs https://www.loc.gov/rr/print/res/071_fsab.html; hires: master TIFF (https://tile.loc.gov/storage-services/master/pnp/fsa/8c06000/8c06800/8c06871u.tif) kırpıldı → 3200x2382"
+    },
+    {
+      "file": "assets/images/loc-2017716916.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2017716916/",
+      "author": "vachon, john",
+      "license": "public-domain",
+      "depicts": "A sack of fertilizer by a wagon wheel in a field, North Carolina (FSA photo, 1938)",
+      "attribution": "vachon, john / Library of Congress",
+      "notes": "kaynak: loc #2017716916; indirildi: 2026-11-30; 1024x758; hak durumu (kaynaktan): No known restrictions. For information, see U.S. Farm Security Administration/Office of War Information Black & White Photographs https://www.loc.gov/rr/print/res/071_fsab.html; hires: master TIFF (https://tile.loc.gov/storage-services/master/pnp/fsa/8a03000/8a03000/8a03099u.tif) kırpıldı → 3200x2142"
+    },
+    {
+      "file": "assets/images/loc-2017717029.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2017717029/",
+      "author": "vachon, john",
+      "license": "public-domain",
+      "depicts": "Sacks of fertilizer stacked on a truck, Roanoke Farms Project, North Carolina (FSA photo, 1938)",
+      "attribution": "vachon, john / Library of Congress",
+      "notes": "kaynak: loc #2017717029; indirildi: 2026-11-30; 1024x749; hak durumu (kaynaktan): No known restrictions. For information, see U.S. Farm Security Administration/Office of War Information Black & White Photographs https://www.loc.gov/rr/print/res/071_fsab.html; hires: master TIFF (https://tile.loc.gov/storage-services/master/pnp/fsa/8a03000/8a03200/8a03213u.tif) kırpıldı → 3200x2168"
+    }
+  ]
+}

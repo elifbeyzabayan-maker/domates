@@ -1,0 +1,49 @@
+{
+  "sources": [
+    {
+      "id": "src-gr-jls-2000",
+      "url": "https://www.journals.uchicago.edu/doi/10.1086/468061",
+      "title": "A Fine Is a Price (Gneezy & Rustichini), Journal of Legal Studies 29(1)",
+      "publisher": "University of Chicago Press",
+      "publishedAt": "2000-01",
+      "accessedAt": "2026-11-30",
+      "type": "academic"
+    },
+    {
+      "id": "src-gr-repec",
+      "url": "https://ideas.repec.org/a/ucp/jlstud/v29y2000i1p1-17.html",
+      "title": "A Fine Is a Price — abstract",
+      "publisher": "IDEAS/RePEc",
+      "publishedAt": "2000",
+      "accessedAt": "2026-11-30",
+      "type": "academic"
+    },
+    {
+      "id": "src-freak-abc",
+      "url": "https://abcnews.go.com/GMA/Books/story?id=1168110",
+      "title": "Excerpt: 'Freakonomics' by Steven Levitt and Stephen Dubner",
+      "publisher": "ABC News",
+      "publishedAt": "2005",
+      "accessedAt": "2026-11-30",
+      "type": "book"
+    },
+    {
+      "id": "src-freak-blog-2013",
+      "url": "https://freakonomics.com/2013/10/what-makes-people-do-what-they-do/",
+      "title": "What Makes People Do What They Do?",
+      "publisher": "Freakonomics",
+      "publishedAt": "2013-10",
+      "accessedAt": "2026-11-30",
+      "type": "other"
+    },
+    {
+      "id": "src-ffjc",
+      "url": "https://finesandfeesjusticecenter.org/research-tools/a-fine-is-a-price/",
+      "title": "A Fine Is A Price (research summary)",
+      "publisher": "Fines and Fees Justice Center",
+      "publishedAt": "undated",
+      "accessedAt": "2026-11-30",
+      "type": "other"
+    }
+  ]
+}

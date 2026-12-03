@@ -1,0 +1,1335 @@
+{
+  "id": "suez-ever-given",
+  "title": "The Ship That Froze World Trade",
+  "language": "en",
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "nPczCjzI2devNBz1zQrb"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "type": "narration",
+      "narration": "On the morning of March the twenty-third, 2021, the wind picked up over the Egyptian desert. Sand filled the air. And somewhere inside that haze, a ship longer than three football pitches laid end to end began to drift.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/nasa-iss070e034694.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Süveyş Kanalı'nın uzaydan görünümü; kum fırtınası havası",
+      "visualKeywords": [
+        "Suez Canal"
+      ],
+      "claimIds": [
+        "c-grounding-date",
+        "c-wind-sandstorm",
+        "c-ship-size"
+      ]
+    },
+    {
+      "id": "s02",
+      "type": "narration",
+      "narration": "A few minutes later, it was stuck. Its bow was jammed into one bank of the Suez Canal, and its stern had swung close to the other. Nothing could get past. Not in either direction.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/nasa-iss013e44847.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Kanalda takılı geminin uydu/radar görüntüsü",
+      "visualKeywords": [
+        "Ever Given Suez"
+      ],
+      "claimIds": [
+        "c-grounding-date"
+      ]
+    },
+    {
+      "id": "s03",
+      "type": "narration",
+      "narration": "For the next six days, one of the most important shortcuts on the planet was closed. Not by a war. Not by a strike. By one ship.",
+      "visual": {
+        "kind": "stat",
+        "value": "6",
+        "label": "days the canal was blocked"
+      },
+      "visualBrief": "Büyük rakam: 6 gün",
+      "claimIds": [
+        "c-six-days"
+      ]
+    },
+    {
+      "id": "s04",
+      "type": "title",
+      "durationInSeconds": 5,
+      "visual": {
+        "kind": "map",
+        "view": {
+          "center": [
+            32.35,
+            30.2
+          ],
+          "zoom": 14
+        },
+        "viewEnd": {
+          "center": [
+            32.35,
+            30.2
+          ],
+          "zoom": 9
+        },
+        "markers": [
+          {
+            "at": [
+              32.35,
+              30.6
+            ],
+            "color": "alert",
+            "pulse": true
+          }
+        ]
+      },
+      "visualBrief": "Kanal noktasında yanıp sönen işaret, kamera geri çekiliyor",
+      "onScreenText": "The Ship That Froze World Trade"
+    },
+    {
+      "id": "s05",
+      "type": "narration",
+      "narration": "You probably remember the jokes. A ship, wedged sideways in a canal, looked almost absurd. Like something out of a cartoon.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/nasa-iss016e019375.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Kanaldaki gemi trafiği",
+      "visualKeywords": [
+        "Suez Canal ship traffic"
+      ]
+    },
+    {
+      "id": "s06",
+      "type": "narration",
+      "narration": "But behind the jokes was a question most of us had never had to think about. How can one stuck ship, in one canal in Egypt, change what ends up on shelves thousands of kilometres away?",
+      "visual": {
+        "kind": "map",
+        "view": {
+          "center": [
+            45,
+            15
+          ],
+          "zoom": 1.6
+        },
+        "markers": [
+          {
+            "at": [
+              32.35,
+              30.6
+            ],
+            "label": "Suez Canal",
+            "color": "alert",
+            "pulse": true
+          },
+          {
+            "at": [
+              4.3,
+              51.9
+            ],
+            "label": "Rotterdam",
+            "color": "muted"
+          },
+          {
+            "at": [
+              121.5,
+              31.2
+            ],
+            "label": "Shanghai",
+            "color": "muted"
+          }
+        ]
+      },
+      "visualBrief": "Dünya haritası: Süveyş, Şanghay, Rotterdam"
+    },
+    {
+      "id": "s07",
+      "type": "narration",
+      "narration": "The answer is a system you rely on every single day. You just never see it. Until it breaks.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/nasa-iss025e009840.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Gece Dünya ışıkları / ticaret hissi",
+      "visualKeywords": [
+        "Earth at night city lights"
+      ]
+    },
+    {
+      "id": "s08",
+      "type": "narration",
+      "narration": "Start with the canal itself. It's about a hundred and ninety-three kilometres of water cut straight through the desert, and it opened in November 1869.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017656987.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Süveyş Kanalı'nın tarihî fotoğrafı (19. yy sonu / 20. yy başı)",
+      "visualKeywords": [
+        "Suez Canal"
+      ],
+      "onScreenText": "Suez Canal · 1869",
+      "claimIds": [
+        "c-suez-opened"
+      ]
+    },
+    {
+      "id": "s09",
+      "type": "narration",
+      "narration": "Before it existed, a ship sailing from Asia to Europe had to go all the way around Africa. The canal turned that long journey into a shortcut.",
+      "visual": {
+        "kind": "map",
+        "view": {
+          "center": [
+            40,
+            2
+          ],
+          "zoom": 1.5
+        },
+        "routes": [
+          {
+            "points": [
+              [
+                121.5,
+                31.2
+              ],
+              [
+                114,
+                22
+              ],
+              [
+                105,
+                9
+              ],
+              [
+                103.8,
+                1.3
+              ],
+              [
+                95,
+                5.8
+              ],
+              [
+                80,
+                0
+              ],
+              [
+                60,
+                -15
+              ],
+              [
+                40,
+                -30
+              ],
+              [
+                25,
+                -36.5
+              ],
+              [
+                18.5,
+                -35
+              ],
+              [
+                12,
+                -25
+              ],
+              [
+                5,
+                -5
+              ],
+              [
+                -15,
+                10
+              ],
+              [
+                -20,
+                25
+              ],
+              [
+                -12,
+                38
+              ],
+              [
+                -9.3,
+                43
+              ],
+              [
+                -5,
+                48.5
+              ],
+              [
+                2,
+                51
+              ],
+              [
+                4.3,
+                51.9
+              ]
+            ],
+            "color": "muted",
+            "drawFrom": 0.05,
+            "drawTo": 0.5
+          },
+          {
+            "points": [
+              [
+                121.5,
+                31.2
+              ],
+              [
+                114,
+                22
+              ],
+              [
+                105,
+                9
+              ],
+              [
+                103.8,
+                1.3
+              ],
+              [
+                95,
+                5.8
+              ],
+              [
+                80,
+                6
+              ],
+              [
+                60,
+                13
+              ],
+              [
+                48,
+                12.5
+              ],
+              [
+                43.3,
+                12.6
+              ],
+              [
+                38,
+                20
+              ],
+              [
+                33.5,
+                28.5
+              ],
+              [
+                32.5,
+                29.9
+              ],
+              [
+                32.35,
+                30.6
+              ],
+              [
+                32.3,
+                31.3
+              ],
+              [
+                28,
+                33.5
+              ],
+              [
+                15,
+                36
+              ],
+              [
+                5,
+                37.5
+              ],
+              [
+                -6,
+                36
+              ],
+              [
+                -9.5,
+                38.5
+              ],
+              [
+                -9.3,
+                43
+              ],
+              [
+                -5,
+                48.5
+              ],
+              [
+                2,
+                51
+              ],
+              [
+                4.3,
+                51.9
+              ]
+            ],
+            "color": "accent",
+            "drawFrom": 0.5,
+            "drawTo": 0.95
+          }
+        ],
+        "markers": [
+          {
+            "at": [
+              32.35,
+              30.6
+            ],
+            "label": "Suez",
+            "color": "accent"
+          },
+          {
+            "at": [
+              18.5,
+              -34.4
+            ],
+            "label": "Cape of Good Hope",
+            "color": "muted"
+          }
+        ]
+      },
+      "visualBrief": "Harita: Afrika'yı dolaşan uzun rota, sonra Süveyş kestirmesi",
+      "claimIds": [
+        "c-red-sea-2024"
+      ]
+    },
+    {
+      "id": "s10",
+      "type": "narration",
+      "narration": "But a canal alone doesn't explain why the world panicked in 2021. For that, you need something much smaller. A metal box.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2016794860.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Eski liman, yük gemisi",
+      "visualKeywords": [
+        "harbor cargo ship 1950s"
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "narration",
+      "narration": "In April 1956, a converted oil tanker called the Ideal X sailed from Newark, New Jersey, to Houston. On its deck sat fifty-eight containers.",
+      "visual": {
+        "kind": "stat",
+        "value": "58",
+        "label": "containers on the Ideal X · 1956"
+      },
+      "visualBrief": "Rakam kartı: 58 konteyner",
+      "claimIds": [
+        "c-ideal-x"
+      ]
+    },
+    {
+      "id": "s12",
+      "type": "narration",
+      "narration": "It didn't look like a revolution. But the man behind it, Malcom McLean, had done the maths. Loading a ship the old way, sack by sack and crate by crate, cost about five dollars and eighty-three cents a ton. With containers, it came to roughly sixteen cents.",
+      "visual": {
+        "kind": "stat",
+        "from": "$5.83",
+        "value": "$0.16",
+        "label": "cost to load a ton of cargo",
+        "background": "assets/images/loc-2016794860.jpg"
+      },
+      "visualBrief": "Rakam kartı: 5,83 $ → 0,16 $ (arka planda eski usul yükleme fotoğrafı)",
+      "visualKeywords": [
+        "stevedores loading cargo ship"
+      ],
+      "claimIds": [
+        "c-loading-cost",
+        "c-ideal-x"
+      ]
+    },
+    {
+      "id": "s13",
+      "type": "narration",
+      "narration": "When moving things becomes that cheap, distance stops mattering so much. Making everything close to home stops making sense. And slowly, the world rearranged itself around the box.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2020721086.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Konteyner limanı",
+      "visualKeywords": [
+        "containers port"
+      ]
+    },
+    {
+      "id": "s14",
+      "type": "narration",
+      "narration": "Today the box is everywhere, and the ships carrying it have grown enormous. The Ever Given is about four hundred metres long and nearly sixty metres wide. It can carry around twenty thousand standard containers.",
+      "visual": {
+        "kind": "stat",
+        "value": "400 m",
+        "label": "length of the Ever Given"
+      },
+      "visualBrief": "Rakam kartı: 400 m",
+      "claimIds": [
+        "c-ship-size"
+      ]
+    },
+    {
+      "id": "s15",
+      "type": "narration",
+      "narration": "A ship like that only makes money when it's moving. So the whole system runs on schedules. Tight ones.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/nasa-iss002e7696.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Gemi trafiği, kanal",
+      "visualKeywords": [
+        "ship traffic canal"
+      ]
+    },
+    {
+      "id": "s15b",
+      "type": "narration",
+      "narration": "The canal itself runs more like a railway than a road. Ships don't just turn up and sail through. They wait at anchor, then move in convoys, because long stretches of the canal are only one lane wide. Southbound and northbound groups take turns, passing each other only at a few wider spots along the way.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/nasa-iss020e045018.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Kanalda sıra hâlinde gemiler (uzaydan)",
+      "visualKeywords": [
+        "Suez Canal ship traffic"
+      ],
+      "claimIds": [
+        "c-convoys"
+      ]
+    },
+    {
+      "id": "s16",
+      "type": "narration",
+      "narration": "Many factories no longer keep warehouses full of parts just in case. They order what they need so it arrives shortly before they need it. It's cheaper, it frees up cash, and most of the time it works beautifully.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2016817039.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Fabrika / montaj hattı",
+      "visualKeywords": [
+        "factory assembly line"
+      ]
+    },
+    {
+      "id": "s17",
+      "type": "narration",
+      "narration": "The catch is simple. A system with no spare room has no room for surprises.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017879833.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Sıkışık konteyner istifi",
+      "visualKeywords": [
+        "stacked containers"
+      ]
+    },
+    {
+      "id": "s18",
+      "type": "narration",
+      "narration": "And a huge share of that traffic squeezes through a handful of narrow points on the map. Suez is one of the biggest. Roughly twelve to fifteen percent of world trade passes through it, along with about thirty percent of the world's container traffic.",
+      "visual": {
+        "kind": "map",
+        "view": {
+          "center": [
+            45,
+            15
+          ],
+          "zoom": 1.7
+        },
+        "viewEnd": {
+          "center": [
+            33,
+            29
+          ],
+          "zoom": 5
+        },
+        "routes": [
+          {
+            "points": [
+              [
+                121.5,
+                31.2
+              ],
+              [
+                114,
+                22
+              ],
+              [
+                105,
+                9
+              ],
+              [
+                103.8,
+                1.3
+              ],
+              [
+                95,
+                5.8
+              ],
+              [
+                80,
+                6
+              ],
+              [
+                60,
+                13
+              ],
+              [
+                48,
+                12.5
+              ],
+              [
+                43.3,
+                12.6
+              ],
+              [
+                38,
+                20
+              ],
+              [
+                33.5,
+                28.5
+              ],
+              [
+                32.5,
+                29.9
+              ],
+              [
+                32.35,
+                30.6
+              ],
+              [
+                32.3,
+                31.3
+              ],
+              [
+                28,
+                33.5
+              ],
+              [
+                15,
+                36
+              ],
+              [
+                5,
+                37.5
+              ],
+              [
+                -6,
+                36
+              ],
+              [
+                -9.5,
+                38.5
+              ],
+              [
+                -9.3,
+                43
+              ],
+              [
+                -5,
+                48.5
+              ],
+              [
+                2,
+                51
+              ],
+              [
+                4.3,
+                51.9
+              ]
+            ],
+            "color": "accent",
+            "drawFrom": 0.05,
+            "drawTo": 0.55
+          }
+        ],
+        "markers": [
+          {
+            "at": [
+              32.35,
+              30.6
+            ],
+            "label": "≈30% of container traffic",
+            "color": "accent",
+            "pulse": true
+          }
+        ]
+      },
+      "visualBrief": "Harita: Asya–Avrupa rotası Süveyş'e yakınlaşıyor",
+      "claimIds": [
+        "c-suez-share"
+      ]
+    },
+    {
+      "id": "s19",
+      "type": "narration",
+      "narration": "On the morning of March the twenty-third, the Ever Given was fifth in a northbound convoy of fifteen ships. When the wind pushed it into the bank, it didn't just block a ship. It blocked a schedule. Thousands of them.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/nasa-PIA02661.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Takılı geminin uzaydan görüntüsü",
+      "visualKeywords": [
+        "Ever Given Suez"
+      ],
+      "claimIds": [
+        "c-wind-sandstorm",
+        "c-grounding-date",
+        "c-convoys"
+      ]
+    },
+    {
+      "id": "s20",
+      "type": "narration",
+      "narration": "The ship's charterer blamed a sudden, strong wind. The head of the canal authority suggested human error might have played a part as well. Either way, the result was the same.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/nasa-as07-11-2008.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Kanal ve çöl",
+      "visualKeywords": [
+        "Suez Canal"
+      ],
+      "claimIds": [
+        "c-wind-sandstorm",
+        "c-cause-debated"
+      ]
+    },
+    {
+      "id": "s21",
+      "type": "narration",
+      "narration": "Behind the Ever Given, the queue kept growing. By the time it was over, more than four hundred ships had been left waiting at the two ends of the canal.",
+      "visual": {
+        "kind": "stat",
+        "value": "400+",
+        "label": "ships left waiting",
+        "background": "assets/images/nasa-PIA24553.jpg"
+      },
+      "visualBrief": "Rakam kartı: 400+ gemi (arka planda bekleyen gemiler)",
+      "visualKeywords": [
+        "Suez Canal ship traffic"
+      ],
+      "claimIds": [
+        "c-ships-waiting"
+      ]
+    },
+    {
+      "id": "s22",
+      "type": "narration",
+      "narration": "Lloyd's List estimated that around nine point six billion dollars' worth of goods was being held up for every day the canal stayed shut. That isn't money that vanished. It's trade that simply stopped moving.",
+      "visual": {
+        "kind": "stat",
+        "value": "$9.6B",
+        "label": "of goods held up — per day"
+      },
+      "visualBrief": "Rakam kartı: 9,6 milyar $ / gün",
+      "claimIds": [
+        "c-96bn-per-day"
+      ]
+    },
+    {
+      "id": "s23",
+      "type": "narration",
+      "narration": "Freeing the ship took dredgers, diggers and more than a dozen tugboats. Crews pulled around thirty thousand cubic metres of sand out from under the bow.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2010645973.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Römorkörler / kurtarma",
+      "visualKeywords": [
+        "tugboat"
+      ],
+      "claimIds": [
+        "c-salvage"
+      ]
+    },
+    {
+      "id": "s24",
+      "type": "narration",
+      "narration": "In the end, the tide helped. On March the twenty-ninth, the peak of a high tide lifted the ship just enough for the tugs to drag it free. That evening, traffic started moving again.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/nasa-sl3-122-2620.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Kanal, açılan trafik",
+      "visualKeywords": [
+        "Suez Canal"
+      ],
+      "claimIds": [
+        "c-salvage",
+        "c-six-days"
+      ]
+    },
+    {
+      "id": "s25",
+      "type": "narration",
+      "narration": "But the queue didn't disappear when the ship did. It took until April the third to clear the backlog.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/nasa-PIA24553.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Kurtarmadan sonra kanalda biriken gemiler (PIA24553)",
+      "visualKeywords": [
+        "Ever Given Suez"
+      ],
+      "claimIds": [
+        "c-ships-waiting"
+      ]
+    },
+    {
+      "id": "s25b",
+      "type": "narration",
+      "narration": "And when the ships finally got through, they didn't arrive gently. They arrived together. Ports like Rotterdam and Antwerp, already stretched by the pandemic, suddenly had a wave of delayed ships to deal with all at once. The congestion lasted for months.",
+      "visual": {
+        "kind": "map",
+        "view": {
+          "center": [
+            32.35,
+            30.6
+          ],
+          "zoom": 6
+        },
+        "viewEnd": {
+          "center": [
+            12,
+            45
+          ],
+          "zoom": 3.2
+        },
+        "routes": [
+          {
+            "points": [
+              [
+                32.35,
+                30.6
+              ],
+              [
+                32.3,
+                31.3
+              ],
+              [
+                28,
+                33.5
+              ],
+              [
+                15,
+                36
+              ],
+              [
+                5,
+                37.5
+              ],
+              [
+                -6,
+                36
+              ],
+              [
+                -9.5,
+                38.5
+              ],
+              [
+                -9.3,
+                43
+              ],
+              [
+                -5,
+                48.5
+              ],
+              [
+                2,
+                51
+              ],
+              [
+                4.3,
+                51.9
+              ]
+            ],
+            "color": "alert",
+            "drawFrom": 0.1,
+            "drawTo": 0.8
+          }
+        ],
+        "markers": [
+          {
+            "at": [
+              4.3,
+              51.9
+            ],
+            "label": "Rotterdam",
+            "color": "alert",
+            "pulse": true
+          },
+          {
+            "at": [
+              4.4,
+              51.2
+            ],
+            "label": "Antwerp",
+            "color": "alert"
+          }
+        ]
+      },
+      "visualBrief": "Harita: Süveyş'ten Avrupa limanlarına gecikmiş gemi dalgası",
+      "claimIds": [
+        "c-europe-wave"
+      ]
+    },
+    {
+      "id": "s26",
+      "type": "narration",
+      "narration": "And the Ever Given itself? Egypt seized it, asking for around nine hundred and sixteen million dollars in compensation. It wasn't allowed to leave until July, after a settlement whose terms were never made public.",
+      "visual": {
+        "kind": "stat",
+        "value": "$916M",
+        "label": "Egypt's initial compensation demand"
+      },
+      "visualBrief": "Rakam kartı: 916 milyon $",
+      "claimIds": [
+        "c-seizure"
+      ]
+    },
+    {
+      "id": "s27",
+      "type": "narration",
+      "narration": "Here's the uncomfortable part. The Ever Given didn't expose a broken system. It exposed a system working exactly the way it was designed to.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/nasa-iss030e112823.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Gece Dünya / ağ",
+      "visualKeywords": [
+        "Earth at night"
+      ]
+    },
+    {
+      "id": "s28",
+      "type": "narration",
+      "narration": "Cheap boxes. Giant ships. Tight schedules. A few narrow passages. Each choice made sense on its own. Together, they made the world incredibly efficient, and surprisingly fragile.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017880859.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Konteyner gemisi / liman",
+      "visualKeywords": [
+        "container ship"
+      ]
+    },
+    {
+      "id": "s28b",
+      "type": "narration",
+      "narration": "None of this was a secret to the people who run global shipping. Building in slack costs money. Extra ships, extra warehouses, extra routes. In a business where margins are thin, the cheapest option usually wins. Right up until the day it doesn't.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017880469.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Liman vinçleri, konteyner istifleri",
+      "visualKeywords": [
+        "container port cranes"
+      ]
+    },
+    {
+      "id": "s29",
+      "type": "narration",
+      "narration": "It didn't take long for that lesson to come back. From late 2023, after attacks on ships in the Red Sea, many shipping lines stopped using the canal altogether. They sent their ships the long way, around Africa's Cape of Good Hope.",
+      "visual": {
+        "kind": "map",
+        "view": {
+          "center": [
+            30,
+            5
+          ],
+          "zoom": 1.5
+        },
+        "routes": [
+          {
+            "points": [
+              [
+                121.5,
+                31.2
+              ],
+              [
+                114,
+                22
+              ],
+              [
+                105,
+                9
+              ],
+              [
+                103.8,
+                1.3
+              ],
+              [
+                95,
+                5.8
+              ],
+              [
+                80,
+                6
+              ],
+              [
+                60,
+                13
+              ],
+              [
+                48,
+                12.5
+              ],
+              [
+                43.3,
+                12.6
+              ],
+              [
+                38,
+                20
+              ],
+              [
+                33.5,
+                28.5
+              ],
+              [
+                32.5,
+                29.9
+              ],
+              [
+                32.35,
+                30.6
+              ],
+              [
+                32.3,
+                31.3
+              ],
+              [
+                28,
+                33.5
+              ],
+              [
+                15,
+                36
+              ],
+              [
+                5,
+                37.5
+              ],
+              [
+                -6,
+                36
+              ],
+              [
+                -9.5,
+                38.5
+              ],
+              [
+                -9.3,
+                43
+              ],
+              [
+                -5,
+                48.5
+              ],
+              [
+                2,
+                51
+              ],
+              [
+                4.3,
+                51.9
+              ]
+            ],
+            "color": "muted",
+            "drawFrom": 0,
+            "drawTo": 0.3
+          },
+          {
+            "points": [
+              [
+                121.5,
+                31.2
+              ],
+              [
+                114,
+                22
+              ],
+              [
+                105,
+                9
+              ],
+              [
+                103.8,
+                1.3
+              ],
+              [
+                95,
+                5.8
+              ],
+              [
+                80,
+                0
+              ],
+              [
+                60,
+                -15
+              ],
+              [
+                40,
+                -30
+              ],
+              [
+                25,
+                -36.5
+              ],
+              [
+                18.5,
+                -35
+              ],
+              [
+                12,
+                -25
+              ],
+              [
+                5,
+                -5
+              ],
+              [
+                -15,
+                10
+              ],
+              [
+                -20,
+                25
+              ],
+              [
+                -12,
+                38
+              ],
+              [
+                -9.3,
+                43
+              ],
+              [
+                -5,
+                48.5
+              ],
+              [
+                2,
+                51
+              ],
+              [
+                4.3,
+                51.9
+              ]
+            ],
+            "color": "alert",
+            "drawFrom": 0.35,
+            "drawTo": 0.95
+          }
+        ],
+        "markers": [
+          {
+            "at": [
+              42.5,
+              15
+            ],
+            "label": "Red Sea",
+            "color": "alert",
+            "pulse": true
+          },
+          {
+            "at": [
+              18.5,
+              -34.4
+            ],
+            "label": "Cape of Good Hope",
+            "color": "accent"
+          }
+        ]
+      },
+      "visualBrief": "Harita: Süveyş rotası sönükleşir, Ümit Burnu rotası çizilir",
+      "claimIds": [
+        "c-red-sea-2024"
+      ]
+    },
+    {
+      "id": "s30",
+      "type": "narration",
+      "narration": "By early 2024, UNCTAD estimated that traffic through the Suez Canal had fallen forty-two percent from its peak. This time, no ship was stuck. The route had simply become too risky.",
+      "visual": {
+        "kind": "stat",
+        "value": "−42%",
+        "label": "Suez Canal transits · early 2024"
+      },
+      "visualBrief": "Rakam kartı: −%42",
+      "claimIds": [
+        "c-red-sea-2024"
+      ]
+    },
+    {
+      "id": "s31",
+      "type": "narration",
+      "narration": "So the next time something you ordered shows up a few days late, or a price creeps up for no obvious reason, think about the box it came in.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2016632870.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Konteyner limanı",
+      "visualKeywords": [
+        "containers port"
+      ]
+    },
+    {
+      "id": "s32",
+      "type": "narration",
+      "narration": "Somewhere along the way, it almost certainly passed through one of a handful of narrow places. A canal. A strait. A single crowded port.",
+      "visual": {
+        "kind": "map",
+        "view": {
+          "center": [
+            45,
+            15
+          ],
+          "zoom": 1.4
+        },
+        "markers": [
+          {
+            "at": [
+              32.35,
+              30.6
+            ],
+            "label": "Suez",
+            "color": "accent",
+            "pulse": true
+          },
+          {
+            "at": [
+              43.3,
+              12.6
+            ],
+            "label": "Bab el-Mandeb",
+            "color": "accent"
+          },
+          {
+            "at": [
+              103.8,
+              1.3
+            ],
+            "label": "Strait of Malacca",
+            "color": "accent"
+          },
+          {
+            "at": [
+              -79.7,
+              9.1
+            ],
+            "label": "Panama Canal",
+            "color": "accent"
+          },
+          {
+            "at": [
+              56.3,
+              26.6
+            ],
+            "label": "Strait of Hormuz",
+            "color": "accent"
+          }
+        ]
+      },
+      "visualBrief": "Harita: dünyadaki darboğazlar"
+    },
+    {
+      "id": "s33",
+      "type": "narration",
+      "narration": "Most days, you'll never notice them. That's the whole point. Hidden systems only become visible when they fail.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/nasa-iss070e034694.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Süveyş'in uzaydan görüntüsü (kapanış)",
+      "visualKeywords": [
+        "Suez Canal"
+      ]
+    },
+    {
+      "id": "s34",
+      "type": "title",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "color"
+      },
+      "onScreenText": "HIDDEN SYSTEMS"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "short-01",
+      "title": "One Ship Froze World Trade",
+      "hook": "One ship. Six days.",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "s01",
+          "focus": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        },
+        {
+          "sceneId": "s02",
+          "focus": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        },
+        {
+          "sceneId": "s03"
+        },
+        {
+          "sceneId": "s22"
+        }
+      ]
+    },
+    {
+      "id": "short-02",
+      "title": "The Box That Rebuilt the World",
+      "hook": "58 boxes changed everything.",
+      "layout": "split",
+      "segments": [
+        {
+          "sceneId": "s10"
+        },
+        {
+          "sceneId": "s11"
+        },
+        {
+          "sceneId": "s12"
+        },
+        {
+          "sceneId": "s13"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "id": "coffee-rent",
+  "title": "Why Your Coffee Is So Expensive",
+  "language": "en",
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "nPczCjzI2devNBz1zQrb"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "type": "narration",
+      "narration": "At London's Waterloo station, a coffee bar sits right where the passengers come out. About seventy-four million a year.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2016815573.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Waterloo istasyonu / kalabalık tren istasyonu",
+      "visualKeywords": [
+        "Waterloo station London"
+      ],
+      "claimIds": [
+        "c-waterloo"
+      ]
+    },
+    {
+      "id": "s02",
+      "type": "narration",
+      "narration": "Its coffee costs more than the same cup down the street. Is the coffee company getting rich? Economist Tim Harford says, mostly, no.",
+      "visual": {
+        "kind": "stat",
+        "value": "SAME CUP",
+        "label": "different price, a few streets away"
+      },
+      "visualBrief": "Rakam kartı: SAME CUP",
+      "visualKeywords": [
+        "coffee counter"
+      ],
+      "claimIds": [
+        "c-waterloo",
+        "c-harford-book"
+      ]
+    },
+    {
+      "id": "s03",
+      "type": "narration",
+      "narration": "That spot is scarce, and lots of coffee companies want it.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2016811280.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Kalabalık yolcular",
+      "visualKeywords": [
+        "commuters crowd station"
+      ],
+      "claimIds": [
+        "c-rent"
+      ]
+    },
+    {
+      "id": "s04",
+      "type": "narration",
+      "narration": "If the rent left a fat profit, a rival would offer the landlord a bit more. So the rent climbs, until most of the extra money goes to whoever owns the spot.",
+      "visual": {
+        "kind": "stat",
+        "value": "RENT",
+        "label": "where the extra money goes",
+        "background": "assets/images/loc-2016811813.jpg"
+      },
+      "visualBrief": "Rakam kartı: kira",
+      "claimIds": [
+        "c-rent"
+      ]
+    },
+    {
+      "id": "s05",
+      "type": "narration",
+      "narration": "At Waterloo, that was Network Rail.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2016824066.jpg",
+        "motion": "pan-left"
+      },
+      "visualBrief": "İstasyon salonu",
+      "visualKeywords": [
+        "railway station concourse"
+      ],
+      "claimIds": [
+        "c-landlord"
+      ]
+    },
+    {
+      "id": "s06",
+      "type": "narration",
+      "narration": "So part of that pricey latte pays for the ground you're standing on.",
+      "visual": {
+        "kind": "stat",
+        "value": "LOCATION",
+        "label": "what part of the price really pays for",
+        "background": "assets/images/loc-2016824062.jpg"
+      },
+      "visualBrief": "Rakam kartı: LOCATION (arka planda istasyon)",
+      "visualKeywords": [
+        "coffee cup"
+      ],
+      "claimIds": [
+        "c-scarcity"
+      ]
+    },
+    {
+      "id": "s07",
+      "type": "narration",
+      "narration": "The hidden system isn't greed. It's scarcity, rented out by whoever owns it.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2016815573.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "İstasyon",
+      "visualKeywords": [
+        "train station"
+      ],
+      "claimIds": [
+        "c-scarcity"
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "id": "short-01",
+      "title": "Why Your Coffee Is So Expensive",
+      "hook": "You're not paying for the coffee.",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "s01"
+        },
+        {
+          "sceneId": "s02"
+        },
+        {
+          "sceneId": "s03"
+        },
+        {
+          "sceneId": "s04"
+        },
+        {
+          "sceneId": "s05"
+        },
+        {
+          "sceneId": "s06"
+        },
+        {
+          "sceneId": "s07"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "id": "teacher-cheating",
+  "title": "The System That Rewards Cheating",
+  "language": "en",
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "nPczCjzI2devNBz1zQrb"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "type": "narration",
+      "narration": "In 1996, Chicago's public schools raised the stakes on standardized tests.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017765906.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Sınıf / sınav",
+      "visualKeywords": [
+        "classroom students test"
+      ],
+      "claimIds": [
+        "c-1996"
+      ]
+    },
+    {
+      "id": "s02",
+      "type": "narration",
+      "narration": "Low scores could put a school on probation, cost staff their jobs, and hold pupils back a year.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017822593.jpg",
+        "motion": "zoom-in",
+        "focus": {
+          "x": 0.5,
+          "y": 0.85
+        }
+      },
+      "visualBrief": "Okul binası",
+      "visualKeywords": [
+        "school building"
+      ],
+      "claimIds": [
+        "c-stakes"
+      ]
+    },
+    {
+      "id": "s03",
+      "type": "narration",
+      "narration": "Economists Brian Jacob and Steven Levitt then checked the answer sheets. Every answer, from every pupil, for eight years.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017800831.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Sınav kâğıtları / kurşun kalem",
+      "visualKeywords": [
+        "students writing exam"
+      ],
+      "claimIds": [
+        "c-data"
+      ]
+    },
+    {
+      "id": "s04",
+      "type": "narration",
+      "narration": "They hunted for patterns that shouldn't exist. Whole classes giving the same string of answers. Kids getting hard questions right, and easy ones wrong.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017800841.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Sıralar, öğrenciler yazıyor",
+      "visualKeywords": [
+        "school desks pupils"
+      ],
+      "claimIds": [
+        "c-patterns"
+      ]
+    },
+    {
+      "id": "s05",
+      "type": "narration",
+      "narration": "Their estimate: in at least four to five percent of classrooms, adults were cheating. Every year.",
+      "visual": {
+        "kind": "stat",
+        "value": "4–5%",
+        "label": "of classrooms with serious cheating, every year",
+        "background": "assets/images/loc-2017765906.jpg"
+      },
+      "visualBrief": "Rakam kartı: 4–5%",
+      "claimIds": [
+        "c-estimate"
+      ]
+    },
+    {
+      "id": "s06",
+      "type": "narration",
+      "narration": "In 2002, flagged classrooms were retested, with someone watching. Their scores fell by more than a full grade.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017800833.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Gözetimli sınav / öğretmen",
+      "visualKeywords": [
+        "teacher classroom"
+      ],
+      "claimIds": [
+        "c-retest"
+      ]
+    },
+    {
+      "id": "s07",
+      "type": "narration",
+      "narration": "Reward the number, and some people will change the number, not the learning.",
+      "visual": {
+        "kind": "stat",
+        "value": "THE NUMBER",
+        "label": "what the system rewards"
+      },
+      "visualBrief": "Rakam kartı: THE NUMBER",
+      "visualKeywords": [
+        "blackboard"
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "id": "short-01",
+      "title": "The System That Rewards Cheating",
+      "hook": "The answer sheets gave them away.",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "s01"
+        },
+        {
+          "sceneId": "s02"
+        },
+        {
+          "sceneId": "s03"
+        },
+        {
+          "sceneId": "s04"
+        },
+        {
+          "sceneId": "s05"
+        },
+        {
+          "sceneId": "s06"
+        },
+        {
+          "sceneId": "s07"
+        }
+      ]
+    }
+  ]
+}

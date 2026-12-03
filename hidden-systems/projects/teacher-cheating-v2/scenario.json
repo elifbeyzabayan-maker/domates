@@ -1,0 +1,174 @@
+{
+  "id": "teacher-cheating-v2",
+  "title": "The System That Rewards Cheating",
+  "language": "en",
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "iP95p4xoKVk53GoZ742B"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "type": "narration",
+      "narration": "Teachers were changing their students' answers. The answer sheets gave them away.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017800831.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Sınıfta öğrenciler",
+      "claimIds": [
+        "c-estimate",
+        "c-patterns"
+      ]
+    },
+    {
+      "id": "s02",
+      "type": "narration",
+      "narration": "Chicago, 1996. Test scores suddenly decided whether schools were punished.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017822593.jpg",
+        "motion": "zoom-in",
+        "focus": {
+          "x": 0.5,
+          "y": 0.85
+        }
+      },
+      "visualBrief": "Okul binası",
+      "claimIds": [
+        "c-1996",
+        "c-stakes"
+      ]
+    },
+    {
+      "id": "s03",
+      "type": "narration",
+      "narration": "Economists Brian Jacob and Steven Levitt checked the answer sheets.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017765906.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Sınıf",
+      "claimIds": [
+        "c-data"
+      ]
+    },
+    {
+      "id": "s04",
+      "type": "narration",
+      "narration": "Whole classes with the same string of answers.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017800841.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Kara tahta",
+      "claimIds": [
+        "c-patterns"
+      ]
+    },
+    {
+      "id": "s05",
+      "type": "narration",
+      "narration": "Kids getting hard questions right, and easy ones wrong.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017800833.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Sınıf ve öğretmen",
+      "claimIds": [
+        "c-patterns"
+      ]
+    },
+    {
+      "id": "s06",
+      "type": "narration",
+      "narration": "At least four to five percent of classrooms. Every year.",
+      "visual": {
+        "kind": "stat",
+        "value": "4–5%",
+        "label": "of classrooms with serious cheating, every year",
+        "background": "assets/images/loc-2017765906.jpg"
+      },
+      "visualBrief": "Rakam kartı: 4–5%",
+      "claimIds": [
+        "c-estimate"
+      ]
+    },
+    {
+      "id": "s07",
+      "type": "narration",
+      "narration": "On a supervised retest, those classes dropped by more than a full grade.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017800831.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "Sınıf",
+      "claimIds": [
+        "c-retest"
+      ]
+    },
+    {
+      "id": "s08",
+      "type": "narration",
+      "narration": "Reward the number, and people change the number.",
+      "visual": {
+        "kind": "stat",
+        "value": "THE NUMBER",
+        "label": "what the system rewards"
+      },
+      "visualBrief": "Rakam kartı: THE NUMBER"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "short-01",
+      "title": "The System That Rewards Cheating",
+      "hook": "Teachers were cheating.",
+      "layout": "center-crop",
+      "captionPosition": "bottom",
+      "segments": [
+        {
+          "sceneId": "s01",
+          "trimEnd": 0.35
+        },
+        {
+          "sceneId": "s02",
+          "trimEnd": 0.35
+        },
+        {
+          "sceneId": "s03",
+          "trimEnd": 0.35
+        },
+        {
+          "sceneId": "s04",
+          "trimEnd": 0.35
+        },
+        {
+          "sceneId": "s05",
+          "trimEnd": 0.35
+        },
+        {
+          "sceneId": "s06",
+          "trimEnd": 0.35
+        },
+        {
+          "sceneId": "s07",
+          "trimEnd": 0.35
+        },
+        {
+          "sceneId": "s08",
+          "trimEnd": 0.35
+        }
+      ]
+    }
+  ],
+  "sound": {
+    "music": "curious",
+    "sfx": true
+  }
+}

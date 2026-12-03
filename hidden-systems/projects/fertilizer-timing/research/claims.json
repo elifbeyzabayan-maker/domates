@@ -1,0 +1,57 @@
+{
+  "claims": [
+    {
+      "id": "c-returns",
+      "text": "Field trials on farmers' own plots in Busia, western Kenya, found that using fertilizer in appropriate amounts gave estimated annualized returns of about 70 percent.",
+      "sourceIds": [
+        "src-dkr-2008",
+        "src-nber-w15131"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-base",
+      "text": "Despite this, most farmers did not use fertilizer: in the study's comparison group, only about a quarter (24–26 percent) used it in a given season.",
+      "sourceIds": [
+        "src-jpal-safi",
+        "src-dkr-aer"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-timing",
+      "text": "The researchers' explanation is procrastination: farmers have cash right after harvest, but fertilizer is needed later; many postpone the purchase and end up not buying.",
+      "sourceIds": [
+        "src-dkr-aer",
+        "src-nber-w15131"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-safi",
+      "text": "In the SAFI programme, an officer visited 1,230-farmer study participants right after harvest and offered a fertilizer voucher at the regular price, with free delivery later in the season.",
+      "sourceIds": [
+        "src-jpal-safi",
+        "src-dkr-aer"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-effect",
+      "text": "The offer raised fertilizer use by 14 percentage points in the first season (from 24) and 18 percentage points in the second (from 26), a 69 percent increase; the same offer made later in the season had no significant effect.",
+      "sourceIds": [
+        "src-jpal-safi",
+        "src-dkr-aer"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-poor-econ",
+      "text": "Banerjee and Duflo discuss these fertilizer experiments in Poor Economics (2011), on why poor people can stay poor.",
+      "sourceIds": [
+        "src-npr-poor-econ"
+      ],
+      "status": "supported"
+    }
+  ]
+}

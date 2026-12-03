@@ -1,0 +1,245 @@
+{
+  "sources": [
+    {
+      "id": "src-orwell-af-ch02",
+      "url": "https://www.marxists.org/subject/art/literature/children/texts/orwell/animal-farm/ch02.htm",
+      "title": "Animal Farm, Chapter II (George Orwell, 1945)",
+      "publisher": "Marxists Internet Archive (text of the novel)",
+      "publishedAt": "1945-08-17",
+      "accessedAt": "2026-11-30",
+      "type": "book",
+      "notes": "Romanın metni. Oturum ağından erişilemedi; alıntılar arama sonuçları ve aşağıdaki çalışma kılavuzlarıyla çapraz doğrulandı."
+    },
+    {
+      "id": "src-orwell-af-ch08",
+      "url": "https://www.marxists.org/subject/art/literature/children/texts/orwell/animal-farm/ch08.htm",
+      "title": "Animal Farm, Chapter VIII (George Orwell, 1945)",
+      "publisher": "Marxists Internet Archive (text of the novel)",
+      "publishedAt": "1945-08-17",
+      "accessedAt": "2026-11-30",
+      "type": "book",
+      "notes": "Aynı not"
+    },
+    {
+      "id": "src-orwell-af-ch10",
+      "url": "https://www.marxists.org/subject/art/literature/children/texts/orwell/animal-farm/ch10.htm",
+      "title": "Animal Farm, Chapter X (George Orwell, 1945)",
+      "publisher": "Marxists Internet Archive (text of the novel)",
+      "publishedAt": "1945-08-17",
+      "accessedAt": "2026-11-30",
+      "type": "book",
+      "notes": "Aynı not"
+    },
+    {
+      "id": "src-penguin-af",
+      "url": "https://www.penguin.co.uk/books/1042943/animal-farm/",
+      "title": "Animal Farm by George Orwell",
+      "publisher": "Penguin Books UK",
+      "publishedAt": "undated",
+      "accessedAt": "2026-11-30",
+      "type": "other",
+      "notes": "Yayın tarihi, reddeden yayıncılar, Bakanlık yetkilisi"
+    },
+    {
+      "id": "src-wiki-af",
+      "url": "https://en.wikipedia.org/wiki/Animal_Farm",
+      "title": "Animal Farm",
+      "publisher": "Wikipedia",
+      "publishedAt": "undated",
+      "accessedAt": "2026-11-30",
+      "type": "other",
+      "notes": "Yayın geçmişi, 'A Fairy Story' alt başlığı, 4.500 baskı; birincil kaynaklarla eşleştirildi"
+    },
+    {
+      "id": "src-cityam-af",
+      "url": "https://www.cityam.com/on-this-day-animal-farm-is-published/",
+      "title": "On this day: Animal Farm is published",
+      "publisher": "City A.M.",
+      "publishedAt": "undated",
+      "accessedAt": "2026-11-30",
+      "type": "news"
+    },
+    {
+      "id": "src-ucl-cape-letter",
+      "url": "https://archives.ucl.ac.uk/CalmView/rdf/catalog/ORWELL/H/1/34",
+      "title": "Letter from Jonathan Cape to Leonard Moore, 16 June 1944 (Orwell Archive)",
+      "publisher": "UCL Special Collections",
+      "publishedAt": "1944-06-16",
+      "accessedAt": "2026-11-30",
+      "type": "documentation"
+    },
+    {
+      "id": "src-openculture-eliot",
+      "url": "https://www.openculture.com/2013/11/t-s-eliot-rejects-george-orwells-animal-farm.html",
+      "title": "T.S. Eliot Rejects George Orwell's Animal Farm",
+      "publisher": "Open Culture",
+      "publishedAt": "2013-11",
+      "accessedAt": "2026-11-30",
+      "type": "news",
+      "notes": "Mektubun tarihi 13 Temmuz 1944; British Library dijitalleştirdi"
+    },
+    {
+      "id": "src-hnn-eliot",
+      "url": "https://www.historynewsnetwork.org/article/71687",
+      "title": "TS Eliot's snort of rejection for Animal Farm",
+      "publisher": "History News Network",
+      "publishedAt": "undated",
+      "accessedAt": "2026-11-30",
+      "type": "news"
+    },
+    {
+      "id": "src-orwellfoundation-preface",
+      "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/books-by-orwell/animal-farm/preface-to-the-ukrainian-edition-of-animal-farm-by-george-orwell/",
+      "title": "Preface to the Ukrainian Edition of Animal Farm",
+      "publisher": "The Orwell Foundation",
+      "publishedAt": "1947-03",
+      "accessedAt": "2026-11-30",
+      "type": "documentation",
+      "notes": "İngilizce asıl metin kayıp; Ukraynacadan geri çeviri"
+    },
+    {
+      "id": "src-litcharts-ch2",
+      "url": "https://www.litcharts.com/lit/animal-farm/chapter-2",
+      "title": "Animal Farm Chapter 2 Summary & Analysis",
+      "publisher": "LitCharts",
+      "publishedAt": "undated",
+      "accessedAt": "2026-11-30",
+      "type": "other"
+    },
+    {
+      "id": "src-litcharts-ch6",
+      "url": "https://www.litcharts.com/lit/animal-farm/chapter-6",
+      "title": "Animal Farm Chapter 6 Summary & Analysis",
+      "publisher": "LitCharts",
+      "publishedAt": "undated",
+      "accessedAt": "2026-11-30",
+      "type": "other"
+    },
+    {
+      "id": "src-litcharts-ch8",
+      "url": "https://www.litcharts.com/lit/animal-farm/chapter-8",
+      "title": "Animal Farm Chapter 8 Summary & Analysis",
+      "publisher": "LitCharts",
+      "publishedAt": "undated",
+      "accessedAt": "2026-11-30",
+      "type": "other"
+    },
+    {
+      "id": "src-litcharts-ch10",
+      "url": "https://www.litcharts.com/lit/animal-farm/chapter-10",
+      "title": "Animal Farm Chapter 10 Summary & Analysis",
+      "publisher": "LitCharts",
+      "publishedAt": "undated",
+      "accessedAt": "2026-11-30",
+      "type": "other"
+    },
+    {
+      "id": "src-litcharts-boxer",
+      "url": "https://www.litcharts.com/lit/animal-farm/characters/boxer",
+      "title": "Boxer Character Analysis",
+      "publisher": "LitCharts",
+      "publishedAt": "undated",
+      "accessedAt": "2026-11-30",
+      "type": "other"
+    },
+    {
+      "id": "src-litcharts-boxer-death",
+      "url": "https://www.litcharts.com/lit/animal-farm/questions/how-does-boxer-die",
+      "title": "How does Boxer die?",
+      "publisher": "LitCharts",
+      "publishedAt": "undated",
+      "accessedAt": "2026-11-30",
+      "type": "other"
+    },
+    {
+      "id": "src-shmoop-rules",
+      "url": "https://www.shmoop.com/study-guides/literature/animal-farm/quotes/rules-and-order",
+      "title": "Animal Farm Rules and Order Quotes",
+      "publisher": "Shmoop",
+      "publishedAt": "undated",
+      "accessedAt": "2026-11-30",
+      "type": "other"
+    },
+    {
+      "id": "src-shmoop-squealer",
+      "url": "https://www.shmoop.com/study-guides/animal-farm/squealer-pig.html",
+      "title": "Squealer (a pig)",
+      "publisher": "Shmoop",
+      "publishedAt": "undated",
+      "accessedAt": "2026-11-30",
+      "type": "other"
+    },
+    {
+      "id": "src-sparknotes-ch3",
+      "url": "https://www.sparknotes.com/lit/animalfarm/section3/",
+      "title": "Animal Farm: Chapter III",
+      "publisher": "SparkNotes",
+      "publishedAt": "undated",
+      "accessedAt": "2026-11-30",
+      "type": "other"
+    },
+    {
+      "id": "src-sparknotes-ch8",
+      "url": "https://www.sparknotes.com/lit/animalfarm/section8/",
+      "title": "Animal Farm: Chapter VIII",
+      "publisher": "SparkNotes",
+      "publishedAt": "undated",
+      "accessedAt": "2026-11-30",
+      "type": "other"
+    },
+    {
+      "id": "src-sparknotes-ch9",
+      "url": "https://www.sparknotes.com/lit/animalfarm/section9/",
+      "title": "Animal Farm: Chapter IX",
+      "publisher": "SparkNotes",
+      "publishedAt": "undated",
+      "accessedAt": "2026-11-30",
+      "type": "other"
+    },
+    {
+      "id": "src-sparknotes-ch10",
+      "url": "https://www.sparknotes.com/lit/animalfarm/section10/",
+      "title": "Animal Farm: Chapter X",
+      "publisher": "SparkNotes",
+      "publishedAt": "undated",
+      "accessedAt": "2026-11-30",
+      "type": "other"
+    },
+    {
+      "id": "src-historyhit-ch10",
+      "url": "https://www.historyhit.com/culture/animal-farm-chapter-10/",
+      "title": "Animal Farm by George Orwell – Chapter 10 with Summary",
+      "publisher": "History Hit",
+      "publishedAt": "undated",
+      "accessedAt": "2026-11-30",
+      "type": "other"
+    },
+    {
+      "id": "src-savemyexams-quotes",
+      "url": "https://www.savemyexams.com/gcse/english-literature/aqa/17/revision-notes/3-modern-texts/animal-farm/animal-farm-key-quotations/",
+      "title": "Animal Farm: Key Quotations",
+      "publisher": "Save My Exams",
+      "publishedAt": "undated",
+      "accessedAt": "2026-11-30",
+      "type": "other"
+    },
+    {
+      "id": "src-interestinglit-quotes",
+      "url": "https://interestingliterature.com/2021/06/animal-farm-key-quotes-meaning-explained/",
+      "title": "Animal Farm: Key Quotes, Meaning Explained",
+      "publisher": "Interesting Literature",
+      "publishedAt": "2021-06",
+      "accessedAt": "2026-11-30",
+      "type": "other"
+    },
+    {
+      "id": "src-wiki-squealer",
+      "url": "https://en.wikipedia.org/wiki/Squealer_(Animal_Farm)",
+      "title": "Squealer (Animal Farm)",
+      "publisher": "Wikipedia",
+      "publishedAt": "undated",
+      "accessedAt": "2026-11-30",
+      "type": "other"
+    }
+  ]
+}

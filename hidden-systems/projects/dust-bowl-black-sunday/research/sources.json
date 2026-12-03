@@ -1,0 +1,239 @@
+{
+  "sources": [
+    {
+      "id": "src-nws-oun",
+      "url": "https://www.weather.gov/oun/events-19350414",
+      "title": "Black Sunday — April 14, 1935",
+      "publisher": "National Weather Service, Norman OK",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-01",
+      "type": "government"
+    },
+    {
+      "id": "src-wiki-blacksunday",
+      "url": "https://en.wikipedia.org/wiki/Black_Sunday_(storm)",
+      "title": "Black Sunday (storm)",
+      "publisher": "Wikipedia",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-01",
+      "type": "other",
+      "notes": "Birincil kaynaklarla eşleştirildi"
+    },
+    {
+      "id": "src-pbs-blacksunday",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/dust-bowl-black-sunday",
+      "title": "Black Sunday",
+      "publisher": "PBS American Experience",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-01",
+      "type": "documentation"
+    },
+    {
+      "id": "src-mesonet",
+      "url": "https://m.mesonet.org/news/black-sunday-remembered",
+      "title": "Black Sunday Remembered",
+      "publisher": "Oklahoma Mesonet",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-01",
+      "type": "government"
+    },
+    {
+      "id": "src-history-blacksunday",
+      "url": "https://www.history.com/this-day-in-history/april-14/a-major-dust-bowl-storm-strikes",
+      "title": "A major Dust Bowl storm strikes",
+      "publisher": "HISTORY.com",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-01",
+      "type": "news"
+    },
+    {
+      "id": "src-wiki-dustbowl",
+      "url": "https://en.wikipedia.org/wiki/Dust_Bowl",
+      "title": "Dust Bowl",
+      "publisher": "Wikipedia",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-01",
+      "type": "other"
+    },
+    {
+      "id": "src-farmdoc-2019",
+      "url": "https://farmdocdaily.illinois.edu/2019/10/the-conservation-question-part-2-lessons-written-in-dust.html",
+      "title": "The Conservation Question, Part 2: Lessons Written in Dust",
+      "publisher": "farmdoc daily, University of Illinois",
+      "publishedAt": "2019-10",
+      "accessedAt": "2026-12-01",
+      "type": "academic"
+    },
+    {
+      "id": "src-history-dustbowl",
+      "url": "https://www.history.com/topics/great-depression/dust-bowl",
+      "title": "Dust Bowl",
+      "publisher": "HISTORY.com",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-01",
+      "type": "news"
+    },
+    {
+      "id": "src-britannica-dustbowl",
+      "url": "https://www.britannica.com/place/Dust-Bowl",
+      "title": "Dust Bowl",
+      "publisher": "Encyclopaedia Britannica",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-01",
+      "type": "other"
+    },
+    {
+      "id": "src-history-may1934",
+      "url": "https://www.history.com/this-day-in-history/may-11/dust-storm-sweeps-from-great-plains-across-eastern-states",
+      "title": "Dust storm sweeps from Great Plains across eastern states",
+      "publisher": "HISTORY.com",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-01",
+      "type": "news"
+    },
+    {
+      "id": "src-nrcs-bennett",
+      "url": "https://www.nrcs.usda.gov/about/history/brief-history-nrcs/hugh-hammond-bennett-biography",
+      "title": "Hugh Hammond Bennett biography",
+      "publisher": "USDA Natural Resources Conservation Service",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-01",
+      "type": "government"
+    },
+    {
+      "id": "src-nrcs-history",
+      "url": "https://www.nrcs.usda.gov/about/history/brief-history-nrcs",
+      "title": "A Brief History of NRCS",
+      "publisher": "USDA Natural Resources Conservation Service",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-01",
+      "type": "government"
+    },
+    {
+      "id": "src-weta-bennett",
+      "url": "https://boundarystones.weta.org/node/75",
+      "title": "Hugh Bennett and the Perfect Storm: When the Dust Bowl Came to Washington",
+      "publisher": "WETA Boundary Stones",
+      "publishedAt": "2012-11",
+      "accessedAt": "2026-12-01",
+      "type": "news"
+    },
+    {
+      "id": "src-fdr-letter-1937",
+      "url": "https://www.presidency.ucsb.edu/documents/letter-all-state-governors-uniform-soil-conservation-law",
+      "title": "Letter to All State Governors on a Uniform Soil Conservation Law",
+      "publisher": "The American Presidency Project (UCSB)",
+      "publishedAt": "1937-02-26",
+      "accessedAt": "2026-12-01",
+      "type": "government"
+    },
+    {
+      "id": "src-pbs-exodus",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/dustbowl-mass-exodus-plains/",
+      "title": "Mass Exodus from the Plains",
+      "publisher": "PBS American Experience",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-01",
+      "type": "documentation"
+    },
+    {
+      "id": "src-nber-w22108",
+      "url": "https://www.nber.org/digest/jul16/w22108.html",
+      "title": "Tracking the Dust Bowl Migrants of the 1930s (Long & Siu)",
+      "publisher": "NBER Digest",
+      "publishedAt": "2016-07",
+      "accessedAt": "2026-12-01",
+      "type": "academic"
+    },
+    {
+      "id": "src-loc-rothstein",
+      "url": "https://blogs.loc.gov/picturethis/2016/06/land-and-lives-turned-to-dust/",
+      "title": "Land and Lives Turned to Dust",
+      "publisher": "Library of Congress, Picture This blog",
+      "publishedAt": "2016-06",
+      "accessedAt": "2026-12-01",
+      "type": "documentation"
+    },
+    {
+      "id": "src-wiki-guthrie-song",
+      "url": "https://en.wikipedia.org/wiki/So_Long,_It%27s_Been_Good_to_Know_Yuh",
+      "title": "So Long, It's Been Good to Know Yuh",
+      "publisher": "Wikipedia",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-01",
+      "type": "other"
+    },
+    {
+      "id": "src-loc-guthrie",
+      "url": "https://blogs.loc.gov/nls-music-notes/2022/07/song-stories-woody-guthries-dust-bowl-ballads/",
+      "title": "Song Stories: Woody Guthrie's Dust Bowl Ballads",
+      "publisher": "Library of Congress, NLS Music Notes",
+      "publishedAt": "2022-07",
+      "accessedAt": "2026-12-01",
+      "type": "documentation"
+    },
+    {
+      "id": "src-wiki-dustpneumonia",
+      "url": "https://en.wikipedia.org/wiki/Dust_pneumonia",
+      "title": "Dust pneumonia",
+      "publisher": "Wikipedia",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-01",
+      "type": "other"
+    },
+    {
+      "id": "src-kshs-dustbowl",
+      "url": "https://www.kansashistory.gov/kansapedia/dust-bowl/12040",
+      "title": "Dust Bowl",
+      "publisher": "Kansas Historical Society (Kansapedia)",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-01",
+      "type": "government"
+    },
+    {
+      "id": "src-archive-bennett1928",
+      "url": "https://archive.org/details/soilerosionnatio33benn",
+      "title": "Soil Erosion: A National Menace (USDA Circular No. 33, Bennett & Chapline, 1928)",
+      "publisher": "U.S. Department of Agriculture (via Internet Archive)",
+      "publishedAt": "1928",
+      "accessedAt": "2026-12-01",
+      "type": "government"
+    },
+    {
+      "id": "src-ndmc-dustbowl",
+      "url": "https://drought.unl.edu/dustbowl/",
+      "title": "The Dust Bowl",
+      "publisher": "National Drought Mitigation Center, University of Nebraska–Lincoln",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-01",
+      "type": "academic"
+    },
+    {
+      "id": "src-okhistory-soil",
+      "url": "https://www.okhistory.org/publications/enc.php?entry=SO005",
+      "title": "Soil Conservation",
+      "publisher": "Encyclopedia of Oklahoma History and Culture",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-01",
+      "type": "other"
+    },
+    {
+      "id": "src-wiki-shelterbelt",
+      "url": "https://en.wikipedia.org/wiki/Great_Plains_Shelterbelt",
+      "title": "Great Plains Shelterbelt",
+      "publisher": "Wikipedia",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-01",
+      "type": "other"
+    },
+    {
+      "id": "src-unl-shelterbelt",
+      "url": "https://news.unl.edu/article/fdr-s-great-wall-of-trees-continues-to-provide-lessons",
+      "title": "FDR's 'great wall of trees' continues to provide lessons",
+      "publisher": "University of Nebraska–Lincoln News",
+      "publishedAt": "2017-05-18",
+      "accessedAt": "2026-12-01",
+      "type": "news"
+    }
+  ]
+}
