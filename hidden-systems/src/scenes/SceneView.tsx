@@ -2,6 +2,7 @@ import React, {useMemo} from 'react';
 import {AbsoluteFill, Audio, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {Captions, type CaptionPosition} from '../components/Captions';
 import {FilmOverlay} from '../components/FilmOverlay';
+import {DustOverlay} from '../components/DustOverlay';
 import {Visual} from '../components/Visual';
 import {MAIN_CAPTION_CHARS, SHORT_CAPTION_CHARS, captionCues} from '../lib/captions';
 import type {TimelineItem} from '../lib/timing';
@@ -93,6 +94,7 @@ export const SceneView: React.FC<{
   return (
     <AbsoluteFill style={{opacity}}>
       {body}
+      {scene.overlay === 'dust' ? <DustOverlay /> : null}
       <FilmOverlay />
       {audio ? <Audio src={staticFile(audio.file)} /> : null}
     </AbsoluteFill>

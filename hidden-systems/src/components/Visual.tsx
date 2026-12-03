@@ -1,5 +1,7 @@
 import React from 'react';
-import {AbsoluteFill, Img, OffthreadVideo, interpolate, staticFile, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, Img, OffthreadVideo, Sequence, interpolate, staticFile, useCurrentFrame} from 'remotion';
+
+const isVideo = (src: string) => /\.(mp4|webm|mov)$/i.test(src);
 import type {Focus, Motion, Visual as VisualSpec} from '../schema/scenario';
 import {colors} from '../theme';
 import {FPS} from '../lib/timing';
@@ -8,14 +10,15 @@ import {WorldMap} from './WorldMap';
 
 const motionTransform = (motion: Motion, p: number) => {
   switch (motion) {
+    // Hareketler bilinçli olarak belirgin: yakınlaşma + hafif çapraz kayma (durağan his olmasın).
     case 'zoom-in':
-      return `scale(${interpolate(p, [0, 1], [1, 1.12])})`;
+      return `scale(${interpolate(p, [0, 1], [1.02, 1.2])}) translate(${interpolate(p, [0, 1], [0, -1.5])}%, ${interpolate(p, [0, 1], [0, -1])}%)`;
     case 'zoom-out':
-      return `scale(${interpolate(p, [0, 1], [1.12, 1])})`;
+      return `scale(${interpolate(p, [0, 1], [1.2, 1.02])}) translate(${interpolate(p, [0, 1], [-1.5, 0])}%, ${interpolate(p, [0, 1], [1, 0])}%)`;
     case 'pan-left':
-      return `scale(1.12) translateX(${interpolate(p, [0, 1], [3, -3])}%)`;
+      return `scale(1.16) translate(${interpolate(p, [0, 1], [4.5, -4.5])}%, ${interpolate(p, [0, 1], [-1, 1])}%)`;
     case 'pan-right':
-      return `scale(1.12) translateX(${interpolate(p, [0, 1], [-3, 3])}%)`;
+      return `scale(1.16) translate(${interpolate(p, [0, 1], [-4.5, 4.5])}%, ${interpolate(p, [0, 1], [1, -1])}%)`;
     case 'none':
       return 'none';
   }
@@ -67,6 +70,29 @@ export const Visual: React.FC<{
                   extrapolateRight: 'clamp',
                 });
           if (opacity <= 0) return null;
+          if (isVideo(src)) {
+            // Video dilimi kendi başlangıcından oynamaya başlar; hafif yakınlaşma kenarları gizler.
+            return (
+              <Sequence key={src + i} from={Math.max(0, Math.round(start - fade))} layout="none">
+                <OffthreadVideo
+                  src={staticFile(src)}
+                  muted
+                  style={{
+                    position: 'absolute',
+                    inset: 0,
+                    width: '100%',
+                    height: '100%',
+                    objectFit: 'cover',
+                    objectPosition: position,
+                    transform: `scale(${interpolate(local, [0, 1], [1.04, 1.1])})`,
+                    transformOrigin: position,
+                    filter,
+                    opacity,
+                  }}
+                />
+              </Sequence>
+            );
+          }
           return (
             <Img
               key={src + i}

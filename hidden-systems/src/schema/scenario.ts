@@ -125,6 +125,8 @@ export const sceneSchema = z.object({
    * wind/rumble sahne boyunca sürer; hit/whoosh sahne başında çalar. "none" otomatik efekti kapatır.
    */
   sfx: z.enum(['none', 'hit', 'whoosh', 'wind', 'rumble']).optional(),
+  /** Görselin üstünde hareketli katman: dust = yatay savrulan toz (fırtına/rüzgâr sahneleri). */
+  overlay: z.enum(['none', 'dust']).optional(),
 });
 
 export const shortSegmentSchema = z.object({

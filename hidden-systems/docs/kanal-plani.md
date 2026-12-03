@@ -32,6 +32,11 @@ Kullanıcının kararı (1 Aralık 2026). Yeni oturumlar bu planı ve `episode-w
 - Yükleme kullanıcıda: YouTube Studio'nun zamanlama özelliğiyle iki günde bir Short ve haftada bir uzun video planlanır.
 - Shorts'a müzik kullanıcı tarafından YouTube ses kütüphanesinden eklenir.
 
+## Görsel kaynaklar (kullanıcı onayı, 3 Aralık 2026)
+- **Pexels stok videoları iki kanalda da kullanılabilir** (ücretsiz, ticari kullanıma uygun). Arşiv fotoğraflarının yanında
+  hareket için kullanılır; manifestte `depicts` "modern stok görüntü" olarak dürüstçe yazılır, tarih kanalında açıklamada
+  "temsilî görüntü" notu bulunur. Kamu malı arşiv filmleri (ör. ABD hükümeti filmleri) önceliklidir.
+
 ## Tarih kanalı (Kanal 1) ek kuralları
 - Yalnızca kaynaklı bilgi; komplo teorileri gerçek gibi anlatılmaz, tartışmalı noktalar "tartışmalı" diye sunulur.
 - Şiddet görüntüsü yok. Gerçek olayların yapay zekâyla üretilmiş gerçekçi canlandırması yok.

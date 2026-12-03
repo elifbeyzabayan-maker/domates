@@ -1,0 +1,240 @@
+{
+  "claims": [
+    {
+      "id": "c-date",
+      "text": "Black Sunday was a severe dust storm on 14 April 1935, one of the worst in American history; it struck the Oklahoma Panhandle and north-west Oklahoma in the afternoon after a calm, sunny morning.",
+      "sourceIds": [
+        "src-wiki-blacksunday",
+        "src-nws-oun",
+        "src-mesonet"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-path",
+      "text": "The storm reached Beaver around 4 p.m., Boise City around 5:15 p.m. and Amarillo at about 7:20 p.m.",
+      "sourceIds": [
+        "src-wiki-blacksunday",
+        "src-nws-oun"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-darkness",
+      "text": "Witnesses described the storm as turning day into darkness; a contemporary account quoted by the National Weather Service speaks of 'impenetrable gloom'.",
+      "sourceIds": [
+        "src-nws-oun",
+        "src-pbs-blacksunday"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-name",
+      "text": "The term 'Dust Bowl' first appeared in an Associated Press report on 15 April 1935, the day after Black Sunday; whether reporter Robert Geiger or editor Edward Stanley coined it is disputed.",
+      "sourceIds": [
+        "src-pbs-blacksunday",
+        "src-wiki-dustbowl",
+        "src-wiki-blacksunday"
+      ],
+      "status": "disputed",
+      "notes": "Kimin bulduğu tartışmalı — anlatımda 'an AP report' de, isim verme"
+    },
+    {
+      "id": "c-landacts",
+      "text": "After the Civil War, a series of federal land acts encouraged settlers to farm the Great Plains.",
+      "sourceIds": [
+        "src-history-dustbowl"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-grass",
+      "text": "The native grassland's deep-rooted grasses had held soil and moisture in place; farmers deep-ploughed this grassland in the decade before the 1930s.",
+      "sourceIds": [
+        "src-wiki-dustbowl",
+        "src-history-dustbowl"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-acres",
+      "text": "Farmers in several southern and central Plains states ploughed about 11 million acres by 1919 and roughly 40 million by 1929, mostly for wheat.",
+      "sourceIds": [
+        "src-farmdoc-2019"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-tractors",
+      "text": "New technology such as tractors and a focus on single crops are part of the standard account of the Plains expansion.",
+      "sourceIds": [
+        "src-farmdoc-2019",
+        "src-history-dustbowl"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-prices",
+      "text": "When the Depression hit and wheat prices fell, many farmers responded by ploughing even more land to make up for the lower price per bushel.",
+      "sourceIds": [
+        "src-history-dustbowl",
+        "src-farmdoc-2019"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-drought",
+      "text": "Severe drought hit the southern Great Plains in 1930, and large dust storms began in 1931.",
+      "sourceIds": [
+        "src-history-dustbowl",
+        "src-wiki-dustbowl"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-may1934",
+      "text": "A two-day dust storm that began on 9 May 1934 carried Plains dust east; it reached Chicago, then New York and Washington around 11–12 May, and ships about 300 miles off the Atlantic coast reported dust on their decks.",
+      "sourceIds": [
+        "src-history-may1934",
+        "src-wiki-dustbowl"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-ny-eclipse",
+      "text": "On 11 May 1934 the New York Times reported the city obscured in a half-light like that of a solar eclipse.",
+      "sourceIds": [
+        "src-history-may1934"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-washington",
+      "text": "In March 1935, dust clouds from the Plains darkened the sky over Washington, D.C., while Congress was holding hearings on a proposed soil conservation law.",
+      "sourceIds": [
+        "src-nrcs-history",
+        "src-weta-bennett"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-bennett",
+      "text": "Hugh Hammond Bennett was testifying before Congress on the bill when dust from the Plains reached Washington; an NRCS account says he stalled his testimony until the dust darkened the sky.",
+      "sourceIds": [
+        "src-nrcs-bennett",
+        "src-weta-bennett"
+      ],
+      "status": "disputed",
+      "notes": "'Bilerek oyaladı' anlatısı geriye dönük; temkinli anlat ('according to the agency he founded')"
+    },
+    {
+      "id": "c-act",
+      "text": "President Roosevelt signed the Soil Conservation Act on 27 April 1935, creating the Soil Conservation Service in the USDA, with Bennett as its first chief.",
+      "sourceIds": [
+        "src-nrcs-history",
+        "src-nrcs-bennett",
+        "src-weta-bennett"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-districts",
+      "text": "In February 1937 Roosevelt wrote to all state governors urging them to adopt a standard law creating local soil conservation districts run by farmers; by 1945 all 48 states had passed such laws.",
+      "sourceIds": [
+        "src-fdr-letter-1937",
+        "src-nrcs-history"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-districts-today",
+      "text": "Today there are about 3,000 conservation districts in the United States.",
+      "sourceIds": [
+        "src-nrcs-history"
+      ],
+      "status": "supported",
+      "notes": "NRCS 'over 3,000', diğerleri 'nearly 3,000' → 'about three thousand'"
+    },
+    {
+      "id": "c-shelterbelt",
+      "text": "Between 1935 and 1942 the Great Plains Shelterbelt project, carried out by the Works Progress Administration with the Forest Service and the Civilian Conservation Corps, planted about 220 million trees in more than 30,000 windbreaks in a zone running from the Canadian border to Texas.",
+      "sourceIds": [
+        "src-wiki-shelterbelt",
+        "src-unl-shelterbelt",
+        "src-britannica-dustbowl"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-exodus",
+      "text": "Roughly 2.5 million people left the Plains states during the 1930s; migrants were often labelled 'Okies' whether or not they came from Oklahoma.",
+      "sourceIds": [
+        "src-history-dustbowl",
+        "src-pbs-exodus",
+        "src-britannica-dustbowl"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-nber",
+      "text": "Research by economists Jason Long and Henry Siu using census records found that Dust Bowl migrants were no more likely to go to California than other migrants, that most of those who left were not farmers, and that depopulation was driven more by fewer people moving in than by more people leaving.",
+      "sourceIds": [
+        "src-nber-w22108"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-rothstein",
+      "text": "In April 1936, photographer Arthur Rothstein photographed a farmer and his sons walking through a dust storm in Cimarron County, Oklahoma, for the federal government; it became one of the defining images of the era.",
+      "sourceIds": [
+        "src-loc-rothstein"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-guthrie",
+      "text": "Woody Guthrie lived in Pampa, Texas, and lived through Black Sunday there; the storm inspired 'Dusty Old Dust', later known as 'So Long, It's Been Good to Know Yuh', recorded on his 1940 album Dust Bowl Ballads.",
+      "sourceIds": [
+        "src-wiki-guthrie-song",
+        "src-loc-guthrie"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-pneumonia",
+      "text": "Dust storms caused illness known as 'dust pneumonia', which killed people across the region; the Red Cross handed out thousands of dust masks, and the fine dust forced schools, hospitals and businesses to close.",
+      "sourceIds": [
+        "src-wiki-dustpneumonia",
+        "src-kshs-dustbowl"
+      ],
+      "status": "supported",
+      "notes": "Ölüm sayısı kaynaklarda farklı → sayı verme"
+    },
+    {
+      "id": "c-bennett1928",
+      "text": "In 1928 Hugh Hammond Bennett co-wrote a USDA circular titled 'Soil Erosion: A National Menace'.",
+      "sourceIds": [
+        "src-archive-bennett1928",
+        "src-nrcs-bennett"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-techniques",
+      "text": "Soil Conservation Service advice spread practices such as contour ploughing, terracing and strip cropping.",
+      "sourceIds": [
+        "src-okhistory-soil",
+        "src-nrcs-history"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-rain",
+      "text": "The 1930s drought was at least four separate drought events; significant rain returned to much of the Great Plains in the autumn of 1939.",
+      "sourceIds": [
+        "src-ndmc-dustbowl"
+      ],
+      "status": "supported"
+    }
+  ]
+}
