@@ -4,50 +4,50 @@
     "s01": {
       "file": "audio/s01.mp3",
       "hash": "043c17e9a9f4f9957868dd8cbac24d6a2ae08d8687cb1de53e5d7894c720c4c8",
-      "durationInSeconds": 5.407,
-      "createdAt": "2026-12-02T07:45:40.187Z"
+      "durationInSeconds": 5.251,
+      "createdAt": "2026-12-03T10:41:21.236Z"
     },
     "s02": {
       "file": "audio/s02.mp3",
       "hash": "0aea78a8d7a3411b8b5bf6f3f5a006110f3895dadda214e077bd5b36292f68cd",
-      "durationInSeconds": 4.049,
-      "createdAt": "2026-12-02T07:45:41.478Z"
+      "durationInSeconds": 4.127,
+      "createdAt": "2026-12-03T10:41:22.673Z"
     },
     "s03": {
       "file": "audio/s03.mp3",
       "hash": "5dd245bc81ddfa3a01d824958d328b8d70fa65d20e3e848ccf08ba7ca6a0f539",
-      "durationInSeconds": 5.799,
-      "createdAt": "2026-12-02T07:45:43.637Z"
+      "durationInSeconds": 5.878,
+      "createdAt": "2026-12-03T10:41:24.559Z"
     },
     "s04": {
       "file": "audio/s04.mp3",
       "hash": "346ee2d5b4d158bb1f2621d8966d8a91599748057009153a6ec5572986d47735",
-      "durationInSeconds": 8.046,
-      "createdAt": "2026-12-02T07:45:46.425Z"
+      "durationInSeconds": 7.967,
+      "createdAt": "2026-12-03T10:41:27.098Z"
     },
     "s05": {
       "file": "audio/s05.mp3",
       "hash": "7bd153a4ef429df2ad05150e3f7683eebbcb943cc9d0a4706cb46871ed4091b3",
       "durationInSeconds": 3.161,
-      "createdAt": "2026-12-02T07:45:47.547Z"
+      "createdAt": "2026-12-03T10:41:28.192Z"
     },
     "s06": {
       "file": "audio/s06.mp3",
       "hash": "3126ae9e83fe6db7ac75ed93a327c9cdd5413f3387dd5a8eccceebe0f0686482",
-      "durationInSeconds": 5.956,
-      "createdAt": "2026-12-02T07:45:49.488Z"
+      "durationInSeconds": 6.034,
+      "createdAt": "2026-12-03T10:41:29.877Z"
     },
     "s07": {
       "file": "audio/s07.mp3",
       "hash": "8ec3cb47bdf346613e1a0d78ed79b346cdfb325052eb768a36e6f53aa8e250a1",
-      "durationInSeconds": 3.553,
-      "createdAt": "2026-12-02T07:45:50.621Z"
+      "durationInSeconds": 3.474,
+      "createdAt": "2026-12-03T10:41:31.123Z"
     },
     "s08": {
       "file": "audio/s08.mp3",
       "hash": "6e5c0b58db75f1c716a424aa4c779c7d0c5c63f28c2725df2544c65d35c54033",
-      "durationInSeconds": 2.847,
-      "createdAt": "2026-12-02T07:45:51.626Z"
+      "durationInSeconds": 2.769,
+      "createdAt": "2026-12-03T10:41:32.289Z"
     }
   }
 }

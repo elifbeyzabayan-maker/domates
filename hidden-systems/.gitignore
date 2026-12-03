@@ -1,6 +1,5 @@
 node_modules/
 out/
 .env
-# Üretilen ses dosyaları yeniden üretilebilir; manifest önbellek olarak commit edilir.
-projects/*/audio/*.mp3
+# mp3'ler commit edilir: konteyner silinince yeniden seslendirmek kredi harcıyor (3 Aralık 2026).
 projects/*/audio/*.wav

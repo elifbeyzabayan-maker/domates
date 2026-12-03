@@ -113,5 +113,5 @@ npm run hs -- master <slug>          # main-master.mp4 + shorts/<id>-master.mp4
 - Ana videonun son sahnesi 20 sn'lik bitiş kartıdır (YouTube bitiş ekranı öğeleri için).
 
 ## 7. Kayıt
-- Her mantıksal adımı ayrı commit et ve push et (`out/` ve mp3'ler git dışında).
+- Her mantıksal adımı ayrı commit et ve push et (`out/` git dışında; mp3'ler commit edilir, yeniden üretmek kredi harcar).
 - Bitince kullanıcıya: süre, harcanan kredi, QC sonucu, bilinen eksikler (ör. olayın kendi fotoğrafı yoksa) raporla.
