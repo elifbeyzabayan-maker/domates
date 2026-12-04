@@ -5,6 +5,7 @@
  */
 import {parseArgs} from 'node:util';
 import {assetsAdd, assetsLibrary, assetsSearch} from './commands/assets';
+import {assetsUpgrade} from './commands/upgrade';
 import {master} from './commands/master';
 import {qcOnly, renderMain, renderShorts} from './commands/render';
 import {renderTest} from './commands/render-test';
@@ -84,9 +85,10 @@ const main = async () => {
     case 'assets': {
       const [, sub, slug] = positionals;
       if (sub === 'library') return assetsLibrary();
+      if (sub === 'upgrade') return assetsUpgrade(assertSlug(slug));
       if (sub === 'search') return assetsSearch(assertSlug(slug), values);
       if (sub === 'add') return assetsAdd(assertSlug(slug), values);
-      throw new CliError('Kullanım: assets search|add <slug> … veya assets library');
+      throw new CliError('Kullanım: assets search|add|upgrade <slug> … veya assets library');
     }
     case 'visuals':
       return visuals(assertSlug(slugArg));
