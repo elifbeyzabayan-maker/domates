@@ -10,6 +10,9 @@ import type {AssetCandidate, SearchOptions} from './types';
 const SEARCH = 'https://archive.org/advancedsearch.php';
 const META = 'https://archive.org/metadata';
 
+/** Videoda yalnızca belgesel/arşiv film koleksiyonları: genel aramada alakasız ve uygunsuz yüklemeler çıkıyor. */
+const FILM_COLLECTIONS = ['prelinger', 'ephemera', 'fedflix', 'newsandpublicaffairs', 'universal_newsreels', 'britishpathe', 'library_of_congress', 'nasa', 'usnationalarchives'];
+
 const PD_LICENSE = /creativecommons\.org\/(publicdomain\/(mark|zero)\/|licenses\/publicdomain\/?)/i;
 
 type SearchDoc = {identifier: string; title?: string; licenseurl?: string; year?: string; creator?: string | string[]};
@@ -42,7 +45,8 @@ const fetchJson = async <T>(url: string): Promise<T> => {
 
 export const searchArchive = async ({query, kind, limit}: SearchOptions): Promise<AssetCandidate[]> => {
   const mediatype = kind === 'video' ? 'movies' : 'image';
-  const q = `(${query}) AND mediatype:${mediatype} AND licenseurl:*publicdomain*`;
+  const scope = kind === 'video' ? ` AND (${FILM_COLLECTIONS.map((c) => `collection:${c}`).join(' OR ')})` : '';
+  const q = `(${query}) AND mediatype:${mediatype} AND licenseurl:*publicdomain*${scope}`;
   const params = new URLSearchParams({q, rows: String(Math.min(limit * 3, 60)), output: 'json'});
   for (const f of ['identifier', 'title', 'licenseurl', 'year', 'creator']) params.append('fl[]', f);
   const data = await fetchJson<{response: {docs: SearchDoc[]}}>(`${SEARCH}?${params}`);
