@@ -92,8 +92,12 @@
       "narration": "In April 1888, a man in Paris opened a French newspaper and read that he was dead.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2004675067.jpg",
-        "motion": "zoom-in"
+        "src": "assets/images/loc-2004675067-crop.jpg",
+        "motion": "zoom-in",
+        "focus": {
+          "x": 0.4,
+          "y": 0.18
+        }
       },
       "visualBrief": "Eski Paris gazetesi / 1880ler Paris sokağı",
       "visualKeywords": [
@@ -307,17 +311,17 @@
         "kind": "map",
         "view": {
           "center": [
-            27,
-            60
+            27.3,
+            60.0
           ],
-          "zoom": 5
+          "zoom": 9
         },
         "viewEnd": {
           "center": [
-            28,
-            60
+            27.6,
+            60.0
           ],
-          "zoom": 6.5
+          "zoom": 11
         },
         "markers": [
           {
@@ -335,15 +339,8 @@
               60.15
             ],
             "label": "Sveaborg",
-            "color": "alert"
-          },
-          {
-            "at": [
-              30.31,
-              59.94
-            ],
-            "label": "Saint Petersburg",
-            "color": "accent"
+            "color": "alert",
+            "pulse": true
           }
         ]
       },
@@ -814,9 +811,6 @@
         "kind": "image",
         "src": "assets/images/wikimedia-commons-710118.jpg",
         "motion": "zoom-out",
-        "more": [
-          "assets/images/wikimedia-commons-17462032.jpg"
-        ],
         "focus": {
           "x": 0.5,
           "y": 0.3
@@ -1012,8 +1006,12 @@
       "narration": "Did a mistaken obituary really make him do it? We can't know. The article itself has never been found.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2004675067.jpg",
-        "motion": "zoom-out"
+        "src": "assets/images/loc-2004675067-crop.jpg",
+        "motion": "zoom-out",
+        "focus": {
+          "x": 0.4,
+          "y": 0.18
+        }
       },
       "visualBrief": "Eski gazete",
       "visualKeywords": [
@@ -1052,7 +1050,11 @@
       "visual": {
         "kind": "image",
         "src": "assets/images/wikimedia-commons-17462032.jpg",
-        "motion": "zoom-in"
+        "motion": "zoom-out",
+        "focus": {
+          "x": 0.5,
+          "y": 0.15
+        }
       },
       "visualBrief": "Nobel madalyası / ödül",
       "visualKeywords": [
