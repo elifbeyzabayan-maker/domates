@@ -1,0 +1,239 @@
+{
+  "version": 1,
+  "scenes": {
+    "s01": {
+      "file": "audio/s01.mp3",
+      "hash": "fd68cb9f22f56f8d5b125be2f6d9dd0fe601ee5c033b887929bb3548cf37bc74",
+      "durationInSeconds": 7.001,
+      "createdAt": "2026-12-04T08:59:19.233Z"
+    },
+    "s02": {
+      "file": "audio/s02.mp3",
+      "hash": "75d93fbb6c28bf94add2f75c3b31c96b8a48b9ae6f7318664cadb22253b6dadb",
+      "durationInSeconds": 11.546,
+      "createdAt": "2026-12-04T08:59:21.972Z"
+    },
+    "s03": {
+      "file": "audio/s03.mp3",
+      "hash": "7b8f3522e91dfb82b441592b381cd311ec4b6a8a8a965dbc112e7d2956048b53",
+      "durationInSeconds": 14.524,
+      "createdAt": "2026-12-04T08:59:25.316Z"
+    },
+    "s04": {
+      "file": "audio/s04.mp3",
+      "hash": "f5ceaa7bbdf64e50b0e2a5eb18a1133554a2af9f424cb15fe1f52b57c4690c43",
+      "durationInSeconds": 10.606,
+      "createdAt": "2026-12-04T08:59:28.067Z"
+    },
+    "s06": {
+      "file": "audio/s06.mp3",
+      "hash": "8d55d770ec5b215545e9642554f717ac026da088d823c36591788e971a703c92",
+      "durationInSeconds": 15.491,
+      "createdAt": "2026-12-04T08:59:31.683Z"
+    },
+    "s07": {
+      "file": "audio/s07.mp3",
+      "hash": "ce610e552a475b0264ebfe3447a4e266fffdf159572bdab64086a8c36176fa6c",
+      "durationInSeconds": 9.326,
+      "createdAt": "2026-12-04T08:59:33.985Z"
+    },
+    "s08": {
+      "file": "audio/s08.mp3",
+      "hash": "c8260cbe57f9354756e361e69cc3edb9d5ec9ba49b3161885be73227736db6cb",
+      "durationInSeconds": 9.874,
+      "createdAt": "2026-12-04T08:59:36.405Z"
+    },
+    "s09": {
+      "file": "audio/s09.mp3",
+      "hash": "78e8997f9bde2346c7c0874eca640a5152f4e451ccd5e53597a903cb60d77685",
+      "durationInSeconds": 11.389,
+      "createdAt": "2026-12-04T08:59:39.033Z"
+    },
+    "s10": {
+      "file": "audio/s10.mp3",
+      "hash": "1ce3cbd0f046ea21453becb313cca30b04274f7fceb2a6decc806aa3016bb4b5",
+      "durationInSeconds": 8.829,
+      "createdAt": "2026-12-04T08:59:41.323Z"
+    },
+    "s11": {
+      "file": "audio/s11.mp3",
+      "hash": "e065ddf812f51d79ed48312c2c1adac86658826d342f30c88738e49f4b73ced1",
+      "durationInSeconds": 8.986,
+      "createdAt": "2026-12-04T08:59:43.571Z"
+    },
+    "s12": {
+      "file": "audio/s12.mp3",
+      "hash": "99ca9eac360b5c2aedce3379ce671dcb8ca72c8b99919cd0b384a7c08e3bf0dc",
+      "durationInSeconds": 9.404,
+      "createdAt": "2026-12-04T08:59:45.823Z"
+    },
+    "s13": {
+      "file": "audio/s13.mp3",
+      "hash": "5b9f799f09cf40cfe9443e434f5c2558d75590e14bc0c01d0ec9a859ab36544c",
+      "durationInSeconds": 10.371,
+      "createdAt": "2026-12-04T08:59:48.578Z"
+    },
+    "s14": {
+      "file": "audio/s14.mp3",
+      "hash": "08592bd789434df6f7acf5ef4c4d621ba6b1b447b41f01d1cb5f8a26f1e1ad31",
+      "durationInSeconds": 13.009,
+      "createdAt": "2026-12-04T08:59:51.926Z"
+    },
+    "s15": {
+      "file": "audio/s15.mp3",
+      "hash": "e937173894b38f0b6cda81499b9fa6e6a4a714ab6f515907d243fd1c292c02f0",
+      "durationInSeconds": 13.322,
+      "createdAt": "2026-12-04T08:59:54.981Z"
+    },
+    "s16": {
+      "file": "audio/s16.mp3",
+      "hash": "9962cd7108a404785ac3a68a90e0d6e614ca91e4826c4011551433bb61a0712d",
+      "durationInSeconds": 14.602,
+      "createdAt": "2026-12-04T08:59:58.375Z"
+    },
+    "s17": {
+      "file": "audio/s17.mp3",
+      "hash": "128ae8d31dbd2157a7fdee18fdfb1cc758cd53768a3baffe1f15b0db49f2e78d",
+      "durationInSeconds": 9.404,
+      "createdAt": "2026-12-04T09:00:00.526Z"
+    },
+    "s18": {
+      "file": "audio/s18.mp3",
+      "hash": "8915cff8a205ecaabf82d06f2a8172459ffda66ff573a1d1a8da7621bfdb3f38",
+      "durationInSeconds": 12.278,
+      "createdAt": "2026-12-04T09:00:03.324Z"
+    },
+    "s19": {
+      "file": "audio/s19.mp3",
+      "hash": "a045e2ec01f9c7cdc49d0a4c34e7454215a1106cd165cc0323d23a070372a46a",
+      "durationInSeconds": 5.251,
+      "createdAt": "2026-12-04T09:00:04.954Z"
+    },
+    "s20": {
+      "file": "audio/s20.mp3",
+      "hash": "dbcf282c1a46d8da6a6186b78b63d53d1034faf206e6b7051429a01ec6c7948f",
+      "durationInSeconds": 11.311,
+      "createdAt": "2026-12-04T09:00:07.692Z"
+    },
+    "s21": {
+      "file": "audio/s21.mp3",
+      "hash": "472608ca48436deb9a44c9043cfba4a40e3cbdf9fdb04d488dcef220af7a224e",
+      "durationInSeconds": 12.042,
+      "createdAt": "2026-12-04T09:00:10.610Z"
+    },
+    "s22": {
+      "file": "audio/s22.mp3",
+      "hash": "a6714c79b39a1e459f241abd3eff677e69e3a96531cc6e09adebe56c22e0d500",
+      "durationInSeconds": 5.642,
+      "createdAt": "2026-12-04T09:00:12.167Z"
+    },
+    "s23": {
+      "file": "audio/s23.mp3",
+      "hash": "86b9133ed552ad18c68cebfb1eaa52539a789272f10ef1c994848f070830a569",
+      "durationInSeconds": 12.121,
+      "createdAt": "2026-12-04T09:00:15.419Z"
+    },
+    "s24": {
+      "file": "audio/s24.mp3",
+      "hash": "9cb276114aba4f52f2acbcf9bdfcb594c95a4b48aa7aab60e830effea883d867",
+      "durationInSeconds": 11.651,
+      "createdAt": "2026-12-04T09:00:18.162Z"
+    },
+    "s25": {
+      "file": "audio/s25.mp3",
+      "hash": "e20a1530ae6981d85a56097c4c8796bbbaf0777f57d382892a9dd38485bcf207",
+      "durationInSeconds": 8.124,
+      "createdAt": "2026-12-04T09:00:20.337Z"
+    },
+    "s26": {
+      "file": "audio/s26.mp3",
+      "hash": "531be8c94e18c32de368577b046350e1a77b75e66dfef707cc8acec9c0b5a1e6",
+      "durationInSeconds": 10.031,
+      "createdAt": "2026-12-04T09:00:22.841Z"
+    },
+    "s27": {
+      "file": "audio/s27.mp3",
+      "hash": "349f3271fc4383a4bb9476639eecb631c97b161d361ab93bcb8c2bf06f3849ee",
+      "durationInSeconds": 15.229,
+      "createdAt": "2026-12-04T09:00:26.933Z"
+    },
+    "s28": {
+      "file": "audio/s28.mp3",
+      "hash": "c866a54f0679c904fcfe562b5fd0ddedbe0017e166f5b8ee8ee9fb3ed51d4321",
+      "durationInSeconds": 10.109,
+      "createdAt": "2026-12-04T09:00:29.740Z"
+    },
+    "s29": {
+      "file": "audio/s29.mp3",
+      "hash": "390af8dc8a30761fb1f2d8fd6bf4ecba1e2e36fa67bfd871e80a312f416fad5c",
+      "durationInSeconds": 13.949,
+      "createdAt": "2026-12-04T09:00:33.096Z"
+    },
+    "s30": {
+      "file": "audio/s30.mp3",
+      "hash": "d371bce8073ca396fa570a1ab9e98b3b04755750c7f11d8bba156f6e4e71e687",
+      "durationInSeconds": 11.651,
+      "createdAt": "2026-12-04T09:00:36.118Z"
+    },
+    "s31": {
+      "file": "audio/s31.mp3",
+      "hash": "0b9602db7c7f513bce9f88be0b90c28229fa37c17ffcd565d18387181ced41ad",
+      "durationInSeconds": 9.874,
+      "createdAt": "2026-12-04T09:00:38.783Z"
+    },
+    "s32": {
+      "file": "audio/s32.mp3",
+      "hash": "1f7c24726a7adf9377122225b603ccf581a6e476016ed13e1839e40951a0b4d9",
+      "durationInSeconds": 14.994,
+      "createdAt": "2026-12-04T09:00:41.953Z"
+    },
+    "s33": {
+      "file": "audio/s33.mp3",
+      "hash": "6443ccfb666dc8a033eea08233cb65c89e2be625e07de42639edf76e511c0990",
+      "durationInSeconds": 6.844,
+      "createdAt": "2026-12-04T09:00:43.943Z"
+    },
+    "s34": {
+      "file": "audio/s34.mp3",
+      "hash": "5eae30be32c416bf841d2644d0ba621729bef88241b6dc4ce723ebf602d9150d",
+      "durationInSeconds": 9.326,
+      "createdAt": "2026-12-04T09:00:46.330Z"
+    },
+    "s35": {
+      "file": "audio/s35.mp3",
+      "hash": "da5f30c097f17016b2dd2ceaa1e50188963540b443cc6f08e9ea69bc91208fa8",
+      "durationInSeconds": 14.211,
+      "createdAt": "2026-12-04T09:00:49.436Z"
+    },
+    "s36": {
+      "file": "audio/s36.mp3",
+      "hash": "fde5649c751d8329224f0c5c25eb46fabfc08afdd5b107696fff790f3f6715d2",
+      "durationInSeconds": 8.908,
+      "createdAt": "2026-12-04T09:00:51.701Z"
+    },
+    "s37": {
+      "file": "audio/s37.mp3",
+      "hash": "1c8c11c1656ec661b2815582886dc117c7212e4fa03e2845c89a125d3f444c78",
+      "durationInSeconds": 17.084,
+      "createdAt": "2026-12-04T09:00:56.202Z"
+    },
+    "s38": {
+      "file": "audio/s38.mp3",
+      "hash": "310fc048906a3ef8a1da456d1f22968c08b8574194792e654ae71750431a8f0f",
+      "durationInSeconds": 7.967,
+      "createdAt": "2026-12-04T09:00:58.445Z"
+    },
+    "s39": {
+      "file": "audio/s39.mp3",
+      "hash": "8c5b1d16b3c7f5a4516c8cc161d2ec3151b15e1896ee2eca2a8b84321c4f42b5",
+      "durationInSeconds": 10.266,
+      "createdAt": "2026-12-04T09:01:00.986Z"
+    },
+    "s40": {
+      "file": "audio/s40.mp3",
+      "hash": "db7823072389166cd8b801e420da0e5662b702680cb52944386546b88b564532",
+      "durationInSeconds": 4.598,
+      "createdAt": "2026-12-04T09:01:02.407Z"
+    }
+  }
+}

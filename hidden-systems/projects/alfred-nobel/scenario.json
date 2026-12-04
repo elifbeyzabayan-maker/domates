@@ -1,6 +1,7 @@
 {
   "id": "alfred-nobel",
   "title": "The Man Who Read His Own Obituary",
+  "brand": "ONE LIFE",
   "language": "en",
   "voice": {
     "provider": "elevenlabs",
@@ -90,7 +91,9 @@
       "type": "narration",
       "narration": "In April 1888, a man in Paris opened a French newspaper and read that he was dead.",
       "visual": {
-        "kind": "color"
+        "kind": "image",
+        "src": "assets/images/loc-2004675067.jpg",
+        "motion": "zoom-in"
       },
       "visualBrief": "Eski Paris gazetesi / 1880ler Paris sokağı",
       "visualKeywords": [
@@ -151,7 +154,13 @@
       "type": "narration",
       "narration": "According to the story that's been told ever since, the paper called him the merchant of death. A man who got rich by finding faster ways to kill. No one has ever found an original copy of that article.",
       "visual": {
-        "kind": "color"
+        "kind": "image",
+        "src": "assets/images/loc-2017669231.jpg",
+        "motion": "zoom-in",
+        "focus": {
+          "x": 0.6,
+          "y": 0.3
+        }
       },
       "visualBrief": "Alfred Nobel portresi",
       "visualKeywords": [
@@ -168,7 +177,8 @@
       "visual": {
         "kind": "stat",
         "value": "94%",
-        "label": "of his fortune, left to five prizes"
+        "label": "of his fortune, left to five prizes",
+        "background": "assets/images/loc-2017669231.jpg"
       },
       "visualBrief": "Rakam kartı: 94%",
       "claimIds": [
@@ -205,7 +215,12 @@
       "type": "narration",
       "narration": "So which man was the real Alfred Nobel? The inventor whose work built tunnels and railways? Or the arms maker whose factories supplied armies? To answer that, you have to go back to a bankrupt family in Stockholm.",
       "visual": {
-        "kind": "color"
+        "kind": "image",
+        "src": "assets/images/loc-2025715751.jpg",
+        "motion": "pan-right",
+        "more": [
+          "assets/images/loc-2025715752.jpg"
+        ]
       },
       "visualBrief": "1800ler Stockholm",
       "visualKeywords": [
@@ -217,7 +232,9 @@
       "type": "narration",
       "narration": "Alfred was born there in October 1833. That same year, his father Immanuel, an inventor, went bankrupt.",
       "visual": {
-        "kind": "color"
+        "kind": "image",
+        "src": "assets/images/loc-2025715752.jpg",
+        "motion": "zoom-out"
       },
       "visualBrief": "1800ler Stockholm limanı",
       "visualKeywords": [
@@ -287,7 +304,48 @@
       "type": "narration",
       "narration": "His big product was a weapon. Naval mines. Wooden casks packed with gunpowder, sunk to keep enemy ships away from Russian ports during the Crimean War.",
       "visual": {
-        "kind": "color"
+        "kind": "map",
+        "view": {
+          "center": [
+            27,
+            60
+          ],
+          "zoom": 5
+        },
+        "viewEnd": {
+          "center": [
+            28,
+            60
+          ],
+          "zoom": 6.5
+        },
+        "markers": [
+          {
+            "at": [
+              29.77,
+              59.99
+            ],
+            "label": "Kronstadt",
+            "color": "alert",
+            "pulse": true
+          },
+          {
+            "at": [
+              24.98,
+              60.15
+            ],
+            "label": "Sveaborg",
+            "color": "alert"
+          },
+          {
+            "at": [
+              30.31,
+              59.94
+            ],
+            "label": "Saint Petersburg",
+            "color": "accent"
+          }
+        ]
       },
       "visualBrief": "Kırım Savaşı / deniz / eski gemiler",
       "visualKeywords": [
@@ -303,7 +361,9 @@
       "type": "narration",
       "narration": "Young Alfred grew up inside that business. Explosives weren't a dangerous hobby in the Nobel house. They were the family trade.",
       "visual": {
-        "kind": "color"
+        "kind": "image",
+        "src": "assets/images/loc-2021670338-crop.jpg",
+        "motion": "pan-left"
       },
       "visualBrief": "1800ler fabrika / atölye",
       "visualKeywords": [
@@ -318,7 +378,40 @@
       "type": "narration",
       "narration": "Then the war ended, the orders dried up, and Immanuel went bankrupt again. But the family had found one idea worth chasing.",
       "visual": {
-        "kind": "color"
+        "kind": "map",
+        "view": {
+          "center": [
+            30.31,
+            59.94
+          ],
+          "zoom": 7
+        },
+        "viewEnd": {
+          "center": [
+            24,
+            59.6
+          ],
+          "zoom": 4.5
+        },
+        "markers": [
+          {
+            "at": [
+              30.31,
+              59.94
+            ],
+            "label": "Saint Petersburg",
+            "color": "muted"
+          },
+          {
+            "at": [
+              18.07,
+              59.33
+            ],
+            "label": "Stockholm",
+            "color": "accent",
+            "pulse": true
+          }
+        ]
       },
       "visualBrief": "Eski Stockholm",
       "visualKeywords": [
@@ -335,7 +428,8 @@
       "visual": {
         "kind": "stat",
         "value": "NITROGLYCERIN",
-        "label": "powerful, and dangerously unstable"
+        "label": "powerful, and dangerously unstable",
+        "background": "assets/images/wikimedia-commons-11902123.jpg"
       },
       "visualBrief": "Rakam kartı: Nitroglycerin",
       "claimIds": [
@@ -347,7 +441,10 @@
       "type": "narration",
       "narration": "Alfred believed it could be tamed. In 1863 he came up with a way to set it off on purpose, with a small charge inside a larger one.",
       "visual": {
-        "kind": "color"
+        "kind": "stat",
+        "value": "1863",
+        "label": "a way to set it off on purpose",
+        "background": "assets/images/wikimedia-commons-11902123.jpg"
       },
       "visualBrief": "Laboratuvar / kimya",
       "visualKeywords": [
@@ -363,7 +460,12 @@
       "type": "narration",
       "narration": "On the third of September, 1864, the Nobel workshop at Heleneborg in Stockholm blew up. Five people were killed. One of them was Alfred's younger brother, Emil.",
       "visual": {
-        "kind": "color"
+        "kind": "image",
+        "src": "assets/images/loc-2012649718-crop.jpg",
+        "motion": "zoom-in",
+        "more": [
+          "assets/images/wikimedia-commons-33456682.jpg"
+        ]
       },
       "visualBrief": "Patlama sonrası / yıkıntı",
       "visualKeywords": [
@@ -380,7 +482,9 @@
       "type": "narration",
       "narration": "His father suffered a stroke soon after and never fully recovered. The city banned nitroglycerin. Alfred didn't stop. Within three months, he had founded a company to make it.",
       "visual": {
-        "kind": "color"
+        "kind": "image",
+        "src": "assets/images/wikimedia-commons-11902123.jpg",
+        "motion": "pan-right"
       },
       "visualBrief": "Tekne / göl üstünde",
       "visualKeywords": [
@@ -435,7 +539,9 @@
       "type": "narration",
       "narration": "Dozens of people died. California banned moving it. Other countries followed. Alfred's product was turning into a liability.",
       "visual": {
-        "kind": "color"
+        "kind": "image",
+        "src": "assets/images/loc-2011646729-crop.jpg",
+        "motion": "zoom-in"
       },
       "visualBrief": "1860lar San Francisco",
       "visualKeywords": [
@@ -451,7 +557,9 @@
       "type": "narration",
       "narration": "His answer was a kind of earth. Kieselguhr, a porous powder that soaks up liquid. Mix in nitroglycerin, and it becomes a paste you can shape, pack and carry.",
       "visual": {
-        "kind": "color"
+        "kind": "image",
+        "src": "assets/images/loc-2010651728-crop.jpg",
+        "motion": "zoom-in"
       },
       "visualBrief": "Toz / kaya / madencilik",
       "visualKeywords": [
@@ -468,7 +576,8 @@
       "visual": {
         "kind": "stat",
         "value": "1867",
-        "label": "dynamite is patented"
+        "label": "dynamite is patented",
+        "background": "assets/images/loc-2010651728-crop.jpg"
       },
       "visualBrief": "Rakam kartı: 1867",
       "claimIds": [
@@ -480,8 +589,12 @@
       "type": "narration",
       "narration": "And dynamite did change the world. Mines went deeper. Tunnels went through mountains. Canals and railways were blasted out in a fraction of the time.",
       "visual": {
-        "kind": "video",
-        "src": "PLACEHOLDER"
+        "kind": "image",
+        "src": "assets/images/loc-2017813526.jpg",
+        "motion": "zoom-in",
+        "more": [
+          "assets/images/loc-2010651728-crop.jpg"
+        ]
       },
       "visualBrief": "Tünel/kaya patlatma, demiryolu inşaatı (hareketli film)",
       "visualKeywords": [
@@ -499,7 +612,8 @@
       "visual": {
         "kind": "stat",
         "value": "355",
-        "label": "patents"
+        "label": "patents",
+        "background": "assets/images/loc-2021670338-crop.jpg"
       },
       "visualBrief": "Rakam kartı: 355 patent",
       "claimIds": [
@@ -512,7 +626,13 @@
       "type": "narration",
       "narration": "He travelled constantly between them. He never married, and he had no children.",
       "visual": {
-        "kind": "color"
+        "kind": "image",
+        "src": "assets/images/loc-2017669231.jpg",
+        "motion": "zoom-out",
+        "focus": {
+          "x": 0.55,
+          "y": 0.35
+        }
       },
       "visualBrief": "1800ler tren",
       "visualKeywords": [
@@ -528,7 +648,9 @@
       "type": "narration",
       "narration": "But the business didn't stop at building tunnels. In 1887 he patented ballistite, one of the first smokeless gunpowders. Made for guns, and for armies.",
       "visual": {
-        "kind": "color"
+        "kind": "image",
+        "src": "assets/images/loc-2016808019.jpg",
+        "motion": "zoom-in"
       },
       "visualBrief": "Asker/top/silah 1890lar",
       "visualKeywords": [
@@ -596,7 +718,40 @@
       "type": "narration",
       "narration": "Then, in 1894, he bought Bofors, an ironworks in Sweden, and turned it toward making weapons.",
       "visual": {
-        "kind": "color"
+        "kind": "map",
+        "view": {
+          "center": [
+            16,
+            59.5
+          ],
+          "zoom": 5
+        },
+        "viewEnd": {
+          "center": [
+            14.55,
+            59.32
+          ],
+          "zoom": 8
+        },
+        "markers": [
+          {
+            "at": [
+              14.55,
+              59.32
+            ],
+            "label": "Bofors",
+            "color": "alert",
+            "pulse": true
+          },
+          {
+            "at": [
+              18.07,
+              59.33
+            ],
+            "label": "Stockholm",
+            "color": "muted"
+          }
+        ]
       },
       "visualBrief": "Demir döküm / fabrika",
       "visualKeywords": [
@@ -612,7 +767,13 @@
       "type": "narration",
       "narration": "So the merchant of death label wasn't pure invention. Nobel really did sell to armies. The question is what he thought he was doing.",
       "visual": {
-        "kind": "color"
+        "kind": "image",
+        "src": "assets/images/loc-2017669231.jpg",
+        "motion": "zoom-in",
+        "focus": {
+          "x": 0.6,
+          "y": 0.28
+        }
       },
       "visualBrief": "Nobel portresi",
       "visualKeywords": [
@@ -629,7 +790,13 @@
       "type": "narration",
       "narration": "The clue is a woman who worked for him for only a short time. In 1876, Bertha von Suttner came to Paris to be his secretary. She soon left to marry. But they kept writing to each other for twenty years.",
       "visual": {
-        "kind": "color"
+        "kind": "image",
+        "src": "assets/images/wikimedia-commons-710118.jpg",
+        "motion": "zoom-in",
+        "focus": {
+          "x": 0.5,
+          "y": 0.3
+        }
       },
       "visualBrief": "Bertha von Suttner portresi",
       "visualKeywords": [
@@ -644,7 +811,16 @@
       "type": "narration",
       "narration": "She became one of the leading peace activists in Europe. In 1905, she would win the Nobel Peace Prize herself. The first woman to do it.",
       "visual": {
-        "kind": "color"
+        "kind": "image",
+        "src": "assets/images/wikimedia-commons-710118.jpg",
+        "motion": "zoom-out",
+        "more": [
+          "assets/images/wikimedia-commons-17462032.jpg"
+        ],
+        "focus": {
+          "x": 0.5,
+          "y": 0.3
+        }
       },
       "visualBrief": "Barış kongresi / kalabalık",
       "visualKeywords": [
@@ -661,7 +837,8 @@
       "visual": {
         "kind": "stat",
         "value": "1891",
-        "label": "“Perhaps my factories will put an end to war sooner than your congresses.”"
+        "label": "“Perhaps my factories will put an end to war sooner than your congresses.”",
+        "background": "assets/images/wikimedia-commons-710118.jpg"
       },
       "visualBrief": "Alıntı kartı",
       "claimIds": [
@@ -673,7 +850,13 @@
       "type": "narration",
       "narration": "History would prove him wrong about that. But something in her letters seems to have stayed with him. Many believe she is the reason a prize for peace ended up in his will.",
       "visual": {
-        "kind": "color"
+        "kind": "image",
+        "src": "assets/images/wikimedia-commons-710118.jpg",
+        "motion": "pan-left",
+        "focus": {
+          "x": 0.5,
+          "y": 0.25
+        }
       },
       "visualBrief": "Mektup/kalem",
       "visualKeywords": [
@@ -688,7 +871,13 @@
       "type": "narration",
       "narration": "On the twenty-seventh of November, 1895, at a club in Paris, Nobel signed a will he had written himself, without a lawyer.",
       "visual": {
-        "kind": "color"
+        "kind": "image",
+        "src": "assets/images/loc-2017669231.jpg",
+        "motion": "zoom-in",
+        "focus": {
+          "x": 0.45,
+          "y": 0.6
+        }
       },
       "visualBrief": "Paris 1890lar",
       "visualKeywords": [
@@ -705,7 +894,8 @@
       "visual": {
         "kind": "stat",
         "value": "5",
-        "label": "prizes: physics · chemistry · medicine · literature · peace"
+        "label": "prizes: physics · chemistry · medicine · literature · peace",
+        "background": "assets/images/wikimedia-commons-17462032.jpg"
       },
       "visualBrief": "Rakam kartı: 5 prizes",
       "claimIds": [
@@ -718,7 +908,9 @@
       "type": "narration",
       "narration": "A year later, on the tenth of December, 1896, he died at his home in San Remo.",
       "visual": {
-        "kind": "color"
+        "kind": "image",
+        "src": "assets/images/loc-2025711125.jpg",
+        "motion": "pan-right"
       },
       "visualBrief": "San Remo kıyısı",
       "visualKeywords": [
@@ -735,7 +927,13 @@
       "type": "narration",
       "narration": "And that's when the will almost failed. His relatives challenged it. The institutions he'd named weren't sure they even wanted the job.",
       "visual": {
-        "kind": "color"
+        "kind": "image",
+        "src": "assets/images/wikimedia-commons-39776846.jpg",
+        "motion": "zoom-out",
+        "focus": {
+          "x": 0.5,
+          "y": 0.35
+        }
       },
       "visualBrief": "Mahkeme / belgeler",
       "visualKeywords": [
@@ -750,7 +948,13 @@
       "type": "narration",
       "narration": "His executor was his assistant, Ragnar Sohlman. To keep the fortune from being tied up in France, he moved Nobel's securities out of Paris in secret. By his own account, with a revolver at hand.",
       "visual": {
-        "kind": "color"
+        "kind": "image",
+        "src": "assets/images/wikimedia-commons-39776846.jpg",
+        "motion": "zoom-in",
+        "focus": {
+          "x": 0.5,
+          "y": 0.35
+        }
       },
       "visualBrief": "Paris tren istasyonu / at arabası",
       "visualKeywords": [
@@ -767,7 +971,9 @@
       "type": "narration",
       "narration": "It took years of negotiation. In June 1900, the King of Sweden approved the rules of a new Nobel Foundation.",
       "visual": {
-        "kind": "color"
+        "kind": "image",
+        "src": "assets/images/loc-2022646629-crop.jpg",
+        "motion": "zoom-in"
       },
       "visualBrief": "Stockholm saray",
       "visualKeywords": [
@@ -782,7 +988,13 @@
       "type": "narration",
       "narration": "On the tenth of December, 1901, five years to the day after Nobel's death, the first prizes were handed out. Wilhelm Röntgen won for discovering X-rays. Henry Dunant, who founded the Red Cross, shared the first prize for peace.",
       "visual": {
-        "kind": "color"
+        "kind": "image",
+        "src": "assets/images/loc-2014685672.jpg",
+        "motion": "zoom-in",
+        "focus": {
+          "x": 0.5,
+          "y": 0.35
+        }
       },
       "visualBrief": "Röntgen / ilk ödüller",
       "visualKeywords": [
@@ -799,7 +1011,9 @@
       "type": "narration",
       "narration": "Did a mistaken obituary really make him do it? We can't know. The article itself has never been found.",
       "visual": {
-        "kind": "color"
+        "kind": "image",
+        "src": "assets/images/loc-2004675067.jpg",
+        "motion": "zoom-out"
       },
       "visualBrief": "Eski gazete",
       "visualKeywords": [
@@ -815,7 +1029,13 @@
       "type": "narration",
       "narration": "What we do know is that he was given something almost no one gets. A look at how the world would remember him, while there was still time to change it.",
       "visual": {
-        "kind": "color"
+        "kind": "image",
+        "src": "assets/images/loc-2017669231.jpg",
+        "motion": "zoom-in",
+        "focus": {
+          "x": 0.58,
+          "y": 0.3
+        }
       },
       "visualBrief": "Nobel portresi",
       "visualKeywords": [
@@ -830,7 +1050,9 @@
       "type": "narration",
       "narration": "Today, his name is printed on a medal, not an obituary.",
       "visual": {
-        "kind": "color"
+        "kind": "image",
+        "src": "assets/images/wikimedia-commons-17462032.jpg",
+        "motion": "zoom-in"
       },
       "visualBrief": "Nobel madalyası / ödül",
       "visualKeywords": [

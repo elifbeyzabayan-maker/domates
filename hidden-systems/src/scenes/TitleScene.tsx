@@ -2,7 +2,8 @@ import React from 'react';
 import {AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig} from 'remotion';
 import {BRAND, colors, fonts, unitFor} from '../theme';
 
-export const TitleText: React.FC<{title: string; kicker?: string}> = ({title, kicker = BRAND}) => {
+export const TitleText: React.FC<{title: string; kicker?: string}> = ({title, kicker}) => {
+  kicker = kicker ?? BRAND;
   const frame = useCurrentFrame();
   const {fps, width, height} = useVideoConfig();
   const u = unitFor(width, height);

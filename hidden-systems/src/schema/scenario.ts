@@ -180,6 +180,8 @@ export const soundSchema = z.object({
 export const scenarioSchema = z.object({
   id,
   title: z.string().min(1),
+  /** Kanal adı (başlık kartındaki üst yazı). Verilmezse BRAND (Hidden Systems). */
+  brand: z.string().optional(),
   language: z.string().default('tr'),
   voice: voiceSchema.optional(),
   sound: soundSchema.optional(),

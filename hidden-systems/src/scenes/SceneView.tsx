@@ -26,7 +26,8 @@ export const SceneView: React.FC<{
   captionPosition?: CaptionPosition;
   focus?: Focus;
   title?: string;
-}> = ({item, durationInFrames, layout, captionPosition, focus, title}) => {
+  brand?: string;
+}> = ({item, durationInFrames, layout, captionPosition, focus, title, brand}) => {
   const {scene, audio, speechSeconds} = item;
   const frame = useCurrentFrame();
   const {height} = useVideoConfig();
@@ -47,7 +48,7 @@ export const SceneView: React.FC<{
   );
 
   const text = (() => {
-    if (scene.type === 'title') return <TitleText title={scene.onScreenText ?? title ?? ''} />;
+    if (scene.type === 'title') return <TitleText title={scene.onScreenText ?? title ?? ''} kicker={brand} />;
     if (scene.type === 'quote' && scene.onScreenText)
       return <QuoteText text={scene.onScreenText} attribution={scene.attribution} />;
     if (scene.onScreenText && layout !== 'text-focus') return <LowerThird text={scene.onScreenText} />;

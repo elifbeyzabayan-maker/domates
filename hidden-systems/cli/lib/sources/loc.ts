@@ -82,9 +82,12 @@ export const mapLocResult = (r: LocResult): AssetCandidate | null => {
  * Hak metni açıkça kısıtlamasız mı? LoC iki ifade kullanır:
  * "No known restrictions on publication" ve (FSA/OWI negatifleri için)
  * "... are in the public domain and are free to use and reuse".
+ * World Digital Library: "unaware of any copyright or other restrictions ... free to use and reuse".
  */
 export const isLocRightsOk = (text: string) =>
-  /no known restrictions/i.test(text) || /\bin the public domain and (are )?free to use and reuse\b/i.test(text);
+  /no known restrictions/i.test(text) ||
+  /\bin the public domain and (are )?free to use and reuse\b/i.test(text) ||
+  /unaware of any copyright or other restrictions[\s\S]*free to use and reuse/i.test(text);
 
 /** Öğe sayfasından hak durumunu okur; yalnızca açıkça kısıtlamasızsa true. 5xx'te 3 kez dener. */
 export const verifyLocRights = async (itemJsonUrl: string): Promise<{ok: boolean; text: string}> => {

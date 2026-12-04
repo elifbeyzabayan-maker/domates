@@ -28,7 +28,7 @@ export const MainVideo: React.FC<VideoProps> = ({scenario, audio}) => {
             name={item.scene.id}
           >
             <FadeIn enabled={i > 0}>
-              <SceneView item={item} durationInFrames={item.durationInFrames} layout="main" title={scenario?.title} />
+              <SceneView item={item} durationInFrames={item.durationInFrames} layout="main" title={scenario?.title} brand={scenario?.brand} />
             </FadeIn>
           </Sequence>
         );

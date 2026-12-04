@@ -1,3 +1,224 @@
 {
-  "assets": []
+  "assets": [
+    {
+      "file": "assets/images/loc-2017669231.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2017669231/",
+      "author": "Library of Congress",
+      "license": "public-domain",
+      "depicts": "Portrait of Alfred Nobel, captioned 'The Swedish inventor of Dynamite' (1919 Library of Congress print)",
+      "attribution": "Library of Congress / Library of Congress",
+      "notes": "kaynak: loc #2017669231; indirildi: 2026-12-03; 744x1024; hak durumu (kaynaktan): No known restrictions on publication. For information, see \"American National Red Cross photograph collection,\" https://www.loc.gov/rr/print/res/717_anrc.html"
+    },
+    {
+      "file": "assets/images/loc-2014685672.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2014685672/",
+      "author": "bain news service",
+      "license": "public-domain",
+      "depicts": "Portrait photograph of Wilhelm Roentgen, Bain News Service (c. 1900)",
+      "attribution": "bain news service / Library of Congress",
+      "notes": "kaynak: loc #2014685672; indirildi: 2026-12-03; 744x1024; hak durumu (kaynaktan): No known restrictions on publication. For more information, see George Grantham Bain Collection - Rights and Restrictions Information https://www.loc.gov/rr/print/res/274_bain.html"
+    },
+    {
+      "file": "assets/images/loc-2025711125.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2025711125/",
+      "author": "Library of Congress",
+      "license": "public-domain",
+      "depicts": "Postcard view of the harbour of San Remo, Italy (c. 1890)",
+      "attribution": "Library of Congress / Library of Congress",
+      "notes": "kaynak: loc #2025711125; indirildi: 2026-12-03; 1024x677; hak durumu (kaynaktan): No known restrictions on publication."
+    },
+    {
+      "file": "assets/images/wikimedia-commons-710118.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bertha-von-Suttner-1906.jpg",
+      "author": "Carl Pietzner",
+      "license": "public-domain",
+      "depicts": "Photograph of Bertha von Suttner by Carl Pietzner, 1906",
+      "notes": "kaynak: wikimedia-commons #710118; indirildi: 2026-12-03; 1908x2679"
+    },
+    {
+      "file": "assets/images/loc-2025715751.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2025715751/",
+      "author": "Library of Congress",
+      "license": "public-domain",
+      "depicts": "Stockholm, Sweden: city view, c. 1900 (photochrom)",
+      "attribution": "Library of Congress / Library of Congress",
+      "notes": "kaynak: loc #2025715751; indirildi: 2026-12-03; 1024x680; hak durumu (kaynaktan): No known restrictions on publication."
+    },
+    {
+      "file": "assets/images/loc-2025715752.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2025715752/",
+      "author": "Library of Congress",
+      "license": "public-domain",
+      "depicts": "Stockholm, Riddarholmskanalen, c. 1900 (photochrom)",
+      "attribution": "Library of Congress / Library of Congress",
+      "notes": "kaynak: loc #2025715752; indirildi: 2026-12-03; 1024x670; hak durumu (kaynaktan): No known restrictions on publication."
+    },
+    {
+      "file": "assets/images/loc-2022645055.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2022645055/",
+      "author": "Library of Congress",
+      "license": "public-domain",
+      "depicts": "Harbor, Stockholm, Sweden, c. 1897 (photochrom)",
+      "attribution": "Library of Congress / Library of Congress",
+      "notes": "kaynak: loc #2022645055; indirildi: 2026-12-03; 1024x534; hak durumu (kaynaktan): No known restrictions on publication."
+    },
+    {
+      "file": "assets/images/loc-2016804112.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2016804112/",
+      "author": "detroit publishing co.",
+      "license": "public-domain",
+      "depicts": "Chemical laboratory, University of Rochester, c. 1900 (illustrative of a period laboratory)",
+      "attribution": "detroit publishing co. / Library of Congress",
+      "notes": "kaynak: loc #2016804112; indirildi: 2026-12-03; 1024x818; hak durumu (kaynaktan): No known restrictions on publication."
+    },
+    {
+      "file": "assets/images/loc-2012649718.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2012649718/",
+      "author": "Library of Congress",
+      "license": "public-domain",
+      "depicts": "Print: The great explosion in New York, 4 February 1850 (illustrative of a 19th-century explosion; not Heleneborg)",
+      "attribution": "Library of Congress / Library of Congress",
+      "notes": "kaynak: loc #2012649718; indirildi: 2026-12-03; 789x1024; hak durumu (kaynaktan): No known restrictions on publication."
+    },
+    {
+      "file": "assets/images/loc-2011646729.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2011646729/",
+      "author": "e. & h.t. anthony (firm)",
+      "license": "public-domain",
+      "depicts": "Ruins of a railroad depot destroyed by explosion, Charleston, S.C., 1865 (illustrative; not a Nobel site)",
+      "attribution": "e. & h.t. anthony (firm) / Library of Congress",
+      "notes": "kaynak: loc #2011646729; indirildi: 2026-12-03; 1024x499; hak durumu (kaynaktan): No known restrictions on publication."
+    },
+    {
+      "file": "assets/images/loc-2010651728.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2010651728/",
+      "author": "keystone view company",
+      "license": "public-domain",
+      "depicts": "Electric drills preparing to blast rock, Thetford Mines, Quebec, 1926",
+      "attribution": "keystone view company / Library of Congress",
+      "notes": "kaynak: loc #2010651728; indirildi: 2026-12-03; 1024x842; hak durumu (kaynaktan): No known restrictions on publication."
+    },
+    {
+      "file": "assets/images/loc-2017813526.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2017813526/",
+      "author": "vachon, john",
+      "license": "public-domain",
+      "depicts": "Blasting crew in the Danube mine, Bovey, Minnesota, 1941",
+      "attribution": "vachon, john / Library of Congress",
+      "notes": "kaynak: loc #2017813526; indirildi: 2026-12-03; 1024x766; hak durumu (kaynaktan): No known restrictions. For information, see U.S. Farm Security Administration/Office of War Information Black & White Photographs https://www.loc.gov/rr/print/res/071_fsab.html"
+    },
+    {
+      "file": "assets/images/loc-2016808019.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2016808019/",
+      "author": "hart, edward h.",
+      "license": "public-domain",
+      "depicts": "Breech of an 8-inch gun and its crew, 1893",
+      "attribution": "hart, edward h. / Library of Congress",
+      "notes": "kaynak: loc #2016808019; indirildi: 2026-12-03; 1024x819; hak durumu (kaynaktan): No known restrictions on publication."
+    },
+    {
+      "file": "assets/images/loc-2022646629.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2022646629/",
+      "author": "Library of Congress",
+      "license": "public-domain",
+      "depicts": "The Royal Palace, Stockholm, Sweden, c. 1897 (photochrom)",
+      "attribution": "Library of Congress / Library of Congress",
+      "notes": "kaynak: loc #2022646629; indirildi: 2026-12-03; 1024x538; hak durumu (kaynaktan): No known restrictions on publication."
+    },
+    {
+      "file": "assets/images/loc-2004675067.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2004675067/",
+      "author": "pilsbury, anne k.",
+      "license": "public-domain",
+      "depicts": "Drawing of a bearded man in spectacles reading a newspaper, c. 1900 (illustrative; not Nobel)",
+      "attribution": "pilsbury, anne k. / Library of Congress",
+      "notes": "kaynak: loc #2004675067; indirildi: 2026-12-03; 824x1024; hak durumu (kaynaktan): No known restrictions on publication."
+    },
+    {
+      "file": "assets/images/loc-2021670338.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2021670338/",
+      "author": "rease, william h.",
+      "license": "public-domain",
+      "depicts": "1853 lithograph of an American iron foundry and machine works (illustrative of a 19th-century engineering works)",
+      "attribution": "rease, william h. / Library of Congress",
+      "notes": "kaynak: loc #2021670338; indirildi: 2026-12-03; 3840x2886; hak durumu (kaynaktan): <p>The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse. Researchers are encouraged to review the source information attached to each item. For information on contacting WDL partner organizations, <a href=\"https://webarchive.loc.gov/all/2/https://www.wdl.org/en/partners/\">see this archived list of partners</a></p>\n<p>The Library asks that researchers approach the materials in this collection with respect for the culture and sensibilities of the people whose lives, ideas, and creativity are documented here.</p>\n<p>Credit Line: [Original Source citation], World Digital Library</p>\n<p>More about <a href=\"/legal/\">Copyright and other Restrictions</a></p>\n<p>For additional information and contact information for many of the partner organizations, see this archived <a href=\"/item/lcwaN0018836/\">capture of the World Digital Library site</a> from 2021.</p>\n<p>For guidance about compiling full citations consult <a href=\"/programs/teachers/getting-started-with-primary-sources/citing/\">Citing Primary Sources</a>.</p>"
+    },
+    {
+      "file": "assets/images/wikimedia-commons-39776846.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ragnar_Sohlman_(1870-1948).jpg",
+      "author": "Unknown author Unknown author",
+      "license": "public-domain",
+      "depicts": "Portrait of Ragnar Sohlman (1870-1948), executor of Nobel's will",
+      "notes": "kaynak: wikimedia-commons #39776846; indirildi: 2026-12-03; 706x918"
+    },
+    {
+      "file": "assets/images/wikimedia-commons-33456682.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emil_Nobel.jpg",
+      "author": "Unknown author Unknown author",
+      "license": "public-domain",
+      "depicts": "Portrait of Emil Nobel (1843-1864), Alfred's younger brother",
+      "notes": "kaynak: wikimedia-commons #33456682; indirildi: 2026-12-03; 452x570"
+    },
+    {
+      "file": "assets/images/wikimedia-commons-11902123.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vinterviken_1900a.jpg",
+      "author": "Unknown author Unknown author",
+      "license": "public-domain",
+      "depicts": "Historical image of Alfred Nobel's nitroglycerin works at Vinterviken, Stockholm",
+      "notes": "kaynak: wikimedia-commons #11902123; indirildi: 2026-12-03; 754x590"
+    },
+    {
+      "file": "assets/images/wikimedia-commons-17462032.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PSM_V70_D094_Nobel_prize_medals.jpg",
+      "author": "Unknown author Unknown author",
+      "license": "public-domain",
+      "depicts": "Photograph of Nobel Prize medals",
+      "notes": "kaynak: wikimedia-commons #17462032; indirildi: 2026-12-03; 1972x2922"
+    },
+    {
+      "file": "assets/images/loc-2010651728-crop.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2010651728/",
+      "author": "keystone view company",
+      "license": "public-domain",
+      "depicts": "Electric drills preparing to blast rock, Thetford Mines, Quebec, 1926",
+      "attribution": "keystone view company / Library of Congress",
+      "notes": "kaynak: loc #2010651728; indirildi: 2026-12-03; 1024x842; hak durumu (kaynaktan): No known restrictions on publication.; kırpıldı (stereo kartın/sayfanın yalnızca fotoğraf/resim kısmı)"
+    },
+    {
+      "file": "assets/images/loc-2011646729-crop.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2011646729/",
+      "author": "e. & h.t. anthony (firm)",
+      "license": "public-domain",
+      "depicts": "Ruins of a railroad depot destroyed by explosion, Charleston, S.C., 1865 (illustrative; not a Nobel site)",
+      "attribution": "e. & h.t. anthony (firm) / Library of Congress",
+      "notes": "kaynak: loc #2011646729; indirildi: 2026-12-03; 1024x499; hak durumu (kaynaktan): No known restrictions on publication.; kırpıldı (stereo kartın/sayfanın yalnızca fotoğraf/resim kısmı)"
+    },
+    {
+      "file": "assets/images/loc-2022646629-crop.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2022646629/",
+      "author": "Library of Congress",
+      "license": "public-domain",
+      "depicts": "The Royal Palace, Stockholm, Sweden, c. 1897 (photochrom)",
+      "attribution": "Library of Congress / Library of Congress",
+      "notes": "kaynak: loc #2022646629; indirildi: 2026-12-03; 1024x538; hak durumu (kaynaktan): No known restrictions on publication.; kırpıldı (stereo kartın/sayfanın yalnızca fotoğraf/resim kısmı)"
+    },
+    {
+      "file": "assets/images/loc-2012649718-crop.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2012649718/",
+      "author": "Library of Congress",
+      "license": "public-domain",
+      "depicts": "Print: The great explosion in New York, 4 February 1850 (illustrative of a 19th-century explosion; not Heleneborg)",
+      "attribution": "Library of Congress / Library of Congress",
+      "notes": "kaynak: loc #2012649718; indirildi: 2026-12-03; 789x1024; hak durumu (kaynaktan): No known restrictions on publication.; kırpıldı (stereo kartın/sayfanın yalnızca fotoğraf/resim kısmı)"
+    },
+    {
+      "file": "assets/images/loc-2021670338-crop.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2021670338/",
+      "author": "rease, william h.",
+      "license": "public-domain",
+      "depicts": "1853 lithograph of an American iron foundry and machine works (illustrative of a 19th-century engineering works)",
+      "attribution": "rease, william h. / Library of Congress",
+      "notes": "kaynak: loc #2021670338; indirildi: 2026-12-03; 3840x2886; hak durumu (kaynaktan): <p>The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse. Researchers are encouraged to review the source information attached to each item. For information on contacting WDL partner organizations, <a href=\"https://webarchive.loc.gov/all/2/https://www.wdl.org/en/partners/\">see this archived list of partners</a></p>\n<p>The Library asks that researchers approach the materials in this collection with respect for the culture and sensibilities of the people whose lives, ideas, and creativity are documented here.</p>\n<p>Credit Line: [Original Source citation], World Digital Library</p>\n<p>More about <a href=\"/legal/\">Copyright and other Restrictions</a></p>\n<p>For additional information and contact information for many of the partner organizations, see this archived <a href=\"/item/lcwaN0018836/\">capture of the World Digital Library site</a> from 2021.</p>\n<p>For guidance about compiling full citations consult <a href=\"/programs/teachers/getting-started-with-primary-sources/citing/\">Citing Primary Sources</a>.</p>; kırpıldı (stereo kartın/sayfanın yalnızca fotoğraf/resim kısmı)"
+    }
+  ]
 }

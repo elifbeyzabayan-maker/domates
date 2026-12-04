@@ -138,6 +138,7 @@ test('LoC: IIIF yoksa en büyük düz jpg; erişimi kısıtlı öğe elenir; hak
 test('LoC hak metni: yalnızca açıkça kısıtlamasız ifadeler kabul edilir', () => {
   assert.ok(isLocRightsOk('No known restrictions on publication.'));
   assert.ok(isLocRightsOk('<p>The contents of the Library of Congress Farm Security Administration/Office of War Information Black-and-White Negatives are in the public domain and are free to use and reuse.</p>'));
+  assert.ok(isLocRightsOk('<p>The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse.</p>'));
   assert.ok(!isLocRightsOk('Rights status not evaluated.'));
   assert.ok(!isLocRightsOk('Publication may be restricted. For information see "New York World-Telegram & the Sun..."'));
   assert.ok(!isLocRightsOk('This item may be in the public domain; rights status not determined.'));
