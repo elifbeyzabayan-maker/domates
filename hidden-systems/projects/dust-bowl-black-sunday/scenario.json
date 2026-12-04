@@ -150,11 +150,11 @@
       "narration": "The story starts long before the storm. After the American Civil War, a series of federal land laws pulled settlers west, onto the Great Plains, with a simple offer. Come here, and farm.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2017770642.jpg",
-        "motion": "pan-right",
+        "src": "assets/video/archive-plow-175.mp4",
         "more": [
-          "assets/images/loc-2017766886.jpg"
-        ]
+          "assets/images/loc-2017770642.jpg"
+        ],
+        "motion": "pan-right"
       },
       "visualBrief": "Ova, yerleşimciler",
       "visualKeywords": [
@@ -241,8 +241,7 @@
       "narration": "Tractors made it fast. Single-crop wheat farming made it simple. And for a while, it paid.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2017810109.jpg",
-        "motion": "zoom-in"
+        "src": "assets/video/archive-plow-727.mp4"
       },
       "visualBrief": "Traktör çift sürüyor",
       "visualKeywords": [
@@ -279,7 +278,7 @@
         "src": "assets/images/loc-2017740175.jpg",
         "motion": "pan-left",
         "more": [
-          "assets/images/loc-2017765259.jpg"
+          "assets/video/archive-plow-921.mp4"
         ]
       },
       "visualBrief": "Sürülmüş geniş tarla",
@@ -296,8 +295,7 @@
       "narration": "Now add the missing ingredient. In 1930, a severe drought settled over the southern Plains.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2017760352.jpg",
-        "motion": "zoom-in"
+        "src": "assets/video/archive-plow-1084.mp4"
       },
       "visualBrief": "Kuru tarla",
       "visualKeywords": [
@@ -313,8 +311,7 @@
       "narration": "With the grass gone and the rain gone, there was nothing left to hold the topsoil down. Just fine, dry dirt, waiting for the wind.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2017760354.jpg",
-        "motion": "zoom-in"
+        "src": "assets/video/archive-plow-1184.mp4"
       },
       "visualBrief": "Rüzgârla savrulan toprak",
       "visualKeywords": [
@@ -332,8 +329,7 @@
       "narration": "By 1931, the dust storms had begun. Farmers called the worst ones black blizzards.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2017760257.jpg",
-        "motion": "pan-right"
+        "src": "assets/video/archive-plow-1141.mp4"
       },
       "visualBrief": "Toz fırtınası",
       "visualKeywords": [
@@ -353,7 +349,7 @@
         "src": "assets/images/loc-2017760322.jpg",
         "motion": "zoom-in",
         "more": [
-          "assets/images/loc-2017760329.jpg"
+          "assets/video/archive-plow-1239.mp4"
         ]
       },
       "visualBrief": "Toz dolmuş ev",
@@ -669,8 +665,7 @@
       "narration": "You probably picture them as ruined farmers, driving west to California. But that picture turns out to be incomplete.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2017783815.jpg",
-        "motion": "zoom-in"
+        "src": "assets/video/archive-plow-1400.mp4"
       },
       "visualBrief": "Göçmen aile, araba",
       "visualKeywords": [
@@ -894,7 +889,7 @@
         "src": "assets/images/loc-2017760358.jpg",
         "motion": "zoom-in",
         "more": [
-          "assets/images/loc-2017760327.jpg"
+          "assets/video/archive-plow-1268.mp4"
         ]
       },
       "visualBrief": "Buğday tarlası",

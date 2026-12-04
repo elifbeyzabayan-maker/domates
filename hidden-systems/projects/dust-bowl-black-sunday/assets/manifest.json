@@ -322,7 +322,7 @@
       "license": "public-domain",
       "depicts": "Migrant boy getting ready to crank his car, Muskogee, Oklahoma (1939-01-01) (Library of Congress)",
       "attribution": "lee, russell / Library of Congress",
-      "notes": "kaynak: loc #2017740479; indirildi: 2026-12-02; 1024x718; hak durumu (kaynaktan): No known restrictions. For information, see U.S. Farm Security Administration/Office of War Information Black & White Photographs https://www.loc.gov/rr/print/res/071_fsab.html; 1024px servis kopyası, kenarlar kırpıldı (hires: atlandı — master TIFF bozuk çözülüyor)"
+      "notes": "kaynak: loc #2017740479; indirildi: 2026-12-02; 1024x718; hak durumu (kaynaktan): No known restrictions. For information, see U.S. Farm Security Administration/Office of War Information Black & White Photographs https://www.loc.gov/rr/print/res/071_fsab.html; 1024px servis kopyası, kenarlar kırpıldı (hires: atlandı — master TIFF bozuk çözülüyor); yüksek çözünürlük: https://tile.loc.gov/storage-services/master/pnp/fsa/8a26000/8a26600/8a26687u.tif → 3000x2102"
     },
     {
       "file": "assets/images/loc-2017740471.jpg",
@@ -350,6 +350,87 @@
       "depicts": "The Capitol of the United States, Washington, D.C. (1936-01-01) (Library of Congress)",
       "attribution": "rothstein, arthur / Library of Congress",
       "notes": "kaynak: loc #2017761238; indirildi: 2026-12-02; 1024x928; hak durumu (kaynaktan): No known restrictions. For information, see U.S. Farm Security Administration/Office of War Information Black & White Photographs https://www.loc.gov/rr/print/res/071_fsab.html; hires: master TIFF (https://tile.loc.gov/storage-services/master/pnp/fsa/8b28000/8b28300/8b28383u.tif) kırpıldı → 3200x3161"
+    },
+    {
+      "file": "assets/video/archive-plow-175.mp4",
+      "sourceUrl": "https://archive.org/details/plow_that_broke_the_plains",
+      "author": "U.S. Resettlement Administration (dir. Pare Lorentz)",
+      "license": "public-domain",
+      "depicts": "1936 documentary footage: tall prairie grass blowing in the wind on the Great Plains. From the U.S. government film The Plow That Broke the Plains (some scenes in the film were staged for the camera).",
+      "attribution": "The Plow That Broke the Plains (1936) — U.S. Resettlement Administration, via Internet Archive (Prelinger Archives), public domain",
+      "notes": "kaynak: archive #plow_that_broke_the_plains; 175–191 sn arası kesildi; 640x480 → 1440x1080 ölçeklendi; lisans: creativecommons.org/licenses/publicdomain"
+    },
+    {
+      "file": "assets/video/archive-plow-727.mp4",
+      "sourceUrl": "https://archive.org/details/plow_that_broke_the_plains",
+      "author": "U.S. Resettlement Administration (dir. Pare Lorentz)",
+      "license": "public-domain",
+      "depicts": "1936 documentary footage: a row of tractors ploughing a dry field, raising dust. From the U.S. government film The Plow That Broke the Plains (some scenes in the film were staged for the camera).",
+      "attribution": "The Plow That Broke the Plains (1936) — U.S. Resettlement Administration, via Internet Archive (Prelinger Archives), public domain",
+      "notes": "kaynak: archive #plow_that_broke_the_plains; 727–743 sn arası kesildi; 640x480 → 1440x1080 ölçeklendi; lisans: creativecommons.org/licenses/publicdomain"
+    },
+    {
+      "file": "assets/video/archive-plow-921.mp4",
+      "sourceUrl": "https://archive.org/details/plow_that_broke_the_plains",
+      "author": "U.S. Resettlement Administration (dir. Pare Lorentz)",
+      "license": "public-domain",
+      "depicts": "1936 documentary footage: a line of combine harvesters cutting wheat across a flat field. From the U.S. government film The Plow That Broke the Plains (some scenes in the film were staged for the camera).",
+      "attribution": "The Plow That Broke the Plains (1936) — U.S. Resettlement Administration, via Internet Archive (Prelinger Archives), public domain",
+      "notes": "kaynak: archive #plow_that_broke_the_plains; 921–937 sn arası kesildi; 640x480 → 1440x1080 ölçeklendi; lisans: creativecommons.org/licenses/publicdomain"
+    },
+    {
+      "file": "assets/video/archive-plow-1084.mp4",
+      "sourceUrl": "https://archive.org/details/plow_that_broke_the_plains",
+      "author": "U.S. Resettlement Administration (dir. Pare Lorentz)",
+      "license": "public-domain",
+      "depicts": "1936 documentary footage: bare, dry, wind-scoured ground with a half-buried fence and dead grass. From the U.S. government film The Plow That Broke the Plains (some scenes in the film were staged for the camera).",
+      "attribution": "The Plow That Broke the Plains (1936) — U.S. Resettlement Administration, via Internet Archive (Prelinger Archives), public domain",
+      "notes": "kaynak: archive #plow_that_broke_the_plains; 1084–1100 sn arası kesildi; 640x480 → 1440x1080 ölçeklendi; lisans: creativecommons.org/licenses/publicdomain"
+    },
+    {
+      "file": "assets/video/archive-plow-1141.mp4",
+      "sourceUrl": "https://archive.org/details/plow_that_broke_the_plains",
+      "author": "U.S. Resettlement Administration (dir. Pare Lorentz)",
+      "license": "public-domain",
+      "depicts": "1936 documentary footage: a horse standing on bare plains under a darkening, dust-filled sky. From the U.S. government film The Plow That Broke the Plains (some scenes in the film were staged for the camera).",
+      "attribution": "The Plow That Broke the Plains (1936) — U.S. Resettlement Administration, via Internet Archive (Prelinger Archives), public domain",
+      "notes": "kaynak: archive #plow_that_broke_the_plains; 1141–1151 sn arası kesildi, 1.6x ağır çekim; 640x480 → 1440x1080 ölçeklendi; lisans: creativecommons.org/licenses/publicdomain"
+    },
+    {
+      "file": "assets/video/archive-plow-1184.mp4",
+      "sourceUrl": "https://archive.org/details/plow_that_broke_the_plains",
+      "author": "U.S. Resettlement Administration (dir. Pare Lorentz)",
+      "license": "public-domain",
+      "depicts": "1936 documentary footage: wind driving loose soil and dust across a bare field past a fence post and shrubs. From the U.S. government film The Plow That Broke the Plains (some scenes in the film were staged for the camera).",
+      "attribution": "The Plow That Broke the Plains (1936) — U.S. Resettlement Administration, via Internet Archive (Prelinger Archives), public domain",
+      "notes": "kaynak: archive #plow_that_broke_the_plains; 1184–1200 sn arası kesildi; 640x480 → 1440x1080 ölçeklendi; lisans: creativecommons.org/licenses/publicdomain"
+    },
+    {
+      "file": "assets/video/archive-plow-1239.mp4",
+      "sourceUrl": "https://archive.org/details/plow_that_broke_the_plains",
+      "author": "U.S. Resettlement Administration (dir. Pare Lorentz)",
+      "license": "public-domain",
+      "depicts": "1936 documentary footage: inside a farmhouse: drifted dust piled around a fireplace and doorway. From the U.S. government film The Plow That Broke the Plains (some scenes in the film were staged for the camera).",
+      "attribution": "The Plow That Broke the Plains (1936) — U.S. Resettlement Administration, via Internet Archive (Prelinger Archives), public domain",
+      "notes": "kaynak: archive #plow_that_broke_the_plains; 1239–1255 sn arası kesildi; 640x480 → 1440x1080 ölçeklendi; lisans: creativecommons.org/licenses/publicdomain"
+    },
+    {
+      "file": "assets/video/archive-plow-1268.mp4",
+      "sourceUrl": "https://archive.org/details/plow_that_broke_the_plains",
+      "author": "U.S. Resettlement Administration (dir. Pare Lorentz)",
+      "license": "public-domain",
+      "depicts": "1936 documentary footage: a farmstead half-buried by drifted soil, fences sunk in dust. From the U.S. government film The Plow That Broke the Plains (some scenes in the film were staged for the camera).",
+      "attribution": "The Plow That Broke the Plains (1936) — U.S. Resettlement Administration, via Internet Archive (Prelinger Archives), public domain",
+      "notes": "kaynak: archive #plow_that_broke_the_plains; 1268–1284 sn arası kesildi; 640x480 → 1440x1080 ölçeklendi; lisans: creativecommons.org/licenses/publicdomain"
+    },
+    {
+      "file": "assets/video/archive-plow-1400.mp4",
+      "sourceUrl": "https://archive.org/details/plow_that_broke_the_plains",
+      "author": "U.S. Resettlement Administration (dir. Pare Lorentz)",
+      "license": "public-domain",
+      "depicts": "1936 documentary footage: families loading belongings onto old cars and trucks to leave the Plains. From the U.S. government film The Plow That Broke the Plains (some scenes in the film were staged for the camera).",
+      "attribution": "The Plow That Broke the Plains (1936) — U.S. Resettlement Administration, via Internet Archive (Prelinger Archives), public domain",
+      "notes": "kaynak: archive #plow_that_broke_the_plains; 1400–1416 sn arası kesildi; 640x480 → 1440x1080 ölçeklendi; lisans: creativecommons.org/licenses/publicdomain"
     }
   ]
 }
