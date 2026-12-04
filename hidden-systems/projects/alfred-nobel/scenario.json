@@ -92,12 +92,11 @@
       "narration": "In April 1888, a man in Paris opened a French newspaper and read that he was dead.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2004675067-crop.jpg",
+        "src": "assets/images/loc-2001698544.jpg",
         "motion": "zoom-in",
-        "focus": {
-          "x": 0.4,
-          "y": 0.18
-        }
+        "more": [
+          "assets/images/loc-2004675067-wide.jpg"
+        ]
       },
       "visualBrief": "Eski Paris gazetesi / 1880ler Paris sokağı",
       "visualKeywords": [
@@ -159,10 +158,10 @@
       "narration": "According to the story that's been told ever since, the paper called him the merchant of death. A man who got rich by finding faster ways to kill. No one has ever found an original copy of that article.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2017669231.jpg",
+        "src": "assets/images/loc-2014697754.jpg",
         "motion": "zoom-in",
         "focus": {
-          "x": 0.6,
+          "x": 0.35,
           "y": 0.3
         }
       },
@@ -182,7 +181,7 @@
         "kind": "stat",
         "value": "94%",
         "label": "of his fortune, left to five prizes",
-        "background": "assets/images/loc-2017669231.jpg"
+        "background": "assets/images/loc-2014697754.jpg"
       },
       "visualBrief": "Rakam kartı: 94%",
       "claimIds": [
@@ -220,10 +219,10 @@
       "narration": "So which man was the real Alfred Nobel? The inventor whose work built tunnels and railways? Or the arms maker whose factories supplied armies? To answer that, you have to go back to a bankrupt family in Stockholm.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2025715751.jpg",
+        "src": "assets/images/loc-2001703194.jpg",
         "motion": "pan-right",
         "more": [
-          "assets/images/loc-2025715752.jpg"
+          "assets/images/loc-2025715751.jpg"
         ]
       },
       "visualBrief": "1800ler Stockholm",
@@ -237,8 +236,11 @@
       "narration": "Alfred was born there in October 1833. That same year, his father Immanuel, an inventor, went bankrupt.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2025715752.jpg",
-        "motion": "zoom-out"
+        "src": "assets/images/loc-2001700741.jpg",
+        "motion": "zoom-out",
+        "more": [
+          "assets/images/loc-2025715752.jpg"
+        ]
       },
       "visualBrief": "1800ler Stockholm limanı",
       "visualKeywords": [
@@ -359,8 +361,11 @@
       "narration": "Young Alfred grew up inside that business. Explosives weren't a dangerous hobby in the Nobel house. They were the family trade.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2021670338-crop.jpg",
-        "motion": "pan-left"
+        "src": "assets/images/loc-2001697486.jpg",
+        "motion": "pan-left",
+        "more": [
+          "assets/images/loc-2021670338-crop.jpg"
+        ]
       },
       "visualBrief": "1800ler fabrika / atölye",
       "visualKeywords": [
@@ -587,11 +592,15 @@
       "narration": "And dynamite did change the world. Mines went deeper. Tunnels went through mountains. Canals and railways were blasted out in a fraction of the time.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2017813526.jpg",
+        "src": "assets/images/loc-2001703203.jpg",
         "motion": "zoom-in",
         "more": [
-          "assets/images/loc-2010651728-crop.jpg"
-        ]
+          "assets/images/loc-2017813526.jpg"
+        ],
+        "focus": {
+          "x": 0.8,
+          "y": 0.75
+        }
       },
       "visualBrief": "Tünel/kaya patlatma, demiryolu inşaatı (hareketli film)",
       "visualKeywords": [
@@ -765,11 +774,11 @@
       "narration": "So the merchant of death label wasn't pure invention. Nobel really did sell to armies. The question is what he thought he was doing.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2017669231.jpg",
+        "src": "assets/images/loc-2014697754.jpg",
         "motion": "zoom-in",
         "focus": {
-          "x": 0.6,
-          "y": 0.28
+          "x": 0.4,
+          "y": 0.3
         }
       },
       "visualBrief": "Nobel portresi",
@@ -809,10 +818,10 @@
       "narration": "She became one of the leading peace activists in Europe. In 1905, she would win the Nobel Peace Prize herself. The first woman to do it.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/wikimedia-commons-710118.jpg",
+        "src": "assets/images/loc-2014687500.jpg",
         "motion": "zoom-out",
         "focus": {
-          "x": 0.5,
+          "x": 0.45,
           "y": 0.3
         }
       },
@@ -906,8 +915,11 @@
       "narration": "A year later, on the tenth of December, 1896, he died at his home in San Remo.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2025711125.jpg",
-        "motion": "pan-right"
+        "src": "assets/images/loc-2001699342.jpg",
+        "motion": "pan-right",
+        "more": [
+          "assets/images/loc-2025711125.jpg"
+        ]
       },
       "visualBrief": "San Remo kıyısı",
       "visualKeywords": [
@@ -1031,11 +1043,11 @@
       "narration": "What we do know is that he was given something almost no one gets. A look at how the world would remember him, while there was still time to change it.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2017669231.jpg",
+        "src": "assets/images/loc-2014697754.jpg",
         "motion": "zoom-in",
         "focus": {
-          "x": 0.58,
-          "y": 0.3
+          "x": 0.35,
+          "y": 0.28
         }
       },
       "visualBrief": "Nobel portresi",

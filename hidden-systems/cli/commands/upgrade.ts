@@ -63,7 +63,12 @@ export const assetsUpgrade = async (slug: string) => {
       const master = pickLocMaster(files);
       if (!master?.url || master.url.includes('_150px')) continue;
       const raw = join(tmp, `raw-${id}`);
-      execFileSync('curl', ['-sS', '-f', '-m', '600', '-o', raw, master.url]);
+      try {
+        execFileSync('curl', ['-sS', '-f', '--http1.1', '--retry', '4', '--retry-all-errors', '-m', '900', '-o', raw, master.url]);
+      } catch {
+        log.warn(`${a.file}: asıl tarama indirilemedi, atlandı`);
+        continue;
+      }
       const out = join(tmp, `${id}.jpg`);
       execFileSync('ffmpeg', [
         '-v', 'error', '-y', '-i', raw,
