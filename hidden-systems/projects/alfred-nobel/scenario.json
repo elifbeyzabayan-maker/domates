@@ -850,7 +850,10 @@
         "focus": {
           "x": 0.5,
           "y": 0.25
-        }
+        },
+        "more": [
+          "assets/images/wikimedia-commons-5385699.jpg"
+        ]
       },
       "visualBrief": "Mektup/kalem",
       "visualKeywords": [
@@ -866,11 +869,11 @@
       "narration": "On the twenty-seventh of November, 1895, at a club in Paris, Nobel signed a will he had written himself, without a lawyer.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2017669231.jpg",
+        "src": "assets/images/wikimedia-commons-5385699.jpg",
         "motion": "zoom-in",
         "focus": {
-          "x": 0.45,
-          "y": 0.6
+          "x": 0.3,
+          "y": 0.45
         }
       },
       "visualBrief": "Paris 1890lar",
@@ -889,7 +892,7 @@
         "kind": "stat",
         "value": "5",
         "label": "prizes: physics · chemistry · medicine · literature · peace",
-        "background": "assets/images/wikimedia-commons-17462032.jpg"
+        "background": "assets/images/wikimedia-commons-5385699.jpg"
       },
       "visualBrief": "Rakam kartı: 5 prizes",
       "claimIds": [
@@ -922,11 +925,11 @@
       "narration": "And that's when the will almost failed. His relatives challenged it. The institutions he'd named weren't sure they even wanted the job.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/wikimedia-commons-39776846.jpg",
-        "motion": "zoom-out",
+        "src": "assets/images/wikimedia-commons-5385699.jpg",
+        "motion": "pan-left",
         "focus": {
-          "x": 0.5,
-          "y": 0.35
+          "x": 0.72,
+          "y": 0.2
         }
       },
       "visualBrief": "Mahkeme / belgeler",
