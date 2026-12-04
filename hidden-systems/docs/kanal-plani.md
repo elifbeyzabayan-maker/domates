@@ -41,3 +41,14 @@ Kullanıcının kararı (1 Aralık 2026). Yeni oturumlar bu planı ve `episode-w
 - Yalnızca kaynaklı bilgi; komplo teorileri gerçek gibi anlatılmaz, tartışmalı noktalar "tartışmalı" diye sunulur.
 - Şiddet görüntüsü yok. Gerçek olayların yapay zekâyla üretilmiş gerçekçi canlandırması yok.
 - Telifli görüntü yok (ör. Zapruder filmi, ajans fotoğrafları). Kamu malı arşiv (LoC, NASA, ABD hükümeti fotoğrafları), harita ve diyagram.
+
+## Kanal 3: Biyografi — "ONE LIFE" (çalışma adı) — 3 Aralık 2026
+- **Konu:** Dünyayı en çok etkileyen insanların hayatı. Adı bilinen ama hayatı pek anlatılmamış, orta düzeyde ünlü kişiler
+  (çok popüler de çok bilinmeyen de değil). İlk bölüm: Alfred Nobel (`projects/alfred-nobel`).
+- **Ses:** ElevenLabs **Daniel** (`onwK4e9ZLuTAKqWW03F9`, İngiliz aksanı, resmi anlatıcı), `eleven_v4`. **Dil:** İngilizce.
+- **Stil:** Kanal 1/2'deki yeni stil (geçişler, kamera hareketi, sayan rakamlar) + hareketli arşiv filmi.
+- **Kanal adı:** `scenario.json` → `"brand"` alanı (başlık kartı, bitiş kartı ve kapaktaki `tag`). Kesin ad kullanıcıdan bekleniyor.
+- **Görsel kaynaklar (kullanıcı onayı):** Pexels yerine **Internet Archive** (`--source archive`, yalnızca Public Domain Mark/CC0)
+  ve **Wikimedia Commons** (kişilerin gerçek kamu malı fotoğrafları). Commons iletişim adresi: depo URL'si (kullanıcı onayladı).
+  Ağ: `*.archive.org` (indirme sunucuları) ve `archive.org` (arama/metadata) ikisi birden izinli olmalı.
+- **Kredi:** Kullanıcı önce yalnızca ilk videoyu onayladı; sonraki bölümler için bütçe kararı bekleniyor.
