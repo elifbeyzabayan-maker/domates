@@ -39,7 +39,8 @@ export const assetsUpgrade = async (slug: string) => {
   try {
     for (const a of manifest.assets) {
       const id = a.sourceUrl?.match(/loc\.gov\/item\/([^/]+)/)?.[1];
-      if (!id || a.file.includes('-crop')) continue;
+      // Daha önce yükseltilmiş (ve belki elle kırpılmış) görsellere tekrar dokunma
+      if (!id || /-(crop|wide|thumb)\./.test(a.file) || a.notes?.includes('yüksek çözünürlük')) continue;
       const file = join(PROJECTS_DIR, slug, a.file);
       if (!existsSync(file)) continue;
       const before = dims(file);
