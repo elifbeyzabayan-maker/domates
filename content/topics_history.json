@@ -1,0 +1,13 @@
+{
+  "_note": "Konu keşfinde tekrar kontrolü için kullanılır. Yeni konu, buradaki 'core_story' ile aynı olayı anlatıyorsa reddedilir.",
+  "topics": [
+    {"id": 1, "status": "metadata_ready", "region": "Latin Amerika", "category": "ekonomi/siyaset", "core_story": "Bolivya 1985 Kararname 21060 hiperenflasyon şoku -> madenci işten çıkarmaları -> Chapare koka göçü -> Evo Morales", "years": "1985-2006", "actors": ["Víctor Paz Estenssoro", "Gonzalo Sánchez de Lozada", "Jeffrey Sachs", "COB", "COMIBOL"]},
+    {"id": 2, "status": "metadata_ready", "region": "Afrika", "category": "şirket/jeopolitik", "core_story": "Gana Akosombo Barajı ve Kaiser Aluminum VALCO ucuz elektrik anlaşması", "years": "1962-1985", "actors": ["Kwame Nkrumah", "Edgar Kaiser", "Kennedy yönetimi", "Jerry Rawlings"]},
+    {"id": 3, "status": "metadata_ready", "region": "Afrika", "category": "ekonomi", "core_story": "1994 CFA frangı %50 devalüasyonu (Dakar)", "years": "1993-1994", "actors": ["Édouard Balladur", "Michel Camdessus", "Félix Houphouët-Boigny"]},
+    {"id": 4, "status": "metadata_ready", "region": "Orta Doğu", "category": "jeopolitik/enerji", "core_story": "1986 Suudi petrol fiyat savaşı, salınım üretici rolünün bırakılması, Yamani'nin görevden alınması", "years": "1985-1986", "actors": ["Kral Fahd", "Ahmed Zeki Yamani", "OPEC"]},
+    {"id": 5, "status": "metadata_ready", "region": "Asya", "category": "ekonomi/siyaset", "core_story": "Malezya 1998 sermaye kontrolleri ve Enver İbrahim'in görevden alınması", "years": "1997-1998", "actors": ["Mahathir Muhammed", "Enver İbrahim", "IMF"]},
+    {"id": 6, "status": "metadata_ready", "region": "Latin Amerika", "category": "finans", "core_story": "Meksika Ağustos 1982 temerrüdü ve Latin Amerika borç krizi, banka millileştirmesi", "years": "1982-1989", "actors": ["Jesús Silva Herzog", "José López Portillo", "Paul Volcker"]},
+    {"id": 7, "status": "metadata_ready", "region": "Asya", "category": "teknoloji/şirket", "core_story": "TSMC'nin 1987'de Tayvan devleti ve Philips desteğiyle kuruluşu", "years": "1985-1987", "actors": ["Morris Chang", "K.T. Li", "Philips"]},
+    {"id": 8, "status": "metadata_ready", "region": "Asya", "category": "şirket", "core_story": "Daewoo'nun 1999 çöküşü ve Kim Woo-choong'un kaçışı", "years": "1997-2006", "actors": ["Kim Woo-choong", "Kim Dae-jung hükümeti"]}
+  ]
+}
