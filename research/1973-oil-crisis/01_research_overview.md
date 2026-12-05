@@ -2,7 +2,7 @@
 
 **Project:** Behind the Event, Dossier No. 1: The 1973 Oil Crisis
 **Assignment question:** How did oil become one of the most powerful instruments of geopolitical influence?
-**Current phase:** **Phase A (Research Discovery) complete.** No thesis has been selected.
+**Current phase:** **Phases A–F complete** (editor instruction, 5 Dec 2026). Final concise report: `10_research_report.md`. Sections A1–A7 below record the Phase A discovery work.
 **Updated:** 5 Dec 2026
 **Access status:** see `sources/access_log.md`. Most evidence is at SE (search extract) status. Full-document reading is the main task of Phase B.
 
