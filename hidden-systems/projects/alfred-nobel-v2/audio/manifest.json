@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "scenes": {
+    "p01": {
+      "file": "audio/p01.mp3",
+      "hash": "e40ddac7ecc981f53f3439e21f689cf43d3117b9deee03125c1887a8defc7ccc",
+      "durationInSeconds": 11.311,
+      "createdAt": "2026-12-05T20:42:52.814Z"
+    },
+    "p02": {
+      "file": "audio/p02.mp3",
+      "hash": "9b4f2cdf751f413473c92bf66a4a26bdad4d7a36a3e099862fede8f24a1514ac",
+      "durationInSeconds": 2.194,
+      "createdAt": "2026-12-05T20:42:27.914Z"
+    },
+    "p03": {
+      "file": "audio/p03.mp3",
+      "hash": "8c9b9df75c7ccef7a5cdb17c60d6a3685ef974d3f8b635680f0dbfeb0098fc26",
+      "durationInSeconds": 3.318,
+      "createdAt": "2026-12-05T20:42:28.809Z"
+    },
+    "p04": {
+      "file": "audio/p04.mp3",
+      "hash": "dbfe069f09952d671f25f5b8ee4186ebb32271d04f8f6edbc8ba1f9133f8b219",
+      "durationInSeconds": 7.079,
+      "createdAt": "2026-12-05T20:42:30.507Z"
+    },
+    "p05": {
+      "file": "audio/p05.mp3",
+      "hash": "f566a99cdbb39e3607fa00e6b41931aa1392048c4da48e725d2c99943870d8ad",
+      "durationInSeconds": 6.113,
+      "createdAt": "2026-12-05T20:42:54.340Z"
+    },
+    "p06": {
+      "file": "audio/p06.mp3",
+      "hash": "f6cd8257ce4be3f493a1a141000f4cbf6cb836f0e37d103837c810830c8dd140",
+      "durationInSeconds": 4.362,
+      "createdAt": "2026-12-05T20:42:33.612Z"
+    },
+    "p07": {
+      "file": "audio/p07.mp3",
+      "hash": "2de5db5969cad927aad10239c8dcb468f8272691cac48026f2008491275dd2df",
+      "durationInSeconds": 8.594,
+      "createdAt": "2026-12-05T20:42:56.315Z"
+    },
+    "p08": {
+      "file": "audio/p08.mp3",
+      "hash": "89674b0ad08570ebf8ce6d881de48ca4c1da21e2730e3ecc55bf5555cb723973",
+      "durationInSeconds": 6.531,
+      "createdAt": "2026-12-05T20:42:57.677Z"
+    },
+    "p09": {
+      "file": "audio/p09.mp3",
+      "hash": "f2395264cf05ea168156d004ad169aa320c8e65055254f66a1ec58459bd3fef7",
+      "durationInSeconds": 8.438,
+      "createdAt": "2026-12-05T20:42:59.652Z"
+    },
+    "p10": {
+      "file": "audio/p10.mp3",
+      "hash": "5a4e74cab06a249107d8a6fc0a357ac8a344ac1f337d0990dc1d9cf31dc53ab2",
+      "durationInSeconds": 3.318,
+      "createdAt": "2026-12-05T20:42:40.838Z"
+    }
+  }
+}

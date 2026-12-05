@@ -1,0 +1,337 @@
+{
+  "id": "alfred-nobel-v2",
+  "title": "The Man Who Read His Own Obituary",
+  "brand": "ONE LIFE",
+  "language": "en",
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "onwK4e9ZLuTAKqWW03F9",
+    "stability": 0.4
+  },
+  "sound": {
+    "music": "documentary",
+    "sfx": true,
+    "musicFile": "assets/music/brahms-tragic-overture.mp3",
+    "musicStartSeconds": 0,
+    "musicLevelDb": -14,
+    "muteMusicScenes": [
+      "p02",
+      "p03"
+    ]
+  },
+  "look": {
+    "grade": "sepia",
+    "transition": "cut",
+    "captions": "off"
+  },
+  "scenes": [
+    {
+      "id": "p01",
+      "type": "narration",
+      "sfx": "whoosh",
+      "narration": "April 1888. A New York paper tells its readers the world has lost one of its greatest chemists... Alfred Nobel. The inventor of dynamite.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-sun-1888-04-16-p4.jpg",
+        "aspect": 1.257462686567164,
+        "from": {
+          "x": 0.49,
+          "y": 0.067,
+          "w": 0.3
+        },
+        "to": {
+          "x": 0.385,
+          "y": 0.842,
+          "w": 0.2
+        },
+        "highlights": [
+          {
+            "x": 0.4875,
+            "y": 0.0066,
+            "w": 0.39,
+            "h": 0.0065,
+            "at": 0.03
+          },
+          {
+            "x": 0.3855,
+            "y": 0.8366,
+            "w": 0.123,
+            "h": 0.0058,
+            "at": 0.6
+          },
+          {
+            "x": 0.3993,
+            "y": 0.8421,
+            "w": 0.0969,
+            "h": 0.0058,
+            "at": 0.68
+          },
+          {
+            "x": 0.3835,
+            "y": 0.8471,
+            "w": 0.1285,
+            "h": 0.0058,
+            "at": 0.76
+          }
+        ]
+      },
+      "visualBrief": "Gerçek gazete: tarih → ölüm haberi satırı",
+      "claimIds": [
+        "c-sun-1888"
+      ]
+    },
+    {
+      "id": "p02",
+      "type": "narration",
+      "sfx": "hit",
+      "narration": "There was just one problem.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/wikimedia-commons-173403.jpg",
+        "motion": "zoom-in",
+        "focus": {
+          "x": 0.42,
+          "y": 0.28
+        }
+      },
+      "visualBrief": "Nobel'in yüzü — müzik susar",
+      "claimIds": [
+        "c-ludvig-death"
+      ]
+    },
+    {
+      "id": "p03",
+      "type": "narration",
+      "narration": "Alfred Nobel... was still alive.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2014697754.jpg",
+        "motion": "zoom-out",
+        "focus": {
+          "x": 0.62,
+          "y": 0.3
+        }
+      },
+      "visualBrief": "Nobel profil — sessizlik",
+      "claimIds": [
+        "c-ludvig-death"
+      ]
+    },
+    {
+      "id": "p04",
+      "type": "narration",
+      "narration": "The man who had died was his brother, Ludvig, in Cannes. The papers had buried the wrong Nobel.",
+      "visual": {
+        "kind": "map",
+        "view": {
+          "center": [
+            5.5,
+            45.5
+          ],
+          "zoom": 5
+        },
+        "viewEnd": {
+          "center": [
+            7.02,
+            43.6
+          ],
+          "zoom": 11
+        },
+        "markers": [
+          {
+            "at": [
+              7.02,
+              43.55
+            ],
+            "label": "Cannes · Ludvig Nobel",
+            "color": "alert",
+            "pulse": true
+          }
+        ]
+      },
+      "visualBrief": "Harita: Avrupa → Cannes",
+      "claimIds": [
+        "c-ludvig-death",
+        "c-sun-1888"
+      ]
+    },
+    {
+      "id": "p05",
+      "type": "narration",
+      "narration": "In France, the story goes, one obituary called him... the merchant of death.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2001698544.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "1880'ler Paris → top ekibi",
+      "claimIds": [
+        "c-merchant"
+      ]
+    },
+    {
+      "id": "p06",
+      "type": "narration",
+      "sfx": "hit",
+      "narration": "A man who got rich by finding faster ways to kill.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2012649718-crop.jpg",
+        "more": [
+          "assets/images/loc-2017813526.jpg"
+        ],
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Patlama gravürü → patlatma ekibi",
+      "claimIds": [
+        "c-merchant"
+      ]
+    },
+    {
+      "id": "p07",
+      "type": "narration",
+      "sfx": "whoosh",
+      "narration": "No one has ever found that article. But seven years later, Nobel wrote a will. By hand. Without a lawyer.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/wikimedia-commons-5385699.jpg",
+        "aspect": 0.6934232715008432,
+        "from": {
+          "x": 0.75,
+          "y": 0.15,
+          "w": 0.45
+        },
+        "to": {
+          "x": 0.4,
+          "y": 0.45,
+          "w": 0.42
+        },
+        "highlights": [
+          {
+            "x": 0.3725,
+            "y": 0.425,
+            "w": 0.205,
+            "h": 0.032,
+            "at": 0.62
+          },
+          {
+            "x": 0.375,
+            "y": 0.473,
+            "w": 0.21,
+            "h": 0.03,
+            "at": 0.72
+          }
+        ]
+      },
+      "visualBrief": "Vasiyet: başlık → tarih ve imza",
+      "claimIds": [
+        "c-merchant",
+        "c-will"
+      ]
+    },
+    {
+      "id": "p08",
+      "type": "narration",
+      "narration": "Almost everything he owned went to prizes. Science. Literature. And peace.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/wikimedia-commons-17462032.jpg",
+        "more": [
+          "assets/images/wikimedia-commons-17462032-crop.jpg"
+        ],
+        "motion": "zoom-out",
+        "focus": {
+          "x": 0.5,
+          "y": 0.3
+        }
+      },
+      "visualBrief": "Nobel madalyaları",
+      "claimIds": [
+        "c-94",
+        "c-five-prizes"
+      ]
+    },
+    {
+      "id": "p09",
+      "type": "narration",
+      "sfx": "rumble",
+      "narration": "So who was the real Alfred Nobel? The inventor who cut through mountains... or the arms maker who sold to armies?",
+      "visual": {
+        "kind": "image",
+        "src": "assets/video/archive-southdak-drill.mp4",
+        "more": [
+          "assets/video/archive-copper-blast.mp4",
+          "assets/images/loc-2016808019.jpg"
+        ],
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Arşiv filmi: delme → patlama → top ekibi",
+      "claimIds": [
+        "c-uses",
+        "c-ballistite",
+        "c-bofors"
+      ]
+    },
+    {
+      "id": "p10",
+      "type": "narration",
+      "narration": "And did one newspaper really change his mind?",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-sun-1888-04-16-p4.jpg",
+        "aspect": 1.257462686567164,
+        "from": {
+          "x": 0.385,
+          "y": 0.842,
+          "w": 0.3
+        },
+        "to": {
+          "x": 0.39,
+          "y": 0.845,
+          "w": 0.15
+        },
+        "highlights": [
+          {
+            "x": 0.3855,
+            "y": 0.8366,
+            "w": 0.123,
+            "h": 0.0058,
+            "at": 0.05
+          },
+          {
+            "x": 0.3993,
+            "y": 0.8421,
+            "w": 0.0969,
+            "h": 0.0058,
+            "at": 0.05
+          },
+          {
+            "x": 0.3835,
+            "y": 0.8471,
+            "w": 0.1285,
+            "h": 0.0058,
+            "at": 0.05
+          }
+        ]
+      },
+      "visualBrief": "Gazete satırına geri dönüş",
+      "claimIds": [
+        "c-obit-motive"
+      ]
+    },
+    {
+      "id": "p11",
+      "type": "title",
+      "sfx": "hit",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2014697754.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Başlık",
+      "onScreenText": "ALFRED NOBEL"
+    }
+  ],
+  "shorts": []
+}

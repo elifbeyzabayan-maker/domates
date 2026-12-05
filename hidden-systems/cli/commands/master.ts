@@ -34,7 +34,7 @@ const lufsOf = (input: string[], filterPrefix = ''): number => {
   return v;
 };
 
-type Job = {input: string; output: string; events: SfxEvent[]; duration: number};
+type Job = {input: string; output: string; events: SfxEvent[]; duration: number; mutes?: [number, number][]};
 
 type MusicFile = {path: string; start: number} | undefined;
 
@@ -57,7 +57,7 @@ const masterOne = (job: Job, music: 'documentary' | 'curious' | 'none', musicLev
     const gain = voiceLufs + musicLevelDb - musicLufs;
     inputs.push('-i', musicFile);
     chains.push(
-      `[${idx}:a]volume=${gain.toFixed(2)}dB,afade=t=in:d=2,afade=t=out:st=${Math.max(0, job.duration - 3).toFixed(2)}:d=3[mraw]`,
+      `[${idx}:a]volume=${gain.toFixed(2)}dB,${(job.mutes ?? []).map(([a, b]) => `volume=0:enable='between(t,${a.toFixed(2)},${b.toFixed(2)})',`).join('')}afade=t=in:d=2,afade=t=out:st=${Math.max(0, job.duration - 3).toFixed(2)}:d=3[mraw]`,
       `[mraw][sc]sidechaincompress=threshold=0.02:ratio=6:attack=40:release=700:makeup=1[music]`,
     );
     mixLabels.push('[music]');
@@ -133,7 +133,11 @@ export const master = (slug: string, opts: {only?: string}) => {
     else {
       const tl = buildTimeline(scenario, audio);
       const end = tl.reduce((s, t) => s + t.durationInFrames, 0) / FPS;
-      jobs.push({input: p.paths.mainVideo, output: join(p.paths.out, 'main-master.mp4'), events: planSfx(tl, FPS), duration: end});
+      const muted = new Set(sound.muteMusicScenes ?? []);
+      const mutes = tl
+        .filter((t) => muted.has(t.scene.id))
+        .map((t): [number, number] => [t.from / FPS, (t.from + t.durationInFrames) / FPS]);
+      jobs.push({input: p.paths.mainVideo, output: join(p.paths.out, 'main-master.mp4'), events: planSfx(tl, FPS), duration: end, mutes});
     }
   }
   for (const short of scenario.shorts) {

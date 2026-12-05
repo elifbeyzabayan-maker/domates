@@ -1,0 +1,295 @@
+{
+  "claims": [
+    {
+      "id": "c-ludvig-death",
+      "text": "In 1888 Alfred Nobel's brother Ludvig died in Cannes, and French newspapers reported the death as if it were Alfred's.",
+      "sourceIds": [
+        "src-britannica-nobel",
+        "src-smithsonian-obit",
+        "src-history-obit"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-merchant",
+      "text": "The premature French obituary is reported to have called Nobel \"the merchant of death\"; historians have not found an original copy.",
+      "sourceIds": [
+        "src-britannica-nobel",
+        "src-smithsonian-obit",
+        "src-history-obit"
+      ],
+      "status": "disputed",
+      "notes": "Orijinal gazete bulunamadı — temkinli dil: \"is said to\", \"reportedly\"."
+    },
+    {
+      "id": "c-obit-motive",
+      "text": "Whether the premature obituary is what pushed Nobel to create the prizes is a plausible assumption, not established fact.",
+      "sourceIds": [
+        "src-britannica-nobel",
+        "src-smithsonian-obit"
+      ],
+      "status": "disputed"
+    },
+    {
+      "id": "c-born",
+      "text": "Alfred Nobel was born in Stockholm on 21 October 1833.",
+      "sourceIds": [
+        "src-np-lifework",
+        "src-britannica-nobel"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-bankrupt",
+      "text": "His father Immanuel Nobel went bankrupt in Sweden in 1833 and later moved to Finland and then St. Petersburg; the family joined him there in 1842.",
+      "sourceIds": [
+        "src-np-immanuel",
+        "src-np-stpetersburg"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-mines",
+      "text": "Immanuel Nobel built naval mines — submerged casks filled with gunpowder — used to defend Russian ports during the Crimean War of 1853-1856.",
+      "sourceIds": [
+        "src-np-immanuel"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-bankrupt2",
+      "text": "After the Crimean War, Immanuel Nobel was forced into bankruptcy again; the business was wound down from 1859.",
+      "sourceIds": [
+        "src-np-immanuel",
+        "src-np-stpetersburg"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-nitro",
+      "text": "Nitroglycerin was a powerful but dangerously unstable liquid explosive; Nobel worked on making it usable for blasting.",
+      "sourceIds": [
+        "src-britannica-nobel",
+        "src-np-lifework"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-heleneborg",
+      "text": "On 3 September 1864 an explosion at the Nobel family's site at Heleneborg in Stockholm killed five people, including Alfred's younger brother Emil.",
+      "sourceIds": [
+        "src-np-philosophy",
+        "src-np-vinterviken"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-ban-stockholm",
+      "text": "After the Heleneborg blast, authorities forbade nitroglycerin manufacture within Stockholm; Nobel founded Nitroglycerin Aktiebolaget at the end of 1864.",
+      "sourceIds": [
+        "src-np-vinterviken"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-father-stroke",
+      "text": "Immanuel Nobel suffered a stroke soon after the 1864 explosion and never fully recovered.",
+      "sourceIds": [
+        "src-np-immanuel"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-1866-accidents",
+      "text": "In April 1866 shipments of nitroglycerin exploded aboard a steamship at Aspinwall, Panama, and at a Wells Fargo office in San Francisco, killing dozens of people in total.",
+      "sourceIds": [
+        "src-lindahall-nitro",
+        "src-pbs-nitro"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-1866-bans",
+      "text": "After the 1866 explosions, California banned transporting liquid nitroglycerin and several countries restricted or banned it.",
+      "sourceIds": [
+        "src-pbs-nitro",
+        "src-lindahall-nitro"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-dynamite",
+      "text": "Nobel found that kieselguhr, a porous earth, absorbed nitroglycerin and made it far safer to handle; he patented this as dynamite in 1867.",
+      "sourceIds": [
+        "src-britannica-nobel",
+        "src-np-patents"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-cap",
+      "text": "Nobel also developed a detonator (1863) and an improved blasting cap (1865) to set off nitroglycerin reliably.",
+      "sourceIds": [
+        "src-britannica-nobel"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-uses",
+      "text": "Dynamite was widely used for blasting in mining, tunnels, canals and railway building.",
+      "sourceIds": [
+        "src-britannica-nobel",
+        "src-np-lifework"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-patents",
+      "text": "By his death in 1896 Nobel held 355 patents.",
+      "sourceIds": [
+        "src-np-lifework"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-factories",
+      "text": "Nobel founded factories and laboratories in about 90 places in more than 20 countries.",
+      "sourceIds": [
+        "src-np-lifework",
+        "src-britannica-nobel"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-ballistite",
+      "text": "In 1887 Nobel introduced ballistite, one of the first nitroglycerin smokeless powders; Italy was the first government to adopt it, and after a dispute with the French government over it he left Paris for San Remo in 1891.",
+      "sourceIds": [
+        "src-britannica-nobel"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-bofors",
+      "text": "In 1894 Nobel bought the Bofors ironworks in Sweden, which became the nucleus of the Bofors arms factory.",
+      "sourceIds": [
+        "src-britannica-nobel"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-suttner",
+      "text": "Bertha von Suttner worked briefly as Nobel's secretary in Paris in 1876 and corresponded with him until his death; she became a leading peace activist. She received the Nobel Peace Prize in 1905, the first woman to do so.",
+      "sourceIds": [
+        "src-np-suttner",
+        "src-np-warpeace"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-suttner-influence",
+      "text": "Many credit von Suttner's friendship and letters with influencing Nobel to include a peace prize in his will.",
+      "sourceIds": [
+        "src-np-suttner",
+        "src-np-warpeace"
+      ],
+      "status": "disputed",
+      "notes": "Kesin değil — \"many believe\"."
+    },
+    {
+      "id": "c-factories-quote",
+      "text": "In 1891 Nobel wrote that perhaps his factories would put an end to war sooner than the peace congresses.",
+      "sourceIds": [
+        "src-np-warpeace"
+      ],
+      "status": "supported",
+      "notes": "Çeviriler farklı; \"perhaps\" ile."
+    },
+    {
+      "id": "c-will",
+      "text": "Nobel signed his final will on 27 November 1895 at the Swedish-Norwegian Club in Paris, written without a lawyer.",
+      "sourceIds": [
+        "src-np-will",
+        "src-np-sohlman"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-five-prizes",
+      "text": "The will left most of his fortune to a fund whose interest would be awarded yearly as prizes in physics, chemistry, physiology or medicine, literature and peace, to those who conferred the greatest benefit on mankind.",
+      "sourceIds": [
+        "src-np-will"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-94",
+      "text": "About 94 percent of Nobel's total assets went to the prize fund.",
+      "sourceIds": [
+        "src-np-will",
+        "src-loc-law-will"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-death",
+      "text": "Nobel died at his home in San Remo, Italy, on 10 December 1896.",
+      "sourceIds": [
+        "src-np-sanremo",
+        "src-np-lifework"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-contested",
+      "text": "The will was contested by Nobel's relatives and the named prize-awarding bodies were initially reluctant; executor Ragnar Sohlman spent years resolving it.",
+      "sourceIds": [
+        "src-np-sohlman",
+        "src-loc-law-will"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-paris-assets",
+      "text": "Sohlman moved Nobel's securities out of France in secret to avoid French claims on the estate, by his own account with a revolver at hand.",
+      "sourceIds": [
+        "src-np-sohlman"
+      ],
+      "status": "supported",
+      "notes": "Sohlman'ın kendi anlatımı."
+    },
+    {
+      "id": "c-foundation",
+      "text": "King Oscar II approved the statutes of the Nobel Foundation on 29 June 1900.",
+      "sourceIds": [
+        "src-np-sohlman"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-first",
+      "text": "The first Nobel Prizes were awarded on 10 December 1901, the fifth anniversary of Nobel's death; Röntgen received the physics prize and Henry Dunant shared the first peace prize.",
+      "sourceIds": [
+        "src-np-first",
+        "src-frus-1901"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-never-married",
+      "text": "Nobel never married and had no children.",
+      "sourceIds": [
+        "src-np-lifework",
+        "src-britannica-nobel"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-sun-1888",
+      "text": "On 16 April 1888 The Sun (New York) wrote that 'the world has lost one of its greatest experimental chemists by the death of Alfred Nobel, the inventor of dynamite' — while Alfred was alive; it was his brother Ludvig who had died.",
+      "sourceIds": [
+        "src-sun-1888"
+      ],
+      "status": "supported"
+    }
+  ]
+}

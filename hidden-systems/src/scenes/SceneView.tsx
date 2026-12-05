@@ -28,7 +28,7 @@ export const SceneView: React.FC<{
   title?: string;
   brand?: string;
   /** Ortak renk tonu ve geçiş (scenario.look) */
-  look?: {grade?: 'none' | 'sepia' | 'cool'; transition?: 'dip' | 'cut'};
+  look?: {grade?: 'none' | 'sepia' | 'cool'; transition?: 'dip' | 'cut'; captions?: 'on' | 'off'};
 }> = ({item, durationInFrames, layout, captionPosition, focus, title, brand, look}) => {
   const {scene, audio, speechSeconds} = item;
   const frame = useCurrentFrame();
@@ -36,10 +36,10 @@ export const SceneView: React.FC<{
 
   const cues = useMemo(
     () =>
-      scene.narration
+      scene.narration && look?.captions !== 'off'
         ? captionCues(scene.narration, speechSeconds, layout === 'main' ? MAIN_CAPTION_CHARS : SHORT_CAPTION_CHARS)
         : [],
-    [scene.narration, speechSeconds, layout],
+    [scene.narration, speechSeconds, layout, look?.captions],
   );
 
   const opacity = look?.transition === 'cut' ? 1 : interpolate(

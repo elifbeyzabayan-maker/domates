@@ -3,3 +3,4 @@ out/
 .env
 # mp3'ler commit edilir: konteyner silinince yeniden seslendirmek kredi harcıyor (3 Aralık 2026).
 projects/*/audio/*.wav
+projects/*/assets/music/

@@ -1,0 +1,184 @@
+{
+  "sources": [
+    {
+      "id": "src-np-lifework",
+      "url": "https://www.nobelprize.org/alfred_nobel/biographical/articles/life-work/",
+      "title": "Alfred Nobel – his life and work",
+      "publisher": "Nobel Prize Outreach",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-03",
+      "type": "documentation"
+    },
+    {
+      "id": "src-np-philosophy",
+      "url": "https://www.nobelprize.org/alfred-nobel/alfred-nobel-life-and-philosophy",
+      "title": "Alfred Nobel – Life and philosophy",
+      "publisher": "Nobel Prize Outreach",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-03",
+      "type": "documentation"
+    },
+    {
+      "id": "src-np-vinterviken",
+      "url": "https://www.nobelprize.org/alfred-nobel/alfred-nobels-industrial-activities-in-vinterviken/",
+      "title": "Alfred Nobel's Industrial Activities in Vinterviken",
+      "publisher": "Nobel Prize Outreach",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-03",
+      "type": "documentation"
+    },
+    {
+      "id": "src-np-immanuel",
+      "url": "https://www.nobelprize.org/alfred_nobel/biographical/articles/life-work/immanuel.html",
+      "title": "Immanuel Nobel",
+      "publisher": "Nobel Prize Outreach",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-03",
+      "type": "documentation"
+    },
+    {
+      "id": "src-np-stpetersburg",
+      "url": "https://www.nobelprize.org/alfred-nobel/alfred-nobel-st-petersburg-1842-1863/",
+      "title": "Alfred Nobel – St. Petersburg, 1842-1863",
+      "publisher": "Nobel Prize Outreach",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-03",
+      "type": "documentation"
+    },
+    {
+      "id": "src-np-patents",
+      "url": "https://www.nobelprize.org/alfred-nobel/list-of-alfred-nobels-patents/",
+      "title": "Alfred Nobel's patents",
+      "publisher": "Nobel Prize Outreach",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-03",
+      "type": "documentation"
+    },
+    {
+      "id": "src-np-sanremo",
+      "url": "https://www.nobelprize.org/alfred-nobel/alfred-nobels-final-years-in-sanremo/",
+      "title": "Alfred Nobel's final years in Sanremo",
+      "publisher": "Nobel Prize Outreach",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-03",
+      "type": "documentation"
+    },
+    {
+      "id": "src-np-will",
+      "url": "https://www.nobelprize.org/alfred-nobel/alfred-nobels-will/",
+      "title": "The will of Alfred Nobel from 27 November, 1895",
+      "publisher": "Nobel Prize Outreach",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-03",
+      "type": "documentation"
+    },
+    {
+      "id": "src-np-sohlman",
+      "url": "https://www.nobelprize.org/alfred-nobel/ragnar-sohlman-executor-of-the-will/",
+      "title": "Ragnar Sohlman – executor of the Will",
+      "publisher": "Nobel Prize Outreach",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-03",
+      "type": "documentation"
+    },
+    {
+      "id": "src-np-warpeace",
+      "url": "https://www.nobelprize.org/alfred-nobel/alfred-nobels-thoughts-about-war-and-peace/",
+      "title": "Alfred Nobel's thoughts about war and peace",
+      "publisher": "Nobel Prize Outreach",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-03",
+      "type": "documentation"
+    },
+    {
+      "id": "src-np-suttner",
+      "url": "https://www.nobelprize.org/prizes/peace/1905/suttner/facts/",
+      "title": "Bertha von Suttner – Facts",
+      "publisher": "Nobel Prize Outreach",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-03",
+      "type": "documentation"
+    },
+    {
+      "id": "src-np-first",
+      "url": "https://www.nobelprize.org/prizes/list/the-very-first-nobel-prizes/",
+      "title": "The very first Nobel Prizes",
+      "publisher": "Nobel Prize Outreach",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-03",
+      "type": "documentation"
+    },
+    {
+      "id": "src-britannica-nobel",
+      "url": "https://www.britannica.com/biography/Alfred-Nobel",
+      "title": "Alfred Nobel",
+      "publisher": "Encyclopaedia Britannica",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-03",
+      "type": "other"
+    },
+    {
+      "id": "src-smithsonian-obit",
+      "url": "https://www.smithsonianmag.com/smart-news/blame-sloppy-journalism-for-the-nobel-prizes-1172688/",
+      "title": "Blame Sloppy Journalism for the Nobel Prizes",
+      "publisher": "Smithsonian Magazine",
+      "publishedAt": "2013-10",
+      "accessedAt": "2026-12-03",
+      "type": "news"
+    },
+    {
+      "id": "src-history-obit",
+      "url": "https://www.history.com/articles/did-a-premature-obituary-inspire-the-nobel-prize",
+      "title": "Did a Premature Obituary Inspire the Nobel Prize?",
+      "publisher": "HISTORY.com",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-03",
+      "type": "news"
+    },
+    {
+      "id": "src-lindahall-nitro",
+      "url": "https://www.lindahall.org/experience/digital-exhibitions/the-transcontinental-railroad/01-black-powder-nitroglycerin/",
+      "title": "The Transcontinental Railroad: Black Powder & Nitroglycerin",
+      "publisher": "Linda Hall Library",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-03",
+      "type": "documentation"
+    },
+    {
+      "id": "src-pbs-nitro",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/tcrr-nitroglycerin/",
+      "title": "Nitroglycerin",
+      "publisher": "PBS American Experience",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-03",
+      "type": "news"
+    },
+    {
+      "id": "src-loc-law-will",
+      "url": "https://blogs.loc.gov/law/2015/12/alfred-nobels-will-a-legal-document-that-might-have-changed-the-world-and-a-mans-legacy/",
+      "title": "Alfred Nobel's Will: A Legal Document that Might Have Changed the World",
+      "publisher": "Library of Congress, In Custodia Legis",
+      "publishedAt": "2015-12",
+      "accessedAt": "2026-12-03",
+      "type": "government"
+    },
+    {
+      "id": "src-frus-1901",
+      "url": "https://history.state.gov/historicaldocuments/frus1901/d442",
+      "title": "Papers Relating to the Foreign Relations of the United States, 1901, Document 442",
+      "publisher": "U.S. Department of State, Office of the Historian",
+      "publishedAt": "1901",
+      "accessedAt": "2026-12-03",
+      "type": "government"
+    },
+    {
+      "id": "src-sun-1888",
+      "url": "https://www.loc.gov/resource/sn83030272/1888-04-16/ed-1/?sp=4",
+      "title": "The Sun (New York), Monday, April 16, 1888, page 4",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1888-04-16",
+      "accessedAt": "2026-12-05",
+      "type": "news"
+    }
+  ]
+}

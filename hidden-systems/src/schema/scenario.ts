@@ -210,6 +210,8 @@ export const soundSchema = z.object({
   musicFile: z.string().optional(),
   /** Müzik dosyasının kaçıncı saniyesinden başlansın */
   musicStartSeconds: z.number().min(0).optional(),
+  /** Bu sahneler boyunca müzik tamamen susar (bilinçli sessizlik anı) */
+  muteMusicScenes: z.array(z.string()).optional(),
 });
 
 /** Görünüm: renk tonu ve sahne geçişi. */
@@ -218,6 +220,8 @@ export const lookSchema = z.object({
   grade: z.enum(['none', 'sepia', 'cool']).default('none'),
   /** dip: her sahne siyaha kararıp açılır (eski) · cut: düz kesme */
   transition: z.enum(['dip', 'cut']).default('dip'),
+  /** off: videoya gömülü altyazı yok (.srt yine üretilir, YouTube'a ayrı yüklenir) */
+  captions: z.enum(['on', 'off']).default('on'),
 });
 
 export const scenarioSchema = z.object({
