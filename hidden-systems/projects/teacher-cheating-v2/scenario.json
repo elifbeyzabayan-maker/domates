@@ -44,7 +44,11 @@
       "visual": {
         "kind": "image",
         "src": "assets/images/wikimedia-commons-151070188.jpg",
-        "motion": "zoom-in"
+        "motion": "zoom-in",
+        "focus": {
+          "x": 0.22,
+          "y": 0.45
+        }
       },
       "visualBrief": "Sınıf",
       "claimIds": [
