@@ -35,6 +35,10 @@ export type ThumbnailProps = {
   inset?: {src: string; x: number; y: number; size: number; shape?: 'circle' | 'square'; position?: string} | null;
   /** Metin tarafındaki karartmanın gücü (0-1) */
   shade?: number;
+  /** Yazının dikey konumu; top/bottom'da o kenar da karartılır */
+  valign?: 'top' | 'center' | 'bottom';
+  /** Tonlamada görsel kontrastı (varsayılan 1.35; açık tonlu fotoğraflarda düşür) */
+  contrast?: number;
 };
 
 const RED = '#e5484d';
@@ -77,6 +81,8 @@ export const Thumbnail: React.FC<ThumbnailProps> = ({
   badge,
   inset,
   shade = 1,
+  valign = 'center',
+  contrast = 1.35,
 }) => {
   const t = TINTS[tint];
   const accent = highlight === 'box' ? YELLOW : RED;
@@ -93,7 +99,7 @@ export const Thumbnail: React.FC<ThumbnailProps> = ({
             objectPosition: position,
             transform: `scale(${zoom})`,
             transformOrigin: position,
-            filter: t ? 'grayscale(1) contrast(1.35) brightness(1.05)' : 'contrast(1.15) saturate(1.1)',
+            filter: t ? `grayscale(1) contrast(${contrast}) brightness(1.05)` : 'contrast(1.15) saturate(1.1)',
           }}
         />
       ) : null}
@@ -112,6 +118,11 @@ export const Thumbnail: React.FC<ThumbnailProps> = ({
           background: `linear-gradient(${dir}, rgba(5,7,10,${0.92 * shade}) 0%, rgba(5,7,10,${0.7 * shade}) 36%, rgba(5,7,10,0) 66%)`,
         }}
       />
+      {valign !== 'center' ? (
+        <AbsoluteFill
+          style={{background: `linear-gradient(${valign === 'bottom' ? '0deg' : '180deg'}, rgba(5,7,10,${0.9 * shade}) 0%, rgba(5,7,10,${0.55 * shade}) 30%, rgba(5,7,10,0) 55%)`}}
+        />
+      ) : null}
       <svg width={1280} height={720} style={{position: 'absolute'}}>
         {circle ? (
           <circle cx={(circle.x / 100) * 1280} cy={(circle.y / 100) * 720} r={(circle.r / 100) * 720} fill="none" stroke={RED} strokeWidth={10} />
@@ -139,7 +150,13 @@ export const Thumbnail: React.FC<ThumbnailProps> = ({
           <Img src={staticFile(inset.src)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: inset.position ?? '50% 50%'}} />
         </div>
       ) : null}
-      <AbsoluteFill style={{justifyContent: 'center', alignItems: align === 'left' ? 'flex-start' : 'flex-end', padding: '0 64px'}}>
+      <AbsoluteFill
+        style={{
+          justifyContent: valign === 'top' ? 'flex-start' : valign === 'bottom' ? 'flex-end' : 'center',
+          alignItems: align === 'left' ? 'flex-start' : 'flex-end',
+          padding: valign === 'center' ? '0 64px' : '48px 64px',
+        }}
+      >
         <div style={{textAlign: align, display: 'flex', flexDirection: 'column', alignItems: align === 'left' ? 'flex-start' : 'flex-end'}}>
           {tag ? (
             <div style={{fontFamily: fonts.sans, fontWeight: 600, fontSize: 26, letterSpacing: 8, color: colors.accent, marginBottom: 18}}>{tag}</div>

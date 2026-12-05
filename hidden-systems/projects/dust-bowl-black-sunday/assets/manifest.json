@@ -440,6 +440,15 @@
       "depicts": "Farmer and sons walking in the face of a dust storm. Cimarron County, Oklahoma (1936) (Library of Congress)",
       "attribution": "rothstein, arthur / Library of Congress",
       "notes": "kaynak: loc #2017760335; indirildi: 2026-12-01; 1024x1010; hak durumu (kaynaktan): No known restrictions on images made by the U.S. government; images copied from other sources may be restricted. For information, see U.S. Farm Security Administration/Office of War Information Black & White Photographs https://www.loc.gov/rr/print/res/071_fsab.html; hires: master TIFF (https://tile.loc.gov/storage-services/master/pnp/ppmsc/00200/00241u.tif) kırpıldı → 3200x3157; kapak için kırpılmış (çiftçi ve oğulları)"
+    },
+    {
+      "file": "assets/images/thumb-plow-vs-storm.jpg",
+      "sourceUrl": "https://archive.org/details/plow_that_broke_the_plains",
+      "author": "U.S. Resettlement Administration (dir. Pare Lorentz)",
+      "license": "public-domain",
+      "depicts": "Kapak kompoziti: solda 'The Plow That Broke the Plains' (1936) filminden traktörlerle toprak sürme karesi, sağda Colorado toz fırtınası fotoğrafı (Library of Congress, loc-2017759523, kamu malı)",
+      "attribution": "The Plow That Broke the Plains (1936) — U.S. Resettlement Administration, via Internet Archive (Prelinger Archives), public domain",
+      "notes": "kaynak: archive #plow_that_broke_the_plains; 727–743 sn arası kesildi; 640x480 → 1440x1080 ölçeklendi; lisans: creativecommons.org/licenses/publicdomain; kapak için birleştirildi (film karesi t=9 sn + LoC 2017759523)"
     }
   ]
 }
