@@ -44,7 +44,7 @@
         "kind": "stat",
         "value": "74M",
         "label": "passengers a year at Waterloo (Harford, 2005)",
-        "background": "assets/images/loc-2016824066.jpg"
+        "background": "assets/images/wikimedia-commons-34146603.jpg"
       },
       "visualBrief": "Rakam kartı: 74M",
       "claimIds": [
@@ -57,7 +57,7 @@
       "narration": "That spot is scarce, so coffee companies bid for it.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2016811813.jpg",
+        "src": "assets/images/wikimedia-commons-34146806.jpg",
         "motion": "zoom-in"
       },
       "visualBrief": "İstasyon",
@@ -71,7 +71,7 @@
       "narration": "Offer too little, and a rival offers the landlord more.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2016824062.jpg",
+        "src": "assets/images/wikimedia-commons-137133452.jpg",
         "motion": "pan-left"
       },
       "visualBrief": "İstasyon kapıları",
@@ -87,7 +87,7 @@
         "kind": "stat",
         "value": "RENT",
         "label": "where the extra money goes",
-        "background": "assets/images/loc-2016811813.jpg"
+        "background": "assets/images/wikimedia-commons-139923119.jpg"
       },
       "visualBrief": "Rakam kartı: RENT",
       "claimIds": [
@@ -100,7 +100,7 @@
       "narration": "At Waterloo, that was Network Rail.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2016824066.jpg",
+        "src": "assets/images/wikimedia-commons-179578247.jpg",
         "motion": "zoom-in"
       },
       "visualBrief": "İstasyon salonu",

@@ -13,7 +13,7 @@
       "narration": "Teachers were changing their students' answers. The answer sheets gave them away.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2017800831.jpg",
+        "src": "assets/images/wikimedia-commons-1601419.jpg",
         "motion": "zoom-in"
       },
       "visualBrief": "Sınıfta öğrenciler",
@@ -28,12 +28,8 @@
       "narration": "Chicago, 1996. Test scores suddenly decided whether schools were punished.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2017822593.jpg",
-        "motion": "zoom-in",
-        "focus": {
-          "x": 0.5,
-          "y": 0.85
-        }
+        "src": "assets/images/wikimedia-commons-31329495.jpg",
+        "motion": "zoom-in"
       },
       "visualBrief": "Okul binası",
       "claimIds": [
@@ -47,7 +43,7 @@
       "narration": "Economists Brian Jacob and Steven Levitt checked the answer sheets.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2017765906.jpg",
+        "src": "assets/images/wikimedia-commons-151070188.jpg",
         "motion": "zoom-in"
       },
       "visualBrief": "Sınıf",
@@ -61,7 +57,7 @@
       "narration": "Whole classes with the same string of answers.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2017800841.jpg",
+        "src": "assets/images/wikimedia-commons-1592261.jpg",
         "motion": "zoom-in"
       },
       "visualBrief": "Kara tahta",
@@ -75,7 +71,7 @@
       "narration": "Kids getting hard questions right, and easy ones wrong.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2017800833.jpg",
+        "src": "assets/images/wikimedia-commons-594188.jpg",
         "motion": "zoom-in"
       },
       "visualBrief": "Sınıf ve öğretmen",
@@ -91,7 +87,7 @@
         "kind": "stat",
         "value": "4–5%",
         "label": "of classrooms with serious cheating, every year",
-        "background": "assets/images/loc-2017765906.jpg"
+        "background": "assets/images/wikimedia-commons-83614148.jpg"
       },
       "visualBrief": "Rakam kartı: 4–5%",
       "claimIds": [
@@ -104,7 +100,7 @@
       "narration": "On a supervised retest, those classes dropped by more than a full grade.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2017800831.jpg",
+        "src": "assets/images/wikimedia-commons-17195256.jpg",
         "motion": "zoom-out"
       },
       "visualBrief": "Sınıf",

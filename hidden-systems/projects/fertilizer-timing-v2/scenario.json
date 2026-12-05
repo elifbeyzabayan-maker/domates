@@ -15,7 +15,7 @@
         "kind": "stat",
         "value": "70%",
         "label": "yearly return on fertilizer",
-        "background": "assets/images/loc-2017795987.jpg"
+        "background": "assets/images/wikimedia-commons-194521160.jpg"
       },
       "visualBrief": "Rakam kartı: 70%",
       "claimIds": [
@@ -68,7 +68,7 @@
         "kind": "stat",
         "value": "1 in 4",
         "label": "farmers using fertilizer in a typical season",
-        "background": "assets/images/loc-2017821453.jpg"
+        "background": "assets/images/wikimedia-commons-127988586.jpg"
       },
       "visualBrief": "Rakam kartı: 1 in 4",
       "claimIds": [
@@ -81,7 +81,7 @@
       "narration": "The problem was timing. Cash comes at harvest. Fertilizer is needed months later.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2017877690.jpg",
+        "src": "assets/images/wikimedia-commons-164356454.jpg",
         "motion": "zoom-in"
       },
       "visualBrief": "Mısır hasadı",
@@ -95,7 +95,7 @@
       "narration": "By then, the money is often gone.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2017796008.jpg",
+        "src": "assets/images/wikimedia-commons-70818174.jpg",
         "motion": "zoom-in"
       },
       "visualBrief": "Tarla",
@@ -109,7 +109,7 @@
       "narration": "So researchers offered a voucher right after harvest, with delivery later.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2017716916.jpg",
+        "src": "assets/images/wikimedia-commons-164357360.jpg",
         "motion": "zoom-in"
       },
       "visualBrief": "Gübre çuvalı",
@@ -125,7 +125,7 @@
         "kind": "stat",
         "value": "+69%",
         "label": "after a harvest-time offer",
-        "background": "assets/images/loc-2017717029.jpg"
+        "background": "assets/images/wikimedia-commons-164357612.jpg"
       },
       "visualBrief": "Rakam kartı: +69%",
       "claimIds": [
@@ -138,7 +138,7 @@
       "narration": "Poverty isn't only having less. It's when the money arrives.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2017717029.jpg",
+        "src": "assets/images/wikimedia-commons-76550122.jpg",
         "motion": "zoom-out"
       },
       "visualBrief": "Gübre kamyonu",

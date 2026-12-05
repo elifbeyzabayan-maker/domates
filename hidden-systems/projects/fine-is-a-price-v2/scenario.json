@@ -13,7 +13,7 @@
       "narration": "They fined parents for being late. Lateness doubled.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2017817168.jpg",
+        "src": "assets/images/wikimedia-commons-73006091.jpg",
         "motion": "zoom-in"
       },
       "visualBrief": "Kreşte çocuklar",
@@ -28,7 +28,7 @@
       "narration": "Ten day-care centres in Haifa, Israel.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2017815730.jpg",
+        "src": "assets/images/wikimedia-commons-37954341.jpg",
         "motion": "pan-right"
       },
       "visualBrief": "Kreş bahçesi",
@@ -58,7 +58,7 @@
         "kind": "stat",
         "value": "2×",
         "label": "late pickups after the fine",
-        "background": "assets/images/loc-2017727292.jpg"
+        "background": "assets/images/wikimedia-commons-117230541.jpg"
       },
       "visualBrief": "Rakam kartı: 2×",
       "claimIds": [
@@ -71,7 +71,7 @@
       "narration": "Why? Before, being late meant guilt.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2017727289.jpg",
+        "src": "assets/images/wikimedia-commons-103471606.jpg",
         "motion": "zoom-in"
       },
       "visualBrief": "Battaniyeli çocuk",
@@ -85,7 +85,7 @@
       "narration": "The fine turned guilt into a price. And a price, you just pay.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2017727292.jpg",
+        "src": "assets/images/wikimedia-commons-157652648.jpg",
         "motion": "zoom-in"
       },
       "visualBrief": "Kreş yatakları",
@@ -99,7 +99,7 @@
       "narration": "When the fine was removed, lateness stayed high.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2017815730.jpg",
+        "src": "assets/images/wikimedia-commons-79270653.jpg",
         "motion": "zoom-out"
       },
       "visualBrief": "Kreş bahçesi",
