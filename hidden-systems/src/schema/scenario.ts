@@ -165,6 +165,11 @@ export const voiceSchema = z.object({
   espeakVoice: z.string().optional(),
   /** Konuşma hızı (1 = normal). */
   speed: z.number().min(0.5).max(2).optional(),
+  /**
+   * ElevenLabs v3/v4 stability: 0 = Creative (en duygulu, ara sıra tuhaf okuma), 0.5 = Natural (varsayılan),
+   * 1 = Robust (en tutarlı, tekdüze). Boşsa sesin kendi ayarı kullanılır.
+   */
+  stability: z.number().min(0).max(1).optional(),
 });
 
 /** Arka plan müziği ve efekt ayarları (`master` adımı). Müzik kodla üretilir; harici dosya/lisans yok. */

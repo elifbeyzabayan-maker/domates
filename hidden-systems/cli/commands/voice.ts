@@ -69,6 +69,7 @@ export const voice = async (slug: string, opts: {force?: boolean; dryRun?: boole
         model: settings.model,
         languageCode: p.scenario.language,
         speed: settings.speed,
+        stability: settings.stability,
         previousText: narrated[i - 1]?.narration,
         nextText: narrated[i + 1]?.narration,
       });

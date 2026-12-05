@@ -4,6 +4,14 @@ Kullanım: python3 scripts/shorts_text.py <hedef-klasör>
 """
 import os, sys
 
+TAGS = {
+    'bell-loyalty': '#shorts #economics #politics #corruption',
+    'coffee-rent': '#shorts #economics #coffee #UndercoverEconomist',
+    'fertilizer-timing': '#shorts #economics #behavioraleconomics #Kenya',
+    'fine-is-a-price': '#shorts #economics #behavioraleconomics #Freakonomics',
+    'teacher-cheating': '#shorts #economics #Freakonomics #education',
+}
+
 SHORTS = {
     'bell-loyalty': (
         'A Town of 40,000 Paid Its Manager $787,000 a Year',
@@ -44,7 +52,7 @@ for name, (title, body) in SHORTS.items():
     with open(f'{out}/{name}-baslik.txt', 'w') as f:
         f.write(title + '\n')
     with open(f'{out}/{name}-aciklama.txt', 'w') as f:
-        f.write(f"{body}\n\n{credits}\n\n#shorts #economics #behavioraleconomics\n")
+        f.write(f"{body}\n\n{credits}\n\n{TAGS[name]}\n")
     if os.path.exists(f'{out}/{name}-kaynaklar.txt'):
         os.remove(f'{out}/{name}-kaynaklar.txt')
     print(f'{name}: {title} ({len(title)} karakter)')

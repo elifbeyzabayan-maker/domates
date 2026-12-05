@@ -11,6 +11,8 @@ export type VoiceSettings = {
   /** Fish: model adı, eSpeak: program sürümü */
   model: string;
   speed: number;
+  /** Yalnızca ElevenLabs; tanımsızsa önbellek özetine girmez (eski sesler geçerli kalır). */
+  stability?: number;
 };
 
 export const voiceSettings = (scenario: Scenario, opts: {allowMissingVoiceId?: boolean} = {}): VoiceSettings => {
@@ -21,7 +23,7 @@ export const voiceSettings = (scenario: Scenario, opts: {allowMissingVoiceId?: b
     if (!voiceId && !opts.allowMissingVoiceId) {
       throw new Error('ElevenLabs ses kimliği yok: scenario.json voice.voiceId veya ELEVENLABS_VOICE_ID tanımlayın');
     }
-    return {provider: 'elevenlabs', voiceId, model: process.env.ELEVENLABS_MODEL?.trim() || 'eleven_v4', speed};
+    return {provider: 'elevenlabs', voiceId, model: process.env.ELEVENLABS_MODEL?.trim() || 'eleven_v4', speed, ...(v.stability !== undefined ? {stability: v.stability} : {})};
   }
   if (v.provider === 'espeak') {
     return {provider: 'espeak', voiceId: v.espeakVoice ?? DEFAULT_ESPEAK_VOICE, model: `espeak-ng-${safeEspeakVersion()}`, speed};

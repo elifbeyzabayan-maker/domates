@@ -14,6 +14,8 @@ export type ElevenRequest = {
   model: string;
   languageCode?: string;
   speed?: number;
+  /** 0 Creative · 0.5 Natural · 1 Robust (v3/v4) */
+  stability?: number;
   previousText?: string;
   nextText?: string;
 };
@@ -25,7 +27,10 @@ export const synthesizeElevenLabs = async (r: ElevenRequest): Promise<{audio: Bu
   if (r.languageCode) body.language_code = r.languageCode;
   if (r.previousText) body.previous_text = r.previousText;
   if (r.nextText) body.next_text = r.nextText;
-  if (r.speed && r.speed !== 1) body.voice_settings = {speed: r.speed};
+  const vs: Record<string, number> = {};
+  if (r.speed && r.speed !== 1) vs.speed = r.speed;
+  if (r.stability !== undefined) vs.stability = r.stability;
+  if (Object.keys(vs).length) body.voice_settings = vs;
   let last = '';
   for (let attempt = 1; attempt <= 3; attempt++) {
     const res = await fetch(`${BASE}/v1/text-to-speech/${encodeURIComponent(r.voiceId)}?output_format=mp3_44100_128`, {
