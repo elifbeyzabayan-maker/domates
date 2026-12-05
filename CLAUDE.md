@@ -9,11 +9,15 @@ The editor asked for less research. Use **verified, major news sources** as the 
 - **Main sources:** established news organisations with editorial standards, e.g. Reuters, AP, AFP, BBC, The Guardian, The New York Times, The Washington Post, Financial Times, The Economist, Al Jazeera English, NHK World, Deutsche Welle, Le Monde, plus their historical archives.
 - **Add official sources** (government, UN, central banks) only where they are easy to reach and clearly needed for a key fact or figure.
 - **No deep academic or archival investigation** unless the editor asks for it.
-- **Important claims:** confirm in **two independent outlets**. If outlets disagree, say so briefly.
-- **Output per topic (3 files):**
-  - `research/<event-slug>/research_report.md`: summary, timeline, key people, main debates, 2–3 documentary angles plus a recommendation, and open questions. About 1–2 pages.
-  - `research/<event-slug>/evidence_ledger.md`: key claims with sources and confidence.
-  - `research/<event-slug>/sources.md`: every URL used.
+- **Keep it simple (editor instruction, 5 Dec 2026):** do not go into fine detail or chase perfect verification. One reputable source per claim is enough. Mark doubtful points briefly with "(uncertain)" and move on. Still never **invent** facts, quotations or sources.
+- **Output per topic (1 file):** `research/<event-slug>/research_report.md`, about 1 page:
+  - short summary;
+  - key dates;
+  - key people;
+  - 2–3 documentary angles plus a recommendation;
+  - a source list at the end.
+  
+  No separate ledger or source files are needed.
 - The full 11-file structure below applies only when the editor asks for **deep mode**.
 - All rules below on accuracy and stop conditions still apply in light mode.
 

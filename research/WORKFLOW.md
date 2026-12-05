@@ -1,6 +1,6 @@
 # Research Workflow
 
-> **Default is LIGHT MODE** (editor instruction, 5 Dec 2026): use verified major news sources, confirm important claims in two independent outlets, and deliver 3 short files. See `CLAUDE.md`. The full method below is **deep mode**, used only on request.
+> **Default is LIGHT MODE** (editor instruction, 5 Dec 2026): use verified major news sources, one reputable source per claim, no fine detail, and one short report file. See `CLAUDE.md`. The full method below is **deep mode**, used only on request.
 
 The working method of the Behind the Event Research Department. It applies to every documentary folder under `research/`.
 
