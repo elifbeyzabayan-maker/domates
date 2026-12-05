@@ -75,3 +75,17 @@ Wikipedia articles (1973 oil crisis; 1970–1979 world oil market chronology; Pr
 ## Video / coverage sources (see 07)
 
 PBS *The Prize* (GBH OpenVault: https://openvault.wgbh.org/catalog/V_1BF3FA3F627A4F5E8DB35E8A4DA1CAC1); Retro Report (https://retroreport.org/video/the-price-of-oil-lessons-from-a-1970s-energy-crisis/); BFI *This Week* (https://player.bfi.org.uk/node/4427); Open University (https://www.open.ac.uk/library/digital-archive/video:00525_2396).
+
+## Added in Phase A (5 Dec 2026)
+
+| ID | Source | Class | URL | Accessed |
+|---|---|---|---|---|
+| S-50 | FRUS 1950 Vol. V, d54 (Aramco 50/50) | A | https://history.state.gov/historicaldocuments/frus1950v05/d54 | SE |
+| S-51 | FRUS 1951 Vol. V, d107 (Venezuelan formula as Gulf model) | A | https://history.state.gov/historicaldocuments/frus1951v05/d107 | SE |
+| S-52 | FRUS 1952–54 Vol. IX, d303 ($1.43 price basis) | A | https://history.state.gov/historicaldocuments/frus1952-54v09p1/d303 | SE |
+| S-53 | UN GA Res. 1803 (XVII), Permanent Sovereignty over Natural Resources | A | https://legal.un.org/avl/ha/ga_1803/ga_1803.html | SE |
+| S-54 | Senate Finance Committee report on oil import authority (Proclamations 3279/4210) | A | https://www.finance.senate.gov/imo/media/doc/temp.pdf | SE |
+| S-55 | Eisenhower statement on the petroleum import proclamation (1959) | A | https://www.presidency.ucsb.edu/documents/statement-the-president-upon-signing-proclamation-governing-petroleum-imports | SE |
+| S-56 | Brookings, "The 1967 War and the Oil Weapon" (2017) | C | https://www.brookings.edu/articles/the-1967-war-and-the-oil-weapon | SE |
+| S-57 | Texas State Library exhibit on the Railroad Commission | C | https://www.tsl.texas.gov/exhibits/railroad/power/page4.html | SE |
+| S-58 | FRUS 1969–76 Vol. XXVII (Iran), d49 | A | https://history.state.gov/historicaldocuments/frus1969-76v27/d49 | SE |

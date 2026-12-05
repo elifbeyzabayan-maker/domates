@@ -1,5 +1,7 @@
 # 06 — Competing Hypotheses
 
+> **Status:** Open hypotheses. No thesis has been selected; that is reserved for Phase F. Phase A adds a fifth explanation, E5 "constructed crisis" (see `01_research_overview.md`, A6).
+
 Assignment question (Section F): Was the crisis primarily (a) a political weapon, (b) a turning point in producer-country sovereignty, (c) a consequence of an already changing oil market, or (d) a combination?
 
 We test four hypotheses. No hypothesis was adopted before the evidence was reviewed. Claim IDs refer to `09_evidence_ledger.md`.
@@ -24,7 +26,7 @@ We test four hypotheses. No hypothesis was adopted before the evidence was revie
 
 **Research needed:** Monthly import data for the US, Netherlands and Japan, Oct 1973–Mar 1974, compared against pre-embargo levels. The Arabic record of OAPEC deliberations. Senate subcommittee data on company reallocation.
 
-**Verdict:** **Partly supported.** It was a political weapon in *intent and design*, with real but limited *diplomatic* effects. It was weak as a tool of physical supply denial.
+**Current evidence balance (provisional, not a conclusion):** **Partly supported.** It was a political weapon in *intent and design*, with real but limited *diplomatic* effects. It was weak as a tool of physical supply denial.
 
 ---
 
@@ -45,7 +47,7 @@ We test four hypotheses. No hypothesis was adopted before the evidence was revie
 
 **Research needed:** Major-company profit data 1972–1975; OPEC conference transcripts; producer-state revenue series.
 
-**Verdict:** **Strongly supported as the long-term story.** The war was the occasion, not the cause, of the decisive pricing step.
+**Current evidence balance (provisional, not a conclusion):** **Strongly supported as the long-term story.** The war was the occasion, not the cause, of the decisive pricing step.
 
 ---
 
@@ -68,7 +70,7 @@ We test four hypotheses. No hypothesis was adopted before the evidence was revie
 
 **Research needed:** Spot vs. posted price series 1972–1974 (the October 1973 spot auctions reportedly cleared far above posted prices; **not verified**); OECD stock levels; a close reading of Kilian 2009's historical decomposition for 1973–74.
 
-**Verdict:** **Supported as a necessary condition, not as a sufficient one.** It explains why the weapon could work in 1973 when similar attempts had failed in 1956 and 1967 (the 1967 failure is **not verified this session**; widely reported in Yergin).
+**Current evidence balance (provisional, not a conclusion):** **Supported as a necessary condition, not as a sufficient one.** It explains why the weapon could work in 1973 when similar attempts had failed in 1956 and 1967 (the 1967 failure is **not verified this session**; widely reported in Yergin).
 
 ---
 
@@ -85,7 +87,7 @@ We test four hypotheses. No hypothesis was adopted before the evidence was revie
 - *Lasting outcome:* pricing and ownership sovereignty (H2) and consumer energy-security institutions (Project Independence, IEA).
 - *Short-lived element:* the embargo itself.
 
-**Verdict:** **Best supported overall.** Recommended as the analytical frame, presented through a specific narrative lens (see 10).
+**Current evidence balance (provisional, not a conclusion):** **Best supported overall.** Recommended as the analytical frame, presented through a specific narrative lens (see 10).
 
 ---
 

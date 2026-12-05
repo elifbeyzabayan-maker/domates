@@ -1,5 +1,7 @@
 # 11 — Video Outline (20 minutes)
 
+> **STATUS: SUSPENDED (out of phase).** This file was drafted before the phased workflow (`research/WORKFLOW.md`) was adopted. It contains thesis recommendations or production planning that belong to Phase F or later. It is **not** current editorial guidance, and its thesis must not be treated as settled. It is kept for reference pending the editor's decision.
+
 **Status:** Story architecture draft, requested by the editor on 5 Dec 2026. The editor set the length at 20 minutes, replacing the 8–12 minute standard.
 **Angle:** "The Weapon Was Already Loaded" (see 10, Section 10).
 **Scope:** Section titles, timings, content and evidence for each section. **This is not a script and contains no narration.** Each section lists what the segment must establish and which ledger claims (C##, see 09) support it.

@@ -1,5 +1,7 @@
 # 10 — Final Research Report: The 1973 Oil Crisis
 
+> **STATUS: SUSPENDED (out of phase).** This file was drafted before the phased workflow (`research/WORKFLOW.md`) was adopted. It contains thesis recommendations or production planning that belong to Phase F or later. It is **not** current editorial guidance, and its thesis must not be treated as settled. It is kept for reference pending the editor's decision.
+
 **Behind the Event — Research Department**
 **Research question:** How did oil become one of the most powerful instruments of geopolitical influence?
 **Status:** Research dossier delivered. **Awaiting editorial approval before story architecture.** No script, narration or production material has been created.
