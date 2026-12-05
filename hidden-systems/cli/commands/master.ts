@@ -36,7 +36,9 @@ const lufsOf = (input: string[], filterPrefix = ''): number => {
 
 type Job = {input: string; output: string; events: SfxEvent[]; duration: number};
 
-const masterOne = (job: Job, music: 'documentary' | 'curious' | 'none', musicLevelDb: number, sfxOn: boolean, tmp: string) => {
+type MusicFile = {path: string; start: number} | undefined;
+
+const masterOne = (job: Job, music: 'documentary' | 'curious' | 'none', musicLevelDb: number, sfxOn: boolean, tmp: string, file?: MusicFile) => {
   const voiceLufs = lufsOf(['-i', job.input]);
   const inputs: string[] = ['-i', job.input];
   const chains: string[] = ['[0:a]aformat=sample_fmts=fltp:sample_rates=44100:channel_layouts=stereo,asplit=2[voice][sc]'];
@@ -44,8 +46,13 @@ const masterOne = (job: Job, music: 'documentary' | 'curious' | 'none', musicLev
   let idx = 1;
 
   if (music !== 'none') {
-    const musicFile = join(tmp, `music-${music}-${Math.ceil(job.duration)}.wav`);
-    if (!existsSync(musicFile)) ffmpeg(['-y', '-f', 'lavfi', '-i', musicSource(music, job.duration + 1), musicFile]);
+    const musicFile = file
+      ? join(tmp, `music-file-${file.start}-${Math.ceil(job.duration)}-${file.path.replace(/[^a-z0-9]+/gi, '_')}.wav`)
+      : join(tmp, `music-${music}-${Math.ceil(job.duration)}.wav`);
+    if (!existsSync(musicFile)) {
+      if (file) ffmpeg(['-y', '-ss', String(file.start), '-t', String(job.duration + 1), '-i', file.path, '-ac', '2', '-ar', '44100', musicFile]);
+      else ffmpeg(['-y', '-f', 'lavfi', '-i', musicSource(music, job.duration + 1), musicFile]);
+    }
     const musicLufs = lufsOf(['-i', musicFile]);
     const gain = voiceLufs + musicLevelDb - musicLufs;
     inputs.push('-i', musicFile);
@@ -101,7 +108,7 @@ const masterOne = (job: Job, music: 'documentary' | 'curious' | 'none', musicLev
   const finalLufs = lufsOf(['-i', job.output]);
   const ok = Math.abs(finalLufs - TARGET_LUFS) <= 1;
   log[ok ? 'ok' : 'warn'](
-    `${job.output.split('/').slice(-2).join('/')}: ${finalLufs.toFixed(1)} LUFS (hedef ${TARGET_LUFS}) · müzik: ${music} · efekt: ${sfxOn ? job.events.length : 0}`,
+    `${job.output.split('/').slice(-2).join('/')}: ${finalLufs.toFixed(1)} LUFS (hedef ${TARGET_LUFS}) · müzik: ${file ? 'dosya' : music} · efekt: ${sfxOn ? job.events.length : 0}`,
   );
   return ok;
 };
@@ -138,8 +145,13 @@ export const master = (slug: string, opts: {only?: string}) => {
     jobs.push({input: file, output: join(p.paths.shortsDir, `${short.id}-master.mp4`), events: planSfx(tl, FPS), duration: end});
   }
   if (!jobs.length) throw new CliError(`Master yapılacak video yok: önce render/shorts çalıştırın`);
-  log.step(`Master: ${jobs.length} video · müzik ${sound.music} (${musicLevel} dB) · efektler ${sound.sfx ? 'açık' : 'kapalı'}`);
+  const file: MusicFile =
+    sound.musicFile && sound.music !== 'none' ? {path: join(p.paths.dir, sound.musicFile), start: sound.musicStartSeconds ?? 0} : undefined;
+  if (file && !existsSync(file.path)) throw new CliError(`Müzik dosyası yok: ${file.path}`);
+  log.step(
+    `Master: ${jobs.length} video · müzik ${file ? sound.musicFile : sound.music} (${musicLevel} dB) · efektler ${sound.sfx ? 'açık' : 'kapalı'}`,
+  );
   let ok = true;
-  for (const j of jobs) ok = masterOne(j, sound.music, musicLevel, sound.sfx, tmp) && ok;
+  for (const j of jobs) ok = masterOne(j, sound.music, musicLevel, sound.sfx, tmp, file) && ok;
   return ok;
 };

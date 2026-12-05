@@ -71,6 +71,29 @@ export const visualSchema = z.discriminatedUnion('kind', [
       )
       .optional(),
   }),
+  /**
+   * Belge/gazete sayfası: kamera bir bölgeden (from) diğerine (to) kayar, satırlar fosforlu kalemle vurgulanır.
+   * Koordinatlar görsele göre 0–1 (x,y bölgenin merkezi; w kadrajın görseldeki genişliği). aspect = yükseklik/genişlik.
+   */
+  z.object({
+    kind: z.literal('document'),
+    src: z.string().min(1),
+    aspect: z.number().positive(),
+    from: z.object({x: z.number(), y: z.number(), w: z.number().positive()}),
+    to: z.object({x: z.number(), y: z.number(), w: z.number().positive()}).optional(),
+    highlights: z
+      .array(
+        z.object({
+          x: z.number(),
+          y: z.number(),
+          w: z.number().positive(),
+          h: z.number().positive(),
+          /** Sahne süresinin hangi oranında çizilmeye başlasın (0–1) */
+          at: z.number().min(0).max(1).default(0.4),
+        }),
+      )
+      .optional(),
+  }),
   /** Büyük rakam kartı (ör. "6 DAYS"). İsteğe bağlı karartılmış arka plan görseli. */
   z.object({
     kind: z.literal('stat'),
@@ -86,7 +109,7 @@ export const visualSchema = z.discriminatedUnion('kind', [
 export const visualSrcs = (v: z.infer<typeof visualSchema> | undefined): string[] => {
   if (!v) return [];
   if (v.kind === 'image') return [v.src, ...(v.more ?? [])];
-  if (v.kind === 'video') return [v.src];
+  if (v.kind === 'video' || v.kind === 'document') return [v.src];
   if (v.kind === 'stat') return v.background ? [v.background] : [];
   return [];
 };
@@ -94,7 +117,7 @@ export const visualSrcs = (v: z.infer<typeof visualSchema> | undefined): string[
 /** Görselin ana dosyası (lisans kaydı gereken), yoksa undefined. */
 export const visualSrc = (v: z.infer<typeof visualSchema> | undefined): string | undefined => {
   if (!v) return undefined;
-  if (v.kind === 'image' || v.kind === 'video') return v.src;
+  if (v.kind === 'image' || v.kind === 'video' || v.kind === 'document') return v.src;
   if (v.kind === 'stat') return v.background;
   return undefined;
 };
@@ -180,6 +203,21 @@ export const soundSchema = z.object({
   musicLevelDb: z.number().min(-40).max(-6).optional(),
   /** Otomatik ve sahne efektleri açık mı. */
   sfx: z.boolean().default(true),
+  /**
+   * Kodla üretilen müzik yerine bir müzik dosyası (proje klasörüne göre yol). Manifestte lisansıyla kayıtlı olmalı.
+   * Verilirse `music` yok sayılır (none hariç).
+   */
+  musicFile: z.string().optional(),
+  /** Müzik dosyasının kaçıncı saniyesinden başlansın */
+  musicStartSeconds: z.number().min(0).optional(),
+});
+
+/** Görünüm: renk tonu ve sahne geçişi. */
+export const lookSchema = z.object({
+  /** Tüm görsellere ortak renk tonu (arşiv malzemesini tek renk dünyasında toplar) */
+  grade: z.enum(['none', 'sepia', 'cool']).default('none'),
+  /** dip: her sahne siyaha kararıp açılır (eski) · cut: düz kesme */
+  transition: z.enum(['dip', 'cut']).default('dip'),
 });
 
 export const scenarioSchema = z.object({
@@ -190,6 +228,7 @@ export const scenarioSchema = z.object({
   language: z.string().default('tr'),
   voice: voiceSchema.optional(),
   sound: soundSchema.optional(),
+  look: lookSchema.optional(),
   scenes: z.array(sceneSchema).min(1),
   shorts: z.array(shortSchema).default([]),
 });

@@ -27,7 +27,9 @@ export const SceneView: React.FC<{
   focus?: Focus;
   title?: string;
   brand?: string;
-}> = ({item, durationInFrames, layout, captionPosition, focus, title, brand}) => {
+  /** Ortak renk tonu ve geçiş (scenario.look) */
+  look?: {grade?: 'none' | 'sepia' | 'cool'; transition?: 'dip' | 'cut'};
+}> = ({item, durationInFrames, layout, captionPosition, focus, title, brand, look}) => {
   const {scene, audio, speechSeconds} = item;
   const frame = useCurrentFrame();
   const {height} = useVideoConfig();
@@ -40,7 +42,7 @@ export const SceneView: React.FC<{
     [scene.narration, speechSeconds, layout],
   );
 
-  const opacity = interpolate(
+  const opacity = look?.transition === 'cut' ? 1 : interpolate(
     frame,
     [0, FADE_FRAMES, durationInFrames - FADE_FRAMES, durationInFrames],
     [0, 1, 1, 0],
@@ -92,9 +94,14 @@ export const SceneView: React.FC<{
     );
   }
 
+  const grade = look?.grade === 'sepia'
+    ? 'sepia(0.5) saturate(0.8) contrast(1.1) brightness(0.97)'
+    : look?.grade === 'cool'
+      ? 'saturate(0.7) hue-rotate(-8deg) contrast(1.1)'
+      : undefined;
   return (
     <AbsoluteFill style={{opacity}}>
-      {body}
+      <AbsoluteFill style={{filter: grade}}>{body}</AbsoluteFill>
       {scene.overlay === 'dust' ? <DustOverlay /> : null}
       <FilmOverlay />
       {audio ? <Audio src={staticFile(audio.file)} /> : null}
