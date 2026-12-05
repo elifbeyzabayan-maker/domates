@@ -15,7 +15,7 @@
         "kind": "stat",
         "value": "$787,637",
         "label": "city manager's yearly pay",
-        "background": "assets/images/loc-2017794104.jpg"
+        "background": "assets/images/wikimedia-commons-5777617.jpg"
       },
       "visualBrief": "Rakam kartı: $787,637",
       "claimIds": [
@@ -28,12 +28,8 @@
       "narration": "Bell, California. Fewer than forty thousand people.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2017794104.jpg",
-        "motion": "zoom-in",
-        "focus": {
-          "x": 0.45,
-          "y": 0.6
-        }
+        "src": "assets/images/wikimedia-commons-5777642.jpg",
+        "motion": "zoom-in"
       },
       "visualBrief": "Belediye binası",
       "claimIds": [
@@ -63,7 +59,7 @@
         "kind": "stat",
         "value": "336",
         "label": "votes that lifted the pay cap · 2005",
-        "background": "assets/images/loc-2017802531.jpg"
+        "background": "assets/images/wikimedia-commons-156250034.jpg"
       },
       "visualBrief": "Rakam kartı: 336",
       "claimIds": [
@@ -76,7 +72,7 @@
       "narration": "The Dictator's Handbook opens with this town.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2017865297.jpg",
+        "src": "assets/images/wikimedia-commons-163376953.jpg",
         "motion": "zoom-in"
       },
       "visualBrief": "Kasaba toplantısı",
@@ -90,7 +86,7 @@
       "narration": "Its rule: the fewer people a leader needs, the more it pays to reward insiders.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2017802529.jpg",
+        "src": "assets/images/wikimedia-commons-202951669.jpg",
         "motion": "zoom-in"
       },
       "visualBrief": "Masa başında küçük grup",
@@ -104,7 +100,7 @@
       "narration": "Eight Bell officials were later arrested for corruption.",
       "visual": {
         "kind": "image",
-        "src": "assets/images/loc-2017732180.jpg",
+        "src": "assets/images/wikimedia-commons-36070028.jpg",
         "motion": "zoom-out"
       },
       "visualBrief": "Adliye yazıtı",
