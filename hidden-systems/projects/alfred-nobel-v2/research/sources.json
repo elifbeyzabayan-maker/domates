@@ -179,6 +179,42 @@
       "publishedAt": "1888-04-16",
       "accessedAt": "2026-12-05",
       "type": "news"
+    },
+    {
+      "id": "src-nocrescent-1866",
+      "url": "https://www.loc.gov/resource/sn82015753/1866-04-21/ed-1/?sp=1",
+      "title": "New Orleans Daily Crescent, April 21, 1866, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1866-04-21",
+      "accessedAt": "2026-12-05",
+      "type": "news"
+    },
+    {
+      "id": "src-chicagotribune-1866",
+      "url": "https://www.loc.gov/resource/sn82014064/1866-04-21/ed-1/?sp=1",
+      "title": "Chicago Tribune, April 21, 1866, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1866-04-21",
+      "accessedAt": "2026-12-05",
+      "type": "news"
+    },
+    {
+      "id": "src-pawtucket-1897",
+      "url": "https://www.loc.gov/resource/sn92064073/1897-01-04/ed-1/?sp=3",
+      "title": "The Evening Tribune (Pawtucket, R.I.), January 4, 1897, page 3",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1897-01-04",
+      "accessedAt": "2026-12-05",
+      "type": "news"
+    },
+    {
+      "id": "src-providence-1901",
+      "url": "https://www.loc.gov/resource/sn91070630/1901-12-10/ed-1/?sp=1",
+      "title": "The Providence News, December 10, 1901, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1901-12-10",
+      "accessedAt": "2026-12-05",
+      "type": "news"
     }
   ]
 }

@@ -27,12 +27,24 @@ const MAP_COLORS = {
   muted: colors.muted,
 } as const;
 
+const PAPER_COLORS = {
+  ocean: '#c9c2ad',
+  land: '#efe4c8',
+  coast: '#6b5a40',
+  border: 'rgba(90,70,45,0.45)',
+  accent: '#8a5a12',
+  alert: '#a3261f',
+  muted: '#5b5246',
+} as const;
+
 const DEFAULT_VIEW = {center: [30, 20] as [number, number], zoom: 1};
 
 export const WorldMap: React.FC<{visual: MapSpec; durationInFrames: number}> = ({visual, durationInFrames}) => {
   const frame = useCurrentFrame();
   const {width, height} = useVideoConfig();
   const u = unitFor(width, height);
+  const paper = visual.theme === 'paper';
+  const C = paper ? PAPER_COLORS : MAP_COLORS;
   const p = interpolate(frame, [0, Math.max(1, durationInFrames - 1)], [0, 1], {
     extrapolateRight: 'clamp',
     easing: Easing.inOut(Easing.cubic),
@@ -59,10 +71,10 @@ export const WorldMap: React.FC<{visual: MapSpec; durationInFrames: number}> = (
   const bordersD = path.gen(BORDERS) ?? '';
 
   return (
-    <AbsoluteFill style={{backgroundColor: MAP_COLORS.ocean}}>
+    <AbsoluteFill style={{backgroundColor: C.ocean}}>
       <svg width={width} height={height}>
-        <path d={landD} fill={MAP_COLORS.land} stroke={MAP_COLORS.coast} strokeWidth={1.2 * u} />
-        <path d={bordersD} fill="none" stroke={MAP_COLORS.border} strokeWidth={0.8 * u} />
+        <path d={landD} fill={C.land} stroke={C.coast} strokeWidth={1.2 * u} />
+        <path d={bordersD} fill="none" stroke={C.border} strokeWidth={0.8 * u} />
         {(visual.routes ?? []).map((r, i) => {
           const d = path.gen({type: 'LineString', coordinates: r.points}) ?? '';
           const t = interpolate(frame / durationInFrames, [r.drawFrom ?? 0.1, r.drawTo ?? 0.7], [0, 1], {
@@ -70,7 +82,7 @@ export const WorldMap: React.FC<{visual: MapSpec; durationInFrames: number}> = (
             extrapolateRight: 'clamp',
             easing: Easing.inOut(Easing.quad),
           });
-          const color = MAP_COLORS[r.color ?? 'accent'];
+          const color = C[r.color ?? 'accent'];
           return (
             <g key={i}>
               <path d={d} fill="none" stroke={color} strokeOpacity={0.25} strokeWidth={10 * u} pathLength={1}
@@ -83,7 +95,7 @@ export const WorldMap: React.FC<{visual: MapSpec; durationInFrames: number}> = (
         {(visual.markers ?? []).map((m, i) => {
           const xy = path.project(m.at);
           if (!xy) return null;
-          const color = MAP_COLORS[m.color ?? 'accent'];
+          const color = C[m.color ?? 'accent'];
           const appear = interpolate(frame, [8 + i * 6, 20 + i * 6], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
           const pulse = m.pulse ? (frame % 45) / 45 : 0;
           return (
@@ -92,10 +104,10 @@ export const WorldMap: React.FC<{visual: MapSpec; durationInFrames: number}> = (
                 <circle cx={xy[0]} cy={xy[1]} r={(10 + 40 * pulse) * u} fill="none" stroke={color}
                   strokeWidth={2 * u} opacity={1 - pulse} />
               ) : null}
-              <circle cx={xy[0]} cy={xy[1]} r={9 * u} fill={color} stroke={MAP_COLORS.ocean} strokeWidth={3 * u} />
+              <circle cx={xy[0]} cy={xy[1]} r={9 * u} fill={color} stroke={C.ocean} strokeWidth={3 * u} />
               {m.label ? (
-                <text x={xy[0] + 18 * u} y={xy[1] + 10 * u} fill={colors.text} fontFamily={fonts.sans}
-                  fontWeight={600} fontSize={30 * u} style={{paintOrder: 'stroke'}} stroke={MAP_COLORS.ocean}
+                <text x={xy[0] + 18 * u} y={xy[1] + 10 * u} fill={paper ? '#2a2117' : colors.text} fontFamily={paper ? fonts.serif : fonts.sans}
+                  fontWeight={paper ? 700 : 600} fontSize={(paper ? 44 : 30) * u} style={{paintOrder: 'stroke'}} stroke={C.ocean}
                   strokeWidth={6 * u}>
                   {m.label}
                 </text>

@@ -103,7 +103,9 @@
       "id": "c-1866-accidents",
       "text": "In April 1866 shipments of nitroglycerin exploded aboard a steamship at Aspinwall, Panama, and at a Wells Fargo office in San Francisco, killing dozens of people in total.",
       "sourceIds": [
+        "src-chicagotribune-1866",
         "src-lindahall-nitro",
+        "src-nocrescent-1866",
         "src-pbs-nitro"
       ],
       "status": "supported"
@@ -269,8 +271,9 @@
       "id": "c-first",
       "text": "The first Nobel Prizes were awarded on 10 December 1901, the fifth anniversary of Nobel's death; Röntgen received the physics prize and Henry Dunant shared the first peace prize.",
       "sourceIds": [
+        "src-frus-1901",
         "src-np-first",
-        "src-frus-1901"
+        "src-providence-1901"
       ],
       "status": "supported"
     },
@@ -288,6 +291,14 @@
       "text": "On 16 April 1888 The Sun (New York) wrote that 'the world has lost one of its greatest experimental chemists by the death of Alfred Nobel, the inventor of dynamite' — while Alfred was alive; it was his brother Ludvig who had died.",
       "sourceIds": [
         "src-sun-1888"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-will-news-1897",
+      "text": "In January 1897 American newspapers reported the conditions of Nobel's will under headlines such as 'Ten Million In Prizes', estimating his fortune at about $10,000,000.",
+      "sourceIds": [
+        "src-pawtucket-1897"
       ],
       "status": "supported"
     }

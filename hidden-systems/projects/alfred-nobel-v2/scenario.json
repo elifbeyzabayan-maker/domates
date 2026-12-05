@@ -11,12 +11,13 @@
   "sound": {
     "music": "documentary",
     "sfx": true,
-    "musicFile": "assets/music/brahms-tragic-overture.mp3",
+    "musicFile": "assets/music/nobel-music-bed.mp3",
     "musicStartSeconds": 0,
     "musicLevelDb": -14,
     "muteMusicScenes": [
       "p02",
-      "p03"
+      "p03",
+      "b10"
     ]
   },
   "look": {
@@ -320,7 +321,7 @@
       ]
     },
     {
-      "id": "p11",
+      "id": "t01",
       "type": "title",
       "sfx": "hit",
       "durationInSeconds": 4,
@@ -331,6 +332,1127 @@
       },
       "visualBrief": "Başlık",
       "onScreenText": "ALFRED NOBEL"
+    },
+    {
+      "id": "b01",
+      "type": "narration",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2025715751.jpg",
+        "more": [
+          "assets/images/loc-2001700741.jpg"
+        ],
+        "motion": "pan-right"
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-bankrupt"
+      ],
+      "narration": "To find out, we have to go back to Stockholm... to a family that kept losing everything."
+    },
+    {
+      "id": "b02",
+      "type": "narration",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/wikimedia-commons-33456489.jpg",
+        "more": [
+          "assets/images/loc-2025715752.jpg"
+        ],
+        "motion": "zoom-in",
+        "focus": {
+          "x": 0.5,
+          "y": 0.3
+        }
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-born",
+        "c-bankrupt"
+      ],
+      "narration": "Alfred was born here in October 1833. That same year, his father Immanuel, an inventor, went bankrupt."
+    },
+    {
+      "id": "b03",
+      "type": "narration",
+      "visual": {
+        "kind": "map",
+        "theme": "paper",
+        "view": {
+          "center": [
+            22,
+            59.6
+          ],
+          "zoom": 5
+        },
+        "viewEnd": {
+          "center": [
+            28,
+            59.9
+          ],
+          "zoom": 7
+        },
+        "markers": [
+          {
+            "at": [
+              18.07,
+              59.33
+            ],
+            "label": "Stockholm"
+          },
+          {
+            "at": [
+              30.31,
+              59.94
+            ],
+            "label": "St. Petersburg",
+            "color": "alert",
+            "pulse": true
+          }
+        ],
+        "routes": [
+          {
+            "points": [
+              [
+                18.07,
+                59.33
+              ],
+              [
+                30.31,
+                59.94
+              ]
+            ],
+            "drawFrom": 0.15,
+            "drawTo": 0.7
+          }
+        ]
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-bankrupt"
+      ],
+      "narration": "Immanuel left to try his luck in Russia. In 1842, the family followed him to Saint Petersburg... and this time, the business took off.",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "b04",
+      "type": "narration",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2001697486.jpg",
+        "more": [
+          "assets/images/loc-2012649718.jpg"
+        ],
+        "motion": "zoom-in"
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-mines"
+      ],
+      "narration": "His big product was a weapon. Naval mines. Wooden casks packed with gunpowder, sunk to keep enemy ships away from Russian ports during the Crimean War."
+    },
+    {
+      "id": "b05",
+      "type": "narration",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/wikimedia-commons-33971503.jpg",
+        "motion": "zoom-in",
+        "focus": {
+          "x": 0.5,
+          "y": 0.15
+        }
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-mines"
+      ],
+      "narration": "Young Alfred grew up inside that business. In the Nobel house, explosives weren't a dangerous hobby. They were the family trade."
+    },
+    {
+      "id": "b06",
+      "type": "narration",
+      "visual": {
+        "kind": "map",
+        "theme": "paper",
+        "view": {
+          "center": [
+            30.31,
+            59.94
+          ],
+          "zoom": 7
+        },
+        "viewEnd": {
+          "center": [
+            24,
+            59.6
+          ],
+          "zoom": 4.5
+        },
+        "markers": [
+          {
+            "at": [
+              30.31,
+              59.94
+            ],
+            "label": "St. Petersburg"
+          },
+          {
+            "at": [
+              18.07,
+              59.33
+            ],
+            "label": "Stockholm",
+            "color": "alert",
+            "pulse": true
+          }
+        ],
+        "routes": [
+          {
+            "points": [
+              [
+                30.31,
+                59.94
+              ],
+              [
+                18.07,
+                59.33
+              ]
+            ],
+            "drawFrom": 0.2,
+            "drawTo": 0.8
+          }
+        ]
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-bankrupt2"
+      ],
+      "narration": "Then the war ended. The orders dried up. And Immanuel went bankrupt... again. But the family had found one idea worth chasing.",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "b07",
+      "type": "narration",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/wikimedia-commons-11902123.jpg",
+        "more": [
+          "assets/images/loc-2012649718-crop.jpg"
+        ],
+        "motion": "zoom-in"
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-nitro"
+      ],
+      "narration": "Nitroglycerin. A liquid far more powerful than gunpowder... and so unstable that a knock, or a jolt, could set it off."
+    },
+    {
+      "id": "b08",
+      "type": "narration",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/wikimedia-commons-4109235.jpg",
+        "aspect": 1.528,
+        "from": {
+          "x": 0.5,
+          "y": 0.22,
+          "w": 0.85
+        },
+        "to": {
+          "x": 0.5,
+          "y": 0.5,
+          "w": 0.55
+        }
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-cap"
+      ],
+      "narration": "Alfred believed it could be tamed. In 1863, he found a way to set it off on purpose. A small charge... inside a larger one.",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "b09",
+      "type": "narration",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/wikimedia-commons-7869139.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-heleneborg"
+      ],
+      "narration": "Then, on the third of September, 1864, the Nobel workshop at Heleneborg, in Stockholm, blew up.",
+      "sfx": "rumble"
+    },
+    {
+      "id": "b10",
+      "type": "narration",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/wikimedia-commons-33456682.jpg",
+        "motion": "zoom-in",
+        "focus": {
+          "x": 0.5,
+          "y": 0.3
+        }
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-heleneborg"
+      ],
+      "narration": "Five people were killed. One of them was Alfred's younger brother... Emil."
+    },
+    {
+      "id": "b11",
+      "type": "narration",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/wikimedia-commons-33456489.jpg",
+        "more": [
+          "assets/images/wikimedia-commons-11902123.jpg",
+          "assets/images/wikimedia-commons-173403.jpg"
+        ],
+        "motion": "zoom-out",
+        "focus": {
+          "x": 0.5,
+          "y": 0.3
+        }
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-father-stroke",
+        "c-ban-stockholm"
+      ],
+      "narration": "His father suffered a stroke soon after, and never fully recovered. The city banned nitroglycerin. Alfred didn't stop. Before the year was out, he had founded a company to make it."
+    },
+    {
+      "id": "b12",
+      "type": "narration",
+      "visual": {
+        "kind": "map",
+        "theme": "paper",
+        "view": {
+          "center": [
+            -60,
+            25
+          ],
+          "zoom": 2.2
+        },
+        "viewEnd": {
+          "center": [
+            -100,
+            22
+          ],
+          "zoom": 2.8
+        },
+        "markers": [
+          {
+            "at": [
+              -79.9,
+              9.36
+            ],
+            "label": "Aspinwall",
+            "color": "alert",
+            "pulse": true
+          },
+          {
+            "at": [
+              -122.42,
+              37.77
+            ],
+            "label": "San Francisco",
+            "color": "alert",
+            "pulse": true
+          }
+        ]
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-1866-accidents"
+      ],
+      "narration": "Nitroglycerin began to ship around the world. And it kept exploding.",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "b13",
+      "type": "narration",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-nocrescent-1866-04-21.jpg",
+        "aspect": 1.2980132450331126,
+        "from": {
+          "x": 0.47,
+          "y": 0.06,
+          "w": 0.5
+        },
+        "to": {
+          "x": 0.613,
+          "y": 0.475,
+          "w": 0.22
+        },
+        "highlights": [
+          {
+            "x": 0.6135,
+            "y": 0.464,
+            "w": 0.1364,
+            "h": 0.0065,
+            "at": 0.6
+          },
+          {
+            "x": 0.6097,
+            "y": 0.469,
+            "w": 0.03,
+            "h": 0.005,
+            "at": 0.66
+          },
+          {
+            "x": 0.6162,
+            "y": 0.4901,
+            "w": 0.1293,
+            "h": 0.006,
+            "at": 0.74
+          }
+        ]
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-1866-accidents"
+      ],
+      "narration": "In April 1866, a ship blew up in the harbour at Aspinwall, in Panama. Days later, a Wells Fargo office in San Francisco.",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "b14",
+      "type": "narration",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-chicagotribune-1866-04-21.jpg",
+        "aspect": 1.2018691588785047,
+        "from": {
+          "x": 0.3,
+          "y": 0.08,
+          "w": 0.5
+        },
+        "to": {
+          "x": 0.16,
+          "y": 0.165,
+          "w": 0.2
+        },
+        "highlights": [
+          {
+            "x": 0.1583,
+            "y": 0.1473,
+            "w": 0.0905,
+            "h": 0.0075,
+            "at": 0.55
+          },
+          {
+            "x": 0.1586,
+            "y": 0.1568,
+            "w": 0.0373,
+            "h": 0.0075,
+            "at": 0.62
+          },
+          {
+            "x": 0.1583,
+            "y": 0.176,
+            "w": 0.0901,
+            "h": 0.007,
+            "at": 0.7
+          }
+        ]
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-1866-accidents",
+        "c-1866-bans"
+      ],
+      "narration": "Dozens of people died. California banned moving it. Other countries followed. Alfred's product was becoming a liability.",
+      "sfx": "rumble"
+    },
+    {
+      "id": "b15",
+      "type": "narration",
+      "visual": {
+        "kind": "image",
+        "src": "assets/video/archive-southdak-drill.mp4",
+        "more": [
+          "assets/images/loc-2010651728-crop.jpg",
+          "assets/images/loc-2017813526.jpg"
+        ],
+        "motion": "zoom-in"
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-dynamite"
+      ],
+      "narration": "His answer... was a kind of earth. Kieselguhr. A porous powder that soaks up liquid. Mix in nitroglycerin, and it becomes a paste you can shape, pack and carry."
+    },
+    {
+      "id": "b16",
+      "type": "narration",
+      "visual": {
+        "kind": "image",
+        "src": "assets/video/archive-copper-blast.mp4",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-dynamite"
+      ],
+      "narration": "He patented it in 1867. And he called it... dynamite.",
+      "sfx": "hit"
+    },
+    {
+      "id": "b17",
+      "type": "narration",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2001703203.jpg",
+        "more": [
+          "assets/images/loc-2001703194.jpg",
+          "assets/images/loc-2010651728-crop.jpg"
+        ],
+        "motion": "pan-right",
+        "focus": {
+          "x": 0.8,
+          "y": 0.75
+        }
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-uses"
+      ],
+      "narration": "Dynamite changed the world. Mines went deeper. Tunnels went through mountains. Railways and canals were blasted out in a fraction of the time."
+    },
+    {
+      "id": "b18",
+      "type": "narration",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/wikimedia-commons-153078912.jpg",
+        "aspect": 1.509375,
+        "from": {
+          "x": 0.5,
+          "y": 0.15,
+          "w": 0.9
+        },
+        "to": {
+          "x": 0.5,
+          "y": 0.42,
+          "w": 0.55
+        }
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-patents",
+        "c-factories"
+      ],
+      "narration": "By the time he died, Alfred Nobel held three hundred and fifty-five patents... and factories and laboratories in about ninety places, in more than twenty countries.",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "b19",
+      "type": "narration",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/wikimedia-commons-173403.jpg",
+        "motion": "zoom-in",
+        "focus": {
+          "x": 0.42,
+          "y": 0.28
+        }
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-factories",
+        "c-never-married"
+      ],
+      "narration": "He travelled constantly between them. He never married. He had no children."
+    },
+    {
+      "id": "b20",
+      "type": "narration",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2016808019.jpg",
+        "more": [
+          "assets/images/wikimedia-commons-42411414.jpg"
+        ],
+        "motion": "zoom-in"
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-ballistite"
+      ],
+      "narration": "But the business didn't stop at tunnels. In 1887, he introduced ballistite... one of the first smokeless gunpowders. Made for guns. And for armies.",
+      "sfx": "hit"
+    },
+    {
+      "id": "b21",
+      "type": "narration",
+      "visual": {
+        "kind": "map",
+        "theme": "paper",
+        "view": {
+          "center": [
+            4,
+            47
+          ],
+          "zoom": 4.5
+        },
+        "viewEnd": {
+          "center": [
+            6,
+            45
+          ],
+          "zoom": 5.5
+        },
+        "markers": [
+          {
+            "at": [
+              2.35,
+              48.86
+            ],
+            "label": "Paris"
+          },
+          {
+            "at": [
+              7.78,
+              43.82
+            ],
+            "label": "San Remo",
+            "color": "alert",
+            "pulse": true
+          }
+        ],
+        "routes": [
+          {
+            "points": [
+              [
+                2.35,
+                48.86
+              ],
+              [
+                7.78,
+                43.82
+              ]
+            ],
+            "drawFrom": 0.3,
+            "drawTo": 0.85
+          }
+        ]
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-ballistite"
+      ],
+      "narration": "Italy was the first government to adopt it. That led to a dispute with France... and in 1891, he left Paris for San Remo, on the Italian coast.",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "b22",
+      "type": "narration",
+      "visual": {
+        "kind": "map",
+        "theme": "paper",
+        "view": {
+          "center": [
+            16,
+            59.5
+          ],
+          "zoom": 5
+        },
+        "viewEnd": {
+          "center": [
+            14.55,
+            59.32
+          ],
+          "zoom": 9
+        },
+        "markers": [
+          {
+            "at": [
+              14.55,
+              59.32
+            ],
+            "label": "Bofors",
+            "color": "alert",
+            "pulse": true
+          }
+        ]
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-bofors"
+      ],
+      "narration": "Then, in 1894, he bought Bofors, an ironworks in Sweden... the beginning of the Bofors arms factory."
+    },
+    {
+      "id": "b23",
+      "type": "narration",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2014697754.jpg",
+        "motion": "zoom-in",
+        "focus": {
+          "x": 0.6,
+          "y": 0.3
+        }
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-merchant",
+        "c-ballistite",
+        "c-bofors"
+      ],
+      "narration": "So the merchant of death label wasn't pure invention. Nobel really did sell to armies. The question is... what he thought he was doing."
+    },
+    {
+      "id": "b24",
+      "type": "narration",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/wikimedia-commons-186336838.jpg",
+        "more": [
+          "assets/images/loc-2001698544.jpg"
+        ],
+        "motion": "zoom-in",
+        "focus": {
+          "x": 0.5,
+          "y": 0.3
+        }
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-suttner"
+      ],
+      "narration": "The clue is a woman who worked for him for only a short time. In 1876, Bertha Kinsky came to Paris to be his secretary. She soon left. But they kept writing to each other until he died."
+    },
+    {
+      "id": "b25",
+      "type": "narration",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2014687500.jpg",
+        "more": [
+          "assets/images/wikimedia-commons-710118.jpg"
+        ],
+        "motion": "zoom-out",
+        "focus": {
+          "x": 0.45,
+          "y": 0.3
+        }
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-suttner"
+      ],
+      "narration": "As Bertha von Suttner, she became one of the leading peace activists in Europe. In 1905, she would win the Nobel Peace Prize herself... the first woman to do it."
+    },
+    {
+      "id": "b26",
+      "type": "narration",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/wikimedia-commons-173403.jpg",
+        "more": [
+          "assets/images/loc-2016808019.jpg"
+        ],
+        "motion": "zoom-out",
+        "focus": {
+          "x": 0.42,
+          "y": 0.3
+        }
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-factories-quote"
+      ],
+      "narration": "In 1891, he wrote that perhaps his factories would put an end to war sooner than the peace congresses. If weapons became terrible enough, he seemed to think, nations would simply stop fighting."
+    },
+    {
+      "id": "b27",
+      "type": "narration",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/wikimedia-commons-710118.jpg",
+        "motion": "pan-left",
+        "focus": {
+          "x": 0.5,
+          "y": 0.25
+        }
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-suttner-influence"
+      ],
+      "narration": "History would prove him wrong about that. But many believe something in her letters stayed with him... and that she is the reason a prize for peace ended up in his will."
+    },
+    {
+      "id": "b28",
+      "type": "narration",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/wikimedia-commons-5385699.jpg",
+        "aspect": 0.6934232715008432,
+        "from": {
+          "x": 0.75,
+          "y": 0.25,
+          "w": 0.42
+        },
+        "to": {
+          "x": 0.74,
+          "y": 0.62,
+          "w": 0.42
+        }
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-five-prizes",
+        "c-94"
+      ],
+      "narration": "Almost everything he owned would go into a fund. Each year, its interest would be shared as prizes in physics, chemistry, medicine, literature... and peace. For those who had brought the greatest benefit to humankind.",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "b29",
+      "type": "narration",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2001699342.jpg",
+        "more": [
+          "assets/images/wikimedia-commons-2611136.jpg"
+        ],
+        "motion": "pan-right"
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-death"
+      ],
+      "narration": "A year later, on the tenth of December, 1896, he died at his home in San Remo."
+    },
+    {
+      "id": "b30",
+      "type": "narration",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-pawtucket-1897-01-04.jpg",
+        "aspect": 1.428,
+        "from": {
+          "x": 0.42,
+          "y": 0.78,
+          "w": 0.4
+        },
+        "to": {
+          "x": 0.4,
+          "y": 0.85,
+          "w": 0.17
+        },
+        "highlights": [
+          {
+            "x": 0.4009,
+            "y": 0.8403,
+            "w": 0.0758,
+            "h": 0.0065,
+            "at": 0.45
+          },
+          {
+            "x": 0.4033,
+            "y": 0.8459,
+            "w": 0.1327,
+            "h": 0.006,
+            "at": 0.55
+          },
+          {
+            "x": 0.4,
+            "y": 0.8512,
+            "w": 0.139,
+            "h": 0.006,
+            "at": 0.62
+          },
+          {
+            "x": 0.3999,
+            "y": 0.8559,
+            "w": 0.1388,
+            "h": 0.006,
+            "at": 0.69
+          }
+        ]
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-will-news-1897"
+      ],
+      "narration": "Within weeks, the will was in the newspapers. Ten million dollars... in prizes.",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "b31",
+      "type": "narration",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/wikimedia-commons-5385699.jpg",
+        "motion": "pan-left",
+        "focus": {
+          "x": 0.72,
+          "y": 0.2
+        }
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-contested"
+      ],
+      "narration": "And that's when it almost fell apart. His relatives challenged the will. The institutions he'd named weren't sure they even wanted the job."
+    },
+    {
+      "id": "b32",
+      "type": "narration",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/wikimedia-commons-39776846.jpg",
+        "more": [
+          "assets/images/loc-2001698544.jpg"
+        ],
+        "motion": "zoom-in",
+        "focus": {
+          "x": 0.5,
+          "y": 0.35
+        }
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-paris-assets",
+        "c-contested"
+      ],
+      "narration": "His executor was his assistant, Ragnar Sohlman. To keep the fortune from being tied up in France, he moved Nobel's securities out of Paris in secret. By his own account... with a revolver at hand."
+    },
+    {
+      "id": "b33",
+      "type": "narration",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2022646629-crop.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-foundation"
+      ],
+      "narration": "It took years. In June 1900, the King of Sweden approved the rules of a new Nobel Foundation."
+    },
+    {
+      "id": "b34",
+      "type": "narration",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-providence-1901-12-10.jpg",
+        "aspect": 1.2968,
+        "from": {
+          "x": 0.48,
+          "y": 0.06,
+          "w": 0.55
+        },
+        "to": {
+          "x": 0.22,
+          "y": 0.853,
+          "w": 0.2
+        },
+        "highlights": [
+          {
+            "x": 0.2185,
+            "y": 0.8405,
+            "w": 0.0773,
+            "h": 0.007,
+            "at": 0.6
+          },
+          {
+            "x": 0.2205,
+            "y": 0.8476,
+            "w": 0.1204,
+            "h": 0.006,
+            "at": 0.68
+          }
+        ]
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-first"
+      ],
+      "narration": "On the tenth of December, 1901, five years to the day after his death, the first prizes were handed out.",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "b35",
+      "type": "narration",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2014685672.jpg",
+        "motion": "zoom-in",
+        "focus": {
+          "x": 0.5,
+          "y": 0.35
+        }
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-first"
+      ],
+      "narration": "Wilhelm Röntgen won for discovering X-rays. And Henry Dunant, who founded the Red Cross, shared the first prize for peace."
+    },
+    {
+      "id": "b35b",
+      "type": "image",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-providence-1901-12-10.jpg",
+        "aspect": 1.2968,
+        "from": {
+          "x": 0.22,
+          "y": 0.858,
+          "w": 0.2
+        },
+        "to": {
+          "x": 0.22,
+          "y": 0.868,
+          "w": 0.16
+        },
+        "highlights": [
+          {
+            "x": 0.2186,
+            "y": 0.8568,
+            "w": 0.125,
+            "h": 0.006,
+            "at": 0.1
+          },
+          {
+            "x": 0.2186,
+            "y": 0.8611,
+            "w": 0.1258,
+            "h": 0.006,
+            "at": 0.25
+          },
+          {
+            "x": 0.2185,
+            "y": 0.8654,
+            "w": 0.1252,
+            "h": 0.006,
+            "at": 0.4
+          },
+          {
+            "x": 0.2185,
+            "y": 0.87,
+            "w": 0.1244,
+            "h": 0.006,
+            "at": 0.55
+          }
+        ]
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-first"
+      ],
+      "durationInSeconds": 4
+    },
+    {
+      "id": "b36",
+      "type": "narration",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-sun-1888-04-16-p4.jpg",
+        "aspect": 1.257462686567164,
+        "from": {
+          "x": 0.385,
+          "y": 0.842,
+          "w": 0.3
+        },
+        "to": {
+          "x": 0.39,
+          "y": 0.845,
+          "w": 0.15
+        },
+        "highlights": [
+          {
+            "x": 0.3855,
+            "y": 0.8366,
+            "w": 0.123,
+            "h": 0.0058,
+            "at": 0.05
+          },
+          {
+            "x": 0.3993,
+            "y": 0.8421,
+            "w": 0.0969,
+            "h": 0.0058,
+            "at": 0.05
+          },
+          {
+            "x": 0.3835,
+            "y": 0.8471,
+            "w": 0.1285,
+            "h": 0.0058,
+            "at": 0.05
+          }
+        ]
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-obit-motive",
+        "c-merchant"
+      ],
+      "narration": "So... did a mistaken obituary really make him do it? We can't know. The article itself has never been found."
+    },
+    {
+      "id": "b37",
+      "type": "narration",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2014697754.jpg",
+        "more": [
+          "assets/images/wikimedia-commons-173403.jpg"
+        ],
+        "motion": "zoom-in",
+        "focus": {
+          "x": 0.4,
+          "y": 0.3
+        }
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-ludvig-death"
+      ],
+      "narration": "What we do know is that he was given something almost no one gets. A look at how the world would remember him... while there was still time to change it."
+    },
+    {
+      "id": "b38",
+      "type": "narration",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/wikimedia-commons-17462032-crop.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "",
+      "claimIds": [
+        "c-first"
+      ],
+      "narration": "Today, his name is printed on a medal... not an obituary.",
+      "sfx": "hit"
+    },
+    {
+      "id": "e01",
+      "type": "title",
+      "durationInSeconds": 5,
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/wikimedia-commons-17462032-crop.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Bitiş",
+      "onScreenText": "ONE LIFE"
     }
   ],
   "shorts": []

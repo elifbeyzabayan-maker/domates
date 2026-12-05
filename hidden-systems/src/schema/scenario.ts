@@ -46,6 +46,8 @@ export const visualSchema = z.discriminatedUnion('kind', [
   /** Animasyonlu dünya haritası (Natural Earth, kamu malı). Koordinatlar [boylam, enlem]. */
   z.object({
     kind: z.literal('map'),
+    /** dark: koyu (varsayılan) · paper: eski kâğıt harita görünümü (sepya tonla uyumlu) */
+    theme: z.enum(['dark', 'paper']).optional(),
     /** Kameranın baktığı nokta ve yakınlık (1 = tüm dünya). Başlangıç → bitiş arası yavaşça geçilir. */
     view: z.object({center: lonLat, zoom: z.number().min(1).max(40)}).optional(),
     viewEnd: z.object({center: lonLat, zoom: z.number().min(1).max(40)}).optional(),
