@@ -8,4 +8,4 @@ Research workspace for an international documentary studio. Operating rules: [`C
 
 | Project | Folder | Current phase |
 |---|---|---|
-| 1973 Oil Crisis | [`research/1973-oil-crisis/`](research/1973-oil-crisis/) | Research phases A–F complete. Awaiting approval for story architecture |
+| 1973 Oil Crisis | [`research/1973-oil-crisis/`](research/1973-oil-crisis/) | Complete. Main report: `research_report.md` (light mode). Awaiting approval for story architecture |
