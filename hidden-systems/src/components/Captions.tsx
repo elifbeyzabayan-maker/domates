@@ -45,7 +45,7 @@ export const Captions: React.FC<{
           lineHeight: 1.3,
           color: colors.text,
           textAlign: 'center',
-          backgroundColor: size === 'large' ? undefined : colors.captionBg,
+          backgroundColor: size === 'large' ? 'rgba(8,10,13,0.55)' : colors.captionBg,
           textShadow: size === 'large' ? '0 0 6px rgba(0,0,0,0.9), 0 4px 24px rgba(0,0,0,0.85)' : undefined,
           WebkitTextStroke: size === 'large' ? `${2 * u}px rgba(0,0,0,0.6)` : undefined,
           padding: `${12 * u}px ${24 * u}px`,

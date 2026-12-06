@@ -368,6 +368,15 @@
       "depicts": "Music bed edited from Musopen public-domain recordings: Beethoven, Coriolan Overture; Mozart, Symphony No. 40 (I); Dvořák, String Quartet No. 12 'American' (II)",
       "attribution": "Beethoven · Mozart · Dvořák — Musopen, public domain",
       "notes": "kaynak dosyalardan kırpılıp çapraz geçişle birleştirildi"
+    },
+    {
+      "file": "assets/images/loc-2018704550-thumb.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2018704550/",
+      "author": "Baca-Flor, Carlos, 1867-1941, artist",
+      "license": "public-domain",
+      "depicts": "J.P. Morgan (1911-01-01) (Library of Congress)",
+      "attribution": "Baca-Flor, Carlos, 1867-1941, artist / Library of Congress",
+      "notes": "kaynak: loc #2018704550; indirildi: 2026-12-06; hak durumu (kaynaktan): No known restrictions on publication. For information, see \"Genthe photograph collection\" https://hdl.loc.gov/loc.pnp/res.073.agc; kapak için kırpıldı"
     }
   ]
 }
