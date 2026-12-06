@@ -51,12 +51,14 @@ def evaluate(path: str, spec: dict, slug: str = "", record: bool = True) -> dict
     if words:
         if spec["concept"] == "decision":
             f, _ = T.fit_lines([w.upper() for w in words], "head", int(T.W * 0.56) - 64, 3, spec.get("size", 116))
+        elif spec["concept"] == "number":
+            f, _ = T.fit_lines([w.upper() for w in words], "head", int(T.W * 0.58), 2, spec.get("size", 72))
         else:
             f, _ = T.fit_lines([w.upper() for w in words], "head", 640, 2, spec.get("size", 84))
         size = f.size * 0.72 * 246 / T.W  # cap height ~ 0.72 em
         if size < 9: issues.append(f"headline cap height {size:.1f}px on mobile (< 9 px): fewer words")
     # contrast: paper text vs. median of the text region
-    region = a[110:640, 40:int(T.W * 0.55)] if spec["concept"] == "decision" else a[110:300, 40:700]
+    region = {"decision": a[110:640, 40:int(T.W * 0.55)], "number": a[150:600, 40:int(T.W * 0.6)]}.get(spec["concept"], a[110:300, 40:700])
     bg = np.median(region.reshape(-1, 3), axis=0)
     c = contrast(T.PAPER, bg)
     if c < 4.5: issues.append(f"headline/background contrast {c:.1f}:1 (< 4.5)")
@@ -67,7 +69,7 @@ def evaluate(path: str, spec: dict, slug: str = "", record: bool = True) -> dict
     if share > 0.06: issues.append(f"red covers {share:.0%} of the frame: one accent, not a theme")
     # source quality
     for img in spec.get("images", []):
-        src = Image.open(img["path"]); need = (int(T.W * 0.62), T.H) if spec["concept"] == "decision" else (T.W, T.H)
+        src = Image.open(img["path"]); need = {"decision": (int(T.W * 0.62), T.H), "number": (int(T.W * 0.34), T.H)}.get(spec["concept"], (T.W, T.H))
         up = max(need[0] / src.width, need[1] / src.height) * img.get("zoom", 1.0)
         if up > 1.6: issues.append(f"{os.path.basename(img['path'])}: upscaled x{up:.1f}: find a higher-resolution archive copy")
         g = np.asarray(src.convert("L").resize((min(src.width, 600), min(src.height, 600))), dtype=float)
@@ -75,7 +77,8 @@ def evaluate(path: str, spec: dict, slug: str = "", record: bool = True) -> dict
         if hf > 22: issues.append(f"{os.path.basename(img['path'])}: looks like a halftone/printed scan (texture {hf:.0f})")
     # distinctiveness
     h = dhash(im); hist = json.load(open(HASHES)) if os.path.exists(HASHES) else {}
-    dists = {k: bin(h ^ v).count("1") for k, v in hist.items() if k != slug}
+    ep_ = slug.split("#")[0]
+    dists = {k: bin(h ^ v).count("1") for k, v in hist.items() if k.split("#")[0] != ep_}  # other episodes only
     nearest = min(dists.items(), key=lambda kv: kv[1]) if dists else None
     if nearest and nearest[1] < 22: issues.append(f"too similar to earlier thumbnail '{nearest[0]}' (distance {nearest[1]})")
     if record and slug:

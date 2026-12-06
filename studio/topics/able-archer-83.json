@@ -1,0 +1,39 @@
+{
+ "slug": "able-archer-83",
+ "working_title": "The War Scare Moscow Believed",
+ "category": "cold-war-crisis",
+ "premise": "In November 1983 a NATO exercise, Able Archer 83, coincided with Soviet fears that Reagan might strike first; Moscow raised alert levels.",
+ "central_question": "Why did Soviet leaders believe in 1983 that the US might launch a first strike?",
+ "conflict": "NATO exercise planners versus a Soviet leadership primed by RYAN intelligence collection",
+ "actors": [
+  "Yuri Andropov",
+  "Ronald Reagan",
+  "Oleg Gordievsky"
+ ],
+ "ratings": {
+  "audience_interest": 4,
+  "curiosity": 5,
+  "relevance": 4,
+  "storytelling": 4,
+  "engagement": 5,
+  "discovery": 3,
+  "competition": 4,
+  "sources": 4,
+  "thumbnail": 4,
+  "hook": 5
+ },
+ "format": "long",
+ "rated_by": "research agent, provisional: editor to confirm or change ratings",
+ "rating_notes": {
+  "audience_interest": "nuclear near-misses draw large audiences",
+  "curiosity": "little known compared with Cuba 1962",
+  "relevance": "nuclear signalling today",
+  "storytelling": "single incident with an informant",
+  "engagement": "nuclear stakes",
+  "discovery": "moderate search volume",
+  "competition": "no large dedicated video found (scouting report)",
+  "sources": "declassified PFIAB report, NSA archive",
+  "thumbnail": "Andropov face, missile, date",
+  "hook": "an exercise mistaken for war"
+ }
+}

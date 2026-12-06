@@ -208,7 +208,35 @@ def concept_faultline(spec: dict) -> Image.Image:
     return base
 
 
-CONCEPTS = {"decision": concept_decision, "faultline": concept_faultline}
+def concept_number(spec: dict) -> Image.Image:
+    """One dominant figure (a price, a date, a count) struck through in red: the thing that stopped being true.
+    A narrow archival portrait strip on the right names the person responsible."""
+    base = Image.new("RGB", (W, H), INK)
+    if spec.get("images"):
+        img = spec["images"][0]; sw = int(W * spec.get("strip", 0.34))
+        strip = cover_crop(archive_tone(Image.open(img["path"]).convert("RGB"), 1.3, target=(sw, H)), sw, H,
+                           tuple(img.get("focus", (0.5, 0.35))), img.get("zoom", 1.0))
+        base.paste(strip, (W - sw, 0)); base = side_shade(base, "left", reach=1 - spec.get("strip", 0.34) + 0.08, power=1.2)
+    d = ImageDraw.Draw(base)
+    num = spec["number"]; f = font("mono", spec.get("number_size", 250))
+    while f.getlength(num) > W * 0.6 and f.size > 120: f = font("mono", f.size - 10)
+    x0, yc = 70, int(H * 0.47); tw = f.getlength(num)
+    d.text((x0, yc), num, font=f, fill=PAPER, anchor="lm")
+    if spec.get("strike", True):  # the single red element
+        d.line((x0 - 16, yc + 12, x0 + tw + 16, yc - 28), fill=SIGNAL, width=max(14, f.size // 12))
+    if spec.get("headline"):
+        hf, lines = fit_lines(spec["headline"].upper().split(), "head", int(W * 0.58), 2, spec.get("size", 72))
+        y = int(H * 0.72)
+        for ln in lines:
+            d.text((x0 + 3, y + 4), " ".join(ln), font=hf, fill=SHADOW); d.text((x0, y), " ".join(ln), font=hf, fill=PAPER)
+            y += int(hf.size * 1.0)
+    if spec.get("label"):
+        lf = font("mono", 34); d.text((x0, int(H * 0.2)), spec["label"], font=lf, fill=(170, 160, 140), anchor="lm")
+    brand_tab(base)
+    return base
+
+
+CONCEPTS = {"decision": concept_decision, "faultline": concept_faultline, "number": concept_number}
 
 
 def render(spec: dict, out_path: str) -> str:

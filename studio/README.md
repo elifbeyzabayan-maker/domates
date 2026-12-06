@@ -78,3 +78,21 @@ python3 -m behind_studio lessons                  # recurring issues across epis
 
 ## 5. Tests
 `python3 -m unittest discover -s tests -v`: offline, no credits.
+
+## Performance optimization layer (Dec 2026)
+
+Topic scoring, ≥3 titles × ≥3 thumbnails with pair selection, the A–J pre-render gate, analytics collection (YouTube API or Studio CSV),
+performance memory with evidence rules, and per-video optimization reports. Full description: `docs/performance_optimization.md`.
+
+| module | role |
+|---|---|
+| `topics.py` | 10-criterion topic score, hard gates, PRODUCE / SHARPEN / REJECT (cards in `topics/`) |
+| `packaging.py` | title generation + scoring (honesty vs claims), thumbnail concepts, pair scoring, Test & compare set |
+| `editorial.py` | first-30-seconds check, structure review (roles, density, transitions, callback), retention engine |
+| `gate.py` | pre-render self-review A–J; auto-revises, never blocks |
+| `analytics.py` | YouTube Analytics/Data API (OAuth env vars), Studio CSV + retention CSV import |
+| `memory.py` | per-video records, baselines, lessons; Wilson/Welch comparisons within one format |
+| `report.py` | per-video optimization report, retention mapped onto script sections |
+
+`python3 -m behind_studio produce <slug> --legacy ../production/<slug>` runs research → lint → package → gate → legacy render, with
+every optimisation step wrapped so a failure falls back to the existing pipeline.

@@ -1,0 +1,47 @@
+{
+ "format": "long",
+ "actor": "Nixon",
+ "actor_full": "Richard Nixon",
+ "date": "15 AUG 1971",
+ "date_spoken": "1971",
+ "decision": "closed the gold window",
+ "object": "gold",
+ "number": "$35",
+ "number_meaning": "1 oz of gold",
+ "hidden_actor": "Connally",
+ "hidden_date": "2 AUG 1971",
+ "contradiction": "the diplomats weren't invited",
+ "consequence": "a dollar backed by nothing",
+ "mechanism": "the gold window",
+ "thumb_decision": "THE GOLD WINDOW CLOSES",
+ "thumb_faultline": "THE REAL DECISION",
+ "thumb_number": "UNTIL 1971",
+ "titles": [
+  {
+   "title": "The Weekend the Diplomats Weren't Invited",
+   "type": "contradiction"
+  },
+  {
+   "title": "The Man Behind Nixon's Gold Decision",
+   "type": "hidden_decision"
+  },
+  {
+   "title": "The Day the Dollar Stopped Being Gold",
+   "type": "consequence"
+  },
+  {
+   "title": "Why the Dollar Lost Its Gold in 1971",
+   "type": "question"
+  }
+ ],
+ "assets": {
+  "actor": "assets/nixon.jpg",
+  "hidden_actor": "assets/connally.jpg"
+ },
+ "jargon": [
+  "gold window",
+  "Bretton Woods",
+  "convertibility",
+  "Triffin"
+ ]
+}

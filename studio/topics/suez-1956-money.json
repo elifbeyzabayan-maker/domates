@@ -1,0 +1,39 @@
+{
+ "slug": "suez-1956-money",
+ "working_title": "The Phone Call That Ended Suez",
+ "category": "empire-end",
+ "premise": "In 1956 the US used financial pressure on sterling to force Britain to withdraw from Suez.",
+ "central_question": "How did US financial pressure force Britain to stop the Suez operation in 1956?",
+ "conflict": "Eden's government versus Eisenhower's administration; sterling crisis",
+ "actors": [
+  "Anthony Eden",
+  "Dwight Eisenhower",
+  "Harold Macmillan"
+ ],
+ "ratings": {
+  "audience_interest": 4,
+  "curiosity": 4,
+  "relevance": 3,
+  "storytelling": 4,
+  "engagement": 4,
+  "discovery": 3,
+  "competition": 3,
+  "sources": 4,
+  "thumbnail": 4,
+  "hook": 4
+ },
+ "format": "long",
+ "rated_by": "research agent, provisional: editor to confirm or change ratings",
+ "rating_notes": {
+  "audience_interest": "end of empire",
+  "curiosity": "money, not tanks, ended it",
+  "relevance": "sanctions and financial power",
+  "storytelling": "crisis week with named actors",
+  "engagement": "war and humiliation",
+  "discovery": "moderate",
+  "competition": "Suez covered, the finance angle less",
+  "sources": "UK and FRUS archives",
+  "thumbnail": "Eden face",
+  "hook": "the calculated run on sterling"
+ }
+}

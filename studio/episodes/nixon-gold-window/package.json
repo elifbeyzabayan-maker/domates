@@ -1,0 +1,256 @@
+{
+ "titles": [
+  {
+   "title": "The Weekend the Diplomats Weren't Invited",
+   "type": "contradiction",
+   "score": 9.0,
+   "issues": [
+    "no stakes word: why should a stranger care?"
+   ]
+  },
+  {
+   "title": "The Man Behind Nixon's Gold Decision",
+   "type": "hidden_decision",
+   "score": 10,
+   "issues": []
+  },
+  {
+   "title": "The Day the Dollar Stopped Being Gold",
+   "type": "consequence",
+   "score": 10,
+   "issues": []
+  },
+  {
+   "title": "Why the Dollar Lost Its Gold in 1971",
+   "type": "question",
+   "score": 10,
+   "issues": []
+  },
+  {
+   "title": "Why Nixon Closed the Gold Window",
+   "type": "question",
+   "score": 9.0,
+   "issues": [
+    "insider term a stranger may not know: ['gold window']"
+   ]
+  },
+  {
+   "title": "How 1971 Gave Us a Dollar Backed by Nothing",
+   "type": "consequence",
+   "score": 10,
+   "issues": []
+  },
+  {
+   "title": "Who Closed the Gold Window?",
+   "type": "mechanism",
+   "score": 8.0,
+   "issues": [
+    "insider term a stranger may not know: ['gold window']"
+   ]
+  }
+ ],
+ "thumbnails": [
+  {
+   "file": "/home/user/domates/studio/episodes/nixon-gold-window/out/thumb_1_decision.jpg",
+   "score": 10.0,
+   "mobile_cap_px": 16.1,
+   "contrast": 13.7,
+   "red_share": 0.0151,
+   "nearest": null,
+   "issues": [],
+   "concept": "decision",
+   "text": "THE GOLD WINDOW CLOSES 15 AUG 1971"
+  },
+  {
+   "file": "/home/user/domates/studio/episodes/nixon-gold-window/out/thumb_2_faultline.jpg",
+   "score": 10.0,
+   "mobile_cap_px": 11.6,
+   "contrast": 10.6,
+   "red_share": 0.0082,
+   "nearest": null,
+   "issues": [],
+   "concept": "faultline",
+   "text": "THE REAL DECISION  2 AUG 1971"
+  },
+  {
+   "file": "/home/user/domates/studio/episodes/nixon-gold-window/out/thumb_3_number.jpg",
+   "score": 10.0,
+   "mobile_cap_px": 10.0,
+   "contrast": 15.2,
+   "red_share": 0.0095,
+   "nearest": null,
+   "issues": [],
+   "concept": "number",
+   "text": "UNTIL 1971 1 OZ OF GOLD $35"
+  }
+ ],
+ "pairs": [
+  {
+   "title": "The Man Behind Nixon's Gold Decision",
+   "title_type": "hidden_decision",
+   "thumb": "faultline",
+   "score": 10.0,
+   "complementarity": 10,
+   "notes": [
+    "thumbnail adds the date/number the title withholds",
+    "image concept tells the same story as the title type"
+   ]
+  },
+  {
+   "title": "The Day the Dollar Stopped Being Gold",
+   "title_type": "consequence",
+   "thumb": "number",
+   "score": 10.0,
+   "complementarity": 10,
+   "notes": [
+    "thumbnail adds the date/number the title withholds",
+    "image concept tells the same story as the title type"
+   ]
+  },
+  {
+   "title": "The Man Behind Nixon's Gold Decision",
+   "title_type": "hidden_decision",
+   "thumb": "number",
+   "score": 9.84,
+   "complementarity": 9.0,
+   "notes": [
+    "thumbnail adds the date/number the title withholds"
+   ]
+  },
+  {
+   "title": "The Day the Dollar Stopped Being Gold",
+   "title_type": "consequence",
+   "thumb": "faultline",
+   "score": 9.84,
+   "complementarity": 9.0,
+   "notes": [
+    "thumbnail adds the date/number the title withholds"
+   ]
+  },
+  {
+   "title": "How 1971 Gave Us a Dollar Backed by Nothing",
+   "title_type": "consequence",
+   "thumb": "number",
+   "score": 9.84,
+   "complementarity": 9.0,
+   "notes": [
+    "image concept tells the same story as the title type"
+   ]
+  },
+  {
+   "title": "Why the Dollar Lost Its Gold in 1971",
+   "title_type": "question",
+   "thumb": "faultline",
+   "score": 9.68,
+   "complementarity": 8.0,
+   "notes": []
+  },
+  {
+   "title": "How 1971 Gave Us a Dollar Backed by Nothing",
+   "title_type": "consequence",
+   "thumb": "faultline",
+   "score": 9.68,
+   "complementarity": 8.0,
+   "notes": []
+  },
+  {
+   "title": "The Man Behind Nixon's Gold Decision",
+   "title_type": "hidden_decision",
+   "thumb": "decision",
+   "score": 9.6,
+   "complementarity": 7.5,
+   "notes": [
+    "thumbnail adds the date/number the title withholds",
+    "thumbnail text uses insider term ['gold window']"
+   ]
+  },
+  {
+   "title": "The Day the Dollar Stopped Being Gold",
+   "title_type": "consequence",
+   "thumb": "decision",
+   "score": 9.6,
+   "complementarity": 7.5,
+   "notes": [
+    "thumbnail adds the date/number the title withholds",
+    "thumbnail text uses insider term ['gold window']"
+   ]
+  },
+  {
+   "title": "Why Nixon Closed the Gold Window",
+   "title_type": "question",
+   "thumb": "number",
+   "score": 9.58,
+   "complementarity": 10,
+   "notes": [
+    "thumbnail adds the date/number the title withholds",
+    "image concept tells the same story as the title type"
+   ]
+  },
+  {
+   "title": "How 1971 Gave Us a Dollar Backed by Nothing",
+   "title_type": "consequence",
+   "thumb": "decision",
+   "score": 9.44,
+   "complementarity": 6.5,
+   "notes": [
+    "thumbnail text uses insider term ['gold window']"
+   ]
+  },
+  {
+   "title": "The Weekend the Diplomats Weren't Invited",
+   "title_type": "contradiction",
+   "thumb": "faultline",
+   "score": 9.42,
+   "complementarity": 9.0,
+   "notes": [
+    "thumbnail adds the date/number the title withholds"
+   ]
+  }
+ ],
+ "chosen": {
+  "title": "The Man Behind Nixon's Gold Decision",
+  "title_type": "hidden_decision",
+  "thumb": "faultline",
+  "score": 10.0,
+  "complementarity": 10,
+  "notes": [
+   "thumbnail adds the date/number the title withholds",
+   "image concept tells the same story as the title type"
+  ]
+ },
+ "test_and_compare": [
+  {
+   "title": "The Man Behind Nixon's Gold Decision",
+   "title_type": "hidden_decision",
+   "thumb": "faultline",
+   "score": 10.0,
+   "complementarity": 10,
+   "notes": [
+    "thumbnail adds the date/number the title withholds",
+    "image concept tells the same story as the title type"
+   ]
+  },
+  {
+   "title": "The Man Behind Nixon's Gold Decision",
+   "title_type": "hidden_decision",
+   "thumb": "number",
+   "score": 9.84,
+   "complementarity": 9.0,
+   "notes": [
+    "thumbnail adds the date/number the title withholds"
+   ]
+  },
+  {
+   "title": "The Man Behind Nixon's Gold Decision",
+   "title_type": "hidden_decision",
+   "thumb": "decision",
+   "score": 9.6,
+   "complementarity": 7.5,
+   "notes": [
+    "thumbnail adds the date/number the title withholds",
+    "thumbnail text uses insider term ['gold window']"
+   ]
+  }
+ ],
+ "issues": []
+}

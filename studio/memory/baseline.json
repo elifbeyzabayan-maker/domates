@@ -1,0 +1,21 @@
+{
+ "long": {
+  "values": {
+   "ctr": 0.8,
+   "avd_s": 94,
+   "apv": 31.3,
+   "duration_s": 300
+  },
+  "source": "manual",
+  "note": "channel-level figures supplied by the editor, 6 Dec 2026; average across long-form videos, not per video",
+  "as_of": "2026-12-06"
+ },
+ "short": {
+  "values": {
+   "viewed_vs_swiped": 20
+  },
+  "source": "manual",
+  "note": "editor-supplied, approximate (~20% viewed vs swiped away)",
+  "as_of": "2026-12-06"
+ }
+}

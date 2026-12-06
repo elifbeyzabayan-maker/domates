@@ -1,0 +1,38 @@
+{
+ "slug": "iran-contra",
+ "working_title": "Arms for Hostages",
+ "category": "scandal",
+ "premise": "Iran-Contra: the Reagan administration secretly sold arms to Iran and diverted proceeds to the Contras.",
+ "central_question": "",
+ "conflict": "",
+ "actors": [
+  "Oliver North",
+  "Ronald Reagan"
+ ],
+ "ratings": {
+  "audience_interest": 4,
+  "curiosity": 2,
+  "relevance": 3,
+  "storytelling": 4,
+  "engagement": 4,
+  "discovery": 3,
+  "competition": 2,
+  "sources": 4,
+  "thumbnail": 3,
+  "hook": 3
+ },
+ "format": "long",
+ "rated_by": "research agent, provisional: editor to confirm or change ratings",
+ "rating_notes": {
+  "audience_interest": "known scandal",
+  "curiosity": "well known",
+  "relevance": "",
+  "storytelling": "",
+  "engagement": "",
+  "discovery": "",
+  "competition": "many recaps",
+  "sources": "Tower Commission, Walsh report",
+  "thumbnail": "",
+  "hook": ""
+ }
+}

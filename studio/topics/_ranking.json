@@ -1,0 +1,139 @@
+[
+ {
+  "slug": "able-archer-83",
+  "score": 89.2,
+  "verdict": "PRODUCE",
+  "gates": [],
+  "issues": [],
+  "prior": "performance prior ignored: n=0 < 5",
+  "weakest": [
+   "discovery",
+   "audience_interest",
+   "competition"
+  ],
+  "format": "long"
+ },
+ {
+  "slug": "gaddafi-forgiven",
+  "score": 87.6,
+  "verdict": "PRODUCE",
+  "gates": [],
+  "issues": [],
+  "prior": "performance prior ignored: n=0 < 5",
+  "weakest": [
+   "competition",
+   "audience_interest",
+   "curiosity"
+  ],
+  "format": "long"
+ },
+ {
+  "slug": "mossadegh-1951",
+  "score": 85.0,
+  "verdict": "PRODUCE",
+  "gates": [],
+  "issues": [],
+  "prior": "performance prior ignored: n=0 < 5",
+  "weakest": [
+   "competition",
+   "curiosity",
+   "audience_interest"
+  ],
+  "format": "long"
+ },
+ {
+  "slug": "nixon-gold-window",
+  "score": 84.0,
+  "verdict": "PRODUCE",
+  "gates": [],
+  "issues": [],
+  "prior": "performance prior ignored: n=0 < 5",
+  "weakest": [
+   "competition",
+   "engagement",
+   "audience_interest"
+  ],
+  "format": "long"
+ },
+ {
+  "slug": "suez-1956-money",
+  "score": 76.8,
+  "verdict": "SHARPEN",
+  "gates": [],
+  "issues": [
+   "no decision/action verb: a subject, not a story"
+  ],
+  "prior": "performance prior ignored: n=0 < 5",
+  "weakest": [
+   "competition",
+   "discovery",
+   "relevance"
+  ],
+  "format": "long"
+ },
+ {
+  "slug": "did-oil-kill-the-ussr",
+  "score": 75.8,
+  "verdict": "SHARPEN",
+  "gates": [],
+  "issues": [
+   "no decision/action verb: a subject, not a story"
+  ],
+  "prior": "performance prior ignored: n=0 < 5",
+  "weakest": [
+   "discovery",
+   "hook",
+   "storytelling"
+  ],
+  "format": "long"
+ },
+ {
+  "slug": "petrodollar-record",
+  "score": 74.6,
+  "verdict": "SHARPEN",
+  "gates": [],
+  "issues": [
+   "no decision/action verb: a subject, not a story"
+  ],
+  "prior": "performance prior ignored: n=0 < 5",
+  "weakest": [
+   "competition",
+   "engagement",
+   "sources"
+  ],
+  "format": "long"
+ },
+ {
+  "slug": "great-grain-robbery",
+  "score": 73.6,
+  "verdict": "SHARPEN",
+  "gates": [],
+  "issues": [],
+  "prior": "performance prior ignored: n=0 < 5",
+  "weakest": [
+   "discovery",
+   "audience_interest",
+   "engagement"
+  ],
+  "format": "long"
+ },
+ {
+  "slug": "iran-contra",
+  "score": 66.0,
+  "verdict": "REJECT",
+  "gates": [
+   "no central question",
+   "no conflict / competing interests stated"
+  ],
+  "issues": [
+   "no year/date in the premise"
+  ],
+  "prior": "performance prior ignored: n=0 < 5",
+  "weakest": [
+   "competition",
+   "curiosity",
+   "discovery"
+  ],
+  "format": "long"
+ }
+]

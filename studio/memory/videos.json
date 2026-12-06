@@ -1,0 +1,26 @@
+[
+ {
+  "key": "did-oil-kill-the-ussr",
+  "metrics": [],
+  "slug": "did-oil-kill-the-ussr",
+  "format": "long",
+  "category": "oil-cold-war",
+  "title": "Did Oil Kill the Soviet Union?",
+  "title_type": "question",
+  "hook_type": "scene-generic",
+  "thumb_concept": "legacy",
+  "note": "published; YouTube video id not yet registered: run `register <video_id> --slug did-oil-kill-the-ussr` to link metrics"
+ },
+ {
+  "key": "nixon-gold-window",
+  "metrics": [],
+  "slug": "nixon-gold-window",
+  "format": "long",
+  "category": "money-power",
+  "title_type": "hidden_decision",
+  "thumb_concept": "faultline",
+  "hook_type": "absence",
+  "topic_score": 84.0,
+  "status": "in production"
+ }
+]

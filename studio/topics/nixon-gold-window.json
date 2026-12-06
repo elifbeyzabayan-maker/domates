@@ -1,0 +1,40 @@
+{
+ "slug": "nixon-gold-window",
+ "working_title": "The Weekend the Diplomats Weren't Invited",
+ "category": "money-power",
+ "premise": "In August 1971 Nixon closed the gold window at Camp David; the plan was laid out by Treasury Secretary John Connally on 2 August, and the State Department was not in the room.",
+ "central_question": "Who actually decided to end the gold-backed dollar, and why was diplomacy left out?",
+ "conflict": "Connally and domestic politics versus allies, the Fed's caution (Burns) and the international system",
+ "actors": [
+  "Richard Nixon",
+  "John Connally",
+  "Arthur Burns",
+  "George Shultz"
+ ],
+ "ratings": {
+  "audience_interest": 4,
+  "curiosity": 4,
+  "relevance": 5,
+  "storytelling": 4,
+  "engagement": 3,
+  "discovery": 4,
+  "competition": 2,
+  "sources": 5,
+  "thumbnail": 4,
+  "hook": 5
+ },
+ "format": "long",
+ "rated_by": "research agent, provisional: editor to confirm or change ratings",
+ "rating_notes": {
+  "audience_interest": "the dollar and gold still interest a broad audience",
+  "curiosity": "few know the decision was domestic and pre-made",
+  "relevance": "fiat dollar system today",
+  "storytelling": "tapes, diary, a weekend, named actors",
+  "engagement": "money and power; less physical danger",
+  "discovery": "'Nixon shock', gold standard are searched",
+  "competition": "many finance channels cover the Nixon shock",
+  "sources": "FRUS, tapes, Fed history",
+  "thumbnail": "Nixon face, $35 number",
+  "hook": "the missing diplomats"
+ }
+}
