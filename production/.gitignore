@@ -1,0 +1,8 @@
+*.mp4
+*.mp3
+*.wav
+*.jpg
+*.png
+**/build/audio/*.json
+render.log
+__pycache__/
