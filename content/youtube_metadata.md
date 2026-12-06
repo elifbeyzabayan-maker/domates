@@ -15,7 +15,7 @@
 ## 1) Bolivya — Kokain Ekonomisini Yaratan Ekonomi Reformu
 
 **Başlık:** Bir Ekonomi Reformu Madencileri Nasıl Koka Tarlalarına Sürükledi? | Bolivya 1985
-**Alternatif başlık:** %24.000 Enflasyonu 1 Kararname Durdurdu, Bedelini Kim Ödedi?
+**Alternatif başlık:** %20.000'i Aşan Enflasyonu 1 Kararname Durdurdu, Bedelini Kim Ödedi?
 
 **Açıklama:**
 1985'te Bolivya'da fiyatlar saat başı değişiyordu. Bir kararname enflasyonu haftalar içinde durdurdu, ama ardında on binlerce işsiz madenci bıraktı.
@@ -60,7 +60,7 @@ Göl altında kalan köyler, darbeyle devrilen bir lider ve 20 yıl sonra masaya
 
 ## 3) CFA Frangı — 14 Ülkenin Parası Bir Gecede Yarıya İndi
 
-**Başlık:** Bir Gecede 14 Ülkenin Parası Yarı Değerine İndi: 1994 CFA Şoku
+**Başlık:** Bir Gecede 13 Ülkenin Parası Yarı Değerine İndi: 1994 CFA Şoku
 **Alternatif başlık:** Fransa Afrika'nın Parasını Nasıl Kontrol Ediyordu? | CFA Frangı
 
 **Açıklama:**

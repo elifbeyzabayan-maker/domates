@@ -1,0 +1,53 @@
+{
+ "slug": "01_bolivya",
+ "title_card": "BOLİVYA, 1985",
+ "kicker": "Bir reform, bir kriz, bir devrim",
+ "thumb_text": "REFORM → KOKA → İKTİDAR",
+ "thumb_scene": 7,
+ "scenes": [
+  {
+   "text": "1985 yazında Bolivya'da bir ekmeğin fiyatı sabah başka, akşam başkaydı. Yıllık enflasyon yüzde yirmi bini aşmıştı. Para o kadar hızlı eriyordu ki insanlar maaşlarını alır almaz harcıyordu.",
+   "image": "Bolivia banknote pesos bolivianos"
+  },
+  {
+   "text": "Ağustos 1985'te göreve gelen Víctor Paz Estenssoro, ülkenin çöküşün eşiğinde olduğunu biliyordu. Planlama bakanı Gonzalo Sánchez de Lozada ve yanlarındaki ekonomistler sert bir reçete hazırladı.",
+   "image": "Víctor Paz Estenssoro"
+  },
+  {
+   "text": "Yirmi dokuz Ağustos'ta 21060 sayılı kararname açıklandı. Kur serbest bırakıldı, fiyat kontrolleri kalktı, devlet harcamaları kısıldı. Danışmanlardan biri de Harvard'lı genç ekonomist Jeffrey Sachs'tı.",
+   "image": "Jeffrey Sachs"
+  },
+  {
+   "text": "Sonuç şaşırtıcıydı. Enflasyon birkaç hafta içinde durdu. Dünya basını buna mucize dedi. Ama aynı aylarda Londra'da kalay piyasası çöktü. Ve Bolivya'nın en önemli ihracat ürünü kalaydı.",
+   "image": "Cerro Rico Potosí mine"
+  },
+  {
+   "text": "Devlet maden şirketi COMIBOL zarar eden madenleri kapattı. Yirmi binden fazla madenci işini kaybetti. Bu, Bolivya'nın en güçlü ve en örgütlü işçi sınıfının dağılması demekti.",
+   "image": "Bolivian miners Potosí"
+  },
+  {
+   "text": "İşsiz kalan ailelerin bir kısmı dağlardan inip tropikal Chapare bölgesine göç etti. Orada hızla para kazandıran tek bir ürün vardı: Koka yaprağı.",
+   "image": [
+    "Coca plantation Bolivia",
+    "Coca leaves Erythroxylum coca",
+    "Chapare Bolivia"
+   ]
+  },
+  {
+   "text": "Madenlerden gelen sendika deneyimi, koka üreticilerinin örgütlenmesini güçlendirdi. Bu sendikaların başına zamanla genç bir lider geçti: Evo Morales.",
+   "image": [
+    "Cocaleros Bolivia",
+    "Federación cocaleros Trópico de Cochabamba",
+    "Evo Morales cocaleros"
+   ]
+  },
+  {
+   "text": "2006'da Morales, Bolivya'nın ilk yerli kökenli devlet başkanı oldu. Enflasyonu durduran reform, yirmi yıl sonra o reformun mimarlarına karşı yükselen hareketin zeminini hazırlamıştı.",
+   "image": "Evo Morales 2006"
+  },
+  {
+   "text": "Peki bu bir başarı hikâyesi mi, yoksa bedeli başkalarına ödetilen bir deney mi? Kaynaklar açıklamada. Siz ne düşünüyorsunuz?",
+   "image": "La Paz Bolivia Illimani"
+  }
+ ]
+}

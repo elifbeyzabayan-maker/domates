@@ -1,0 +1,47 @@
+{
+ "slug": "07_tsmc",
+ "title_card": "TAYVAN, 1987",
+ "kicker": "Kimsenin istemediği fabrika",
+ "thumb_text": "KİMSE İSTEMEDİ",
+ "thumb_scene": 0,
+ "scenes": [
+  {
+   "text": "1985'te Morris Chang elli dört yaşındaydı. Amerika'da, Texas Instruments'ta yirmi yılı aşkın bir kariyer yapmış ama şirketin zirvesine çıkamamıştı.",
+   "image": "Morris Chang"
+  },
+  {
+   "text": "Tam o sırada Tayvan hükümetinden bir teklif geldi. Ada, ucuz montaj üssü olmaktan kurtulmak istiyordu. Ekonominin mimarlarından K. T. Li, Chang'i ülkenin teknoloji araştırma enstitüsünün başına getirdi.",
+   "image": "Li Kwoh-ting"
+  },
+  {
+   "text": "Chang'in fikri o dönem için tuhaftı: Kendi çipini tasarlamayan, sadece başka şirketler için üretim yapan bir fabrika. Böylece tasarımcılar milyarlarca dolarlık tesis kurmak zorunda kalmayacaktı.",
+   "image": "Semiconductor wafer"
+  },
+  {
+   "text": "Sorun şuydu: Kimse yatırım yapmak istemedi. Chang'in anlatımına göre, kapısını çaldığı büyük Amerikan ve Japon çip şirketleri teklifi geri çevirdi.",
+   "image": [
+    "Integrated circuit chip macro",
+    "Texas Instruments chip"
+   ]
+  },
+  {
+   "text": "Sonunda devlet riski üstlendi. Sermayenin büyük kısmını Tayvan hükümeti koydu. Tek büyük yabancı ortak, Hollandalı Philips oldu. 1987'de TSMC kuruldu.",
+   "image": "Hsinchu Science Park"
+  },
+  {
+   "text": "İlk yıllar zordu. Ama zamanla kendi fabrikası olmayan yeni nesil çip şirketleri doğdu ve hepsi aynı kapıya gitti.",
+   "image": "TSMC fab"
+  },
+  {
+   "text": "Bugün dünyanın en gelişmiş çiplerinin büyük kısmı Tayvan'da üretiliyor. Bu durum, adanın jeopolitik önemini de kökten değiştirdi.",
+   "image": "Taipei 101"
+  },
+  {
+   "text": "Bir devlet kumarı mı, bir dâhinin vizyonu mu? Sizce TSMC olmasaydı Tayvan bugün nerede olurdu? Kaynaklar açıklamada.",
+   "image": [
+    "Taiwan satellite image",
+    "Taiwan Strait satellite"
+   ]
+  }
+ ]
+}
