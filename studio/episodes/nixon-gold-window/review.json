@@ -1,0 +1,67 @@
+{
+ "slug": "nixon-gold-window",
+ "date": "2026-12-06",
+ "overall": 9.5,
+ "verdict": "SHIP_WITH_WARNINGS",
+ "weakest": [],
+ "rows": {
+  "opening": {
+   "score": 10,
+   "issues": [],
+   "note": ""
+  },
+  "narrative": {
+   "score": 10,
+   "issues": [
+    "1056 words (~7.0 min): below the 8-minute floor (~1,150 words)"
+   ],
+   "note": ""
+  },
+  "sources": {
+   "score": 8.5,
+   "issues": [
+    "C15 weak: no usable source (only NV/D) :: Widely repeated: a British request to convert dollars into gold days b"
+   ],
+   "note": ""
+  },
+  "originality": {
+   "score": 10.0,
+   "issues": [],
+   "note": ""
+  },
+  "voice": {
+   "score": 10.0,
+   "issues": [],
+   "note": ""
+  },
+  "visuals": {
+   "score": null,
+   "issues": [
+    "no video rendered for this episode yet: only the hook was narrated (budget kept for scheduled production)"
+   ],
+   "note": ""
+  },
+  "thumbnail": {
+   "score": 10.0,
+   "issues": [],
+   "note": ""
+  },
+  "cta": {
+   "score": 10,
+   "issues": [],
+   "note": ""
+  },
+  "repetition": {
+   "score": null,
+   "issues": [],
+   "note": ""
+  },
+  "payoff": {
+   "score": 7.5,
+   "issues": [
+    "ch5/ch6 rely on the Office of the Historian summary; add a FRUS document on the foreign reaction (e.g. allied consultations Aug-Dec 1971) to keep the documents arriving after the climax"
+   ],
+   "note": "Editor judgement: the payoff (decision made 11 days earlier, diplomats excluded, 'temporary' never lifted) is strong. But the episode is ~7 min, and the second half (ch5-ch6) has no new primary document after the climax."
+  }
+ }
+}

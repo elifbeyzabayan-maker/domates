@@ -1,0 +1,23 @@
+[
+ {
+  "file": "/home/user/domates/studio/episodes/nixon-gold-window/out/thumbnail_1_decision.jpg",
+  "score": 10.0,
+  "mobile_cap_px": 16.1,
+  "contrast": 13.7,
+  "red_share": 0.0151,
+  "nearest": null,
+  "issues": []
+ },
+ {
+  "file": "/home/user/domates/studio/episodes/nixon-gold-window/out/thumbnail_2_faultline.jpg",
+  "score": 10.0,
+  "mobile_cap_px": 11.6,
+  "contrast": 10.6,
+  "red_share": 0.0082,
+  "nearest": [
+   "nixon-gold-window#1",
+   60
+  ],
+  "issues": []
+ }
+]

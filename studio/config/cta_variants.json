@@ -1,0 +1,24 @@
+{
+ "_rules": [
+  "One spoken CTA per video, placed at a natural pause: after a chapter resolves, never inside the !climax chunk.",
+  "Best default slot: end of the first act (roughly 25-40% in), once the viewer has a reason to care. Optional short echo in the outro.",
+  "Tie it to the episode: {mechanism} = the hidden mechanism or decision this episode is about.",
+  "No 'smash', 'hit the bell', 'like and subscribe'. One sentence, under 25 words.",
+  "Visual: the subtle 'BEHIND' tab + subscribe chip, bottom-left, 4 seconds, no sound effect (studio/behind_studio/brand.py)."
+ ],
+ "mid": [
+  "Most of history is decided in rooms like this one. If you want more stories from behind the door, subscribe to {channel}.",
+  "This channel exists for the decisions that never make the headlines. If that is your kind of history, subscribe.",
+  "{channel} is about the mechanisms under the headlines, like {mechanism}. If you want more of them, subscribe.",
+  "We follow the paper trail behind events like this one. Subscribe, and follow the next one with us.",
+  "Stories like this are rarely told from the inside. Subscribe to {channel} if you want more of them.",
+  "If you like knowing why things happened, not just that they did, subscribe to {channel}.",
+  "Every episode of {channel} starts with one decision and follows its consequences. Subscribe for the next one."
+ ],
+ "outro": [
+  "Next time, another decision that quietly moved the world. Subscribe so you do not miss it.",
+  "There is always a story behind the event. Subscribe to {channel} for the next one.",
+  "If this changed how you see {mechanism}, subscribe. There are many more stories like it.",
+  "Subscribe to {channel} for more of the history that happens out of sight."
+ ]
+}

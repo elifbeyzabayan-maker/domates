@@ -1,0 +1,52 @@
+{
+ "_note": "Narrator identity is fixed: George (JBFqnCBsd6RMkjVDRZzb). Only delivery settings change. 'legacy' = exactly what produced the existing videos (model eleven_multilingual_v2, the voice's stored defaults: stability 0.5, similarity 0.75, style 0, speaker boost on, speed 1.0). 'behind_v2' is chosen from the A/B test in docs/voice_direction.md.",
+ "legacy": {
+  "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+  "model": "eleven_multilingual_v2",
+  "settings": null,
+  "stitching": false,
+  "para_pause": 0.0,
+  "beat_pause": 0.0,
+  "tail_keep": 0.25,
+  "lufs": -18,
+  "reserve_characters": 0
+ },
+ "behind_v2": {
+  "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+   "stability": 0.42,
+   "similarity_boost": 0.8,
+   "style": 0.1,
+   "use_speaker_boost": true,
+   "speed": 0.96
+  },
+  "stitching": true,
+  "para_pause": 0.42,
+  "beat_pause": 0.9,
+  "tail_keep": 0.1,
+  "lufs": -18,
+  "reserve_characters": 0,
+  "lead_keep": 0.04,
+  "min_sentence_gap": 0.3
+ },
+ "experimental_v4": {
+  "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.42,
+   "similarity_boost": 0.8,
+   "style": 0.1,
+   "use_speaker_boost": true,
+   "speed": 0.96
+  },
+  "stitching": true,
+  "para_pause": 0.42,
+  "beat_pause": 0.9,
+  "tail_keep": 0.1,
+  "lufs": -18,
+  "reserve_characters": 0,
+  "lead_keep": 0.04,
+  "_status": "REJECTED 2026-12-06: George +2 semitones (F0 136 vs 120 Hz), timbre corr 0.965, sentences run together. Re-test when George lists eleven_v4 in high_quality_base_model_ids."
+ }
+}

@@ -1,0 +1,4 @@
+{
+ "_note": "Active respellings are sent to TTS only; captions keep the original spelling (voice.unmap_alignment). A word is activated only after voice QC (speech-to-text round trip) shows the default reading is wrong. Use lowercase hyphenated syllables; ALL-CAPS syllables risk being spelled out.",
+ "_candidates": {"Yamani": "Yah-mah-nee", "Gaidar": "Guy-dar", "Gaddafi": "Ga-dah-fee", "Riyadh": "Ree-yahd", "Mossadegh": "Moh-sah-dek", "Faisal": "Fie-sal"}
+}

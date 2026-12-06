@@ -1,0 +1,45 @@
+[
+ {
+  "concept": "decision",
+  "label": "15 AUG 1971",
+  "headline": "THE GOLD WINDOW CLOSES",
+  "images": [
+   {
+    "path": "assets/nixon.jpg",
+    "focus": [
+     0.5,
+     0.32
+    ]
+   }
+  ]
+ },
+ {
+  "concept": "faultline",
+  "number": "2 AUG 1971",
+  "headline": "THE REAL DECISION",
+  "seam": [
+   650,
+   610
+  ],
+  "number_size": 84,
+  "images": [
+   {
+    "path": "assets/connally.jpg",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "zoom": 1.35
+   },
+   {
+    "path": "assets/nixon.jpg",
+    "focus": [
+     0.55,
+     0.3
+    ],
+    "zoom": 1.15
+   }
+  ],
+  "number_y": 0.86
+ }
+]

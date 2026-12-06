@@ -1,0 +1,6 @@
+[
+ {"concept": "decision", "label": "DD MON YYYY", "headline": "MAX FOUR WORDS",
+  "images": [{"path": "assets/actor.jpg", "focus": [0.5, 0.35], "zoom": 1.0}]},
+ {"concept": "faultline", "number": "$35 → ?", "headline": "TWO OR THREE WORDS",
+  "images": [{"path": "assets/left.jpg", "focus": [0.5, 0.4]}, {"path": "assets/right.jpg", "focus": [0.5, 0.5]}]}
+]

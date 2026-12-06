@@ -1,0 +1,36 @@
+{
+ "generation": [
+  {
+   "chunk": "hook.mp3",
+   "seconds": 26.66,
+   "segments": 4
+  }
+ ],
+ "qc": {
+  "score": 10.0,
+  "mean_wpm": 171.0,
+  "mean_sentence_pause": 0.52,
+  "mean_pitch_range_st": 9.98,
+  "chunks": {
+   "hook": {
+    "words": 76,
+    "seconds": 26.7,
+    "wpm": 171.0,
+    "wpm_sd": 23.8,
+    "sentence_pause_mean": 0.52,
+    "sentence_pause_sd": 0.2,
+    "comma_pause_mean": 0.12,
+    "rushed_sentence_joins": 0,
+    "dead_air": 0,
+    "odd_mid_pauses": 0,
+    "pitch_range_st": 9.98,
+    "pitch_sd_st": 3.06,
+    "lufs": -18.4,
+    "lra": 1.8,
+    "true_peak": -2.2,
+    "chars": 439
+   }
+  },
+  "issues": []
+ }
+}

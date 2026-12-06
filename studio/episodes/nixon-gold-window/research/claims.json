@@ -1,0 +1,288 @@
+[
+ {
+  "id": "C01",
+  "text": "Under Bretton Woods the dollar was convertible into gold at $35 per ounce.",
+  "type": "fact",
+  "sources": [
+   "S02",
+   "S04"
+  ],
+  "key": true,
+  "status": "open",
+  "note": ""
+ },
+ {
+  "id": "C02",
+  "text": "By the 1960s the US did not have enough gold to cover the dollars in worldwide circulation at $35/oz; Kennedy and Johnson tried measures to defend the dollar, and \"Nothing worked.\"",
+  "type": "fact",
+  "sources": [
+   "S02"
+  ],
+  "key": false,
+  "status": "open",
+  "note": ""
+ },
+ {
+  "id": "C03",
+  "text": "Nixon convened top economic advisers at Camp David from 13 August 1971, including Treasury Secretary John Connally and OMB Director George Shultz.",
+  "type": "fact",
+  "sources": [
+   "S02",
+   "S03",
+   "S08"
+  ],
+  "key": true,
+  "status": "open",
+  "note": ""
+ },
+ {
+  "id": "C04",
+  "text": "Attendees per the President's Daily Diary included Connally, McCracken, Burns, Volcker, Stein, Peterson, Haldeman, Ehrlichman, Shultz and Safire (FRUS); the Fed History essay counts fifteen advisers.",
+  "type": "fact",
+  "sources": [
+   "S03",
+   "S08"
+  ],
+  "key": false,
+  "status": "open",
+  "note": ""
+ },
+ {
+  "id": "C05",
+  "text": "The State Department and the NSC were not represented at Camp David and were unaware the meeting was taking place when it began; Kissinger later wrote that neither the Secretary of State nor the national security adviser had been consulted.",
+  "type": "fact",
+  "sources": [
+   "S02",
+   "S08"
+  ],
+  "key": true,
+  "status": "open",
+  "note": "Single official source; seek a second (FRUS v03, Haldeman diaries) before making it the hook"
+ },
+ {
+  "id": "C06",
+  "text": "On 15 August 1971 Nixon directed Connally \"to suspend temporarily the convertibility of the dollar into gold or other reserve assets\".",
+  "type": "fact",
+  "sources": [
+   "S01",
+   "S02"
+  ],
+  "key": true,
+  "status": "open",
+  "note": ""
+ },
+ {
+  "id": "C07",
+  "text": "Nixon framed the move as defending the dollar \"against the speculators\".",
+  "type": "fact",
+  "sources": [
+   "S01"
+  ],
+  "key": false,
+  "status": "open",
+  "note": ""
+ },
+ {
+  "id": "C08",
+  "text": "The same speech ordered a 90-day freeze on prices and wages and a temporary additional 10 percent tax on imports.",
+  "type": "fact",
+  "sources": [
+   "S01",
+   "S02",
+   "S03"
+  ],
+  "key": true,
+  "status": "open",
+  "note": ""
+ },
+ {
+  "id": "C09",
+  "text": "The Fed History essay says it was the first time wage and price controls were enacted outside wartime.",
+  "type": "fact",
+  "sources": [
+   "S03"
+  ],
+  "key": false,
+  "status": "open",
+  "note": ""
+ },
+ {
+  "id": "C10",
+  "text": "Abroad the speech was seen as worrisome unilateralism.",
+  "type": "interpretation",
+  "sources": [
+   "S02"
+  ],
+  "key": false,
+  "status": "open",
+  "note": ""
+ },
+ {
+  "id": "C11",
+  "text": "The December 1971 Smithsonian Agreement set new fixed rates around a devalued dollar; Nixon called it \"the most significant monetary agreement in the history of the world\".",
+  "type": "fact",
+  "sources": [
+   "S02",
+   "S03"
+  ],
+  "key": true,
+  "status": "open",
+  "note": ""
+ },
+ {
+  "id": "C12",
+  "text": "In February 1973 the dollar was devalued again; in March 1973 the EC currencies floated jointly against the dollar, effectively ending Bretton Woods fixed rates.",
+  "type": "fact",
+  "sources": [
+   "S02",
+   "S03"
+  ],
+  "key": true,
+  "status": "open",
+  "note": ""
+ },
+ {
+  "id": "C13",
+  "text": "Inflation was practically halted during the freeze but soon returned.",
+  "type": "interpretation",
+  "sources": [
+   "S03"
+  ],
+  "key": false,
+  "status": "open",
+  "note": ""
+ },
+ {
+  "id": "C14",
+  "text": "Whether the decision was forced by a run on the dollar or chosen for domestic economic/political reasons is debated.",
+  "type": "disputed",
+  "sources": [
+   "S02",
+   "S03"
+  ],
+  "key": false,
+  "status": "open",
+  "note": "Gowa, Closing the Gold Window (Cornell UP, 1983) argues the domestic side: NOT read, lead only"
+ },
+ {
+  "id": "C15",
+  "text": "Widely repeated: a British request to convert dollars into gold days before triggered the decision.",
+  "type": "disputed",
+  "sources": [],
+  "key": false,
+  "status": "open",
+  "note": "NOT verified in any source read: do not use on screen until FRUS v03 is checked"
+ },
+ {
+  "id": "C16",
+  "text": "On 2 August 1971 Connally laid out to Nixon \"virtually all the essential elements\" of the New Economic Policy; White House tapes portray Connally as its primary architect.",
+  "type": "fact",
+  "sources": [
+   "S06"
+  ],
+  "key": false,
+  "status": "open",
+  "note": "FRUS editorial note based on tapes + Haldeman diary: two record types, one editorial source. Treat as strong primary. Script must attribute: \"according to the White House tapes\"."
+ },
+ {
+  "id": "C17",
+  "text": "On 11 August Nixon told Shultz that \"Arthur [Burns] is very nervous about this.\"",
+  "type": "fact",
+  "sources": [
+   "S07"
+  ],
+  "key": false,
+  "status": "open",
+  "note": ""
+ },
+ {
+  "id": "C18",
+  "text": "Shultz advised closing the gold window plus a temporary import tax, i.e. a devaluation, followed by negotiations.",
+  "type": "fact",
+  "sources": [
+   "S07"
+  ],
+  "key": false,
+  "status": "open",
+  "note": ""
+ },
+ {
+  "id": "C19",
+  "text": "On 12 August Connally told Nixon by phone \"we are losing the initiative\".",
+  "type": "fact",
+  "sources": [
+   "S07"
+  ],
+  "key": false,
+  "status": "open",
+  "note": ""
+ },
+ {
+  "id": "C20",
+  "text": "No comprehensive options papers were prepared for the Camp David meeting (confirmed by Herbert Stein in a 1998 interview).",
+  "type": "fact",
+  "sources": [
+   "S08"
+  ],
+  "key": false,
+  "status": "open",
+  "note": ""
+ },
+ {
+  "id": "C21",
+  "text": "The suspension was announced as temporary; dollar-gold convertibility was never restored.",
+  "type": "fact",
+  "sources": [
+   "S01",
+   "S02"
+  ],
+  "key": true,
+  "status": "open",
+  "note": "\"temporarily\": speech text; end of fixed rates 1973: Office of the Historian"
+ },
+ {
+  "id": "C22",
+  "text": "By the end of the 1969-70 recession US unemployment had reached 6 percent and consumer price inflation 5.4 percent.",
+  "type": "fact",
+  "sources": [
+   "S03"
+  ],
+  "key": false,
+  "status": "open",
+  "note": ""
+ },
+ {
+  "id": "C23",
+  "text": "The structural flaw of a national currency serving as world reserve currency is known as the Triffin dilemma.",
+  "type": "fact",
+  "sources": [
+   "S03",
+   "S04"
+  ],
+  "key": false,
+  "status": "open",
+  "note": ""
+ },
+ {
+  "id": "C24",
+  "text": "After the 2 August meetings Haldeman wrote of a \"huge economic breakthrough\": closing the gold window, floating the dollar and a 10 percent import tax.",
+  "type": "fact",
+  "sources": [
+   "S06"
+  ],
+  "key": false,
+  "status": "open",
+  "note": "Haldeman Diaries pp.335-336, quoted in FRUS d164"
+ },
+ {
+  "id": "C25",
+  "text": "Shultz warned that closing the gold window alone might not change exchange rates if other countries intervened to hold their currencies.",
+  "type": "fact",
+  "sources": [
+   "S07"
+  ],
+  "key": false,
+  "status": "open",
+  "note": ""
+ }
+]
