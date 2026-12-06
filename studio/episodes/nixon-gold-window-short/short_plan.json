@@ -1,0 +1,12 @@
+[
+ {"cue": "In August 1971", "kind": "image", "img": "nixon.jpg", "focus": [0.5, 0.3], "label": "13 AUG 1971", "headline": "CAMP DAVID", "sub": "the future of the world's money"},
+ {"cue": "No one from the State", "kind": "card", "headline": "STATE|DEPARTMENT", "strike": 1, "sub": "not in the room"},
+ {"cue": "Henry Kissinger", "kind": "card", "headline": "KISSINGER", "sub": "didn't know it was happening"},
+ {"cue": "But the plan", "kind": "card", "headline": "THE PLAN|WAS OLDER", "color": [214, 40, 40]},
+ {"cue": "Eleven days earlier", "kind": "image", "img": "connally.jpg", "focus": [0.5, 0.3], "zoom": 1.1, "label": "2 AUG 1971", "headline": "JOHN CONNALLY", "sub": "Treasury Secretary"},
+ {"cue": "A freeze on", "kind": "list", "items": ["WAGE & PRICE FREEZE", "10% IMPORT TAX", "NO MORE GOLD"]},
+ {"cue": "at thirty-five dollars", "kind": "number", "number": "$35", "label_top": "1 OUNCE OF GOLD"},
+ {"cue": "Nixon called it", "kind": "image", "img": "nixon.jpg", "focus": [0.5, 0.28], "zoom": 1.3, "headline": "“TEMPORARY”"},
+ {"cue": "It was never", "kind": "card", "headline": "NEVER|REVERSED", "color": [214, 40, 40], "sub": "15 August 1971 → today"},
+ {"cue": "Follow Behind", "kind": "end"}
+]
