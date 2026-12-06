@@ -83,7 +83,7 @@ export const ShortVideo: React.FC<ShortProps> = ({scenario, audio, shortId}) => 
                 focus={item.focus}
                 title={scenario?.title}
                 brand={scenario?.brand}
-                look={scenario?.look}
+                look={scenario?.look ? {...scenario.look, captions: 'on'} : undefined}
               />
             </Sequence>
           </SegmentFade>

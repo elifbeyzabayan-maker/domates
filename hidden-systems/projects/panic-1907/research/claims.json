@@ -1,0 +1,204 @@
+{
+  "claims": [
+    {
+      "id": "c-copper",
+      "text": "In October 1907 an attempt by Otto Heinze & Company to corner the stock of United Copper failed; the share price collapsed and the firm suspended payments.",
+      "sourceIds": [
+        "src-fedhist",
+        "src-seward-1907",
+        "src-wiki-panic"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-heinze-banks",
+      "text": "F. Augustus Heinze was linked to New York banks, and the copper failure set off runs on banks connected to him and his associates.",
+      "sourceIds": [
+        "src-fedhist",
+        "src-wiki-panic"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-barney-ties",
+      "text": "Charles T. Barney, president of the Knickerbocker Trust Company, had ties to the speculators behind the copper scheme and was asked to resign on October 21, 1907.",
+      "sourceIds": [
+        "src-bostonfed",
+        "src-wiki-panic"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-clearing",
+      "text": "On October 21, 1907 the National Bank of Commerce announced it would no longer clear checks for the Knickerbocker Trust Company, which triggered a run.",
+      "sourceIds": [
+        "src-fedhist",
+        "src-wiki-panic"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-run",
+      "text": "On October 22, 1907 depositors withdrew about $8 million from the Knickerbocker Trust in roughly three hours, and it closed its doors shortly after noon.",
+      "sourceIds": [
+        "src-bostonfed",
+        "src-fedhist",
+        "src-hattiesburg-1023",
+        "src-caucasian-1024"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-size",
+      "text": "Newspapers described the Knickerbocker as one of New York's largest trust companies, with deposits reported at about $60 million.",
+      "sourceIds": [
+        "src-caucasian-1024",
+        "src-hattiesburg-1023"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-police",
+      "text": "Newspapers reported crowds of depositors at the Knickerbocker's office and police holding them back.",
+      "sourceIds": [
+        "src-caucasian-1024"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-trusts",
+      "text": "Trust companies were less regulated than national banks and kept smaller cash reserves, which made them vulnerable to runs.",
+      "sourceIds": [
+        "src-fedhist",
+        "src-wiki-panic"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-no-fed",
+      "text": "In 1907 the United States had no central bank to act as lender of last resort; private bankers and clearinghouses had to respond to panics.",
+      "sourceIds": [
+        "src-fedhist",
+        "src-wiki-panic"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-strong",
+      "text": "J. P. Morgan sent Benjamin Strong to examine the Knickerbocker's books; Strong could not establish that it was solvent, and Morgan declined to save it.",
+      "sourceIds": [
+        "src-fedhist",
+        "src-wiki-panic"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-tca",
+      "text": "The panic then hit the Trust Company of America, and Morgan organized other bankers to supply it with cash.",
+      "sourceIds": [
+        "src-fedhist",
+        "src-wiki-panic",
+        "src-nytribune-1105"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-morgan",
+      "text": "J. Pierpont Morgan (1837-1913) was the leading banker of the era and led the private response to the panic.",
+      "sourceIds": [
+        "src-loc-morgan",
+        "src-fedhist",
+        "src-gotham"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-cortelyou",
+      "text": "Treasury Secretary George Cortelyou deposited about $25 million of federal money in New York banks during the crisis.",
+      "sourceIds": [
+        "src-wiki-panic",
+        "src-fedhist"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-callmoney",
+      "text": "On October 24, 1907 the rate for call money on the New York Stock Exchange reached 100 percent; a pool organized by Morgan put about $25 million into the market and the rate fell, as newspapers reported, to 10 percent.",
+      "sourceIds": [
+        "src-hattiesburg-1025",
+        "src-wiki-panic"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-library",
+      "text": "Morgan ran the response from the library of his house on East 36th Street; a Sunday-night conference there on November 3, 1907 did not end until about 3:30 the next morning.",
+      "sourceIds": [
+        "src-nytribune-1105",
+        "src-gotham"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-tci",
+      "text": "As part of the rescue, U.S. Steel bought the Tennessee Coal, Iron and Railroad Company, whose shares a struggling brokerage had pledged as collateral, and President Theodore Roosevelt let the deal go ahead without antitrust action.",
+      "sourceIds": [
+        "src-gotham",
+        "src-wiki-panic"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-barney-death",
+      "text": "Charles Barney died by suicide in November 1907.",
+      "sourceIds": [
+        "src-fedhist",
+        "src-wiki-barney"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-av",
+      "text": "The Aldrich-Vreeland Act of May 1908 allowed emergency currency and created the National Monetary Commission, chaired by Senator Nelson Aldrich, to study reform.",
+      "sourceIds": [
+        "src-wiki-av",
+        "src-fedhist"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-jekyll",
+      "text": "In November 1910 Aldrich and a small group of bankers met in secret at the Jekyll Island Club in Georgia to draft a plan for a central bank; participants denied the meeting for years.",
+      "sourceIds": [
+        "src-fedhist-jekyll"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-fedact",
+      "text": "President Woodrow Wilson signed the Federal Reserve Act on December 23, 1913, at 6:01 in the evening, according to newspapers the next day.",
+      "sourceIds": [
+        "src-wheeling-1913",
+        "src-fedhist"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-strong-ny",
+      "text": "Benjamin Strong became the first head of the Federal Reserve Bank of New York.",
+      "sourceIds": [
+        "src-fedhist"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-morgan-died",
+      "text": "J. P. Morgan died in 1913, the year the Federal Reserve Act was signed.",
+      "sourceIds": [
+        "src-loc-morgan",
+        "src-fedhist"
+      ],
+      "status": "supported"
+    }
+  ]
+}

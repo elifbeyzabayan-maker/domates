@@ -1,0 +1,130 @@
+{
+  "sources": [
+    {
+      "id": "src-fedhist",
+      "url": "https://www.federalreservehistory.org/essays/panic-of-1907",
+      "title": "The Panic of 1907",
+      "publisher": "Federal Reserve History (Federal Reserve System)",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-06",
+      "type": "documentation"
+    },
+    {
+      "id": "src-bostonfed",
+      "url": "https://www.bostonfed.org/-/media/Documents/education/pubs/panicof1.pdf",
+      "title": "Panic of 1907",
+      "publisher": "Federal Reserve Bank of Boston",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-06",
+      "type": "report"
+    },
+    {
+      "id": "src-fedhist-jekyll",
+      "url": "https://www.federalreservehistory.org/essays/jekyll-island-conference",
+      "title": "The Meeting at Jekyll Island",
+      "publisher": "Federal Reserve History (Federal Reserve System)",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-06",
+      "type": "documentation"
+    },
+    {
+      "id": "src-gotham",
+      "url": "https://www.gothamcenter.org/blog/the-panic-of-1907-how-jp-morgan-took-over-wall-street",
+      "title": "The Panic of 1907: How J.P. Morgan Took Over Wall Street",
+      "publisher": "The Gotham Center for New York City History",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-06",
+      "type": "other"
+    },
+    {
+      "id": "src-wiki-panic",
+      "url": "https://en.wikipedia.org/wiki/Panic_of_1907",
+      "title": "Panic of 1907",
+      "publisher": "Wikipedia",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-06",
+      "type": "other"
+    },
+    {
+      "id": "src-wiki-av",
+      "url": "https://en.wikipedia.org/wiki/Aldrich%E2%80%93Vreeland_Act",
+      "title": "Aldrich–Vreeland Act",
+      "publisher": "Wikipedia",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-06",
+      "type": "other"
+    },
+    {
+      "id": "src-wiki-barney",
+      "url": "https://en.wikipedia.org/wiki/Charles_T._Barney",
+      "title": "Charles T. Barney",
+      "publisher": "Wikipedia",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-06",
+      "type": "other"
+    },
+    {
+      "id": "src-loc-morgan",
+      "url": "https://www.loc.gov/item/2004676426/",
+      "title": "John Pierpont Morgan, 1837-1913 (catalog record)",
+      "publisher": "Library of Congress",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-06",
+      "type": "documentation"
+    },
+    {
+      "id": "src-seward-1907",
+      "url": "https://www.loc.gov/resource/sn98059811/1907-10-19/ed-1/?sp=1",
+      "title": "Seward Weekly Gateway (Alaska), October 19, 1907, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1907-10-19",
+      "accessedAt": "2026-12-06",
+      "type": "news"
+    },
+    {
+      "id": "src-hattiesburg-1023",
+      "url": "https://www.loc.gov/resource/sn87065163/1907-10-23/ed-1/?sp=1",
+      "title": "Hattiesburg Daily News, October 23, 1907, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1907-10-23",
+      "accessedAt": "2026-12-06",
+      "type": "news"
+    },
+    {
+      "id": "src-caucasian-1024",
+      "url": "https://www.loc.gov/resource/sn88064469/1907-10-24/ed-1/?sp=2",
+      "title": "The Caucasian (Shreveport, La.), October 24, 1907, page 2",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1907-10-24",
+      "accessedAt": "2026-12-06",
+      "type": "news"
+    },
+    {
+      "id": "src-hattiesburg-1025",
+      "url": "https://www.loc.gov/resource/sn87065163/1907-10-25/ed-1/?sp=1",
+      "title": "Hattiesburg Daily News, October 25, 1907, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1907-10-25",
+      "accessedAt": "2026-12-06",
+      "type": "news"
+    },
+    {
+      "id": "src-nytribune-1105",
+      "url": "https://www.loc.gov/resource/sn83030214/1907-11-05/ed-1/?sp=1",
+      "title": "New-York Tribune, November 5, 1907, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1907-11-05",
+      "accessedAt": "2026-12-06",
+      "type": "news"
+    },
+    {
+      "id": "src-wheeling-1913",
+      "url": "https://www.loc.gov/resource/sn86092536/1913-12-24/ed-1/?sp=1",
+      "title": "The Wheeling Intelligencer, December 24, 1913, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1913-12-24",
+      "accessedAt": "2026-12-06",
+      "type": "news"
+    }
+  ]
+}

@@ -1,0 +1,983 @@
+{
+  "id": "panic-1907",
+  "title": "The Panic of 1907",
+  "brand": "HIDDEN SYSTEMS",
+  "language": "en",
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "nPczCjzI2devNBz1zQrb",
+    "stability": 0.4
+  },
+  "sound": {
+    "music": "documentary",
+    "sfx": true,
+    "musicFile": "assets/music/panic-music-bed.mp3",
+    "musicLevelDb": -14,
+    "muteMusicScenes": [
+      "c04",
+      "h05"
+    ]
+  },
+  "look": {
+    "grade": "sepia",
+    "transition": "cut",
+    "captions": "off"
+  },
+  "scenes": [
+    {
+      "id": "c01",
+      "type": "narration",
+      "narration": "Tuesday, October the twenty-second, 1907. New York. By morning, a crowd is already waiting outside the Knickerbocker Trust Company... and it keeps growing.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/video/loc-lower-broadway-1903-12.mp4",
+        "more": [
+          "assets/images/loc-2016803866.jpg"
+        ],
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Arşiv belgesi/fotoğraf/film (yeni stil)",
+      "claimIds": [
+        "c-run",
+        "c-size"
+      ]
+    },
+    {
+      "id": "c02",
+      "type": "narration",
+      "narration": "In about three hours, depositors pull out roughly eight million dollars.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-hattiesburg-1907-10-23.jpg",
+        "aspect": 1.2278,
+        "from": {
+          "x": 0.5,
+          "y": 0.07,
+          "w": 0.55
+        },
+        "to": {
+          "x": 0.237,
+          "y": 0.333,
+          "w": 0.18
+        },
+        "highlights": [
+          {
+            "x": 0.2367,
+            "y": 0.3191,
+            "w": 0.1221,
+            "h": 0.0068,
+            "at": 0.6
+          },
+          {
+            "x": 0.2371,
+            "y": 0.3255,
+            "w": 0.1212,
+            "h": 0.0068,
+            "at": 0.66
+          },
+          {
+            "x": 0.2368,
+            "y": 0.3319,
+            "w": 0.1223,
+            "h": 0.0068,
+            "at": 0.72
+          },
+          {
+            "x": 0.2356,
+            "y": 0.3383,
+            "w": 0.1193,
+            "h": 0.0068,
+            "at": 0.78
+          }
+        ]
+      },
+      "visualBrief": "Arşiv belgesi/fotoğraf/film (yeni stil)",
+      "claimIds": [
+        "c-run",
+        "c-size"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "id": "c03",
+      "type": "narration",
+      "narration": "Shortly after noon... the doors close.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-caucasian-1907-10-24.jpg",
+        "aspect": 1.2155,
+        "from": {
+          "x": 0.25,
+          "y": 0.12,
+          "w": 0.26
+        },
+        "to": {
+          "x": 0.25,
+          "y": 0.18,
+          "w": 0.17
+        },
+        "highlights": [
+          {
+            "x": 0.2523,
+            "y": 0.1505,
+            "w": 0.1126,
+            "h": 0.0068,
+            "at": 0.15
+          },
+          {
+            "x": 0.2296,
+            "y": 0.1566,
+            "w": 0.0672,
+            "h": 0.0068,
+            "at": 0.25
+          },
+          {
+            "x": 0.2481,
+            "y": 0.1964,
+            "w": 0.1163,
+            "h": 0.0068,
+            "at": 0.5
+          }
+        ]
+      },
+      "visualBrief": "Arşiv belgesi/fotoğraf/film (yeni stil)",
+      "claimIds": [
+        "c-run",
+        "c-police"
+      ],
+      "sfx": "hit"
+    },
+    {
+      "id": "c04",
+      "type": "narration",
+      "narration": "And this is the part that should frighten you. There is no one to call. The United States has no central bank. No Federal Reserve. No one whose job it is to stop a panic.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2018696879-crop.jpg",
+        "more": [
+          "assets/images/loc-2006685050-crop.jpg",
+          "assets/video/loc-lower-broadway-1903-36.mp4"
+        ],
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Arşiv belgesi/fotoğraf/film (yeni stil)",
+      "claimIds": [
+        "c-no-fed"
+      ]
+    },
+    {
+      "id": "c05",
+      "type": "narration",
+      "narration": "Over the next three weeks, the man who held America's money together... was a seventy-year-old banker. Working out of his library.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-92517707.jpg",
+        "more": [
+          "assets/images/loc-2016814567.jpg"
+        ],
+        "motion": "zoom-in",
+        "focus": {
+          "x": 0.5,
+          "y": 0.3
+        }
+      },
+      "visualBrief": "Arşiv belgesi/fotoğraf/film (yeni stil)",
+      "claimIds": [
+        "c-morgan",
+        "c-library"
+      ]
+    },
+    {
+      "id": "c06",
+      "type": "narration",
+      "narration": "What he did there would end up creating the Federal Reserve.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2018704550.jpg",
+        "motion": "zoom-in",
+        "focus": {
+          "x": 0.5,
+          "y": 0.35
+        }
+      },
+      "visualBrief": "Arşiv belgesi/fotoğraf/film (yeni stil)",
+      "claimIds": [
+        "c-morgan",
+        "c-fedact"
+      ]
+    },
+    {
+      "id": "t01",
+      "type": "title",
+      "sfx": "hit",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2006685053-crop.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Başlık",
+      "onScreenText": "THE PANIC OF 1907"
+    },
+    {
+      "id": "d01",
+      "type": "narration",
+      "narration": "It started with a bet on copper. In October 1907, a firm run by Otto Heinze tried to corner the stock of a company called United Copper... buying up shares to squeeze everyone who had bet against it.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/video/loc-lower-broadway-1903-60.mp4",
+        "more": [
+          "assets/images/loc-2017659381-crop.jpg"
+        ],
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Arşiv belgesi/fotoğraf/film (yeni stil)",
+      "claimIds": [
+        "c-copper"
+      ]
+    },
+    {
+      "id": "d02",
+      "type": "narration",
+      "narration": "It failed. The share price collapsed, and the firm stopped paying its debts.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-seward-1907-10-19.jpg",
+        "aspect": 1.6058,
+        "from": {
+          "x": 0.72,
+          "y": 0.14,
+          "w": 0.35
+        },
+        "to": {
+          "x": 0.826,
+          "y": 0.322,
+          "w": 0.2
+        },
+        "highlights": [
+          {
+            "x": 0.8292,
+            "y": 0.3111,
+            "w": 0.1573,
+            "h": 0.0068,
+            "at": 0.55
+          },
+          {
+            "x": 0.8242,
+            "y": 0.318,
+            "w": 0.166,
+            "h": 0.0068,
+            "at": 0.62
+          },
+          {
+            "x": 0.8247,
+            "y": 0.3253,
+            "w": 0.1663,
+            "h": 0.0068,
+            "at": 0.69
+          },
+          {
+            "x": 0.8252,
+            "y": 0.3326,
+            "w": 0.1667,
+            "h": 0.0068,
+            "at": 0.76
+          }
+        ]
+      },
+      "visualBrief": "Arşiv belgesi/fotoğraf/film (yeni stil)",
+      "claimIds": [
+        "c-copper"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "id": "d03",
+      "type": "narration",
+      "narration": "Otto's brother, F. Augustus Heinze, was tied to New York banks. Their depositors panicked first. Then people started asking who else was connected.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2006685058-crop.jpg",
+        "more": [
+          "assets/video/loc-lower-broadway-1903-84.mp4"
+        ],
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Arşiv belgesi/fotoğraf/film (yeni stil)",
+      "claimIds": [
+        "c-heinze-banks"
+      ]
+    },
+    {
+      "id": "d04",
+      "type": "narration",
+      "narration": "One answer was Charles Barney, president of the Knickerbocker Trust. On Monday, October the twenty-first, he was pushed out. That same day, a major bank announced it would no longer clear the Knickerbocker's checks.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2014680238.jpg",
+        "more": [
+          "assets/images/loc-2016803866.jpg"
+        ],
+        "motion": "pan-right"
+      },
+      "visualBrief": "Arşiv belgesi/fotoğraf/film (yeni stil)",
+      "claimIds": [
+        "c-barney-ties",
+        "c-clearing"
+      ]
+    },
+    {
+      "id": "d05",
+      "type": "narration",
+      "narration": "To depositors, that sounded like a death sentence. So the next morning... they came for their money.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/video/loc-lower-broadway-1903-36.mp4",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Arşiv belgesi/fotoğraf/film (yeni stil)",
+      "claimIds": [
+        "c-clearing",
+        "c-run"
+      ],
+      "sfx": "rumble"
+    },
+    {
+      "id": "e01",
+      "type": "narration",
+      "narration": "Here is the hidden system. The Knickerbocker wasn't an ordinary bank. It was a trust company. Trust companies were less regulated than banks... and kept much less cash in the vault.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2016803866.jpg",
+        "more": [
+          "assets/images/loc-2018696879-crop.jpg"
+        ],
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Arşiv belgesi/fotoğraf/film (yeni stil)",
+      "claimIds": [
+        "c-trusts"
+      ]
+    },
+    {
+      "id": "e02",
+      "type": "narration",
+      "narration": "In calm times, nobody noticed. In a panic, a trust company could run dry in a single morning. And if one could... why not yours?",
+      "visual": {
+        "kind": "image",
+        "src": "assets/video/loc-lower-broadway-1903-84.mp4",
+        "more": [
+          "assets/images/loc-2017659381-crop.jpg"
+        ],
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Arşiv belgesi/fotoğraf/film (yeni stil)",
+      "claimIds": [
+        "c-trusts"
+      ]
+    },
+    {
+      "id": "f01",
+      "type": "narration",
+      "narration": "Which brings us back to the old man. John Pierpont Morgan. The most powerful banker in America.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-92517707.jpg",
+        "more": [
+          "assets/images/loc-2018704550.jpg"
+        ],
+        "motion": "zoom-in",
+        "focus": {
+          "x": 0.5,
+          "y": 0.3
+        }
+      },
+      "visualBrief": "Arşiv belgesi/fotoğraf/film (yeni stil)",
+      "claimIds": [
+        "c-morgan"
+      ]
+    },
+    {
+      "id": "f02",
+      "type": "narration",
+      "narration": "He sent a young banker, Benjamin Strong, to go through the Knickerbocker's books in a hurry. Strong couldn't say it was solvent.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2014698073.jpg",
+        "motion": "zoom-in",
+        "focus": {
+          "x": 0.5,
+          "y": 0.35
+        }
+      },
+      "visualBrief": "Arşiv belgesi/fotoğraf/film (yeni stil)",
+      "claimIds": [
+        "c-strong"
+      ]
+    },
+    {
+      "id": "f03",
+      "type": "narration",
+      "narration": "So Morgan made a cold decision. He let it fail... and saved his strength for the next one.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2018704550.jpg",
+        "motion": "zoom-out",
+        "focus": {
+          "x": 0.5,
+          "y": 0.35
+        }
+      },
+      "visualBrief": "Arşiv belgesi/fotoğraf/film (yeni stil)",
+      "claimIds": [
+        "c-strong"
+      ]
+    },
+    {
+      "id": "f04",
+      "type": "narration",
+      "narration": "The next one came almost at once. The Trust Company of America. Morgan pressed the city's bankers to put up cash, and kept it open.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2016814567.jpg",
+        "more": [
+          "assets/images/loc-2018704545.jpg"
+        ],
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Arşiv belgesi/fotoğraf/film (yeni stil)",
+      "claimIds": [
+        "c-tca"
+      ]
+    },
+    {
+      "id": "f05",
+      "type": "narration",
+      "narration": "Washington helped too. The Treasury Secretary, George Cortelyou, moved about twenty-five million dollars of government money into New York banks.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2014687020.jpg",
+        "motion": "zoom-in",
+        "focus": {
+          "x": 0.6,
+          "y": 0.35
+        }
+      },
+      "visualBrief": "Arşiv belgesi/fotoğraf/film (yeni stil)",
+      "claimIds": [
+        "c-cortelyou"
+      ]
+    },
+    {
+      "id": "g01",
+      "type": "narration",
+      "narration": "Then, on Thursday, October the twenty-fourth, the panic reached the Stock Exchange.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2006685050-crop.jpg",
+        "more": [
+          "assets/images/loc-2006685053-crop.jpg"
+        ],
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Arşiv belgesi/fotoğraf/film (yeni stil)",
+      "claimIds": [
+        "c-callmoney"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "id": "g02",
+      "type": "narration",
+      "narration": "Brokers lived on loans that had to be renewed every day. That morning, there was almost no money to lend. The interest rate hit one hundred percent.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2006685058-crop.jpg",
+        "more": [
+          "assets/images/loc-2006685050-crop.jpg"
+        ],
+        "motion": "pan-right"
+      },
+      "visualBrief": "Arşiv belgesi/fotoğraf/film (yeni stil)",
+      "claimIds": [
+        "c-callmoney"
+      ]
+    },
+    {
+      "id": "g03",
+      "type": "narration",
+      "narration": "Morgan got the city's bankers to pledge about twenty-five million dollars.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-92517707.jpg",
+        "motion": "zoom-in",
+        "focus": {
+          "x": 0.5,
+          "y": 0.3
+        }
+      },
+      "visualBrief": "Arşiv belgesi/fotoğraf/film (yeni stil)",
+      "claimIds": [
+        "c-callmoney"
+      ],
+      "sfx": "hit"
+    },
+    {
+      "id": "g04",
+      "type": "narration",
+      "narration": "The next day's papers described the Morgan pool dropping the money onto the floor of the exchange. The rate fell from a hundred percent... to ten.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-hattiesburg-1907-10-25.jpg",
+        "aspect": 1.2314,
+        "from": {
+          "x": 0.6,
+          "y": 0.45,
+          "w": 0.3
+        },
+        "to": {
+          "x": 0.618,
+          "y": 0.505,
+          "w": 0.16
+        },
+        "highlights": [
+          {
+            "x": 0.6178,
+            "y": 0.4928,
+            "w": 0.0916,
+            "h": 0.0068,
+            "at": 0.45
+          },
+          {
+            "x": 0.6197,
+            "y": 0.4984,
+            "w": 0.095,
+            "h": 0.0068,
+            "at": 0.52
+          },
+          {
+            "x": 0.62,
+            "y": 0.5185,
+            "w": 0.095,
+            "h": 0.0068,
+            "at": 0.66
+          },
+          {
+            "x": 0.62,
+            "y": 0.525,
+            "w": 0.095,
+            "h": 0.0068,
+            "at": 0.74
+          }
+        ]
+      },
+      "visualBrief": "Arşiv belgesi/fotoğraf/film (yeni stil)",
+      "claimIds": [
+        "c-callmoney"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "id": "h01",
+      "type": "narration",
+      "narration": "But it wasn't over. For days, the rescue was run from one room. Morgan's library, on East Thirty-Sixth Street.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2016803874.jpg",
+        "more": [
+          "assets/images/loc-2016814567.jpg"
+        ],
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Arşiv belgesi/fotoğraf/film (yeni stil)",
+      "claimIds": [
+        "c-library"
+      ]
+    },
+    {
+      "id": "h02",
+      "type": "narration",
+      "narration": "On Sunday, November the third, the bankers met there again. The meeting didn't end until half past three in the morning.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-nytribune-1907-11-05.jpg",
+        "aspect": 1.3703,
+        "from": {
+          "x": 0.5,
+          "y": 0.03,
+          "w": 0.6
+        },
+        "to": {
+          "x": 0.898,
+          "y": 0.172,
+          "w": 0.2
+        },
+        "highlights": [
+          {
+            "x": 0.8981,
+            "y": 0.1675,
+            "w": 0.1549,
+            "h": 0.0055,
+            "at": 0.6
+          },
+          {
+            "x": 0.8982,
+            "y": 0.1739,
+            "w": 0.1548,
+            "h": 0.0055,
+            "at": 0.68
+          }
+        ]
+      },
+      "visualBrief": "Arşiv belgesi/fotoğraf/film (yeni stil)",
+      "claimIds": [
+        "c-library"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "id": "h03",
+      "type": "narration",
+      "narration": "Out of it came the last piece. U.S. Steel would buy the Tennessee Coal, Iron and Railroad Company, propping up a brokerage that held its shares.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2018704545.jpg",
+        "more": [
+          "assets/images/loc-2006685053-crop.jpg"
+        ],
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Arşiv belgesi/fotoğraf/film (yeni stil)",
+      "claimIds": [
+        "c-tci"
+      ]
+    },
+    {
+      "id": "h04",
+      "type": "narration",
+      "narration": "It needed one more signature. President Theodore Roosevelt agreed not to block the deal.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2013649630.jpg",
+        "more": [
+          "assets/images/loc-2001697273.jpg"
+        ],
+        "motion": "zoom-in",
+        "focus": {
+          "x": 0.55,
+          "y": 0.35
+        }
+      },
+      "visualBrief": "Arşiv belgesi/fotoğraf/film (yeni stil)",
+      "claimIds": [
+        "c-tci"
+      ]
+    },
+    {
+      "id": "h05",
+      "type": "narration",
+      "narration": "The panic began to ease. Not everyone survived it. In November, Charles Barney took his own life.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2014680238.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "Arşiv belgesi/fotoğraf/film (yeni stil)",
+      "claimIds": [
+        "c-barney-death"
+      ]
+    },
+    {
+      "id": "i01",
+      "type": "narration",
+      "narration": "And the country had learned something uncomfortable. Its money had been saved by a private banker, in his own house... because no one else could.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2018704550.jpg",
+        "more": [
+          "assets/images/loc-2011647262.jpg"
+        ],
+        "motion": "zoom-in",
+        "focus": {
+          "x": 0.5,
+          "y": 0.35
+        }
+      },
+      "visualBrief": "Arşiv belgesi/fotoğraf/film (yeni stil)",
+      "claimIds": [
+        "c-no-fed",
+        "c-morgan"
+      ]
+    },
+    {
+      "id": "i02",
+      "type": "narration",
+      "narration": "In 1908, Congress created the National Monetary Commission, led by Senator Nelson Aldrich, to find a better system.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2016857691.jpg",
+        "motion": "zoom-in",
+        "focus": {
+          "x": 0.5,
+          "y": 0.3
+        }
+      },
+      "visualBrief": "Arşiv belgesi/fotoğraf/film (yeni stil)",
+      "claimIds": [
+        "c-av"
+      ]
+    },
+    {
+      "id": "i03",
+      "type": "narration",
+      "narration": "Two years later, Aldrich and a handful of bankers slipped away to a private club on Jekyll Island, in Georgia. In secret. For years, they denied the meeting ever happened.",
+      "visual": {
+        "kind": "map",
+        "theme": "paper",
+        "view": {
+          "center": [
+            -77,
+            37
+          ],
+          "zoom": 4
+        },
+        "viewEnd": {
+          "center": [
+            -81.42,
+            31.06
+          ],
+          "zoom": 7
+        },
+        "markers": [
+          {
+            "at": [
+              -74.0,
+              40.71
+            ],
+            "label": "New York"
+          },
+          {
+            "at": [
+              -81.42,
+              31.06
+            ],
+            "label": "Jekyll Island",
+            "color": "alert",
+            "pulse": true
+          }
+        ],
+        "routes": [
+          {
+            "points": [
+              [
+                -74.0,
+                40.71
+              ],
+              [
+                -81.42,
+                31.06
+              ]
+            ],
+            "drawFrom": 0.15,
+            "drawTo": 0.7
+          }
+        ]
+      },
+      "visualBrief": "Arşiv belgesi/fotoğraf/film (yeni stil)",
+      "claimIds": [
+        "c-jekyll"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "id": "i04",
+      "type": "narration",
+      "narration": "What they drafted there grew, after years of fighting in Congress, into a new kind of central bank.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2016857691.jpg",
+        "more": [
+          "assets/images/loc-2006683568.jpg"
+        ],
+        "motion": "zoom-out",
+        "focus": {
+          "x": 0.5,
+          "y": 0.3
+        }
+      },
+      "visualBrief": "Arşiv belgesi/fotoğraf/film (yeni stil)",
+      "claimIds": [
+        "c-jekyll",
+        "c-fedact"
+      ]
+    },
+    {
+      "id": "i05",
+      "type": "narration",
+      "narration": "On December the twenty-third, 1913, at one minute past six in the evening, President Woodrow Wilson signed the Federal Reserve Act.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-wheeling-1913-12-24.jpg",
+        "aspect": 1.3204,
+        "from": {
+          "x": 0.5,
+          "y": 0.04,
+          "w": 0.8
+        },
+        "to": {
+          "x": 0.27,
+          "y": 0.135,
+          "w": 0.45
+        },
+        "highlights": [
+          {
+            "x": 0.2308,
+            "y": 0.1229,
+            "w": 0.3519,
+            "h": 0.016,
+            "at": 0.55
+          },
+          {
+            "x": 0.2745,
+            "y": 0.1452,
+            "w": 0.3444,
+            "h": 0.016,
+            "at": 0.65
+          }
+        ]
+      },
+      "visualBrief": "Arşiv belgesi/fotoğraf/film (yeni stil)",
+      "claimIds": [
+        "c-fedact"
+      ],
+      "sfx": "hit"
+    },
+    {
+      "id": "i06",
+      "type": "narration",
+      "narration": "Benjamin Strong, the young banker who had gone through the Knickerbocker's books, became the first head of the Federal Reserve Bank of New York.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2016884239.jpg",
+        "more": [
+          "assets/images/loc-2014698073.jpg"
+        ],
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Arşiv belgesi/fotoğraf/film (yeni stil)",
+      "claimIds": [
+        "c-strong-ny"
+      ]
+    },
+    {
+      "id": "j01",
+      "type": "narration",
+      "narration": "J. P. Morgan didn't live to see it. He died in 1913.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-92517707.jpg",
+        "motion": "zoom-out",
+        "focus": {
+          "x": 0.5,
+          "y": 0.3
+        }
+      },
+      "visualBrief": "Arşiv belgesi/fotoğraf/film (yeni stil)",
+      "claimIds": [
+        "c-morgan-died"
+      ]
+    },
+    {
+      "id": "j02",
+      "type": "narration",
+      "narration": "The system that replaced him is still here. The next time a bank wobbles, nobody waits for an old man to open his library. That, in the end, is what 1907 bought.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/video/loc-lower-broadway-1903-60.mp4",
+        "more": [
+          "assets/images/loc-2018696879-crop.jpg"
+        ],
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Arşiv belgesi/fotoğraf/film (yeni stil)",
+      "claimIds": [
+        "c-no-fed",
+        "c-fedact"
+      ]
+    },
+    {
+      "id": "e99",
+      "type": "title",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2018696879-crop.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Bitiş",
+      "onScreenText": "HIDDEN SYSTEMS"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "short-01",
+      "title": "The Bank Run That Broke New York",
+      "hook": "$8 million gone in 3 hours.",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "c01"
+        },
+        {
+          "sceneId": "c02"
+        },
+        {
+          "sceneId": "c03"
+        },
+        {
+          "sceneId": "c04"
+        }
+      ]
+    },
+    {
+      "id": "short-02",
+      "title": "The Day Interest Rates Hit 100%",
+      "hook": "Interest: 100%.",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "g01"
+        },
+        {
+          "sceneId": "g02"
+        },
+        {
+          "sceneId": "g03"
+        },
+        {
+          "sceneId": "g04"
+        }
+      ]
+    },
+    {
+      "id": "short-03",
+      "title": "The Secret Meeting That Created the Fed",
+      "hook": "They denied it for years.",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "i02"
+        },
+        {
+          "sceneId": "i03"
+        },
+        {
+          "sceneId": "i04"
+        },
+        {
+          "sceneId": "i05"
+        }
+      ]
+    }
+  ]
+}
