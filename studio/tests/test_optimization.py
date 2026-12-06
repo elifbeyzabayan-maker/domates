@@ -242,7 +242,8 @@ class EveryScriptHasCTA(unittest.TestCase):
             p = os.path.join(root, slug, "script.md")
             if not os.path.exists(p): continue
             ch = script.parse(open(p).read())
-            self.assertTrue(any(c.cta for c in ch[:-1]), f"{slug}: no mid-video CTA")
+            body = ch if len(ch) == 1 else ch[:-1]  # a one-chunk Short carries its CTA at the end
+            self.assertTrue(any(c.cta for c in body), f"{slug}: no CTA")
             self.assertFalse(any(c.cta and c.climax for c in ch), f"{slug}: CTA in climax")
 
 

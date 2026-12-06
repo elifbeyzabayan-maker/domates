@@ -1,17 +1,155 @@
 {
  "generation": [
   {
-   "chunk": "hook.mp3",
-   "seconds": 26.66,
+   "chunk": "ch1.mp3",
+   "seconds": 85.52,
+   "segments": 7
+  },
+  {
+   "chunk": "ch2.mp3",
+   "seconds": 84.54,
+   "segments": 9
+  },
+  {
+   "chunk": "ch3.mp3",
+   "seconds": 30.27,
    "segments": 4
+  },
+  {
+   "chunk": "ch4.mp3",
+   "seconds": 65.77,
+   "segments": 4
+  },
+  {
+   "chunk": "ch5.mp3",
+   "seconds": 43.45,
+   "segments": 4
+  },
+  {
+   "chunk": "ch6.mp3",
+   "seconds": 25.85,
+   "segments": 3
+  },
+  {
+   "chunk": "outro.mp3",
+   "seconds": 24.48,
+   "segments": 3
   }
  ],
  "qc": {
-  "score": 10.0,
-  "mean_wpm": 171.0,
-  "mean_sentence_pause": 0.52,
-  "mean_pitch_range_st": 9.98,
+  "score": 9.5,
+  "mean_wpm": 167.18,
+  "mean_sentence_pause": 0.49,
+  "mean_pitch_range_st": 10.3,
   "chunks": {
+   "ch1": {
+    "words": 240,
+    "seconds": 85.7,
+    "wpm": 168.0,
+    "wpm_sd": 21.1,
+    "sentence_pause_mean": 0.46,
+    "sentence_pause_sd": 0.11,
+    "comma_pause_mean": 0.16,
+    "rushed_sentence_joins": 0,
+    "dead_air": 0,
+    "odd_mid_pauses": 0,
+    "pitch_range_st": 9.17,
+    "pitch_sd_st": 3.0,
+    "lufs": -18.5,
+    "lra": 2.3,
+    "true_peak": -2.2,
+    "chars": 1370
+   },
+   "ch2": {
+    "words": 215,
+    "seconds": 84.8,
+    "wpm": 152.1,
+    "wpm_sd": 28.3,
+    "sentence_pause_mean": 0.52,
+    "sentence_pause_sd": 0.19,
+    "comma_pause_mean": 0.13,
+    "rushed_sentence_joins": 0,
+    "dead_air": 0,
+    "odd_mid_pauses": 1,
+    "pitch_range_st": 10.65,
+    "pitch_sd_st": 3.28,
+    "lufs": -18.6,
+    "lra": 2.2,
+    "true_peak": -2.2,
+    "chars": 1261
+   },
+   "ch3": {
+    "words": 87,
+    "seconds": 30.3,
+    "wpm": 172.5,
+    "wpm_sd": 21.0,
+    "sentence_pause_mean": 0.52,
+    "sentence_pause_sd": 0.13,
+    "comma_pause_mean": 0.23,
+    "rushed_sentence_joins": 0,
+    "dead_air": 0,
+    "odd_mid_pauses": 1,
+    "pitch_range_st": 9.3,
+    "pitch_sd_st": 3.08,
+    "lufs": -18.6,
+    "lra": 2.4,
+    "true_peak": -2.3,
+    "chars": 500
+   },
+   "ch4": {
+    "words": 177,
+    "seconds": 65.8,
+    "wpm": 161.3,
+    "wpm_sd": 21.6,
+    "sentence_pause_mean": 0.56,
+    "sentence_pause_sd": 0.16,
+    "comma_pause_mean": 0.12,
+    "rushed_sentence_joins": 0,
+    "dead_air": 0,
+    "odd_mid_pauses": 1,
+    "pitch_range_st": 10.34,
+    "pitch_sd_st": 3.14,
+    "lufs": -18.5,
+    "lra": 2.5,
+    "true_peak": -2.2,
+    "chars": 1072
+   },
+   "ch5": {
+    "words": 113,
+    "seconds": 43.5,
+    "wpm": 155.8,
+    "wpm_sd": 21.4,
+    "sentence_pause_mean": 0.49,
+    "sentence_pause_sd": 0.17,
+    "comma_pause_mean": 0.08,
+    "rushed_sentence_joins": 0,
+    "dead_air": 0,
+    "odd_mid_pauses": 0,
+    "pitch_range_st": 10.02,
+    "pitch_sd_st": 3.24,
+    "lufs": -18.4,
+    "lra": 2.1,
+    "true_peak": -2.2,
+    "chars": 666
+   },
+   "ch6": {
+    "words": 75,
+    "seconds": 26.0,
+    "wpm": 172.9,
+    "wpm_sd": 43.5,
+    "sentence_pause_mean": 0.46,
+    "sentence_pause_sd": 0.09,
+    "comma_pause_mean": 0.19,
+    "rushed_sentence_joins": 0,
+    "dead_air": 0,
+    "odd_mid_pauses": 0,
+    "pitch_range_st": 11.78,
+    "pitch_sd_st": 3.58,
+    "lufs": -18.6,
+    "lra": 2.2,
+    "true_peak": -2.2,
+    "chars": 413
+   },
    "hook": {
     "words": 76,
     "seconds": 26.7,
@@ -29,8 +167,28 @@
     "lra": 1.8,
     "true_peak": -2.2,
     "chars": 439
+   },
+   "outro": {
+    "words": 75,
+    "seconds": 24.5,
+    "wpm": 183.8,
+    "wpm_sd": 12.1,
+    "sentence_pause_mean": 0.41,
+    "sentence_pause_sd": 0.04,
+    "comma_pause_mean": 0.19,
+    "rushed_sentence_joins": 0,
+    "dead_air": 0,
+    "odd_mid_pauses": 0,
+    "pitch_range_st": 11.18,
+    "pitch_sd_st": 3.21,
+    "lufs": -18.4,
+    "lra": 1.9,
+    "true_peak": -2.2,
+    "chars": 416
    }
   },
-  "issues": []
+  "issues": [
+   "outro: fast (183.8 wpm)"
+  ]
  }
 }

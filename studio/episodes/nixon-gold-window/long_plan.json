@@ -1,0 +1,646 @@
+{
+ "size": "long",
+ "assets": "assets",
+ "chunks": [
+  "hook",
+  "ch1",
+  "ch2",
+  "ch3",
+  "ch4",
+  "ch5",
+  "ch6",
+  "outro"
+ ],
+ "shots": [
+  {
+   "chunk": "hook",
+   "cue": "On Friday the thirteenth",
+   "kind": "image",
+   "img": "nixon_campdavid.jpg",
+   "credit": "Photo: NARA (public domain)",
+   "focus": [
+    0.55,
+    0.3
+   ],
+   "label": "13 AUG 1971",
+   "headline": "CAMP DAVID"
+  },
+  {
+   "chunk": "hook",
+   "cue": "There were economists",
+   "kind": "image",
+   "img": "advisers.jpg",
+   "credit": "Photo: NARA (public domain)",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "headline": "THE ECONOMISTS",
+   "sub": "(Nixon with economic advisers, 1971-72)"
+  },
+  {
+   "chunk": "hook",
+   "cue": "There was no one",
+   "kind": "card",
+   "headline": "STATE|DEPARTMENT",
+   "strike": 1,
+   "sub": "not in the room"
+  },
+  {
+   "chunk": "hook",
+   "cue": "The national security adviser",
+   "kind": "image",
+   "img": "kissinger.jpg",
+   "credit": "Photo: NARA (public domain)",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "headline": "HENRY KISSINGER",
+   "sub": "did not know"
+  },
+  {
+   "chunk": "hook",
+   "cue": "Two days later",
+   "kind": "card",
+   "headline": "THE DOLLAR|LEAVES GOLD",
+   "sub": "15 August 1971"
+  },
+  {
+   "chunk": "hook",
+   "cue": "It still isn't",
+   "kind": "card",
+   "headline": "IT STILL ISN'T",
+   "color": [
+    214,
+    40,
+    40
+   ]
+  },
+  {
+   "chunk": "ch1",
+   "cue": "To see why",
+   "kind": "image",
+   "img": "bretton_woods.jpg",
+   "credit": "Photo: US Government (public domain)",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "chapter": "1 · THE PROMISE",
+   "headline": "BRETTON WOODS, 1944"
+  },
+  {
+   "chunk": "ch1",
+   "cue": "Other currencies were fixed",
+   "kind": "list",
+   "items": [
+    "CURRENCIES → DOLLAR",
+    "DOLLAR → GOLD"
+   ]
+  },
+  {
+   "chunk": "ch1",
+   "cue": "at thirty-five dollars an ounce",
+   "kind": "number",
+   "number": "$35",
+   "label_top": "1 OUNCE OF GOLD",
+   "strike": false
+  },
+  {
+   "chunk": "ch1",
+   "cue": "For foreign governments",
+   "kind": "image",
+   "img": "vault.jpg",
+   "credit": "Photo: Federal Reserve (public domain)",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "headline": "AS GOOD AS GOLD",
+   "sub": "swapped on request"
+  },
+  {
+   "chunk": "ch1",
+   "cue": "The arrangement had a flaw",
+   "kind": "card",
+   "headline": "THE FLAW",
+   "color": [
+    214,
+    40,
+    40
+   ]
+  },
+  {
+   "chunk": "ch1",
+   "cue": "By the 1960s",
+   "kind": "card",
+   "headline": "MORE DOLLARS|THAN GOLD",
+   "sub": "by the 1960s"
+  },
+  {
+   "chunk": "ch1",
+   "cue": "Economists have a name",
+   "kind": "card",
+   "headline": "THE TRIFFIN|DILEMMA",
+   "sub": "the reserve-currency trap"
+  },
+  {
+   "chunk": "ch1",
+   "cue": "The more it sends",
+   "kind": "card",
+   "headline": "MORE DOLLARS ABROAD|LESS TRUST AT HOME"
+  },
+  {
+   "chunk": "ch1",
+   "cue": "Kennedy tried",
+   "kind": "card",
+   "headline": "KENNEDY|JOHNSON",
+   "sub": "defending the dollar"
+  },
+  {
+   "chunk": "ch1",
+   "cue": "In the words of",
+   "kind": "quote",
+   "text": "Nothing worked.",
+   "who": "U.S. State Department, Office of the Historian"
+  },
+  {
+   "chunk": "ch1",
+   "cue": "Traders could see",
+   "kind": "card",
+   "headline": "THE RUNS|CAME CLOSER"
+  },
+  {
+   "chunk": "ch1",
+   "cue": "Most of history",
+   "kind": "card",
+   "label": "BEHIND THE EVENT",
+   "headline": "BEHIND|THE DOOR",
+   "sub": "subscribe for more"
+  },
+  {
+   "chunk": "ch2",
+   "cue": "By the summer of 1971",
+   "kind": "image",
+   "img": "connally.jpg",
+   "credit": "Photo: NARA (public domain)",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "chapter": "2 · THE TEXAN",
+   "headline": "JOHN CONNALLY",
+   "sub": "Treasury Secretary"
+  },
+  {
+   "chunk": "ch2",
+   "cue": "A former governor",
+   "kind": "card",
+   "headline": "TEXAS GOVERNOR|DEMOCRAT",
+   "sub": "in a Republican cabinet"
+  },
+  {
+   "chunk": "ch2",
+   "cue": "Nixon had his own",
+   "kind": "image",
+   "img": "nixon_phone.jpg",
+   "credit": "Photo: NARA (public domain)",
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "headline": "HIS OWN REASONS"
+  },
+  {
+   "chunk": "ch2",
+   "cue": "At home, unemployment",
+   "kind": "list",
+   "items": [
+    "UNEMPLOYMENT: 6%",
+    "PRICES: +5% A YEAR",
+    "ELECTION: 15 MONTHS AWAY"
+   ]
+  },
+  {
+   "chunk": "ch2",
+   "cue": "On the second of August",
+   "kind": "image",
+   "img": "connally.jpg",
+   "credit": "Photo: NARA (public domain)",
+   "focus": [
+    0.35,
+    0.45
+   ],
+   "zoom": 1.25,
+   "move": "out",
+   "label": "2 AUG 1971",
+   "headline": "ALMOST TWO HOURS"
+  },
+  {
+   "chunk": "ch2",
+   "cue": "The White House tapes",
+   "kind": "card",
+   "headline": "THE TAPES",
+   "sub": "White House recordings"
+  },
+  {
+   "chunk": "ch2",
+   "cue": "A freeze on wages",
+   "kind": "list",
+   "items": [
+    "WAGE & PRICE FREEZE",
+    "IMPORT TAX",
+    "END OF THE GOLD PROMISE"
+   ]
+  },
+  {
+   "chunk": "ch2",
+   "cue": "Nixon's chief of staff",
+   "kind": "quote",
+   "text": "huge economic breakthrough",
+   "who": "H. R. Haldeman, diary, 2 August 1971"
+  },
+  {
+   "chunk": "ch2",
+   "cue": "Not at Camp David",
+   "kind": "card",
+   "headline": "11 DAYS|BEFORE CAMP DAVID",
+   "color": [
+    214,
+    40,
+    40
+   ]
+  },
+  {
+   "chunk": "ch2",
+   "cue": "The budget director",
+   "kind": "image",
+   "img": "shultz.jpg",
+   "credit": "Photo: US Government (public domain)",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "headline": "GEORGE SHULTZ",
+   "sub": "budget director"
+  },
+  {
+   "chunk": "ch2",
+   "cue": "The gold decision needed",
+   "kind": "card",
+   "headline": "A WEAPON|BESIDE IT"
+  },
+  {
+   "chunk": "ch2",
+   "cue": "Make the move",
+   "kind": "card",
+   "headline": "MOVE FIRST.|NEGOTIATE LATER."
+  },
+  {
+   "chunk": "ch2",
+   "cue": "The Federal Reserve was",
+   "kind": "image",
+   "img": "burns.jpg",
+   "credit": "Photo: NARA (public domain)",
+   "focus": [
+    0.62,
+    0.4
+   ],
+   "headline": "THE FED",
+   "sub": "Arthur Burns, chairman (right)"
+  },
+  {
+   "chunk": "ch2",
+   "cue": "Arthur is very nervous",
+   "kind": "quote",
+   "text": "Arthur is very nervous about this.",
+   "who": "Nixon to Shultz, 11 August 1971"
+  },
+  {
+   "chunk": "ch3",
+   "cue": "Then the markets",
+   "kind": "card",
+   "chapter": "3 · THE RUN",
+   "headline": "A RUN ON|THE DOLLAR",
+   "sub": "second week of August"
+  },
+  {
+   "chunk": "ch3",
+   "cue": "On the twelfth",
+   "kind": "image",
+   "img": "nixon_phone.jpg",
+   "credit": "Photo: NARA (public domain)",
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "move": "out",
+   "label": "12 AUG 1971",
+   "headline": "A CALL FROM TEXAS"
+  },
+  {
+   "chunk": "ch3",
+   "cue": "His warning was",
+   "kind": "quote",
+   "text": "We are losing the initiative.",
+   "who": "John Connally to Nixon, 12 August 1971"
+  },
+  {
+   "chunk": "ch3",
+   "cue": "Nixon had been thinking",
+   "kind": "card",
+   "headline": "WAIT FOR|SEPTEMBER?"
+  },
+  {
+   "chunk": "ch3",
+   "cue": "Connally wanted everything",
+   "kind": "card",
+   "headline": "ALL AT ONCE"
+  },
+  {
+   "chunk": "ch3",
+   "cue": "So they went",
+   "kind": "image",
+   "img": "campdavid_lodge.jpg",
+   "credit": "Photo: NARA (public domain)",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "THE MOUNTAINS"
+  },
+  {
+   "chunk": "ch4",
+   "cue": "The meeting at Camp David",
+   "kind": "image",
+   "img": "nixon_campdavid.jpg",
+   "credit": "Photo: NARA (public domain)",
+   "focus": [
+    0.6,
+    0.35
+   ],
+   "zoom": 1.2,
+   "move": "out",
+   "chapter": "4 · CAMP DAVID",
+   "headline": "FRIDAY, 3:15 PM"
+  },
+  {
+   "chunk": "ch4",
+   "cue": "Connally, Burns, Shultz",
+   "kind": "list",
+   "items": [
+    "CONNALLY",
+    "BURNS",
+    "SHULTZ",
+    "VOLCKER",
+    "+ WHITE HOUSE STAFF"
+   ],
+   "last_red": false
+  },
+  {
+   "chunk": "ch4",
+   "cue": "There were no options",
+   "kind": "card",
+   "headline": "NO OPTIONS|PAPERS",
+   "color": [
+    214,
+    40,
+    40
+   ]
+  },
+  {
+   "chunk": "ch4",
+   "cue": "One of the economists",
+   "kind": "image",
+   "img": "stein.jpg",
+   "credit": "Photo: NARA (public domain)",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "headline": "HERBERT STEIN",
+   "sub": "confirmed it in 1998"
+  },
+  {
+   "chunk": "ch4",
+   "cue": "The decision was not",
+   "kind": "card",
+   "headline": "NOT WEIGHED.|PREPARED."
+  },
+  {
+   "chunk": "ch4",
+   "cue": "And the people whose",
+   "kind": "card",
+   "headline": "STATE DEPARTMENT|SECURITY COUNCIL",
+   "sub": "not represented"
+  },
+  {
+   "chunk": "ch4",
+   "cue": "Kissinger later wrote",
+   "kind": "image",
+   "img": "kissinger.jpg",
+   "credit": "Photo: US Government (public domain)",
+   "focus": [
+    0.5,
+    0.32
+   ],
+   "move": "out",
+   "headline": "NOT CONSULTED"
+  },
+  {
+   "chunk": "ch4",
+   "cue": "On Sunday night",
+   "kind": "image",
+   "img": "nixon.jpg",
+   "credit": "Photo: NARA (public domain)",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "label": "15 AUG 1971 · 9 PM",
+   "headline": "ON TELEVISION"
+  },
+  {
+   "chunk": "ch4",
+   "cue": "He had directed Connally",
+   "kind": "quote",
+   "text": "suspend temporarily the convertibility of the dollar into gold",
+   "who": "Richard Nixon, 15 August 1971"
+  },
+  {
+   "chunk": "ch4",
+   "cue": "He announced a ninety-day",
+   "kind": "list",
+   "items": [
+    "90-DAY WAGE & PRICE FREEZE",
+    "+10% TAX ON IMPORTS"
+   ]
+  },
+  {
+   "chunk": "ch4",
+   "cue": "He called it defending",
+   "kind": "quote",
+   "text": "against the speculators",
+   "who": "Nixon's framing"
+  },
+  {
+   "chunk": "ch5",
+   "cue": "At home, it was",
+   "kind": "card",
+   "chapter": "5 · THE BILL ABROAD",
+   "headline": "AT HOME:|A SUCCESS"
+  },
+  {
+   "chunk": "ch5",
+   "cue": "Abroad, it landed",
+   "kind": "card",
+   "headline": "ABROAD:|UNILATERALISM",
+   "color": [
+    214,
+    40,
+    40
+   ]
+  },
+  {
+   "chunk": "ch5",
+   "cue": "The import tax was never",
+   "kind": "card",
+   "headline": "PRESSURE",
+   "sub": "Germany · Japan · others"
+  },
+  {
+   "chunk": "ch5",
+   "cue": "It worked, for a while",
+   "kind": "card",
+   "headline": "DECEMBER 1971",
+   "sub": "new fixed rates, cheaper dollar"
+  },
+  {
+   "chunk": "ch5",
+   "cue": "Nixon called it",
+   "kind": "quote",
+   "text": "the most significant monetary agreement in the history of the world",
+   "who": "Richard Nixon, December 1971"
+  },
+  {
+   "chunk": "ch5",
+   "cue": "It lasted about",
+   "kind": "number",
+   "number": "15",
+   "label_top": "IT LASTED",
+   "sub": "MONTHS",
+   "strike": false
+  },
+  {
+   "chunk": "ch5",
+   "cue": "In February 1973",
+   "kind": "list",
+   "items": [
+    "FEB 1973: DEVALUED AGAIN",
+    "MAR 1973: EUROPE FLOATS",
+    "BRETTON WOODS: OVER"
+   ]
+  },
+  {
+   "chunk": "ch6",
+   "cue": "Was Nixon forced",
+   "kind": "split",
+   "chapter": "6 · STILL DISPUTED",
+   "sides": [
+    [
+     "FORCED?",
+     "by speculators and a run on the dollar"
+    ],
+    [
+     "CHOSEN?",
+     "for economic and political reasons at home"
+    ]
+   ]
+  },
+  {
+   "chunk": "ch6",
+   "cue": "The tapes add",
+   "kind": "card",
+   "headline": "THE PLAN|CAME FIRST"
+  },
+  {
+   "chunk": "ch6",
+   "cue": "The crisis decided",
+   "kind": "card",
+   "headline": "THE CRISIS|SET THE TIMING"
+  },
+  {
+   "chunk": "ch6",
+   "cue": "You may also have heard",
+   "kind": "card",
+   "headline": "A BRITISH|GOLD REQUEST?",
+   "sub": "not confirmed in the records we examined"
+  },
+  {
+   "chunk": "outro",
+   "cue": "Nixon said the suspension",
+   "kind": "image",
+   "img": "nixon.jpg",
+   "credit": "Photo: NARA (public domain)",
+   "focus": [
+    0.5,
+    0.28
+   ],
+   "zoom": 1.3,
+   "move": "out",
+   "headline": "“TEMPORARY”"
+  },
+  {
+   "chunk": "outro",
+   "cue": "It was never lifted",
+   "kind": "card",
+   "headline": "NEVER|LIFTED",
+   "color": [
+    214,
+    40,
+    40
+   ]
+  },
+  {
+   "chunk": "outro",
+   "cue": "Every dollar in your",
+   "kind": "number",
+   "number": "$1",
+   "label_top": "BACKED BY TRUST, NOT METAL",
+   "strike": false
+  },
+  {
+   "chunk": "outro",
+   "cue": "A decision that reshaped",
+   "kind": "image",
+   "img": "campdavid_lodge.jpg",
+   "credit": "Photo: NARA (public domain)",
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "move": "out",
+   "headline": "THE DIPLOMATS|WERE OUTSIDE"
+  },
+  {
+   "chunk": "outro",
+   "cue": "There is always a story",
+   "kind": "end",
+   "lines": [
+    "Subscribe for the next story",
+    "behind the event"
+   ]
+  }
+ ],
+ "chapter_bg": {
+  "hook": "campdavid_lodge.jpg",
+  "ch1": "bretton_woods.jpg",
+  "ch2": "connally.jpg",
+  "ch3": "nixon_phone.jpg",
+  "ch4": "nixon_campdavid.jpg",
+  "ch5": "advisers.jpg",
+  "ch6": "stein.jpg",
+  "outro": "vault.jpg"
+ }
+}
