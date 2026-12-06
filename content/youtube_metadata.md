@@ -193,3 +193,89 @@ Bu videoda "çok büyük, batmaz" inancının nasıl yıkıldığını anlatıyo
 - Kore Finansal Denetim Servisi açıklamaları
 
 #Daewoo #GüneyKore #Şirketİflası #EkonomiTarihi #İşDünyası #Belgesel #Asya
+
+---
+
+# Görsel kaynakçası (açıklamanın en altına eklenmeli — CC BY-SA lisans gereği)
+
+### 01_bolivya
+- Bolivia 500 Boliviano banknote. Series D, 1945. Obverse.png — Central Bank of Bolivia — Public domain
+- 45 - Víctor Paz Estenssoro (CROPPED1).jpg — Unknown authorUnknown author — Public domain
+- Jeffrey Sachs.jpg — Elekes Andor — CC BY-SA 4.0
+- Cerro Rico, Potosí, Bolivia.jpg — Jbmurray — CC BY-SA 4.0
+- Miners at Work Potosi (pixinn.net).jpg — Christophe Meneboeuf — CC BY-SA 2.5
+- In the coca region of the Yungas, Bolivia. (5665325660).jpg — Smithsonian Institution from United States — No restrictions
+- Pancarta en apoyo a ReEleccion de Evo Morales en La Paz - SEP 23, 2024.jpg — @EVOespueblo577 vía Youtube, Radio Kausachun Coca (Bolivia) — CC BY 3.0
+- Evo Morales Ayma (cropped).jpg — EneasMx — CC BY-SA 4.0
+- La Paz city with Illimani, Bolivia.jpg — Antonee Lens — CC BY 4.0
+
+### 02_gana
+- Kwame Nkrumah artworks at Kwame Nkrumah Mausoleum.jpg — Maame1Yaa — CC BY 4.0
+- Kaiser Aluminum warehouse at Chalmette Slip, Louisiana.jpg — Bruce McCrary for US National Park Service — Public domain
+- President John F. Kennedy Attends Arrival Ceremonies for Osagyefo Dr. Kwame Nkrumah, President of the Republic of Ghana (JFKWHP-KN-C17281).jpg — Robert LeRoy Knudsen — Public domain
+- Akosombo Dam.jpg — Phildawson — Public domain
+- Dodi Island Pier.jpg — Hiroo Yamagata — CC BY-SA 2.0
+- The President, Shri Pranab Mukherjee laying wreath at the statue of the First President of the Republic of Ghana, Mr. Kwame Nkrumah, at Kwame Nkrumah Mausoleum, in Accra, Ghana on June 13, 2016.jpg — President's Secretariat — GODL-India
+- Spillway of Akosombo dam.jpg — ZSM — CC BY-SA 3.0
+- Nana Konadu Agyeman-Rawlings & Jerry John Rawlings.jpg — U.S. Embassy Ghana — Public domain
+- Volta, Asuogyaman (P1090982).jpg — Matti Blume — CC BY-SA 4.0
+
+### 03_cfa
+- Car rapide à Dakar 1994.jpg — Caro Sebaibi — CC BY-SA 4.0
+- Mille francs CFA 2.jpg — Nicholas Gemini — CC BY-SA 3.0
+- Cocoa beans in Soubré.jpg — Milequem Diarassouba — CC BY-SA 4.0
+- President Ronald Reagan Nancy Reagan Felix Houphouet-Boigny and Mrs. Felix Houphouet-Boigny Arriving at a State Dinner in Honor of President Felix Houphouet-Boigny of Ivory Coast - DPLA - 20c34f7ce0830382fb3f496a2d712411.jpg — President (1981-1989 : Reagan). White House Photographic Office. 1981-1989 — Public domain
+- Édouard Balladur - 1993.jpg — European Communities, 1993 / EC - Audiovisual Service — CC BY 4.0
+- SN-dakar-marche-kermel-9.jpg — Balou46 — CC BY-SA 4.0
+- Plateau 2010, Abidjan.jpg — RyansWorld — CC BY-SA 3.0
+- BCEAO tower Cotonou, Benin1.jpg — Adoscam — CC BY-SA 4.0
+
+### 04_suudi
+- Saudi Aramco oil pipe lines,Jubail - panoramio.jpg — Suresh Babunair — CC BY 3.0
+- Wien - OPEC-Zentrale, Portal.JPG — C.Stadler/Bwag — CC BY-SA 4.0
+- 38- King Fahd and King Salman (My Trip To Al-Jenadriyah 32).jpg — Qrmoo3 — CC BY-SA 4.0
+- Ras Tanura refinary 01.jpg — Arabian American Oil Co. (Aramco) — Public domain
+- Oil well pump jack, NE Colo (7632673158).jpg — Greg Goebel from Loveland CO, USA — CC BY-SA 2.0
+- Moscow March 1986 --011.jpg — Zinneke — CC BY-SA 3.0
+- Wien - OPEC-Zentrale, Portal.JPG — C.Stadler/Bwag — CC BY-SA 4.0
+- Riyadh Skyline.jpg — B.alotaby — CC BY-SA 4.0
+
+### 05_malezya
+- Bursa Malaysia.JPG — Travelpleb — CC0
+- Mahathir Mohamad launches official new Putrajaya sign (cropped).jpg — Perbadanan Putrajaya — CC BY 3.0
+- Anwar Ibrahim, Deputy Prime Minister, Malaysia (1993-98) (14452317635).jpg — Chatham House, London — CC BY 2.0
+- 2016 Kuala Lumpur, Dataran Merdeka (02).jpg — Marcin Konsek — CC BY-SA 4.0
+- Rm100-original.jpg — Apitheart — CC0
+- Anwar Cohen 980416.jpg — DoD photo by Helene C. Stikkel — Public domain
+- Petronas Towers at Night - from the base upwards.jpg — Dcubillas — CC BY-SA 3.0
+- Putrajaya Malaysia Seri-Gemilang-Bridge-02.jpg — CEphoto, Uwe Aranas — CC BY-SA 3.0
+
+### 06_meksika
+- Mexicanoil19652012.png — No machine-readable author provided. Zandcee assumed (based on copyright claims). — CC BY-SA 4.0
+- Nieuwe Mexicaanse president Jose Lopez Portillo kop, Bestanddeelnr 928-6738.jpg — Anefo — CC0
+- Portrait of Paul A. Volcker by Luis Alvarez Roure.jpg — Alvarezroure — CC BY-SA 3.0
+- Jesús Silva-Herzog Márquez.jpg — Tania Victoria / Secretaría Cultura CDMX — CC BY-SA 2.0
+- New York Stock Exchange building, 20231002 171816.jpg — Jakub Hałun — CC BY 4.0
+- Palacio Legislativo de San Lázaro obtenido con dron 01.jpg — ProtoplasmaKid — CC BY-SA 4.0
+- Mexico city i980s photographer.jpg — Christopher Flach — CC BY-SA 4.0
+- Monumental Flag, Zocalo, Mexico 20250907 p1.jpg — Cvmontuy — CC BY 4.0
+
+### 07_tsmc
+- Morris Chang 2021APEC.jpg — 總統府 — CC BY 2.0
+- Kwoh-ting Li's Residence 20170131.jpg — Solomon203 — CC BY-SA 4.0
+- A semiconductor wafer being removed from processing equipment.jpg — YouTube — Purdue Engineering — CC BY 4.0
+- Integrated sound chip and digital audio pin header in comparison to M3 screw head.jpg — Tobias "ToMar" Maier — CC BY-SA 3.0
+- Hsinchu Science and Industrial Park Administration 20101017.jpg — Peellden — CC BY-SA 4.0
+- TSMC Fab 18 May 2025.jpg — 4300streetcar — CC BY 4.0
+- Taipei Taiwan Taipei-101-Tower-01.jpg — CEphoto, Uwe Aranas — CC BY-SA 3.0
+- STS066-89-69 - Image of Taiwan Northern Half.jpg — Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center — Public domain
+
+### 08_daewoo
+- Bupyeong-gu Incheon Korea.jpg — Jjw — CC BY-SA 3.0
+- Global Santa Fe Rig 140.jpg — ST33VO — CC BY 2.0
+- Daewoo-atc-olsovec.jpg — LordMMX — CC BY-SA 4.0
+- Early 1990s Olympicdaero Haengju Bridge sign.jpg — Rokbtm1234 — CC BY-SA 4.0
+- Kim Dae-jung Memorium.jpg — raYmon — CC BY 2.0
+- KOCIS 2011 Seoul Motor Show (5817576242).jpg — Korea.net / Korean Culture and Information Service — CC BY-SA 2.0
+- Incheon airport arrivals queue.jpg — Sgroey — CC BY-SA 4.0
+- Seoul Skyline Night 2018.jpg — mauveine.kim — CC0

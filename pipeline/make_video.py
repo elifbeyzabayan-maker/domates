@@ -154,7 +154,7 @@ def preview(script_path):
 
 
 def thumbnail(spec, out, work):
-    th = spec["thumb_text"].replace(":", "\\:").replace("'", "\u2019")
+    th = spec["thumb_text"].replace(":","\\:").replace("'", "\u2019")
     kk = spec["kicker"].replace(":", "\\:").replace("'", "\u2019")
     bold = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
     fs = min(100, int(1180 / (len(spec["thumb_text"]) * 0.66)))
@@ -165,7 +165,7 @@ def thumbnail(spec, out, work):
          "eq=saturation=1.25:contrast=1.2:brightness=-0.05,vignette=PI/4,"
          "drawbox=x=0:y=ih*0.66:w=iw:h=ih*0.34:color=black@0.7:t=fill,"
          f"drawtext=fontfile={bold}:fontsize={fs}:fontcolor=0xFFD400:borderw=6:bordercolor=black:"
-         f"text='{th}':x=(w-text_w)/2:y=h*0.68,"
+         f"expansion=none:text='{th}':x=(w-text_w)/2:y=h*0.68,"
          f"drawtext=fontfile={bold}:fontsize={ks}:fontcolor=white:borderw=4:bordercolor=black:"
          f"text='{kk}':x=(w-text_w)/2:y=h*0.885",
          "-frames:v", "1", "-q:v", "2", str(out / "thumbnail.jpg")])
