@@ -54,7 +54,18 @@ def loudness(path: str) -> dict:
 def analyse_chunk(mp3: str, js: str) -> dict:
     al = json.load(open(js))["alignment"]; w = words_from_alignment(al)
     text = "".join(al["characters"])
-    gaps = [(w[i][0], round(w[i + 1][1] - w[i][2], 2)) for i in range(len(w) - 1)]
+    # Pauses are measured in the audio itself (longest silent run between two word onsets): some models'
+    # alignments stretch a word's end time across the following pause, which made real pauses look like 0 s.
+    x = decode_mono(mp3); fr = 320
+    db = 20 * np.log10(np.array([np.sqrt(np.mean(x[i:i + fr] ** 2)) + 1e-9 for i in range(0, max(1, len(x) - fr), fr)]))
+    silent = db < db.max() - 38
+
+    def gap(a: float, b: float) -> float:
+        best = run = 0
+        for v in silent[int(a / 0.02):int(b / 0.02)]:
+            run = run + 1 if v else 0; best = max(best, run)
+        return round(best * 0.02, 2)
+    gaps = [(w[i][0], gap(w[i][1], w[i + 1][1])) for i in range(len(w) - 1)]
     sent_gaps = [g for word, g in gaps if re.search(r"[.!?…]$", word)]
     comma_gaps = [g for word, g in gaps if re.search(r"[,;:—–]$", word)]
     mid_gaps = [g for word, g in gaps if not re.search(r"[.!?…,;:—–]$", word)]

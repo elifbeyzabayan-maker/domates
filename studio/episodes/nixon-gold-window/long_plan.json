@@ -173,7 +173,7 @@
   },
   {
    "chunk": "ch1",
-   "cue": "Most of history",
+   "cue": "If you want more",
    "kind": "card",
    "label": "BEHIND THE EVENT",
    "headline": "BEHIND|THE DOOR",
@@ -571,13 +571,6 @@
    "headline": "THE CRISIS|SET THE TIMING"
   },
   {
-   "chunk": "ch6",
-   "cue": "You may also have heard",
-   "kind": "card",
-   "headline": "A BRITISH|GOLD REQUEST?",
-   "sub": "not confirmed in the records we examined"
-  },
-  {
    "chunk": "outro",
    "cue": "Nixon said the suspension",
    "kind": "image",
@@ -625,7 +618,7 @@
   },
   {
    "chunk": "outro",
-   "cue": "There is always a story",
+   "cue": "Subscribe to Behind",
    "kind": "end",
    "lines": [
     "Subscribe for the next story",

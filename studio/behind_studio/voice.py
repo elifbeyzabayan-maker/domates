@@ -221,6 +221,32 @@ def legacy_chunk(text: str, out_mp3: str, out_json: str) -> dict:
     return dict(chunk=os.path.basename(out_mp3), fallback=True)
 
 
+def narrate_raw(script_md: str, out_dir: str, profile: str = "behind_v4_raw", only: list[str] | None = None) -> list[dict]:
+    """One request per chunk, the model's own rhythm: no inserted pauses, no stitching of paragraphs, no gap repair.
+    Neighbouring chunks are sent as previous/next text so intonation carries across. Loudness is normalised only."""
+    prof = load_profile(profile); lex = load_lexicon(); chunks = chunk_paragraphs(script_md); order = list(chunks)
+    ids = [c for c in order if not only or c in only]
+    text = {c: " ".join(p for p, _ in chunks[c]) for c in order}
+    need = sum(len(respell(text[c], lex)[0]) for c in ids); left = remaining_characters()
+    if left is not None and need > left:
+        raise RuntimeError(f"ElevenLabs budget guard: need {need} chars, {left} left. Nothing generated.")
+    os.makedirs(out_dir, exist_ok=True); report = []
+    for cid in ids:
+        k = order.index(cid); spoken, spans = respell(text[cid], lex)
+        prev = respell(text[order[k - 1]], lex)[0] if k else ""; nxt = respell(text[order[k + 1]], lex)[0] if k + 1 < len(order) else ""
+        try:
+            audio, al = tts_with_timestamps(spoken, prof["voice_id"], prof["model"], prof.get("settings"), prev, nxt, prof.get("stitching", True))
+        except Exception as e:  # noqa: BLE001  some models reject previous/next text: retry once without
+            if "400" not in str(e) and "422" not in str(e): raise
+            audio, al = tts_with_timestamps(spoken, prof["voice_id"], prof["model"], prof.get("settings"), stitching=False)
+        raw = os.path.join(out_dir, cid + ".raw.mp3"); open(raw, "wb").write(audio)
+        mp3 = os.path.join(out_dir, cid + ".mp3")
+        _ff("-i", raw, "-af", f"loudnorm=I={prof.get('lufs', -18)}:TP=-1.5:LRA=11", "-ar", "44100", "-b:a", "192k", mp3); os.remove(raw)
+        json.dump({"alignment": unmap_alignment(text[cid], al, spans), "profile": profile}, open(os.path.join(out_dir, cid + ".json"), "w"))
+        report.append(dict(chunk=cid, seconds=round(al["character_end_times_seconds"][-1], 2), chars=len(spoken)))
+    return report
+
+
 def narrate(script_md: str, out_dir: str, profile: str = "behind_v2", only: list[str] | None = None,
             reserve: int | None = None) -> list[dict]:
     prof = load_profile(profile); prof["name"] = profile

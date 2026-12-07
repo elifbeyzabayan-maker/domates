@@ -46,3 +46,12 @@ The automatic check (speech-to-text round trip) is wired in `voice_qc.stt_roundt
 ## Budget
 Starter plan: 40,000 characters a month. A 9-minute episode is about 6,500–7,500 characters. The A/B test used about 1,050; the Nixon hook used about 450.
 Cached requests cost nothing (`~/.cache/behind_tts`). Never regenerate a whole episode to fix one chunk.
+
+## Update 7 Dec 2026: raw v4 profile (active)
+After the first full episode, the editor judged the `behind_v2` narration artificial. A listening test of six versions of the same
+paragraph (`episodes/nixon-gold-window/voice_test/`) chose **D: George on `eleven_v4`, model default settings**.
+- Profile `behind_v4_raw` (`voice.narrate_raw`, default in the CLI): one request per chunk with previous/next text for intonation,
+  no inserted pauses, no gap repair, `//` beats ignored; loudness normalised only.
+- `behind_v2` is retired: its fixed pauses made the rhythm mechanical.
+- voice QC now measures pauses from the audio, because v4 alignments stretch word end times across pauses (start times are accurate,
+  so captions stay in sync).

@@ -87,9 +87,10 @@ def cmd_cta(slug, mechanism):
     print(json.dumps(out, indent=1)); return out
 
 
-def cmd_voice(slug, profile="behind_v2", only=None, into=None):
+def cmd_voice(slug, profile="behind_v4_raw", only=None, into=None):
     md = open(ep(slug, "script.md")).read(); out = ep(slug, "audio")
-    rep = voice.narrate(md, out, profile, only)
+    fn = voice.narrate_raw if voice.load_profile(profile).get("mode") == "raw" else voice.narrate
+    rep = fn(md, out, profile, only)
     q = voice_qc.evaluate(out); _save(slug, "voice.json", dict(generation=rep, qc=q))
     print(json.dumps(dict(generation=rep, score=q["score"], issues=q["issues"]), indent=1))
     if into:
@@ -233,7 +234,7 @@ def main(argv):
     elif c == "research": cmd_research(a[0])
     elif c == "lint": cmd_lint(a[0])
     elif c == "cta": cmd_cta(a[0], a[1])
-    elif c == "voice": cmd_voice(a[0], opt("--profile", "behind_v2"), (opt("--only") or "").split(",") if opt("--only") else None, opt("--into"))
+    elif c == "voice": cmd_voice(a[0], opt("--profile", "behind_v4_raw"), (opt("--only") or "").split(",") if opt("--only") else None, opt("--into"))
     elif c == "voice-qc": print(json.dumps(voice_qc.evaluate(a[0]), indent=1))
     elif c == "thumbnail": cmd_thumbnail(a[0], opt("--legacy"))
     elif c == "brand": cmd_brand(a[0], a[1], a[2])
