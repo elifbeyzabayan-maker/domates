@@ -98,6 +98,24 @@
       "depicts": "Music recording: Dvořák: String Quartet No. 12 \"American\", II. Lento",
       "attribution": "Dvořák: String Quartet No. 12 \"American\", II. Lento — Musopen, public domain",
       "notes": "Musopen DVD, Public Domain Mark 1.0"
+    },
+    {
+      "file": "assets/images/newark-1758-thumb.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn91064011/1910-05-18/ed-1/?sp=1",
+      "author": "Newark Evening Star and Newark Advertiser (N.J.) (newspaper)",
+      "license": "public-domain",
+      "depicts": "Crop of the Newark Evening Star May 18, 1910 front-page cartoon, 1758 panel (people fleeing the comet), for thumbnail",
+      "attribution": "Newark Evening Star and Newark Advertiser (N.J.), May 18, 1910, page 1 — Library of Congress, Chronicling America",
+      "notes": "kapak için kırpıldı: loc-newark-1910-05-18.jpg"
+    },
+    {
+      "file": "assets/images/newark-homicide-thumb.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn91064011/1910-05-20/ed-1/?sp=14",
+      "author": "Newark Evening Star and Newark Advertiser (N.J.) (newspaper)",
+      "license": "public-domain",
+      "depicts": "Crop of the Newark Evening Star May 20, 1910 p.14 editorial \"How the Comet Revealed a Homicide\", headline highlighted, for thumbnail",
+      "attribution": "Newark Evening Star and Newark Advertiser (N.J.), May 20, 1910, page 14 — Library of Congress, Chronicling America",
+      "notes": "kapak için kırpıldı: loc-newark-1910-05-20.jpg"
     }
   ]
 }
