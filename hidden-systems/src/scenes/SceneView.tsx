@@ -37,9 +37,9 @@ export const SceneView: React.FC<{
   const cues = useMemo(
     () =>
       scene.narration && look?.captions !== 'off'
-        ? captionCues(scene.narration, speechSeconds, layout === 'main' ? MAIN_CAPTION_CHARS : SHORT_CAPTION_CHARS)
+        ? captionCues(scene.narration, speechSeconds, layout === 'main' ? MAIN_CAPTION_CHARS : SHORT_CAPTION_CHARS, audio?.words)
         : [],
-    [scene.narration, speechSeconds, layout, look?.captions],
+    [scene.narration, speechSeconds, layout, look?.captions, audio?.words],
   );
 
   const opacity = look?.transition === 'cut' ? 1 : interpolate(

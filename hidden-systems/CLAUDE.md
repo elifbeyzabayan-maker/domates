@@ -43,7 +43,19 @@ Belgesel tarzı YouTube kanalı için Remotion + TypeScript video üretim hattı
   kullanacaksan oraya ekle; yoksa tarayıcı yedek yazı tipine düşer.
 - Altyazılar varsayılan altta; Shorts'ta alttaki %20 YouTube arayüzü için boş bırakılır (`Captions.tsx`).
 
+## Yeni stil özellikleri (Aralık 2026)
+- `visual.kind: "document"`: gazete/belge sayfası; kamera `from`→`to` bölgesine kayar, `highlights` satırları vurgulanır.
+  Chronicling America sayfaları için koordinatlar ALTO XML'den çıkarılır (`docs/kanal-stratejisi.md`, `docs/ses-dogallik.md`).
+- `scenario.look`: `grade` (sepia/cool), `transition` (cut = kararma yok), `captions` (off = ana videoda gömülü altyazı yok;
+  Shorts'ta her zaman açık).
+- `sound.musicFile` (+ `musicStartSeconds`, `muteMusicScenes`, `voiceFx: "natural"`); müzik dosyaları manifestte lisanslı
+  kayıtlı olmalı (Musopen kamu malı kayıtları). `projects/*/assets/music/` git'e eklenmez.
+- Harita: `theme: "paper"` (açık, eski kâğıt görünümü).
+- ElevenLabs sesi `with-timestamps` ile üretilir; kelime zamanları `audio/manifest.json` → `words`. Altyazı bu zamanlara oturur,
+  Shorts'ta o an söylenen kelime sarı vurgulanır.
+- Telif: Chronicling America'dan yalnızca 1930 ve öncesi gazeteler.
+
 ## Bilinen sınırlamalar
-- Altyazı zamanlaması kelime düzeyinde hizalanmış değil; cümle/parça bazında, karakter sayısıyla orantılı.
+- Kelime zamanı olmayan eski sesler için altyazı cümle/parça bazında, karakter sayısıyla orantılı dağıtılır.
 - Fish Audio istek formatı (`cli/lib/fish-audio.ts`) resmi dokümana karşı henüz doğrulanmadı;
   ilk gerçek API çağrısında kontrol et. Model/adres `.env` ile ayarlanabilir.

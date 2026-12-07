@@ -59,6 +59,7 @@ export const voice = async (slug: string, opts: {force?: boolean; dryRun?: boole
     }
     log.info(`  ${scene.id}: üretiliyor (${text.length} karakter)…`);
     let audio: Buffer;
+    let words: {w: string; s: number; e: number}[] | undefined;
     if (settings.provider === 'espeak') {
       audio = synthesizeEspeak(text, settings.voiceId, settings.speed);
     } else if (settings.provider === 'elevenlabs') {
@@ -74,6 +75,7 @@ export const voice = async (slug: string, opts: {force?: boolean; dryRun?: boole
         nextText: narrated[i + 1]?.narration,
       });
       audio = r.audio;
+      words = r.words;
       creditsUsed += r.characterCost ?? text.length;
     } else {
       audio = await synthesize({text, referenceId: settings.voiceId, speed: settings.speed});
@@ -84,6 +86,7 @@ export const voice = async (slug: string, opts: {force?: boolean; dryRun?: boole
       hash,
       durationInSeconds: Number(audioDuration(abs).toFixed(3)),
       createdAt: new Date().toISOString(),
+      ...(words?.length ? {words} : {}),
     };
     // Her sahneden sonra yaz: yarıda kesilirse üretilenler kaybolmaz
     writeJson(p.paths.audioManifest, p.audio);

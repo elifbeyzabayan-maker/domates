@@ -8,7 +8,7 @@ export const mainCues = (timeline: TimelineItem[]): Cue[] =>
   timeline.flatMap((item) => {
     if (!item.scene.narration) return [];
     const offset = item.from / FPS;
-    return captionCues(item.scene.narration, item.speechSeconds, MAIN_CAPTION_CHARS).map((c) => ({
+    return captionCues(item.scene.narration, item.speechSeconds, MAIN_CAPTION_CHARS, item.audio?.words).map((c) => ({
       text: c.text,
       start: c.start + offset,
       end: c.end + offset,
@@ -26,7 +26,7 @@ export const shortCues = (timeline: ShortTimelineItem[]): Cue[] =>
     const segStart = item.from / FPS;
     const segEnd = (item.from + item.durationInFrames) / FPS;
     const shift = segStart - item.trimStartFrames / FPS;
-    return captionCues(item.scene.narration, item.speechSeconds, SHORT_CAPTION_CHARS)
+    return captionCues(item.scene.narration, item.speechSeconds, SHORT_CAPTION_CHARS, item.audio?.words)
       .map((c) => ({text: c.text, start: Math.max(segStart, c.start + shift), end: Math.min(segEnd, c.end + shift)}))
       .filter((c) => c.end - c.start > 0.05);
   });

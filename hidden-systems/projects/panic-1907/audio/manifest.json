@@ -10,8 +10,65 @@
     "c02": {
       "file": "audio/c02.mp3",
       "hash": "d187f3bbc2c2860cec3d53c53eda78b0e3f4e168b4d8a4bd6cbe2432744e7ba5",
-      "durationInSeconds": 4.911,
-      "createdAt": "2026-12-06T09:08:58.108Z"
+      "durationInSeconds": 4.754,
+      "createdAt": "2026-12-07T21:04:53.029Z",
+      "words": [
+        {
+          "w": "In",
+          "s": 0,
+          "e": 0.08
+        },
+        {
+          "w": "about",
+          "s": 0.24,
+          "e": 0.4
+        },
+        {
+          "w": "three",
+          "s": 0.56,
+          "e": 0.72
+        },
+        {
+          "w": "hours,",
+          "s": 0.8,
+          "e": 1.6
+        },
+        {
+          "w": "depositors",
+          "s": 1.76,
+          "e": 2.16
+        },
+        {
+          "w": "pull",
+          "s": 2.24,
+          "e": 2.32
+        },
+        {
+          "w": "out",
+          "s": 2.4,
+          "e": 2.56
+        },
+        {
+          "w": "roughly",
+          "s": 2.68,
+          "e": 3.04
+        },
+        {
+          "w": "eight",
+          "s": 3.12,
+          "e": 3.28
+        },
+        {
+          "w": "million",
+          "s": 3.36,
+          "e": 3.68
+        },
+        {
+          "w": "dollars.",
+          "s": 3.8,
+          "e": 4.8
+        }
+      ]
     },
     "c03": {
       "file": "audio/c03.mp3",

@@ -9,6 +9,8 @@ export const audioEntrySchema = z.object({
   hash: z.string(),
   durationInSeconds: z.number().positive(),
   createdAt: z.string(),
+  /** Kelime zamanları (sahne sesine göre saniye). ElevenLabs with-timestamps ile gelir; yoksa altyazı orantılı dağıtılır. */
+  words: z.array(z.object({w: z.string(), s: z.number(), e: z.number()})).optional(),
 });
 
 export const audioManifestSchema = z.object({
@@ -16,6 +18,7 @@ export const audioManifestSchema = z.object({
   scenes: z.record(z.string(), audioEntrySchema),
 });
 
+export type WordTiming = {w: string; s: number; e: number};
 export type AudioEntry = z.infer<typeof audioEntrySchema>;
 export type AudioManifest = z.infer<typeof audioManifestSchema>;
 

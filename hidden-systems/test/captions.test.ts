@@ -26,3 +26,27 @@ test('zamanlama konuşma süresini tam kaplar ve sıralıdır', () => {
 test('SRT biçimi', () => {
   assert.equal(toSrt([{text: 'Merhaba', start: 1.5, end: 62.25}]), '1\n00:00:01,500 --> 00:01:02,250\nMerhaba\n');
 });
+
+test('kelime zamanları varsa altyazı parçaları gerçek zamanlara oturur', () => {
+  const text = 'Birinci cümle burada. İkinci cümle geliyor.';
+  const words = [
+    {w: 'Birinci', s: 0.1, e: 0.5},
+    {w: 'cümle', s: 0.6, e: 0.9},
+    {w: 'burada.', s: 1.0, e: 1.4},
+    {w: 'İkinci', s: 2.5, e: 2.9},
+    {w: 'cümle', s: 3.0, e: 3.3},
+    {w: 'geliyor.', s: 3.4, e: 3.9},
+  ];
+  const cues = captionCues(text, 4, MAIN_CAPTION_CHARS, words);
+  assert.equal(cues.length, 2);
+  assert.equal(cues[1].start, 2.5);
+  // ilk parçadan sonra uzun boşluk var: kısa süre sonra kapanır, ikinci parçanın başına uzanmaz
+  assert.ok(cues[0].end < 2.0);
+});
+
+test('kelime sayısı uyuşmazsa orantılı dağıtıma döner', () => {
+  const cues = captionCues('Bir iki üç.', 3, MAIN_CAPTION_CHARS, [{w: 'Bir', s: 0, e: 1}]);
+  assert.equal(cues.length, 1);
+  assert.equal(cues[0].start, 0);
+  assert.equal(cues[0].end, 3);
+});

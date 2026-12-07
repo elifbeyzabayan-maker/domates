@@ -212,6 +212,11 @@ export const soundSchema = z.object({
   musicFile: z.string().optional(),
   /** Müzik dosyasının kaçıncı saniyesinden başlansın */
   musicStartSeconds: z.number().min(0).optional(),
+  /**
+   * Anlatım sesine uygulanan işleme: natural = hafif EQ (200 Hz sıcaklık, 3 kHz kesim), "s" yumuşatma,
+   * 3:1 sıkıştırma ve çok kısa oda yankısı. Yapay zekâ sesinin "kuru" tınısını azaltır. Varsayılan: none.
+   */
+  voiceFx: z.enum(['none', 'natural']).optional(),
   /** Bu sahneler boyunca müzik tamamen susar (bilinçli sessizlik anı) */
   muteMusicScenes: z.array(z.string()).optional(),
 });

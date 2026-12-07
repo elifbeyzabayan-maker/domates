@@ -53,7 +53,14 @@ export const Captions: React.FC<{
           maxWidth: '92%',
         }}
       >
-        {cue.text}
+        {size === 'large' && cue.words?.length
+          ? cue.words.map((w, i) => (
+              <span key={i} style={{color: t >= w.s && t < (cue.words![i + 1]?.s ?? cue.end) ? '#ffd23f' : undefined}}>
+                {w.w}
+                {i < cue.words!.length - 1 ? ' ' : ''}
+              </span>
+            ))
+          : cue.text}
       </div>
     </AbsoluteFill>
   );

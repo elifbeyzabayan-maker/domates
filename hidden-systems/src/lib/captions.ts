@@ -2,11 +2,13 @@
  * Altyazı üretimi. Remotion (ekrandaki altyazı) ve CLI (.srt + kalite kontrol)
  * aynı fonksiyonu kullanır; böylece ekrandaki metin ile .srt birebir aynıdır.
  *
- * Zamanlama kelime düzeyinde hizalanmış değildir: anlatım cümle/parça olarak bölünür
- * ve konuşma süresine karakter sayısıyla orantılı dağıtılır.
+ * Kelime zamanları (ElevenLabs hizalaması) varsa her parça gerçek kelime zamanlarına oturur;
+ * yoksa konuşma süresine karakter sayısıyla orantılı dağıtılır.
  */
+import type {WordTiming} from '../schema/audio';
 
-export type Cue = {text: string; start: number; end: number};
+/** words: o parçadaki kelimelerin zamanları (varsa; ekranda o an söylenen kelime vurgulanır) */
+export type Cue = {text: string; start: number; end: number; words?: WordTiming[]};
 
 export const MAIN_CAPTION_CHARS = 64;
 export const SHORT_CAPTION_CHARS = 24;
@@ -50,8 +52,28 @@ export const splitCaptionText = (text: string, maxChars: number): string[] => {
 };
 
 /** Sahne başına göre (saniye) altyazı parçaları */
-export const captionCues = (text: string, speechSeconds: number, maxChars: number): Cue[] => {
+export const captionCues = (text: string, speechSeconds: number, maxChars: number, words?: WordTiming[]): Cue[] => {
   const parts = splitCaptionText(text, maxChars);
+  // Kelime zamanları metindeki kelimelerle aynı sayıdaysa onları kullan
+  const tokens = parts.reduce((n, p) => n + p.split(/\s+/).filter(Boolean).length, 0);
+  if (words && words.length === tokens) {
+    let k = 0;
+    return parts.map((p, i) => {
+      const n = p.split(/\s+/).filter(Boolean).length;
+      const first = words[k];
+      const last = words[k + n - 1];
+      k += n;
+      const next = words[k];
+      // bir sonraki parçaya kadar ekranda kalsın (boşluk kısa ise)
+      const end = next && next.s - last.e < 0.6 ? next.s : last.e + 0.25;
+      return {
+        text: p,
+        start: i === 0 ? Math.min(first.s, 0.05) : first.s,
+        end: Math.min(end, Math.max(speechSeconds, last.e + 0.25)),
+        words: words.slice(k - n, k),
+      };
+    });
+  }
   const total = parts.reduce((s, p) => s + p.length, 0) || 1;
   let t = 0;
   return parts.map((p) => {

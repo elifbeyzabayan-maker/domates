@@ -38,10 +38,15 @@ type Job = {input: string; output: string; events: SfxEvent[]; duration: number;
 
 type MusicFile = {path: string; start: number} | undefined;
 
-const masterOne = (job: Job, music: 'documentary' | 'curious' | 'none', musicLevelDb: number, sfxOn: boolean, tmp: string, file?: MusicFile) => {
+/** Anlatım sesine hafif "doğal" işleme (bkz. docs/ses-dogallik.md) */
+export const VOICE_FX_NATURAL =
+  'highpass=f=70,equalizer=f=220:t=q:w=1:g=1.5,equalizer=f=3200:t=q:w=1.2:g=-1.5,deesser=i=0.4:m=0.5:f=0.5,' +
+  'acompressor=threshold=-20dB:ratio=3:attack=8:release=160:makeup=2,aecho=0.9:0.45:22|41:0.10|0.06';
+
+const masterOne = (job: Job, music: 'documentary' | 'curious' | 'none', musicLevelDb: number, sfxOn: boolean, tmp: string, file?: MusicFile, voiceFx?: string) => {
   const voiceLufs = lufsOf(['-i', job.input]);
   const inputs: string[] = ['-i', job.input];
-  const chains: string[] = ['[0:a]aformat=sample_fmts=fltp:sample_rates=44100:channel_layouts=stereo,asplit=2[voice][sc]'];
+  const chains: string[] = [`[0:a]aformat=sample_fmts=fltp:sample_rates=44100:channel_layouts=stereo,${voiceFx ? voiceFx + ',' : ''}asplit=2[voice][sc]`];
   const mixLabels = ['[voice]'];
   let idx = 1;
 
@@ -156,6 +161,7 @@ export const master = (slug: string, opts: {only?: string}) => {
     `Master: ${jobs.length} video · müzik ${file ? sound.musicFile : sound.music} (${musicLevel} dB) · efektler ${sound.sfx ? 'açık' : 'kapalı'}`,
   );
   let ok = true;
-  for (const j of jobs) ok = masterOne(j, sound.music, musicLevel, sound.sfx, tmp, file) && ok;
+  const fx = sound.voiceFx === 'natural' ? VOICE_FX_NATURAL : undefined;
+  for (const j of jobs) ok = masterOne(j, sound.music, musicLevel, sound.sfx, tmp, file, fx) && ok;
   return ok;
 };
