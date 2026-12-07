@@ -1,0 +1,116 @@
+{
+  "claims": [
+    {
+      "id": "c-wilmington-safe",
+      "text": "On April 15, 1912 the Evening Journal of Wilmington reported, citing the White Star Line, that the Titanic was afloat with her engines working, heading toward Halifax, and that her passengers were safe.",
+      "sourceIds": [
+        "src-wilmington"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-wilmington-tow",
+      "text": "The same page reported, under 'Titanic Will Reach Port', that the Titanic was being towed to Halifax by the Allan liner Virginian and that there was no doubt she would reach port.",
+      "sourceIds": [
+        "src-wilmington"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-evening-papers",
+      "text": "Several American evening papers on April 15, 1912 printed false reports that Titanic's passengers were safe; the next day's papers corrected them.",
+      "sourceIds": [
+        "src-pratt",
+        "src-reagan",
+        "src-wilmington"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-chickasha",
+      "text": "On April 15, 1912 the Chickasha Daily Express printed that one report said the vessel was sinking and another that she would be towed to port.",
+      "sourceIds": [
+        "src-chickasha"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-wireless",
+      "text": "Early reports were built from overlapping, garbled and sometimes speculative wireless messages relayed between ships and shore stations.",
+      "sourceIds": [
+        "src-reagan",
+        "src-pratt",
+        "src-daybook"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-daybook",
+      "text": "On April 16, 1912 the Chicago Day Book wrote that much of the story could be pieced together from the disjointed messages received by wireless operators.",
+      "sourceIds": [
+        "src-daybook"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-deadline",
+      "text": "Morning papers of April 15 had gone to press before the news arrived; most first reports are dated April 16, leaving evening editions to print the earliest reports.",
+      "sourceIds": [
+        "src-pratt"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-sank",
+      "text": "The Titanic sank in the early hours of April 15, 1912; the Carpathia rescued survivors from lifeboats.",
+      "sourceIds": [
+        "src-wiki-inquiry",
+        "src-nara"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-omaha",
+      "text": "On April 16, 1912 the Omaha Daily Bee's headline read 'Titanic Sinks; 1,500 Persons Reported to Be Lost'.",
+      "sourceIds": [
+        "src-omaha"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-crowd",
+      "text": "On April 16, 1912 the Evening World printed a photograph of the crowd at the White Star offices on Broadway under the headline that the Carpathia was due Thursday with the rescued.",
+      "sourceIds": [
+        "src-eveningworld"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-carpathia",
+      "text": "The Carpathia reached New York on April 18, 1912, carrying about 700 survivors.",
+      "sourceIds": [
+        "src-wiki-inquiry",
+        "src-nara"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-deaths",
+      "text": "More than 1,500 people died in the sinking.",
+      "sourceIds": [
+        "src-wiki-inquiry",
+        "src-omaha"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-radio-act",
+      "text": "The Radio Act of 1912 followed the disaster report's recommendations and required ships to keep a constant watch for distress signals.",
+      "sourceIds": [
+        "src-loc-law",
+        "src-et-law"
+      ],
+      "status": "supported"
+    }
+  ]
+}

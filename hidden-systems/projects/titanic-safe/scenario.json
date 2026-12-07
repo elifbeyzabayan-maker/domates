@@ -1,0 +1,520 @@
+{
+  "id": "titanic-safe",
+  "title": "The Night the Papers Said Titanic Was Safe",
+  "brand": "LATE EDITION",
+  "language": "en",
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "eQ3CIG9xw3bKocVQVkg2",
+    "stability": 0.4
+  },
+  "sound": {
+    "music": "documentary",
+    "sfx": true,
+    "musicLevelDb": -14,
+    "muteMusicScenes": [
+      "o03"
+    ],
+    "voiceFx": "natural"
+  },
+  "look": {
+    "grade": "sepia",
+    "transition": "cut",
+    "captions": "off"
+  },
+  "scenes": [
+    {
+      "id": "o01",
+      "type": "narration",
+      "narration": "Monday, April the fifteenth, 1912. An evening paper in Delaware prints the latest word from the White Star Line. The Titanic is not only afloat... her engines are working. She's heading for Halifax. And her passengers... are safe.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-wilmington-1912-04-15.jpg",
+        "aspect": 1.3956750438340153,
+        "from": {
+          "x": 0.5,
+          "y": 0.05,
+          "w": 0.6
+        },
+        "to": {
+          "x": 0.885,
+          "y": 0.624,
+          "w": 0.17
+        },
+        "highlights": [
+          {
+            "x": 0.885,
+            "y": 0.6158,
+            "w": 0.13,
+            "h": 0.0062,
+            "at": 0.55
+          },
+          {
+            "x": 0.885,
+            "y": 0.6207,
+            "w": 0.13,
+            "h": 0.0062,
+            "at": 0.62
+          },
+          {
+            "x": 0.8896,
+            "y": 0.6257,
+            "w": 0.126,
+            "h": 0.0062,
+            "at": 0.7
+          },
+          {
+            "x": 0.884,
+            "y": 0.6306,
+            "w": 0.1144,
+            "h": 0.0062,
+            "at": 0.8
+          }
+        ]
+      },
+      "visualBrief": "Gerçek gazete / arşiv fotoğrafı",
+      "claimIds": [
+        "c-wilmington-safe"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "id": "o02",
+      "type": "narration",
+      "narration": "Further down the same page, a headline: Titanic will reach port. She's being towed to Halifax by another liner. There is no doubt, it says, that she will reach port.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-wilmington-1912-04-15.jpg",
+        "aspect": 1.3956750438340153,
+        "from": {
+          "x": 0.885,
+          "y": 0.63,
+          "w": 0.2
+        },
+        "to": {
+          "x": 0.705,
+          "y": 0.772,
+          "w": 0.26
+        },
+        "highlights": [
+          {
+            "x": 0.7,
+            "y": 0.7405,
+            "w": 0.12,
+            "h": 0.008,
+            "at": 0.3
+          },
+          {
+            "x": 0.705,
+            "y": 0.7696,
+            "w": 0.188,
+            "h": 0.0062,
+            "at": 0.5
+          },
+          {
+            "x": 0.6373,
+            "y": 0.7785,
+            "w": 0.0941,
+            "h": 0.0062,
+            "at": 0.58
+          },
+          {
+            "x": 0.7029,
+            "y": 0.7859,
+            "w": 0.1979,
+            "h": 0.0062,
+            "at": 0.72
+          }
+        ]
+      },
+      "visualBrief": "Gerçek gazete / arşiv fotoğrafı",
+      "claimIds": [
+        "c-wilmington-tow"
+      ]
+    },
+    {
+      "id": "o03",
+      "type": "narration",
+      "narration": "By the time those words were printed... the Titanic had been at the bottom of the North Atlantic for hours.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-96514444.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Gerçek gazete / arşiv fotoğrafı",
+      "claimIds": [
+        "c-sank"
+      ],
+      "sfx": "hit"
+    },
+    {
+      "id": "t01",
+      "type": "title",
+      "sfx": "hit",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2001704327.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Başlık",
+      "onScreenText": "THE NIGHT TITANIC WAS “SAFE”"
+    },
+    {
+      "id": "b01",
+      "type": "narration",
+      "narration": "That Monday, the papers couldn't even agree with themselves. In Oklahoma, one front page put it plainly: one report says the vessel is sinking... another says she'll be towed to port.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-chickasha-1912-04-15.jpg",
+        "aspect": 1.3931781045751634,
+        "from": {
+          "x": 0.3,
+          "y": 0.1,
+          "w": 0.5
+        },
+        "to": {
+          "x": 0.1,
+          "y": 0.275,
+          "w": 0.2
+        },
+        "highlights": [
+          {
+            "x": 0.0983,
+            "y": 0.2644,
+            "w": 0.1247,
+            "h": 0.0062,
+            "at": 0.5
+          },
+          {
+            "x": 0.1057,
+            "y": 0.2723,
+            "w": 0.094,
+            "h": 0.0062,
+            "at": 0.6
+          },
+          {
+            "x": 0.0984,
+            "y": 0.2798,
+            "w": 0.0954,
+            "h": 0.0062,
+            "at": 0.7
+          }
+        ]
+      },
+      "visualBrief": "Gerçek gazete / arşiv fotoğrafı",
+      "claimIds": [
+        "c-chickasha"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "id": "b02",
+      "type": "narration",
+      "narration": "So where were these stories coming from? In 1912, ships at sea talked to each other, and to stations on shore, by wireless. In dots and dashes.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-93504726.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Gerçek gazete / arşiv fotoğrafı",
+      "claimIds": [
+        "c-wireless"
+      ]
+    },
+    {
+      "id": "b03",
+      "type": "narration",
+      "narration": "Messages were passed from ship to ship, and station to station. They overlapped. They were cut short. Some were guesses. And on that Monday, the air was full of fragments about the Titanic.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-93504726.jpg",
+        "more": [
+          "assets/images/loc-2014690336.jpg"
+        ],
+        "motion": "pan-right"
+      },
+      "visualBrief": "Gerçek gazete / arşiv fotoğrafı",
+      "claimIds": [
+        "c-wireless"
+      ]
+    },
+    {
+      "id": "b04",
+      "type": "narration",
+      "narration": "Even the next day, one Chicago paper admitted it. The story, it said, could only be pieced together from the disjointed messages received by wireless operators.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-daybook-1912-04-16.jpg",
+        "aspect": 1.505592841163311,
+        "from": {
+          "x": 0.3,
+          "y": 0.2,
+          "w": 0.6
+        },
+        "to": {
+          "x": 0.28,
+          "y": 0.355,
+          "w": 0.45
+        },
+        "highlights": [
+          {
+            "x": 0.2739,
+            "y": 0.3331,
+            "w": 0.3744,
+            "h": 0.018,
+            "at": 0.5
+          },
+          {
+            "x": 0.2608,
+            "y": 0.352,
+            "w": 0.404,
+            "h": 0.018,
+            "at": 0.6
+          },
+          {
+            "x": 0.2999,
+            "y": 0.3702,
+            "w": 0.3257,
+            "h": 0.018,
+            "at": 0.7
+          }
+        ]
+      },
+      "visualBrief": "Gerçek gazete / arşiv fotoğrafı",
+      "claimIds": [
+        "c-daybook"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "id": "b05",
+      "type": "narration",
+      "narration": "Then there was the clock. The ship went down in the middle of the night. Morning papers had already been printed. That left the evening papers... racing to be first, with the thinnest information of all.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2014690336.jpg",
+        "more": [
+          "assets/images/loc-2014690329.jpg"
+        ],
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Gerçek gazete / arşiv fotoğrafı",
+      "claimIds": [
+        "c-deadline",
+        "c-evening-papers"
+      ]
+    },
+    {
+      "id": "b06",
+      "type": "narration",
+      "narration": "The next morning, the story turned.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-omaha-1912-04-16.jpg",
+        "aspect": 1.4360849056603773,
+        "from": {
+          "x": 0.5,
+          "y": 0.06,
+          "w": 0.9
+        },
+        "to": {
+          "x": 0.5,
+          "y": 0.105,
+          "w": 0.75
+        },
+        "highlights": [
+          {
+            "x": 0.5048,
+            "y": 0.107,
+            "w": 0.9106,
+            "h": 0.014,
+            "at": 0.3
+          }
+        ]
+      },
+      "visualBrief": "Gerçek gazete / arşiv fotoğrafı",
+      "claimIds": [
+        "c-omaha"
+      ],
+      "sfx": "hit"
+    },
+    {
+      "id": "b07",
+      "type": "narration",
+      "narration": "The Titanic had sunk in the early hours of Monday morning. The ship that reached the scene, the Carpathia, found lifeboats... not a ship to tow.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2001704327.jpg",
+        "more": [
+          "assets/images/loc-2001704332.jpg"
+        ],
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Gerçek gazete / arşiv fotoğrafı",
+      "claimIds": [
+        "c-sank"
+      ]
+    },
+    {
+      "id": "b08",
+      "type": "narration",
+      "narration": "In New York, crowds gathered outside the White Star offices on Broadway, waiting for names.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-eveningworld-1912-04-16.jpg",
+        "aspect": 1.1734882005899705,
+        "from": {
+          "x": 0.5,
+          "y": 0.06,
+          "w": 0.9
+        },
+        "to": {
+          "x": 0.47,
+          "y": 0.2,
+          "w": 0.75
+        },
+        "highlights": [
+          {
+            "x": 0.5195,
+            "y": 0.0553,
+            "w": 0.9386,
+            "h": 0.012,
+            "at": 0.15
+          },
+          {
+            "x": 0.4682,
+            "y": 0.0918,
+            "w": 0.8087,
+            "h": 0.01,
+            "at": 0.35
+          }
+        ]
+      },
+      "visualBrief": "Gerçek gazete / arşiv fotoğrafı",
+      "claimIds": [
+        "c-crowd"
+      ]
+    },
+    {
+      "id": "b09",
+      "type": "narration",
+      "narration": "The Carpathia reached New York on Thursday night, April the eighteenth, with about seven hundred survivors. More than fifteen hundred people had died.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2014690329.jpg",
+        "more": [
+          "assets/images/loc-92513325.jpg"
+        ],
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Gerçek gazete / arşiv fotoğrafı",
+      "claimIds": [
+        "c-carpathia",
+        "c-deaths"
+      ]
+    },
+    {
+      "id": "b10",
+      "type": "narration",
+      "narration": "Within months, Congress passed a new law. Ships would have to keep a constant watch for distress signals.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-93504726.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "Gerçek gazete / arşiv fotoğrafı",
+      "claimIds": [
+        "c-radio-act"
+      ]
+    },
+    {
+      "id": "b11",
+      "type": "narration",
+      "narration": "For a few hours in April 1912, millions of people went to sleep believing everyone had been saved. The first version of history is often wrong... and sometimes, it's printed in ink.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-wilmington-1912-04-15.jpg",
+        "aspect": 1.3956750438340153,
+        "from": {
+          "x": 0.885,
+          "y": 0.62,
+          "w": 0.25
+        },
+        "to": {
+          "x": 0.885,
+          "y": 0.628,
+          "w": 0.14
+        },
+        "highlights": [
+          {
+            "x": 0.884,
+            "y": 0.6306,
+            "w": 0.1144,
+            "h": 0.0062,
+            "at": 0.05
+          }
+        ]
+      },
+      "visualBrief": "Gerçek gazete / arşiv fotoğrafı",
+      "claimIds": [
+        "c-evening-papers",
+        "c-wilmington-safe"
+      ]
+    },
+    {
+      "id": "e99",
+      "type": "title",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2014690336.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Bitiş",
+      "onScreenText": "LATE EDITION"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "short-01",
+      "title": "The Papers Said Titanic's Passengers Were Safe",
+      "hook": "April 15, 1912: \"passengers are safe.\"",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "o01"
+        },
+        {
+          "sceneId": "o02"
+        },
+        {
+          "sceneId": "o03"
+        },
+        {
+          "sceneId": "b06"
+        }
+      ]
+    },
+    {
+      "id": "short-02",
+      "title": "How Wireless Fooled the 1912 Newspapers",
+      "hook": "The story was pieced together from fragments.",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "b01"
+        },
+        {
+          "sceneId": "b03"
+        },
+        {
+          "sceneId": "b04"
+        },
+        {
+          "sceneId": "b05"
+        }
+      ]
+    }
+  ]
+}

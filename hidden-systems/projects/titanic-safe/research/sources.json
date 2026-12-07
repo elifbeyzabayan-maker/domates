@@ -1,0 +1,103 @@
+{
+  "sources": [
+    {
+      "id": "src-wilmington",
+      "url": "https://www.loc.gov/resource/sn85042354/1912-04-15/ed-1/?sp=1",
+      "title": "Evening Journal (Wilmington, Del.), April 15, 1912, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1912-04-15",
+      "accessedAt": "2026-12-07",
+      "type": "news"
+    },
+    {
+      "id": "src-chickasha",
+      "url": "https://www.loc.gov/resource/sn86090528/1912-04-15/ed-1/?sp=1",
+      "title": "Chickasha Daily Express (Oklahoma), April 15, 1912, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1912-04-15",
+      "accessedAt": "2026-12-07",
+      "type": "news"
+    },
+    {
+      "id": "src-omaha",
+      "url": "https://www.loc.gov/resource/sn99021999/1912-04-16/ed-1/?sp=1",
+      "title": "Omaha Daily Bee, April 16, 1912, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1912-04-16",
+      "accessedAt": "2026-12-07",
+      "type": "news"
+    },
+    {
+      "id": "src-eveningworld",
+      "url": "https://www.loc.gov/resource/sn83030193/1912-04-16/ed-1/?sp=2",
+      "title": "The Evening World (New York), April 16, 1912, page 2",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1912-04-16",
+      "accessedAt": "2026-12-07",
+      "type": "news"
+    },
+    {
+      "id": "src-daybook",
+      "url": "https://www.loc.gov/resource/sn83045487/1912-04-16/ed-1/?sp=5",
+      "title": "The Day Book (Chicago), April 16, 1912, page 5",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1912-04-16",
+      "accessedAt": "2026-12-07",
+      "type": "news"
+    },
+    {
+      "id": "src-pratt",
+      "url": "https://www.prattlibrary.org/research/guides/primary-sources-throughout-history/sinking-of-the-titanic",
+      "title": "Sinking of the Titanic — primary sources guide",
+      "publisher": "Enoch Pratt Free Library",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-07",
+      "type": "documentation"
+    },
+    {
+      "id": "src-reagan",
+      "url": "https://www.reaganlibrary.gov/public/museum/Titanic/History%20vs.%20Hearsay.pdf",
+      "title": "History versus Hearsay",
+      "publisher": "Ronald Reagan Presidential Library",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-07",
+      "type": "documentation"
+    },
+    {
+      "id": "src-wiki-inquiry",
+      "url": "https://en.wikipedia.org/wiki/United_States_Senate_inquiry_into_the_sinking_of_the_Titanic",
+      "title": "United States Senate inquiry into the sinking of the Titanic",
+      "publisher": "Wikipedia",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-07",
+      "type": "other"
+    },
+    {
+      "id": "src-nara",
+      "url": "https://www.archives.gov/publications/prologue/2012/spring/titanic.html",
+      "title": "Prologue Magazine: Titanic (Carpathia manifest)",
+      "publisher": "U.S. National Archives",
+      "publishedAt": "2012",
+      "accessedAt": "2026-12-07",
+      "type": "government"
+    },
+    {
+      "id": "src-loc-law",
+      "url": "https://blogs.loc.gov/law/2024/04/the-titanic-and-the-law-safety-and-science/",
+      "title": "The Titanic and the Law: Safety and Science",
+      "publisher": "Library of Congress, In Custodia Legis",
+      "publishedAt": "2024-04",
+      "accessedAt": "2026-12-07",
+      "type": "government"
+    },
+    {
+      "id": "src-et-law",
+      "url": "https://www.encyclopedia-titanica.org/titanic-impact-on-maritime-law.html",
+      "title": "Titanic impact on maritime law",
+      "publisher": "Encyclopedia Titanica",
+      "publishedAt": "undated",
+      "accessedAt": "2026-12-07",
+      "type": "other"
+    }
+  ]
+}
