@@ -1,0 +1,519 @@
+{
+ "size": "long",
+ "assets": "assets",
+ "chunks": [
+  "hook",
+  "ch1",
+  "ch2",
+  "ch3",
+  "ch4",
+  "ch5",
+  "outro"
+ ],
+ "chapter_bg": {
+  "hook": "gas_can.jpg",
+  "ch1": "faisal_arrival.jpg",
+  "ch2": "nixon_oval.jpg",
+  "ch3": "faisal_taiwan.jpg",
+  "ch4": "no_gas.jpg",
+  "ch5": "fahmi_oval.jpg",
+  "outro": "flag_system.jpg"
+ },
+ "shots": [
+  {
+   "chunk": "hook",
+   "cue": "On the twelfth of October",
+   "kind": "card",
+   "label": "12 OCT 1973",
+   "headline": "A WARNING TO|THE WHITE HOUSE"
+  },
+  {
+   "chunk": "hook",
+   "cue": "the heads of four",
+   "kind": "list",
+   "items": [
+    "EXXON",
+    "MOBIL",
+    "TEXACO",
+    "STANDARD OIL OF CALIFORNIA"
+   ]
+  },
+  {
+   "chunk": "hook",
+   "cue": "New military aid",
+   "kind": "quote",
+   "text": "a major petroleum supply crisis",
+   "who": "Memo by the four oil company chairmen, 12 October 1973"
+  },
+  {
+   "chunk": "hook",
+   "cue": "A week later",
+   "kind": "image",
+   "img": "nixon_phone.jpg",
+   "credit": "Photo: US National Archives (public domain)",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "label": "19 OCT 1973",
+   "headline": "$2.2 BILLION",
+   "sub": "emergency aid for Israel"
+  },
+  {
+   "chunk": "hook",
+   "cue": "The next day",
+   "kind": "card",
+   "label": "20 OCT 1973",
+   "headline": "SAUDI OIL|CUT OFF",
+   "color": [
+    214,
+    40,
+    40
+   ]
+  },
+  {
+   "chunk": "ch1",
+   "cue": "For years, Saudi",
+   "kind": "image",
+   "img": "faisal_arrival.jpg",
+   "credit": "Photo: White House (public domain)",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "chapter": "1 \u00b7 THE FRIEND",
+   "headline": "WASHINGTON'S OIL PARTNER",
+   "sub": "(King Faisal at the White House, May 1971)"
+  },
+  {
+   "chunk": "ch1",
+   "cue": "In April 1973",
+   "kind": "image",
+   "img": "faisal.jpg",
+   "credit": "Photo: White House (public domain)",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "label": "APR 1973",
+   "headline": "KING FAISAL"
+  },
+  {
+   "chunk": "ch1",
+   "cue": "to produce as much",
+   "kind": "card",
+   "headline": "AS MUCH OIL|AS WE CAN",
+   "sub": "Faisal to Nixon, April 1973"
+  },
+  {
+   "chunk": "ch1",
+   "cue": "But he asked",
+   "kind": "quote",
+   "text": "ammunition with which to defend our friendship with America",
+   "who": "King Faisal to President Nixon, 24 April 1973"
+  },
+  {
+   "chunk": "ch1",
+   "cue": "In May, an American",
+   "kind": "card",
+   "label": "MAY 1973",
+   "headline": "US INTELLIGENCE",
+   "sub": "National Intelligence Analytical Memorandum"
+  },
+  {
+   "chunk": "ch1",
+   "cue": "was highly unlikely",
+   "kind": "card",
+   "headline": "EMBARGO:|HIGHLY UNLIKELY",
+   "color": [
+    214,
+    40,
+    40
+   ]
+  },
+  {
+   "chunk": "ch1",
+   "cue": "By September, Henry",
+   "kind": "image",
+   "img": "kissinger73.jpg",
+   "credit": "Photo: public domain (Wikimedia Commons)",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "label": "SEP 1973",
+   "headline": "HENRY KISSINGER"
+  },
+  {
+   "chunk": "ch1",
+   "cue": "The documents behind",
+   "kind": "card",
+   "label": "BEHIND THE EVENT",
+   "headline": "DECLASSIFIED",
+   "sub": "subscribe for more"
+  },
+  {
+   "chunk": "ch2",
+   "cue": "On the sixth of October",
+   "kind": "card",
+   "chapter": "2 \u00b7 THE WAR",
+   "label": "6 OCT 1973",
+   "headline": "EGYPT AND SYRIA|ATTACK ISRAEL"
+  },
+  {
+   "chunk": "ch2",
+   "cue": "The same morning",
+   "kind": "image",
+   "img": "nixon_oval.jpg",
+   "credit": "Photo: White House (public domain)",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "headline": "CRISIS MEETING",
+   "sub": "(Nixon's Oval Office, 1973)"
+  },
+  {
+   "chunk": "ch2",
+   "cue": "put the chance",
+   "kind": "card",
+   "headline": "EMBARGO RISK:|VERY HIGH",
+   "color": [
+    214,
+    40,
+    40
+   ],
+   "sub": "State Department, 6 October"
+  },
+  {
+   "chunk": "ch2",
+   "cue": "Saudi Arabia, the room",
+   "kind": "card",
+   "headline": "SAUDI ARABIA|IS THE KEY"
+  },
+  {
+   "chunk": "ch2",
+   "cue": "The next evening",
+   "kind": "image",
+   "img": "kissinger73.jpg",
+   "credit": "Photo: public domain (Wikimedia Commons)",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "zoom": 1.25,
+   "move": "out",
+   "label": "7 OCT 1973"
+  },
+  {
+   "chunk": "ch2",
+   "cue": "But this, he said",
+   "kind": "quote",
+   "text": "this is a helluva time to teach them the limits",
+   "who": "Henry Kissinger, 7 October 1973"
+  },
+  {
+   "chunk": "ch2",
+   "cue": "Then came the oil",
+   "kind": "card",
+   "label": "12 OCT 1973",
+   "headline": "THE OIL MEMO"
+  },
+  {
+   "chunk": "ch2",
+   "cue": "running wide open",
+   "kind": "number",
+   "number": "0",
+   "label_top": "SPARE CAPACITY",
+   "sub": "essentially none",
+   "strike": false
+  },
+  {
+   "chunk": "ch2",
+   "cue": "They wanted it",
+   "kind": "card",
+   "headline": "TO THE PRESIDENT|AS SOON AS POSSIBLE",
+   "color": [
+    214,
+    40,
+    40
+   ]
+  },
+  {
+   "chunk": "ch3",
+   "cue": "Eight days into",
+   "kind": "image",
+   "img": "kissinger73.jpg",
+   "credit": "Photo: public domain (Wikimedia Commons)",
+   "focus": [
+    0.5,
+    0.25
+   ],
+   "zoom": 1.5,
+   "chapter": "3 \u00b7 THE CUTOFF",
+   "label": "14 OCT 1973",
+   "headline": "LETTER TO THE KING"
+  },
+  {
+   "chunk": "ch3",
+   "cue": "had no alternative",
+   "kind": "card",
+   "headline": "US AIRLIFT|TO ISRAEL",
+   "sub": "after a Soviet airlift to the Arab side"
+  },
+  {
+   "chunk": "ch3",
+   "cue": "The Saudi oil minister",
+   "kind": "image",
+   "img": "yamani.jpg",
+   "credit": "Photo: CIA (public domain)",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "headline": "AHMED ZAKI YAMANI",
+   "sub": "Saudi oil minister"
+  },
+  {
+   "chunk": "ch3",
+   "cue": "production could be cut",
+   "kind": "number",
+   "number": "-5%",
+   "label_top": "SAUDI OUTPUT",
+   "sub": "EVERY MONTH",
+   "strike": false
+  },
+  {
+   "chunk": "ch3",
+   "cue": "Prince Fahd said",
+   "kind": "quote",
+   "text": "can never be the same again",
+   "who": "Prince Fahd, 15 October 1973"
+  },
+  {
+   "chunk": "ch3",
+   "cue": "The King wrote",
+   "kind": "image",
+   "img": "faisal.jpg",
+   "credit": "Photo: White House (public domain)",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "zoom": 1.3,
+   "move": "out",
+   "headline": "\u201cPAINED\u201d",
+   "sub": "King Faisal, 16 October"
+  },
+  {
+   "chunk": "ch3",
+   "cue": "Then, on the nineteenth",
+   "kind": "card",
+   "label": "19 OCT 1973",
+   "headline": "$2.2 BILLION|FOR ISRAEL"
+  },
+  {
+   "chunk": "ch3",
+   "cue": "and Libya cut",
+   "kind": "card",
+   "headline": "LIBYA:|NO OIL FOR THE US",
+   "color": [
+    214,
+    40,
+    40
+   ]
+  },
+  {
+   "chunk": "ch3",
+   "cue": "On the twentieth",
+   "kind": "card",
+   "label": "20 OCT 1973",
+   "headline": "SAUDI ARABIA|FOLLOWS",
+   "color": [
+    214,
+    40,
+    40
+   ]
+  },
+  {
+   "chunk": "ch3",
+   "cue": "The embargo soon",
+   "kind": "list",
+   "items": [
+    "UNITED STATES",
+    "NETHERLANDS",
+    "PORTUGAL",
+    "SOUTH AFRICA"
+   ]
+  },
+  {
+   "chunk": "ch4",
+   "cue": "Before the embargo",
+   "kind": "number",
+   "number": "$2.90",
+   "label_top": "ONE BARREL OF OIL",
+   "sub": "BEFORE THE EMBARGO",
+   "strike": false,
+   "chapter": "4 \u00b7 THE PRICE"
+  },
+  {
+   "chunk": "ch4",
+   "cue": "By January 1974",
+   "kind": "number",
+   "number": "$11.65",
+   "label_top": "ONE BARREL, JANUARY 1974",
+   "sub": "NEARLY 4\u00d7",
+   "strike": false
+  },
+  {
+   "chunk": "ch4",
+   "cue": "In November, Nixon",
+   "kind": "image",
+   "img": "nixon.jpg",
+   "credit": "Photo: public domain (Wikimedia Commons)",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "label": "7 NOV 1973",
+   "headline": "NIXON ON TELEVISION"
+  },
+  {
+   "chunk": "ch4",
+   "cue": "He asked Americans",
+   "kind": "image",
+   "img": "gas_can.jpg",
+   "credit": "Photo: David Falconer, EPA / US National Archives (public domain)",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "headline": "LINES AT THE PUMP",
+   "sub": "(Portland, Oregon, during the fuel crisis)"
+  },
+  {
+   "chunk": "ch4",
+   "cue": "He named it",
+   "kind": "card",
+   "headline": "PROJECT|INDEPENDENCE",
+   "color": [
+    214,
+    40,
+    40
+   ]
+  },
+  {
+   "chunk": "ch4",
+   "cue": "From Riyadh",
+   "kind": "card",
+   "label": "23 OCT 1973",
+   "headline": "THE CONDITION",
+   "sub": "Prince Fahd to Kissinger"
+  },
+  {
+   "chunk": "ch4",
+   "cue": "the embargo would last",
+   "kind": "card",
+   "headline": "UNTIL ISRAEL LEAVES|LAND TAKEN IN 1967"
+  },
+  {
+   "chunk": "ch5",
+   "cue": "In March 1974",
+   "kind": "image",
+   "img": "fahmi_oval.jpg",
+   "credit": "Photo: White House (public domain)",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "chapter": "5 \u00b7 WHAT CHANGED",
+   "label": "MAR 1974",
+   "headline": "EMBARGO LIFTED",
+   "sub": "(Nixon and Kissinger with Egypt's foreign minister)"
+  },
+  {
+   "chunk": "ch5",
+   "cue": "The higher prices",
+   "kind": "card",
+   "headline": "THE PRICES|STAYED",
+   "color": [
+    214,
+    40,
+    40
+   ]
+  },
+  {
+   "chunk": "ch5",
+   "cue": "America built",
+   "kind": "list",
+   "items": [
+    "STRATEGIC PETROLEUM RESERVE",
+    "55 MPH SPEED LIMIT",
+    "FUEL ECONOMY RULES"
+   ]
+  },
+  {
+   "chunk": "ch5",
+   "cue": "How much of the damage",
+   "kind": "split",
+   "sides": [
+    [
+     "THE EMBARGO",
+     "Arab oil cutoff"
+    ],
+    [
+     "EVERYTHING ELSE",
+     "inflation, a falling dollar"
+    ]
+   ]
+  },
+  {
+   "chunk": "ch5",
+   "cue": "Inflation was already",
+   "kind": "image",
+   "img": "no_gas.jpg",
+   "credit": "Photo: David Falconer, EPA / US National Archives (public domain)",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "headline": "A CRISIS WITH MANY CAUSES",
+   "dim": 0.2
+  },
+  {
+   "chunk": "outro",
+   "cue": "So the warning",
+   "kind": "card",
+   "label": "12 OCT 1973",
+   "headline": "THE WARNING"
+  },
+  {
+   "chunk": "outro",
+   "cue": "Washington backed",
+   "kind": "card",
+   "label": "19 OCT 1973",
+   "headline": "THE DECISION"
+  },
+  {
+   "chunk": "outro",
+   "cue": "And within three",
+   "kind": "image",
+   "img": "tank_lock.jpg",
+   "credit": "Photo: US National Archives (public domain)",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "headline": "NEARLY 4\u00d7 THE PRICE"
+  },
+  {
+   "chunk": "outro",
+   "cue": "Subscribe to Behind",
+   "kind": "end",
+   "lines": [
+    "Subscribe for the next story",
+    "behind the event"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "slug": "oil-embargo-1973",
+ "working_title": "The Memo That Predicted the Oil Crisis",
+ "category": "economic-shock",
+ "premise": "On 12 October 1973 four oil company chairmen warned the White House that more military aid to Israel could trigger a supply crisis; on 19 October Nixon asked for $2.2bn in aid and on 20 October Saudi Arabia cut off oil to the US.",
+ "central_question": "Why did Saudi Arabia, Washington's most reliable oil partner, cut off oil to the United States in October 1973?",
+ "conflict": "US support for Israel in the October war versus King Faisal's need to defend his American alliance in the Arab world",
+ "actors": [
+  "King Faisal",
+  "Richard Nixon",
+  "Henry Kissinger",
+  "Ahmed Zaki Yamani"
+ ],
+ "ratings": {
+  "audience_interest": 5,
+  "curiosity": 4,
+  "relevance": 5,
+  "storytelling": 4,
+  "engagement": 4,
+  "discovery": 4,
+  "competition": 3,
+  "sources": 5,
+  "thumbnail": 4,
+  "hook": 5
+ },
+ "format": "long",
+ "rated_by": "research agent, provisional: editor to confirm or change ratings",
+ "rating_notes": {
+  "audience_interest": "oil prices and energy crises are perennial interests",
+  "curiosity": "a warning sent a week before the decision",
+  "relevance": "energy security, sanctions, Gulf politics today",
+  "storytelling": "a clear chain of warnings and one decision",
+  "engagement": "price at the pump",
+  "discovery": "'1973 oil crisis' is a high-volume search",
+  "competition": "many general explainers exist; the warning angle is less covered",
+  "sources": "FRUS Energy Crisis volume, State Dept milestone, Federal Reserve History",
+  "thumbnail": "Faisal face, price numbers",
+  "hook": "the warning arrives before the decision"
+ },
+ "status": "PRODUCED"
+}

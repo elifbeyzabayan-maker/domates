@@ -1,7 +1,7 @@
 [
  {
   "slug": "able-archer-83",
-  "score": 89.2,
+  "score": 90.8,
   "verdict": "PRODUCE",
   "gates": [],
   "issues": [],
@@ -10,6 +10,20 @@
    "discovery",
    "audience_interest",
    "competition"
+  ],
+  "format": "long"
+ },
+ {
+  "slug": "oil-embargo-1973",
+  "score": 90.4,
+  "verdict": "PRODUCE",
+  "gates": [],
+  "issues": [],
+  "prior": "performance prior ignored: n=0 < 5",
+  "weakest": [
+   "competition",
+   "curiosity",
+   "discovery"
   ],
   "format": "long"
  },
@@ -47,7 +61,7 @@
   "verdict": "PRODUCE",
   "gates": [],
   "issues": [],
-  "prior": "performance prior ignored: n=0 < 5",
+  "prior": "performance prior ignored: n=1 < 5",
   "weakest": [
    "competition",
    "engagement",
@@ -79,7 +93,7 @@
   "issues": [
    "no decision/action verb: a subject, not a story"
   ],
-  "prior": "performance prior ignored: n=0 < 5",
+  "prior": "performance prior ignored: n=1 < 5",
   "weakest": [
    "discovery",
    "hook",
@@ -95,7 +109,7 @@
   "issues": [
    "no decision/action verb: a subject, not a story"
   ],
-  "prior": "performance prior ignored: n=0 < 5",
+  "prior": "performance prior ignored: n=1 < 5",
   "weakest": [
    "competition",
    "engagement",

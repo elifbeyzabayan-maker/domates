@@ -1,0 +1,20 @@
+{
+ "words": 575,
+ "sentences": 42,
+ "chunks": 7,
+ "mean_sentence": 13.7,
+ "sentence_sd": 5.7,
+ "questions": 0,
+ "cta_position": 0.29,
+ "est_minutes": 3.8,
+ "characters": 3325,
+ "scores": {
+  "opening": 10,
+  "originality": 10.0,
+  "narrative": 10,
+  "cta": 10
+ },
+ "issues": [
+  "575 words (~3.8 min): below the 8-minute floor (~1,150 words)"
+ ]
+}

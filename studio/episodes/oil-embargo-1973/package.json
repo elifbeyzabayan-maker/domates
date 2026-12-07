@@ -1,0 +1,239 @@
+{
+ "titles": [
+  {
+   "title": "The Memo That Predicted the 1973 Oil Crisis",
+   "type": "hidden_decision",
+   "score": 8.5,
+   "issues": [
+    "no curiosity gap (question, hidden actor, or unresolved claim)"
+   ]
+  },
+  {
+   "title": "Why Saudi Arabia Cut Off America's Oil in 1973",
+   "type": "question",
+   "score": 10,
+   "issues": []
+  },
+  {
+   "title": "America's Oil Partner Turned Off the Taps",
+   "type": "contradiction",
+   "score": 8.5,
+   "issues": [
+    "no curiosity gap (question, hidden actor, or unresolved claim)"
+   ]
+  },
+  {
+   "title": "The Week Before the 1973 Oil Embargo",
+   "type": "consequence",
+   "score": 8.5,
+   "issues": [
+    "no curiosity gap (question, hidden actor, or unresolved claim)"
+   ]
+  }
+ ],
+ "thumbnails": [
+  {
+   "file": "/home/user/domates/studio/episodes/oil-embargo-1973/out/thumb_1_decision.jpg",
+   "score": 10.0,
+   "mobile_cap_px": 16.1,
+   "contrast": 15.2,
+   "red_share": 0.0115,
+   "nearest": [
+    "able-archer-83#decision",
+    47
+   ],
+   "issues": [],
+   "concept": "decision",
+   "text": "THEY WERE WARNED OCT 1973"
+  },
+  {
+   "file": "/home/user/domates/studio/episodes/oil-embargo-1973/out/thumb_2_faultline.jpg",
+   "score": 10.0,
+   "mobile_cap_px": 16.3,
+   "contrast": 15.0,
+   "red_share": 0.0083,
+   "nearest": [
+    "able-archer-83#faultline",
+    57
+   ],
+   "issues": [],
+   "concept": "faultline",
+   "text": "ARMS IN. OIL OUT.  OCT 1973"
+  },
+  {
+   "file": "/home/user/domates/studio/episodes/oil-embargo-1973/out/thumb_3_number.jpg",
+   "score": 10.0,
+   "mobile_cap_px": 10.0,
+   "contrast": 15.2,
+   "red_share": 0.0497,
+   "nearest": [
+    "nixon-gold-window#number",
+    52
+   ],
+   "issues": [],
+   "concept": "number",
+   "text": "WAS $2.90 PER BARREL $11.65"
+  }
+ ],
+ "pairs": [
+  {
+   "title": "Why Saudi Arabia Cut Off America's Oil in 1973",
+   "title_type": "question",
+   "thumb": "decision",
+   "score": 9.84,
+   "complementarity": 9.0,
+   "notes": [
+    "image concept tells the same story as the title type"
+   ]
+  },
+  {
+   "title": "Why Saudi Arabia Cut Off America's Oil in 1973",
+   "title_type": "question",
+   "thumb": "number",
+   "score": 9.84,
+   "complementarity": 9.0,
+   "notes": [
+    "image concept tells the same story as the title type"
+   ]
+  },
+  {
+   "title": "America's Oil Partner Turned Off the Taps",
+   "title_type": "contradiction",
+   "thumb": "decision",
+   "score": 9.37,
+   "complementarity": 10,
+   "notes": [
+    "thumbnail adds the date/number the title withholds",
+    "image concept tells the same story as the title type"
+   ]
+  },
+  {
+   "title": "Why Saudi Arabia Cut Off America's Oil in 1973",
+   "title_type": "question",
+   "thumb": "faultline",
+   "score": 9.3,
+   "complementarity": 5.6,
+   "notes": [
+    "thumbnail repeats the title (['1973', 'oil'])"
+   ]
+  },
+  {
+   "title": "America's Oil Partner Turned Off the Taps",
+   "title_type": "contradiction",
+   "thumb": "faultline",
+   "score": 9.21,
+   "complementarity": 9.0,
+   "notes": [
+    "thumbnail adds the date/number the title withholds"
+   ]
+  },
+  {
+   "title": "America's Oil Partner Turned Off the Taps",
+   "title_type": "contradiction",
+   "thumb": "number",
+   "score": 9.21,
+   "complementarity": 9.0,
+   "notes": [
+    "thumbnail adds the date/number the title withholds"
+   ]
+  },
+  {
+   "title": "The Week Before the 1973 Oil Embargo",
+   "title_type": "consequence",
+   "thumb": "number",
+   "score": 9.21,
+   "complementarity": 9.0,
+   "notes": [
+    "image concept tells the same story as the title type"
+   ]
+  },
+  {
+   "title": "The Memo That Predicted the 1973 Oil Crisis",
+   "title_type": "hidden_decision",
+   "thumb": "decision",
+   "score": 9.05,
+   "complementarity": 8.0,
+   "notes": []
+  },
+  {
+   "title": "The Memo That Predicted the 1973 Oil Crisis",
+   "title_type": "hidden_decision",
+   "thumb": "number",
+   "score": 9.05,
+   "complementarity": 8.0,
+   "notes": []
+  },
+  {
+   "title": "The Week Before the 1973 Oil Embargo",
+   "title_type": "consequence",
+   "thumb": "decision",
+   "score": 9.05,
+   "complementarity": 8.0,
+   "notes": []
+  },
+  {
+   "title": "The Memo That Predicted the 1973 Oil Crisis",
+   "title_type": "hidden_decision",
+   "thumb": "faultline",
+   "score": 8.83,
+   "complementarity": 6.6,
+   "notes": [
+    "thumbnail repeats the title (['1973', 'oil'])",
+    "image concept tells the same story as the title type"
+   ]
+  },
+  {
+   "title": "The Week Before the 1973 Oil Embargo",
+   "title_type": "consequence",
+   "thumb": "faultline",
+   "score": 8.67,
+   "complementarity": 5.6,
+   "notes": [
+    "thumbnail repeats the title (['1973', 'oil'])"
+   ]
+  }
+ ],
+ "chosen": {
+  "title": "Why Saudi Arabia Cut Off America's Oil in 1973",
+  "title_type": "question",
+  "thumb": "decision",
+  "score": 9.84,
+  "complementarity": 9.0,
+  "notes": [
+   "image concept tells the same story as the title type"
+  ]
+ },
+ "test_and_compare": [
+  {
+   "title": "Why Saudi Arabia Cut Off America's Oil in 1973",
+   "title_type": "question",
+   "thumb": "decision",
+   "score": 9.84,
+   "complementarity": 9.0,
+   "notes": [
+    "image concept tells the same story as the title type"
+   ]
+  },
+  {
+   "title": "Why Saudi Arabia Cut Off America's Oil in 1973",
+   "title_type": "question",
+   "thumb": "number",
+   "score": 9.84,
+   "complementarity": 9.0,
+   "notes": [
+    "image concept tells the same story as the title type"
+   ]
+  },
+  {
+   "title": "Why Saudi Arabia Cut Off America's Oil in 1973",
+   "title_type": "question",
+   "thumb": "faultline",
+   "score": 9.3,
+   "complementarity": 5.6,
+   "notes": [
+    "thumbnail repeats the title (['1973', 'oil'])"
+   ]
+  }
+ ],
+ "issues": []
+}

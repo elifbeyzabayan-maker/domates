@@ -1,0 +1,227 @@
+[
+ {
+  "id": "C01",
+  "text": "On 6 October 1973 Egypt and Syria launched a surprise attack on Israel; the war ended on 26 October with UNSCR 338.",
+  "type": "fact",
+  "sources": [
+   "S06"
+  ],
+  "key": false,
+  "status": "open",
+  "note": "Light mode (editor 5 Dec 2026): one reputable source; attributed in narration where it is a judgement."
+ },
+ {
+  "id": "C02",
+  "text": "At the WSAG meeting on 6 October 1973 Defense Secretary Schlesinger asked about an oil embargo; Deputy Assistant Secretary Alfred Atherton thought the possibility 'very high'; there was consensus that Saudi Arabia was 'the key to the oil problem'.",
+  "type": "fact",
+  "sources": [
+   "S06"
+  ],
+  "key": false,
+  "status": "open",
+  "note": "Light mode (editor 5 Dec 2026): one reputable source; attributed in narration where it is a judgement."
+ },
+ {
+  "id": "C03",
+  "text": "The May 1973 National Intelligence Analytical Memorandum judged that 'a major and sustained embargo on oil shipments by the Arab states working in concert is highly unlikely'.",
+  "type": "fact",
+  "sources": [
+   "S03"
+  ],
+  "key": false,
+  "status": "open",
+  "note": "Light mode (editor 5 Dec 2026): one reputable source; attributed in narration where it is a judgement."
+ },
+ {
+  "id": "C04",
+  "text": "In April 1973 King Faisal wrote to Nixon that Saudi policy was to cooperate fully with the US by producing as much oil as possible, and asked for 'ammunition with which to defend our friendship with America'.",
+  "type": "fact",
+  "sources": [
+   "S04"
+  ],
+  "key": false,
+  "status": "open",
+  "note": "Light mode (editor 5 Dec 2026): one reputable source; attributed in narration where it is a judgement."
+ },
+ {
+  "id": "C05",
+  "text": "On 4 September 1973 Kissinger told Nixon that Faisal showed 'a growing tendency to involve himself and Saudi oil in the Arab-Israeli problem' and would be under pressure in Algiers to use oil as a political weapon.",
+  "type": "fact",
+  "sources": [
+   "S05"
+  ],
+  "key": false,
+  "status": "open",
+  "note": "Light mode (editor 5 Dec 2026): one reputable source; attributed in narration where it is a judgement."
+ },
+ {
+  "id": "C06",
+  "text": "On 12 October 1973 the chairmen of Exxon, Mobil, Texaco and Standard Oil of California warned that the industry was operating 'wide open' with essentially no spare capacity, that increased US military aid to Israel would have a 'critical and adverse effect', and that there was a 'high probability' of a 'major petroleum supply crisis'; McCloy asked that it be placed in the President's hands as soon as possible.",
+  "type": "fact",
+  "sources": [
+   "S07"
+  ],
+  "key": false,
+  "status": "open",
+  "note": "Light mode (editor 5 Dec 2026): one reputable source; attributed in narration where it is a judgement. When Nixon personally read it is not established; script says 'sent to the White House'."
+ },
+ {
+  "id": "C07",
+  "text": "On 14 October 1973 Kissinger wrote to Faisal that the US 'had no alternative' but to airlift supplies to Israel after the Soviet 'massive airlift of arms'; the resupply was publicly announced on 15 October.",
+  "type": "fact",
+  "sources": [
+   "S08"
+  ],
+  "key": false,
+  "status": "open",
+  "note": "Light mode (editor 5 Dec 2026): one reputable source; attributed in narration where it is a judgement."
+ },
+ {
+  "id": "C08",
+  "text": "Prince Fahd said on 15 October the US-Saudi relationship 'can never be the same again'; on 16 October Faisal wrote that he was 'pained' by the resupply decision.",
+  "type": "fact",
+  "sources": [
+   "S08"
+  ],
+  "key": false,
+  "status": "open",
+  "note": "Light mode (editor 5 Dec 2026): one reputable source; attributed in narration where it is a judgement."
+ },
+ {
+  "id": "C09",
+  "text": "On 19 October 1973 Nixon asked Congress for $2.2 billion in emergency aid to Israel.",
+  "type": "fact",
+  "sources": [
+   "S02"
+  ],
+  "key": false,
+  "status": "open",
+  "note": "Light mode (editor 5 Dec 2026): one reputable source; attributed in narration where it is a judgement."
+ },
+ {
+  "id": "C10",
+  "text": "Libya announced a cutoff of oil exports to the US on 19 October 1973; Saudi Arabia announced on 20 October that it would stop all oil exports to the United States.",
+  "type": "fact",
+  "sources": [
+   "S09",
+   "S02"
+  ],
+  "key": true,
+  "status": "open",
+  "note": "S02 dates the OAPEC embargo to 19 Oct; FRUS gives Libya 19 Oct, Saudi Arabia 20 Oct. Script follows FRUS."
+ },
+ {
+  "id": "C11",
+  "text": "The embargo was extended to the Netherlands, Portugal and South Africa, and combined an export ban with production cuts.",
+  "type": "fact",
+  "sources": [
+   "S01"
+  ],
+  "key": false,
+  "status": "open",
+  "note": "Light mode (editor 5 Dec 2026): one reputable source; attributed in narration where it is a judgement."
+ },
+ {
+  "id": "C12",
+  "text": "Oil rose from $2.90 a barrel before the embargo to $11.65 in January 1974 ('nearly quadrupled').",
+  "type": "fact",
+  "sources": [
+   "S02",
+   "S01"
+  ],
+  "key": true,
+  "status": "open",
+  "note": "S01: price 'first doubled, then quadrupled'; figures from S02."
+ },
+ {
+  "id": "C13",
+  "text": "On 7 November 1973 Nixon announced Project Independence on television, calling for lower interior temperatures and reduced highway speed limits (50 mph).",
+  "type": "fact",
+  "sources": [
+   "S10",
+   "S01"
+  ],
+  "key": true,
+  "status": "open",
+  "note": ""
+ },
+ {
+  "id": "C14",
+  "text": "The embargo was lifted in March 1974, after Kissinger's disengagement diplomacy (Egypt-Israel agreement 18 January 1974) and the prospect of a Syria-Israel deal.",
+  "type": "fact",
+  "sources": [
+   "S01",
+   "S02"
+  ],
+  "key": true,
+  "status": "open",
+  "note": ""
+ },
+ {
+  "id": "C15",
+  "text": "Longer-term US responses included the Strategic Petroleum Reserve, a national 55 mph speed limit, fuel economy standards under Ford, and the International Energy Agency.",
+  "type": "fact",
+  "sources": [
+   "S01"
+  ],
+  "key": false,
+  "status": "open",
+  "note": "Light mode (editor 5 Dec 2026): one reputable source; attributed in narration where it is a judgement."
+ },
+ {
+  "id": "C16",
+  "text": "After the embargo was lifted the higher oil prices remained.",
+  "type": "fact",
+  "sources": [
+   "S02"
+  ],
+  "key": false,
+  "status": "open",
+  "note": "Light mode (editor 5 Dec 2026): one reputable source; attributed in narration where it is a judgement."
+ },
+ {
+  "id": "C17",
+  "text": "On 23 October Prince Fahd told Kissinger the embargo would continue as long as Israel occupied Arab territory beyond the June 1967 lines.",
+  "type": "fact",
+  "sources": [
+   "S09"
+  ],
+  "key": false,
+  "status": "open",
+  "note": "Light mode (editor 5 Dec 2026): one reputable source; attributed in narration where it is a judgement. Message sent without Faisal's specific knowledge; attributed to Fahd."
+ },
+ {
+  "id": "C18",
+  "text": "On 7 October Kissinger told WSAG the Arabs 'have to learn what the limits are or they will nibble us to death. But this is a helluva time to teach them the limits.'",
+  "type": "fact",
+  "sources": [
+   "S06"
+  ],
+  "key": false,
+  "status": "open",
+  "note": "Light mode (editor 5 Dec 2026): one reputable source; attributed in narration where it is a judgement."
+ },
+ {
+  "id": "C19",
+  "text": "The full economic impact had many causes besides the embargo: dollar devaluation and the end of Bretton Woods, pre-existing inflation, lack of spare capacity, and the decline of the major oil companies' control.",
+  "type": "disputed",
+  "sources": [
+   "S01",
+   "S02"
+  ],
+  "key": true,
+  "status": "open",
+  "note": "Two official sources agree the embargo was one of several causes; weight of each cause is debated. Presented as debate in narration."
+ },
+ {
+  "id": "C20",
+  "text": "On 14 October Oil Minister Yamani told the French that Saudi Arabia would cut production by 5 percent per month if the US did not impose an equitable solution.",
+  "type": "fact",
+  "sources": [
+   "S08"
+  ],
+  "key": false,
+  "status": "open",
+  "note": "Light mode (editor 5 Dec 2026): one reputable source; attributed in narration where it is a judgement."
+ }
+]

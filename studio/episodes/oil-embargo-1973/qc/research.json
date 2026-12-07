@@ -1,0 +1,15 @@
+{
+ "depth": 8.5,
+ "reliability": 9.2,
+ "questions_answered": 9,
+ "sources": 10,
+ "primary": 8,
+ "academic": 0,
+ "news_publishers": [],
+ "claims": 20,
+ "claims_verified": 20,
+ "disputed": 1,
+ "issues": [
+  "10 sources without a publication date"
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "format": "long",
+ "actor": "Faisal",
+ "actor_full": "King Faisal",
+ "date": "OCT 1973",
+ "date_spoken": "1973",
+ "decision": "cut off oil to the United States",
+ "object": "oil",
+ "number": "$11.65",
+ "number_meaning": "price per barrel",
+ "hidden_actor": "Nixon",
+ "hidden_date": "12 OCT 1973",
+ "contradiction": "Washington's most reliable oil partner cut off its oil",
+ "consequence": "oil nearly quadrupled",
+ "mechanism": "oil embargo",
+ "thumb_decision": "THEY WERE WARNED",
+ "thumb_faultline": "AID FOR ISRAEL / OIL CUT OFF",
+ "thumb_number": "PER BARREL",
+ "jargon": [
+  "OAPEC",
+  "WSAG",
+  "NIAM",
+  "FRUS"
+ ],
+ "titles": [
+  {
+   "title": "The Memo That Predicted the 1973 Oil Crisis",
+   "type": "hidden_decision"
+  },
+  {
+   "title": "Why Saudi Arabia Cut Off America's Oil in 1973",
+   "type": "question"
+  },
+  {
+   "title": "America's Oil Partner Turned Off the Taps",
+   "type": "contradiction"
+  },
+  {
+   "title": "The Week Before the 1973 Oil Embargo",
+   "type": "consequence"
+  }
+ ],
+ "thumbnails": [
+  {
+   "concept": "decision",
+   "label": "OCT 1973",
+   "headline": "THEY WERE WARNED",
+   "images": [
+    {
+     "path": "assets/faisal.jpg",
+     "focus": [
+      0.5,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "concept": "faultline",
+   "number": "OCT 1973",
+   "headline": "ARMS IN. OIL OUT.",
+   "seam": [
+    650,
+    610
+   ],
+   "number_y": 0.86,
+   "number_size": 84,
+   "images": [
+    {
+     "path": "assets/nixon.jpg",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "zoom": 1.05
+    },
+    {
+     "path": "assets/faisal_arrival.jpg",
+     "focus": [
+      0.56,
+      0.14
+     ],
+     "zoom": 1.6
+    }
+   ],
+   "size": 118
+  },
+  {
+   "concept": "number",
+   "number": "$11.65",
+   "label": "PER BARREL",
+   "strike": false,
+   "headline": "WAS $2.90",
+   "images": [
+    {
+     "path": "assets/faisal.jpg",
+     "focus": [
+      0.5,
+      0.3
+     ]
+    }
+   ]
+  }
+ ],
+ "assets": {
+  "actor": "assets/faisal.jpg",
+  "hidden_actor": "assets/nixon.jpg"
+ }
+}
