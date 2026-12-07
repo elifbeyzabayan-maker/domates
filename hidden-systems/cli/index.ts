@@ -32,7 +32,7 @@ Komutlar:
                                     Adayı indirir, lisansını manifeste yazar; --assign sahneye atar
   assets library                    Tüm projelerin görsel/telif tablosu (out/asset-library.csv)
   visuals  <slug>                   Sahne sahne görsel listesi (brif, atanmış görsel, lisans, arama)
-  voice    <slug> [--force] [--dry-run] [--scene <id>]
+  voice    <slug> [--force] [--dry-run] [--scene <id>] [--chapters]
                                     Fish Audio ile seslendirme (değişmeyenler atlanır)
   render   <slug> [--draft] [--force]
                                     1920x1080 ana videoyu render eder + kalite kontrol
@@ -59,6 +59,7 @@ const main = async () => {
       force: {type: 'boolean'},
       draft: {type: 'boolean'},
       'dry-run': {type: 'boolean'},
+      chapters: {type: 'boolean'},
       scene: {type: 'string'},
       only: {type: 'string'},
       source: {type: 'string'},
@@ -93,7 +94,7 @@ const main = async () => {
     case 'visuals':
       return visuals(assertSlug(slugArg));
     case 'voice':
-      return voice(assertSlug(slugArg), {force: values.force, dryRun: values['dry-run'], scene: values.scene});
+      return voice(assertSlug(slugArg), {force: values.force, dryRun: values['dry-run'], scene: values.scene, chapters: values.chapters});
     case 'render':
       return renderMain(assertSlug(slugArg), {draft: values.draft, force: values.force});
     case 'shorts':
