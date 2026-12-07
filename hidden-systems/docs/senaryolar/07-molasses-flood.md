@@ -42,6 +42,12 @@ It's easy to laugh at the idea of a molasses flood. The people of the North End 
 - Yankee Magazine, *The Great Molasses Flood* — https://newengland.com/yankee/history/great-molasses-flood/
 - Wikipedia, *Purity Distilling Company* — https://en.wikipedia.org/wiki/Purity_Distilling_Company
 
+## Bulunan gazete sayfaları (Chronicling America)
+- Harrisburg Telegraph, 15 Ocak 1919, s.1 (aynı gün) — https://www.loc.gov/resource/sn85038411/1919-01-15/ed-1/?sp=1
+- New Britain Herald, 15 Ocak 1919, s.1 — https://www.loc.gov/resource/sn82014519/1919-01-15/ed-1/?sp=1
+- Norwich Bulletin, 16 Ocak 1919, s.1 — https://www.loc.gov/resource/sn82014086/1919-01-16/ed-1/?sp=1
+- Topeka State Journal, 16 Ocak 1919, s.3 — https://www.loc.gov/resource/sn82016014/1919-01-16/ed-1/?sp=3
+
 ## Üretimden önce doğrulanacak
 - Dalga yüksekliği ve hızı kaynaklarda çelişkili → aralık olarak anlatılır (15–30 fit).
 - Son cümle ("helped push the idea…" mühendislik denetimi) → kaynaklı değilse çıkarılır.

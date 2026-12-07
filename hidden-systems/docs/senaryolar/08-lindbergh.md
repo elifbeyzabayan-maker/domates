@@ -44,6 +44,11 @@ He was officially awarded the prize in June. But the real prize was the front pa
 - Vintage Aviation News, *Lindbergh completes first solo transatlantic flight* — https://vintageaviationnews.com/warbird-articles/today-in-aviation-history-charles-lindbergh-completes-first-solo-transatlantic-flight.html
 - Wikipedia, *L'Oiseau Blanc* (önceki başarısız deneme) — https://en.wikipedia.org/wiki/L%27Oiseau_Blanc
 
+## Bulunan gazete sayfaları (Chronicling America)
+- Las Vegas Age, 21 Mayıs 1927, s.1 — https://www.loc.gov/resource/sn86076141/1927-05-21/ed-1/?sp=1
+- La Gaceta (Tampa, İspanyolca), 23 Mayıs 1927, s.1 — https://www.loc.gov/resource/sn86002403/1927-05-23/ed-1/?sp=1
+- Watchman and Southron (Sumter, S.C.), 21 Mayıs 1927, s.3 — https://www.loc.gov/resource/sn93067846/1927-05-21/ed-1/?sp=3
+
 ## Üretimden önce doğrulanacak
 - Le Bourget kalabalığı (~100.000; kaynaklar 100–150 bin diyor).
 - "Uçakta telsiz yoktu" → birincil kaynak.

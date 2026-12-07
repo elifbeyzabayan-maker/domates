@@ -42,6 +42,9 @@ In 1883, for the first time, a catastrophe on one side of the world was front-pa
 - iTechPost, *How the telegraph and printed newspaper helped spread the news when Krakatoa erupted* — https://www.itechpost.com/articles/113322/20220826/telegraph-printed-newspaper-helped-spread-news-when-krakatoa-erupted-day.htm
 - Everything-Everywhere, *The 1883 Eruption of Krakatoa* — https://everything-everywhere.com/the-1883-eruption-of-krakatoa/
 
+## Bulunan gazete sayfaları (Chronicling America)
+- Portland Daily Press, 29 Kasım 1883, s.1 (gökyüzü parıltısı haberi — içerik okunacak) — https://www.loc.gov/resource/sn83016025/1883-11-29/ed-1/?sp=1
+
 ## Üretimden önce doğrulanacak
 - Ölü sayısı (genelde ~36.000) → güvenilir kaynak (USGS/Smithsonian GVP).
 - Basınç dalgasının dünyayı kaç kez dolaştığı (kaynaklar 4–7 diyor → "several times").

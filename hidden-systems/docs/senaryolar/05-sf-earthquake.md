@@ -41,6 +41,10 @@ It's one of the strangest front pages in American history. Three names. One pape
 - San Francisco Museum, *First Newspaper Report* — https://sfmuseum.org/1906/callchronex.html
 - San Francisco Chronicle, *Chronicle Covers: At ground zero of SF's greatest disaster* — https://www.sfchronicle.com/chronicle_vault/article/Chronicle-Covers-1906-sf-earthquake-7252875.php
 
+## Bulunan gazete sayfaları (Chronicling America)
+- Daily Kennebec Journal, 19 Nisan 1906, s.1–2 — https://www.loc.gov/resource/sn82014248/1906-04-19/ed-1/?sp=1
+- Reporter and Farmer (Webster, S.D.), 19 Nisan 1906, s.7 — https://www.loc.gov/resource/sn99068116/1906-04-19/ed-1/?sp=7
+
 ## Üretimden önce doğrulanacak
 - Hangi Oakland matbaası: Oakland Tribune mu, Oakland Herald mı? (Kaynaklar çelişiyor → anlatımda "borrowed presses in Oakland" denir.)
 - Deprem saati (05:12) ve yangının süresi (birincil/USGS kaynağı).
