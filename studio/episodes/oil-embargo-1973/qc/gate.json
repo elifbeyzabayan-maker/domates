@@ -1,0 +1,85 @@
+{
+ "slug": "oil-embargo-1973",
+ "date": "2026-12-07 10:36",
+ "attempt": 1,
+ "decision": "PROCEED",
+ "open_items": [],
+ "components": {
+  "A topic": {
+   "status": "PASS",
+   "score": 9.0,
+   "issues": [],
+   "fix": "",
+   "note": "PRODUCE 90.4/100"
+  },
+  "B research": {
+   "status": "PASS",
+   "score": 8.5,
+   "issues": [
+    "10 sources without a publication date"
+   ],
+   "fix": "add primary sources for the weakest claims; mark disputed points",
+   "note": ""
+  },
+  "C hook": {
+   "status": "PASS",
+   "score": 10.0,
+   "issues": [],
+   "fix": "open on the concrete moment: a name, a date, a contradiction, no channel intro",
+   "note": ""
+  },
+  "D structure": {
+   "status": "PASS",
+   "score": 9.0,
+   "issues": [
+    "[ch5] adds little new information (1 new facts in 74 words)"
+   ],
+   "fix": "cut low-information sections; bridge abrupt transitions; end by answering the opening",
+   "note": ""
+  },
+  "E title": {
+   "status": "PASS",
+   "score": 10.0,
+   "issues": [],
+   "fix": "write a specific title: named actor or number, a gap, <= 60 chars",
+   "note": "'Why Saudi Arabia Cut Off America's Oil in 1973' (question)"
+  },
+  "F thumbnail": {
+   "status": "PASS",
+   "score": 10.0,
+   "issues": [],
+   "fix": "fewer words, bigger type, one red signal, sharper source image",
+   "note": "concept: decision"
+  },
+  "G retention": {
+   "status": "PASS",
+   "score": 9.0,
+   "issues": [
+    "5 silent chapter cards = 13 s without narration (5% of runtime): shorten cards to ~1.2 s or narrate over them"
+   ],
+   "fix": "a new fact or turn every 30-40 s; shorten silent cards; split long shots",
+   "note": ""
+  },
+  "H visual_story": {
+   "status": "NOT_CHECKED",
+   "score": null,
+   "issues": [],
+   "fix": "",
+   "note": "no render plan yet: checked again when the shot list exists"
+  },
+  "I pacing": {
+   "status": "PASS",
+   "score": 10.0,
+   "issues": [],
+   "fix": "regenerate the flagged chunks; adjust para/beat pauses",
+   "note": "151.47 wpm"
+  },
+  "J ending_cta": {
+   "status": "PASS",
+   "score": 10.0,
+   "issues": [],
+   "fix": "move the CTA after the first payoff, away from the climax; close on the opening image",
+   "note": "CTA spoken in audio: ['ch1', 'outro']"
+  }
+ }
+}
