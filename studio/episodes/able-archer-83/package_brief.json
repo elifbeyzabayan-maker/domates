@@ -1,0 +1,108 @@
+{
+ "format": "long",
+ "actor": "Andropov",
+ "actor_full": "Yuri Andropov",
+ "date": "NOV 1983",
+ "date_spoken": "1983",
+ "decision": "put nuclear jets on alert",
+ "object": "nuclear",
+ "number": "30 MIN",
+ "number_meaning": "readiness",
+ "hidden_actor": "Gordievsky",
+ "hidden_date": "NOV 1983",
+ "contradiction": "NATO rehearsed a nuclear war and Moscow thought it was real",
+ "consequence": "a war scare no one saw",
+ "mechanism": "Operation RYAN",
+ "thumb_decision": "THEY THOUGHT IT WAS REAL",
+ "thumb_faultline": "WAR GAME / WAR SCARE",
+ "thumb_number": "NUCLEAR ALERT",
+ "jargon": [
+  "Able Archer",
+  "RYAN",
+  "command post",
+  "PFIAB"
+ ],
+ "titles": [
+  {
+   "title": "The 1983 War Game Moscow Thought Was Real",
+   "type": "contradiction"
+  },
+  {
+   "title": "The Nuclear Scare Washington Didn't See",
+   "type": "hidden_decision"
+  },
+  {
+   "title": "How Close Was Nuclear War in 1983?",
+   "type": "question"
+  },
+  {
+   "title": "The Week a NATO Exercise Scared the Kremlin",
+   "type": "consequence"
+  }
+ ],
+ "thumbnails": [
+  {
+   "concept": "decision",
+   "label": "NOV 1983",
+   "headline": "IT LOOKED REAL",
+   "images": [
+    {
+     "path": "assets/andropov.jpg",
+     "focus": [
+      0.5,
+      0.3
+     ]
+    }
+   ]
+  },
+  {
+   "concept": "faultline",
+   "number": "NOV 1983",
+   "headline": "WAR GAME. WAR SCARE.",
+   "seam": [
+    650,
+    610
+   ],
+   "number_y": 0.86,
+   "number_size": 84,
+   "images": [
+    {
+     "path": "assets/reagan.jpg",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "zoom": 1.3
+    },
+    {
+     "path": "assets/andropov.jpg",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "zoom": 1.2
+    }
+   ]
+  },
+  {
+   "concept": "number",
+   "number": "30",
+   "label": "MIN NOTICE",
+   "strike": false,
+   "headline": "SOVIET ALERT 1983",
+   "images": [
+    {
+     "path": "assets/andropov.jpg",
+     "focus": [
+      0.5,
+      0.3
+     ]
+    }
+   ]
+  }
+ ],
+ "assets": {
+  "actor": "assets/andropov.jpg",
+  "hidden_actor": "assets/reagan.jpg"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "words": 560,
+ "sentences": 43,
+ "chunks": 7,
+ "mean_sentence": 13.2,
+ "sentence_sd": 6.9,
+ "questions": 1,
+ "cta_position": 0.29,
+ "est_minutes": 3.7,
+ "characters": 3368,
+ "scores": {
+  "opening": 10,
+  "originality": 10.0,
+  "narrative": 10,
+  "cta": 10
+ },
+ "issues": [
+  "560 words (~3.7 min): below the 8-minute floor (~1,150 words)"
+ ]
+}

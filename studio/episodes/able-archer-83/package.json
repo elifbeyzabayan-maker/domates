@@ -1,0 +1,245 @@
+{
+ "titles": [
+  {
+   "title": "The 1983 War Game Moscow Thought Was Real",
+   "type": "contradiction",
+   "score": 8.5,
+   "issues": [
+    "no curiosity gap (question, hidden actor, or unresolved claim)"
+   ]
+  },
+  {
+   "title": "The Nuclear Scare Washington Didn't See",
+   "type": "hidden_decision",
+   "score": 10,
+   "issues": []
+  },
+  {
+   "title": "How Close Was Nuclear War in 1983?",
+   "type": "question",
+   "score": 10,
+   "issues": []
+  },
+  {
+   "title": "The Week a NATO Exercise Scared the Kremlin",
+   "type": "consequence",
+   "score": 7.5,
+   "issues": [
+    "no curiosity gap (question, hidden actor, or unresolved claim)",
+    "no stakes word: why should a stranger care?"
+   ]
+  }
+ ],
+ "thumbnails": [
+  {
+   "file": "/home/user/domates/studio/episodes/able-archer-83/out/thumb_1_decision.jpg",
+   "score": 10.0,
+   "mobile_cap_px": 16.1,
+   "contrast": 15.2,
+   "red_share": 0.0112,
+   "nearest": [
+    "nixon-gold-window#1",
+    51
+   ],
+   "issues": [],
+   "concept": "decision",
+   "text": "IT LOOKED REAL NOV 1983"
+  },
+  {
+   "file": "/home/user/domates/studio/episodes/able-archer-83/out/thumb_2_faultline.jpg",
+   "score": 10.0,
+   "mobile_cap_px": 11.6,
+   "contrast": 14.6,
+   "red_share": 0.0082,
+   "nearest": [
+    "nixon-gold-window#number",
+    60
+   ],
+   "issues": [],
+   "concept": "faultline",
+   "text": "WAR GAME. WAR SCARE.  NOV 1983"
+  },
+  {
+   "file": "/home/user/domates/studio/episodes/able-archer-83/out/thumb_3_number.jpg",
+   "score": 10.0,
+   "mobile_cap_px": 10.0,
+   "contrast": 15.2,
+   "red_share": 0.0293,
+   "nearest": [
+    "nixon-gold-window#number",
+    57
+   ],
+   "issues": [],
+   "concept": "number",
+   "text": "SOVIET ALERT 1983 MIN NOTICE 30"
+  }
+ ],
+ "pairs": [
+  {
+   "title": "The Nuclear Scare Washington Didn't See",
+   "title_type": "hidden_decision",
+   "thumb": "faultline",
+   "score": 10.0,
+   "complementarity": 10,
+   "notes": [
+    "thumbnail adds the date/number the title withholds",
+    "image concept tells the same story as the title type"
+   ]
+  },
+  {
+   "title": "The Nuclear Scare Washington Didn't See",
+   "title_type": "hidden_decision",
+   "thumb": "decision",
+   "score": 9.84,
+   "complementarity": 9.0,
+   "notes": [
+    "thumbnail adds the date/number the title withholds"
+   ]
+  },
+  {
+   "title": "The Nuclear Scare Washington Didn't See",
+   "title_type": "hidden_decision",
+   "thumb": "number",
+   "score": 9.84,
+   "complementarity": 9.0,
+   "notes": [
+    "thumbnail adds the date/number the title withholds"
+   ]
+  },
+  {
+   "title": "How Close Was Nuclear War in 1983?",
+   "title_type": "question",
+   "thumb": "decision",
+   "score": 9.84,
+   "complementarity": 9.0,
+   "notes": [
+    "image concept tells the same story as the title type"
+   ]
+  },
+  {
+   "title": "How Close Was Nuclear War in 1983?",
+   "title_type": "question",
+   "thumb": "number",
+   "score": 9.84,
+   "complementarity": 9.0,
+   "notes": [
+    "image concept tells the same story as the title type"
+   ]
+  },
+  {
+   "title": "How Close Was Nuclear War in 1983?",
+   "title_type": "question",
+   "thumb": "faultline",
+   "score": 9.2,
+   "complementarity": 5.0,
+   "notes": [
+    "thumbnail repeats the title (['1983', 'war'])"
+   ]
+  },
+  {
+   "title": "The 1983 War Game Moscow Thought Was Real",
+   "title_type": "contradiction",
+   "thumb": "number",
+   "score": 9.05,
+   "complementarity": 8.0,
+   "notes": []
+  },
+  {
+   "title": "The Week a NATO Exercise Scared the Kremlin",
+   "title_type": "consequence",
+   "thumb": "number",
+   "score": 8.95,
+   "complementarity": 10,
+   "notes": [
+    "thumbnail adds the date/number the title withholds",
+    "image concept tells the same story as the title type"
+   ]
+  },
+  {
+   "title": "The Week a NATO Exercise Scared the Kremlin",
+   "title_type": "consequence",
+   "thumb": "decision",
+   "score": 8.79,
+   "complementarity": 9.0,
+   "notes": [
+    "thumbnail adds the date/number the title withholds"
+   ]
+  },
+  {
+   "title": "The Week a NATO Exercise Scared the Kremlin",
+   "title_type": "consequence",
+   "thumb": "faultline",
+   "score": 8.79,
+   "complementarity": 9.0,
+   "notes": [
+    "thumbnail adds the date/number the title withholds"
+   ]
+  },
+  {
+   "title": "The 1983 War Game Moscow Thought Was Real",
+   "title_type": "contradiction",
+   "thumb": "decision",
+   "score": 8.73,
+   "complementarity": 6.0,
+   "notes": [
+    "thumbnail repeats the title (['1983', 'real'])",
+    "image concept tells the same story as the title type"
+   ]
+  },
+  {
+   "title": "The 1983 War Game Moscow Thought Was Real",
+   "title_type": "contradiction",
+   "thumb": "faultline",
+   "score": 8.47,
+   "complementarity": 4.4,
+   "notes": [
+    "thumbnail repeats the title (['1983', 'game', 'war'])"
+   ]
+  }
+ ],
+ "chosen": {
+  "title": "The Nuclear Scare Washington Didn't See",
+  "title_type": "hidden_decision",
+  "thumb": "faultline",
+  "score": 10.0,
+  "complementarity": 10,
+  "notes": [
+   "thumbnail adds the date/number the title withholds",
+   "image concept tells the same story as the title type"
+  ]
+ },
+ "test_and_compare": [
+  {
+   "title": "The Nuclear Scare Washington Didn't See",
+   "title_type": "hidden_decision",
+   "thumb": "faultline",
+   "score": 10.0,
+   "complementarity": 10,
+   "notes": [
+    "thumbnail adds the date/number the title withholds",
+    "image concept tells the same story as the title type"
+   ]
+  },
+  {
+   "title": "The Nuclear Scare Washington Didn't See",
+   "title_type": "hidden_decision",
+   "thumb": "decision",
+   "score": 9.84,
+   "complementarity": 9.0,
+   "notes": [
+    "thumbnail adds the date/number the title withholds"
+   ]
+  },
+  {
+   "title": "The Nuclear Scare Washington Didn't See",
+   "title_type": "hidden_decision",
+   "thumb": "number",
+   "score": 9.84,
+   "complementarity": 9.0,
+   "notes": [
+    "thumbnail adds the date/number the title withholds"
+   ]
+  }
+ ],
+ "issues": []
+}

@@ -1,0 +1,28 @@
+[
+ {
+  "id": "S01",
+  "url": "https://history.state.gov/historicaldocuments/frus1981-88v04/d135",
+  "title": "FRUS 1981–1988, Vol. IV, Soviet Union, Doc. 135, Editorial Note (Able Archer 83; quotes the 1990 PFIAB report 'The Soviet \"War Scare\"' and a 1984 British report)",
+  "publisher": "U.S. Department of State, Office of the Historian (FRUS)",
+  "kind": "primary",
+  "cls": "A",
+  "published": "",
+  "accessed": "2026-12-07",
+  "verification": "FULL",
+  "origin": "",
+  "note": "Official documentary edition. Quotes PFIAB report pp. 69-76 (Feb 1990). Institutional source: US government."
+ },
+ {
+  "id": "S02",
+  "url": "https://www.cia.gov/resources/csi/static/Cold-War-Conundrum.pdf",
+  "title": "A Cold War Conundrum: The 1983 Soviet War Scare (Benjamin B. Fischer)",
+  "publisher": "CIA, Center for the Study of Intelligence",
+  "kind": "secondary",
+  "cls": "B",
+  "published": "",
+  "accessed": "2026-12-07",
+  "verification": "FULL",
+  "origin": "",
+  "note": "Footnoted official intelligence history; relies partly on Gordievsky's accounts and journalists' reporting. Institutional source: CIA. Publication year not on the downloaded text (uncertain)."
+ }
+]

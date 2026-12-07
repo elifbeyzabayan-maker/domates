@@ -1,0 +1,50 @@
+{
+ "andropov": {
+  "title": "File:Yuri Andropov.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yuri_Andropov.jpg",
+  "license": "Public domain",
+  "artist": ""
+ },
+ "reagan": {
+  "title": "File:Official Portrait of President Reagan 1981.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Official_Portrait_of_President_Reagan_1981.jpg",
+  "license": "Public domain",
+  "artist": "Michael Evans"
+ },
+ "pershing_launch": {
+  "title": "File:Pershing II missile test launch in 1982.JPEG",
+  "page": "https://commons.wikimedia.org/wiki/File:Pershing_II_missile_test_launch_in_1982.JPEG",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ "pershing_el": {
+  "title": "File:Pershing II on EL.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pershing_II_on_EL.jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ "nsc_briefing": {
+  "title": "File:President Ronald Reagan during a National Security Briefing with George H. W. Bush, Robert McFarlane, and Donald Regan in the Oval Office.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:President_Ronald_Reagan_during_a_National_Security_Briefing_with_George_H._W._Bush,_Robert_McFarlane,_and_Donald_Regan_in_the_Oval_Office.jpg",
+  "license": "Public domain",
+  "artist": "Series: Reagan White House Photographs, 1/20/1981 - 1/20/1989\n\nCollection: White House Photographic Collection, 1/20/1981 - 1/20/1989"
+ },
+ "su17": {
+  "title": "File:SSSR-Su-17UM(DN-SN-83-06775).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:SSSR-Su-17UM(DN-SN-83-06775).jpg",
+  "license": "Public domain",
+  "artist": "Unknown authorUnknown author"
+ },
+ "gordievsky_reagan": {
+  "title": "File:Reagan’s meeting with Oleg Gordievsky in the Oval Office (05).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Reagan%E2%80%99s_meeting_with_Oleg_Gordievsky_in_the_Oval_Office_(05).jpg",
+  "license": "Public domain",
+  "artist": "Mary Anne Fackelman (White House photographer)"
+ },
+ "politburo": {
+  "title": "File:Черненко, Брежнев, Андропов, Суслов, Громыко и др. (07-11-1976).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%D0%A7%D0%B5%D1%80%D0%BD%D0%B5%D0%BD%D0%BA%D0%BE,_%D0%91%D1%80%D0%B5%D0%B6%D0%BD%D0%B5%D0%B2,_%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%BF%D0%BE%D0%B2,_%D0%A1%D1%83%D1%81%D0%BB%D0%BE%D0%B2,_%D0%93%D1%80%D0%BE%D0%BC%D1%8B%D0%BA%D0%BE_%D0%B8_%D0%B4%D1%80._(07-11-1976).jpg",
+  "license": "CC BY 4.0",
+  "artist": "Главархив Москвы"
+ }
+}

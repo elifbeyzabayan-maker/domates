@@ -1,0 +1,431 @@
+{
+ "size": "long",
+ "assets": "assets",
+ "chunks": [
+  "hook",
+  "ch1",
+  "ch2",
+  "ch3",
+  "ch4",
+  "ch5",
+  "outro"
+ ],
+ "chapter_bg": {
+  "hook": "nsc_briefing.jpg",
+  "ch1": "politburo.jpg",
+  "ch2": "nsc_briefing.jpg",
+  "ch3": "pershing_el.jpg",
+  "ch4": "gordievsky_reagan.jpg",
+  "ch5": "andropov.jpg",
+  "outro": "pershing_launch.jpg"
+ },
+ "shots": [
+  {
+   "chunk": "hook",
+   "cue": "In November 1983",
+   "kind": "card",
+   "label": "NOV 1983",
+   "headline": "NATO REHEARSES|A NUCLEAR WAR"
+  },
+  {
+   "chunk": "hook",
+   "cue": "It was a command",
+   "kind": "list",
+   "items": [
+    "MESSAGES",
+    "PROCEDURES",
+    "MAPS",
+    "NO MISSILES"
+   ],
+   "last_red": true
+  },
+  {
+   "chunk": "hook",
+   "cue": "On the other side",
+   "kind": "image",
+   "img": "su17.jpg",
+   "credit": "Photo: US DoD (public domain)",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "zoom": 1.2,
+   "headline": "30 MINUTES' NOTICE",
+   "sub": "Soviet air units, Eastern Europe",
+   "dim": 0.38
+  },
+  {
+   "chunk": "hook",
+   "cue": "In Washington, almost",
+   "kind": "card",
+   "headline": "ALMOST NO ONE|SAW IT",
+   "color": [
+    214,
+    40,
+    40
+   ]
+  },
+  {
+   "chunk": "ch1",
+   "cue": "The fear started",
+   "kind": "image",
+   "img": "politburo.jpg",
+   "credit": "Photo: CC BY 4.0, Wikimedia Commons",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "chapter": "1 · THE ALERT",
+   "headline": "THE KREMLIN",
+   "sub": "(Soviet leadership, 1976)"
+  },
+  {
+   "chunk": "ch1",
+   "cue": "In May 1981",
+   "kind": "image",
+   "img": "andropov.jpg",
+   "credit": "Photo: public domain (Wikimedia Commons)",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "label": "MAY 1981",
+   "headline": "YURI ANDROPOV",
+   "sub": "KGB chief"
+  },
+  {
+   "chunk": "ch1",
+   "cue": "told a closed meeting",
+   "kind": "card",
+   "headline": "A SURPRISE|NUCLEAR ATTACK",
+   "color": [
+    214,
+    40,
+    40
+   ],
+   "sub": "Andropov's claim, as later reported by Gordievsky"
+  },
+  {
+   "chunk": "ch1",
+   "cue": "The KGB and Soviet",
+   "kind": "card",
+   "headline": "KGB + GRU",
+   "sub": "a joint early-warning operation"
+  },
+  {
+   "chunk": "ch1",
+   "cue": "Its code name",
+   "kind": "card",
+   "headline": "RYAN",
+   "size": 220,
+   "color": [
+    214,
+    40,
+    40
+   ]
+  },
+  {
+   "chunk": "ch1",
+   "cue": "By 1983, every",
+   "kind": "image",
+   "img": "reagan.jpg",
+   "credit": "Photo: public domain (Wikimedia Commons)",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "label": "1983",
+   "headline": "“EVIL EMPIRE”"
+  },
+  {
+   "chunk": "ch1",
+   "cue": "On the thirty-first",
+   "kind": "card",
+   "label": "31 AUG 1983",
+   "headline": "KAL 007",
+   "sub": "a Korean airliner, shot down"
+  },
+  {
+   "chunk": "ch1",
+   "cue": "And by the end",
+   "kind": "image",
+   "img": "pershing_el.jpg",
+   "credit": "Photo: US Army (public domain)",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "headline": "PERSHING II",
+   "sub": "due in West Germany, November 1983"
+  },
+  {
+   "chunk": "ch1",
+   "cue": "Their flight time",
+   "kind": "number",
+   "number": "4-6",
+   "label_top": "FLIGHT TIME TO EUROPEAN RUSSIA",
+   "sub": "MINUTES",
+   "strike": false
+  },
+  {
+   "chunk": "ch1",
+   "cue": "Stories like this",
+   "kind": "card",
+   "label": "BEHIND THE EVENT",
+   "headline": "DECLASSIFIED",
+   "sub": "subscribe for more"
+  },
+  {
+   "chunk": "ch2",
+   "cue": "That fear met",
+   "kind": "card",
+   "chapter": "2 · THE EXERCISE",
+   "headline": "ABLE ARCHER",
+   "sub": "annual NATO command post exercise"
+  },
+  {
+   "chunk": "ch2",
+   "cue": "But the 1983 version",
+   "kind": "card",
+   "headline": "1983 WAS|DIFFERENT",
+   "color": [
+    214,
+    40,
+    40
+   ]
+  },
+  {
+   "chunk": "ch2",
+   "cue": "And the scenario took",
+   "kind": "list",
+   "items": [
+    "NORMAL READINESS",
+    "ALERT PHASES",
+    "GENERAL ALERT"
+   ]
+  },
+  {
+   "chunk": "ch2",
+   "cue": "The original plan",
+   "kind": "image",
+   "img": "nsc_briefing.jpg",
+   "credit": "Photo: White House (public domain)",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "headline": "TOP-LEVEL ROLES",
+   "sub": "(Reagan with advisers, Oval Office)"
+  },
+  {
+   "chunk": "ch2",
+   "cue": "It ended in",
+   "kind": "card",
+   "headline": "SIMULATED|NUCLEAR RELEASE",
+   "color": [
+    214,
+    40,
+    40
+   ]
+  },
+  {
+   "chunk": "ch2",
+   "cue": "Soviet war plans",
+   "kind": "card",
+   "headline": "AN ATTACK BEHIND|AN EXERCISE",
+   "sub": "what Soviet planners expected"
+  },
+  {
+   "chunk": "ch3",
+   "cue": "Around the eighth",
+   "kind": "card",
+   "chapter": "3 · THE RESPONSE",
+   "label": "8 NOV 1983",
+   "headline": "URGENT TELEGRAM",
+   "sub": "to KGB stations in Western Europe"
+  },
+  {
+   "chunk": "ch3",
+   "cue": "Soviet intelligence flew",
+   "kind": "number",
+   "number": "36+",
+   "label_top": "RECONNAISSANCE FLIGHTS",
+   "strike": false
+  },
+  {
+   "chunk": "ch3",
+   "cue": "Elements of at least",
+   "kind": "image",
+   "img": "su17.jpg",
+   "credit": "Photo: US DoD (public domain)",
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "zoom": 1.2,
+   "move": "out",
+   "headline": "TWO AIR ARMIES",
+   "sub": "on alert",
+   "dim": 0.38
+  },
+  {
+   "chunk": "ch3",
+   "cue": "Nuclear weapons were",
+   "kind": "card",
+   "headline": "WARHEADS|TO THE AIRCRAFT",
+   "color": [
+    214,
+    40,
+    40
+   ]
+  },
+  {
+   "chunk": "ch3",
+   "cue": "In Moscow, Andropov",
+   "kind": "image",
+   "img": "andropov.jpg",
+   "credit": "Photo: public domain (Wikimedia Commons)",
+   "focus": [
+    0.5,
+    0.28
+   ],
+   "zoom": 1.3,
+   "move": "out",
+   "headline": "SERIOUSLY ILL"
+  },
+  {
+   "chunk": "ch3",
+   "cue": "By the eleventh",
+   "kind": "card",
+   "label": "11 NOV 1983",
+   "headline": "STAND DOWN"
+  },
+  {
+   "chunk": "ch3",
+   "cue": "That day, the defence",
+   "kind": "quote",
+   "text": "No enemy intrigues will catch us unawares.",
+   "who": "Marshal Dmitry Ustinov, 11 November 1983"
+  },
+  {
+   "chunk": "ch4",
+   "cue": "And on the Western",
+   "kind": "card",
+   "chapter": "4 · THE WARNING",
+   "headline": "WASHINGTON|DID NOT SEE IT"
+  },
+  {
+   "chunk": "ch4",
+   "cue": "The warning came",
+   "kind": "image",
+   "img": "gordievsky_reagan.jpg",
+   "credit": "Photo: White House (public domain)",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "headline": "OLEG GORDIEVSKY",
+   "sub": "(centre, with Reagan in 1987)"
+  },
+  {
+   "chunk": "ch4",
+   "cue": "Oleg Gordievsky, a KGB",
+   "kind": "card",
+   "headline": "KGB OFFICER.|BRITISH SPY.",
+   "color": [
+    214,
+    40,
+    40
+   ]
+  },
+  {
+   "chunk": "ch4",
+   "cue": "Early in 1984",
+   "kind": "image",
+   "img": "reagan.jpg",
+   "credit": "Photo: public domain (Wikimedia Commons)",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "move": "out",
+   "label": "EARLY 1984"
+  },
+  {
+   "chunk": "ch4",
+   "cue": "Do you suppose",
+   "kind": "quote",
+   "text": "Do you suppose they really believe that?",
+   "who": "Ronald Reagan, as reported"
+  },
+  {
+   "chunk": "ch5",
+   "cue": "So how close",
+   "kind": "split",
+   "chapter": "5 · HOW CLOSE?",
+   "sides": [
+    [
+     "DANGEROUS",
+     "1990 review for the President"
+    ],
+    [
+     "OVERSTATED?",
+     "a CIA historian"
+    ]
+   ]
+  },
+  {
+   "chunk": "ch5",
+   "cue": "In 1990, a secret",
+   "kind": "quote",
+   "text": "could have been extremely dangerous",
+   "who": "President's Foreign Intelligence Advisory Board, 1990"
+  },
+  {
+   "chunk": "ch5",
+   "cue": "A CIA historian",
+   "kind": "card",
+   "headline": "NEVER HEARD|OF ABLE ARCHER",
+   "sub": "senior Soviet officials, later"
+  },
+  {
+   "chunk": "ch5",
+   "cue": "In his words",
+   "kind": "quote",
+   "text": "more of an impression in the White House than in the Kremlin",
+   "who": "Benjamin Fischer, CIA history staff"
+  },
+  {
+   "chunk": "outro",
+   "cue": "So NATO rehearsed",
+   "kind": "image",
+   "img": "pershing_launch.jpg",
+   "credit": "Photo: US Army (public domain)",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "headline": "NO MISSILE MOVED"
+  },
+  {
+   "chunk": "outro",
+   "cue": "But for a few days",
+   "kind": "card",
+   "headline": "A REHEARSAL.|A WARNING SIGN.",
+   "color": [
+    214,
+    40,
+    40
+   ]
+  },
+  {
+   "chunk": "outro",
+   "cue": "Subscribe to Behind",
+   "kind": "end",
+   "lines": [
+    "Subscribe for the next story",
+    "behind the event"
+   ]
+  }
+ ]
+}

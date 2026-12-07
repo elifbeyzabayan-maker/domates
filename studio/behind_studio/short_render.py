@@ -119,7 +119,8 @@ class Shot:
         if self._shade is None:
             self._shade = Image.new("L", (W, H)); sd = ImageDraw.Draw(self._shade); a = 0.42 if H > W else 0.38
             for y in range(H): sd.line([(0, y), (W, y)], fill=int(190 * max(0, (y - H * a) / (H * (1 - a))) ** 1.25))
-        return Image.composite(Image.new("RGB", (W, H), T.INK), im, self._shade)
+        out = Image.composite(Image.new("RGB", (W, H), T.INK), im, self._shade)
+        return Image.blend(out, Image.new("RGB", (W, H), T.INK), self.s["dim"]) if self.s.get("dim") else out
 
     def frame(self, u: float) -> Image.Image:
         s = self.s; long_ = W > H; im = self._bg(u); d = ImageDraw.Draw(im); on_img = self.img is not None and not self.side

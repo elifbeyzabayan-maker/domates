@@ -1,0 +1,259 @@
+[
+ {
+  "id": "C01",
+  "text": "Able Archer 83 was an annual NATO command post exercise in early November 1983 designed to practise NATO nuclear release procedures.",
+  "type": "fact",
+  "sources": [
+   "S01",
+   "S02"
+  ],
+  "key": true,
+  "status": "open",
+  "note": "British report: 2-11 Nov; PFIAB: 7-11 Nov. Script says 'early November'."
+ },
+ {
+  "id": "C02",
+  "text": "Soviet intelligence routinely monitored the exercise; in 1983 NATO changed procedures and message formats for the transition to nuclear war, and pre-exercise communications notionally moved forces through alert phases to General Alert.",
+  "type": "fact",
+  "sources": [
+   "S01"
+  ],
+  "key": false,
+  "status": "open",
+  "note": "Light mode (editor 5 Dec 2026): one reputable source; attributed in narration where it is a judgement."
+ },
+ {
+  "id": "C03",
+  "text": "Able Archer 83 remained entirely a command post exercise.",
+  "type": "fact",
+  "sources": [
+   "S01"
+  ],
+  "key": false,
+  "status": "open",
+  "note": "Light mode (editor 5 Dec 2026): one reputable source; attributed in narration where it is a judgement."
+ },
+ {
+  "id": "C04",
+  "text": "The original 1983 scenario gave the Secretary of Defense and the Chairman of the Joint Chiefs major roles, with cameo appearances by the President and Vice President; it was later modified.",
+  "type": "fact",
+  "sources": [
+   "S02"
+  ],
+  "key": false,
+  "status": "open",
+  "note": "Light mode (editor 5 Dec 2026): one reputable source; attributed in narration where it is a judgement."
+ },
+ {
+  "id": "C05",
+  "text": "The exercise included a drill taking NATO forces through a full-scale simulated release of nuclear weapons.",
+  "type": "fact",
+  "sources": [
+   "S02"
+  ],
+  "key": false,
+  "status": "open",
+  "note": "Light mode (editor 5 Dec 2026): one reputable source; attributed in narration where it is a judgement."
+ },
+ {
+  "id": "C06",
+  "text": "In May 1981 Brezhnev and Andropov addressed a closed session of KGB officers; Andropov asserted the US was preparing a surprise nuclear attack and announced a joint KGB-GRU collection effort codenamed RYAN.",
+  "type": "fact",
+  "sources": [
+   "S02"
+  ],
+  "key": false,
+  "status": "open",
+  "note": "Based on Gordievsky's later account, as reported in S02. Light mode (editor 5 Dec 2026): one reputable source; attributed in narration where it is a judgement."
+ },
+ {
+  "id": "C07",
+  "text": "Warsaw Pact intelligence was tasked with early warning of US/NATO preparations for a surprise nuclear attack.",
+  "type": "fact",
+  "sources": [
+   "S02",
+   "S01"
+  ],
+  "key": true,
+  "status": "open",
+  "note": ""
+ },
+ {
+  "id": "C08",
+  "text": "Pershing II flight time from Germany to European Russia was calculated at four to six minutes.",
+  "type": "fact",
+  "sources": [
+   "S02"
+  ],
+  "key": false,
+  "status": "open",
+  "note": "Light mode (editor 5 Dec 2026): one reputable source; attributed in narration where it is a judgement."
+ },
+ {
+  "id": "C09",
+  "text": "On 8 or 9 November Moscow sent a telegram to KGB residencies in Western Europe ordering reports on increased alert status at US bases in Europe.",
+  "type": "fact",
+  "sources": [
+   "S01",
+   "S02"
+  ],
+  "key": true,
+  "status": "open",
+  "note": ""
+ },
+ {
+  "id": "C10",
+  "text": "The Soviets conducted over 36 intelligence flights during Able Archer 83, significantly more than in previous years.",
+  "type": "fact",
+  "sources": [
+   "S01"
+  ],
+  "key": false,
+  "status": "open",
+  "note": "Light mode (editor 5 Dec 2026): one reputable source; attributed in narration where it is a judgement."
+ },
+ {
+  "id": "C11",
+  "text": "Soviet measures included alerting elements of at least two forward-based air armies, moving nuclear weapons from storage to delivery units by helicopter, suspending flight operations 4-10 November except intelligence flights, and a 30-minute round-the-clock readiness.",
+  "type": "fact",
+  "sources": [
+   "S01"
+  ],
+  "key": false,
+  "status": "open",
+  "note": "Light mode (editor 5 Dec 2026): one reputable source; attributed in narration where it is a judgement."
+ },
+ {
+  "id": "C13",
+  "text": "By 11 November the Soviet alert was withdrawn.",
+  "type": "fact",
+  "sources": [
+   "S01"
+  ],
+  "key": false,
+  "status": "open",
+  "note": "Light mode (editor 5 Dec 2026): one reputable source; attributed in narration where it is a judgement."
+ },
+ {
+  "id": "C14",
+  "text": "On 11 November Defence Minister Ustinov told senior officers that 'no enemy intrigues will catch us unawares'.",
+  "type": "fact",
+  "sources": [
+   "S01"
+  ],
+  "key": false,
+  "status": "open",
+  "note": "Light mode (editor 5 Dec 2026): one reputable source; attributed in narration where it is a judgement."
+ },
+ {
+  "id": "C15",
+  "text": "Andropov, probably the only man who could authorise nuclear use at a moment's notice, was seriously ill and may have been incapacitated.",
+  "type": "fact",
+  "sources": [
+   "S01"
+  ],
+  "key": false,
+  "status": "open",
+  "note": "Light mode (editor 5 Dec 2026): one reputable source; attributed in narration where it is a judgement."
+ },
+ {
+  "id": "C16",
+  "text": "At the time, the US intelligence community did not have a complete picture of the Soviet responses.",
+  "type": "fact",
+  "sources": [
+   "S01"
+  ],
+  "key": false,
+  "status": "open",
+  "note": "Light mode (editor 5 Dec 2026): one reputable source; attributed in narration where it is a judgement."
+ },
+ {
+  "id": "C17",
+  "text": "The 1990 PFIAB report said the situation could have been extremely dangerous if the Soviets had misperceived US actions as preparations for a real attack.",
+  "type": "fact",
+  "sources": [
+   "S01"
+  ],
+  "key": false,
+  "status": "open",
+  "note": "Light mode (editor 5 Dec 2026): one reputable source; attributed in narration where it is a judgement."
+ },
+ {
+  "id": "C18",
+  "text": "KGB officer Oleg Gordievsky passed information to British intelligence and later described the world as having come frighteningly close to nuclear war during Able Archer 83.",
+  "type": "interpretation",
+  "sources": [
+   "S02"
+  ],
+  "key": false,
+  "status": "open",
+  "note": "Light mode (editor 5 Dec 2026): one reputable source; attributed in narration where it is a judgement."
+ },
+ {
+  "id": "C19",
+  "text": "Early in 1984, after a CIA survey of Soviet attitudes, Reagan reportedly asked McFarlane: 'Do you suppose they really believe that?'",
+  "type": "fact",
+  "sources": [
+   "S02"
+  ],
+  "key": false,
+  "status": "open",
+  "note": "S02 quotes a journalist's account; reported speech. Light mode (editor 5 Dec 2026): one reputable source; attributed in narration where it is a judgement."
+ },
+ {
+  "id": "C20",
+  "text": "Reagan wrote in his memoirs that in late 1983 he was surprised to learn that many at the top of the Soviet hierarchy were genuinely afraid of America and Americans.",
+  "type": "fact",
+  "sources": [
+   "S02"
+  ],
+  "key": false,
+  "status": "open",
+  "note": "Light mode (editor 5 Dec 2026): one reputable source; attributed in narration where it is a judgement."
+ },
+ {
+  "id": "C21",
+  "text": "Skeptical view: senior Soviet officials queried later said they had not heard of Able Archer; Fischer concludes it 'made more of an impression in the White House than in the Kremlin'.",
+  "type": "interpretation",
+  "sources": [
+   "S02"
+  ],
+  "key": false,
+  "status": "disputed",
+  "note": "Light mode (editor 5 Dec 2026): one reputable source; attributed in narration where it is a judgement."
+ },
+ {
+  "id": "C22",
+  "text": "Context 1983: Reagan's 'evil empire' speech; the Soviet downing of KAL 007 (31 August); Pershing II/INF deployments due at the end of November.",
+  "type": "fact",
+  "sources": [
+   "S01",
+   "S02"
+  ],
+  "key": true,
+  "status": "open",
+  "note": ""
+ },
+ {
+  "id": "C23",
+  "text": "Warsaw Pact exercises always portrayed NATO 'jumping off' from a large training manoeuvre; Soviet war plans posited such a scenario.",
+  "type": "fact",
+  "sources": [
+   "S01"
+  ],
+  "key": false,
+  "status": "open",
+  "note": "Light mode (editor 5 Dec 2026): one reputable source; attributed in narration where it is a judgement."
+ },
+ {
+  "id": "C24",
+  "text": "PFIAB judged Warsaw Pact military reactions 'unparalleled in scale', suggesting Soviet military leaders may have been seriously concerned.",
+  "type": "interpretation",
+  "sources": [
+   "S01"
+  ],
+  "key": false,
+  "status": "disputed",
+  "note": "Light mode (editor 5 Dec 2026): one reputable source; attributed in narration where it is a judgement."
+ }
+]

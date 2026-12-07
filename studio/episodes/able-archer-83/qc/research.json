@@ -1,0 +1,17 @@
+{
+ "depth": 6.7,
+ "reliability": 9.5,
+ "questions_answered": 9,
+ "sources": 2,
+ "primary": 1,
+ "academic": 1,
+ "news_publishers": [],
+ "claims": 23,
+ "claims_verified": 23,
+ "disputed": 0,
+ "issues": [
+  "only 1 primary (class A) sources; aim for 3+",
+  "2 sources without a publication date",
+  "no disputed/uncertain claim recorded: every real story has one"
+ ]
+}

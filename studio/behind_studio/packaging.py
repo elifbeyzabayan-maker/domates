@@ -48,6 +48,8 @@ def generate_titles(b: dict) -> list[dict]:
     out = [dict(title=t["title"], type=t.get("type", "editor")) if isinstance(t, dict) else dict(title=t, type="editor")
            for t in b.get("titles", [])]
     g = lambda k: b.get(k, "")  # noqa: E731
+    if len(out) >= 3 and not b.get("auto_titles"):
+        return out  # templates fill slots mechanically and can imply things the research does not say (e.g. who gave an order)
     cands = []
     if g("hidden_actor") and g("actor") and g("object"):
         cands.append((f"The Man Behind {g('actor')}'s {g('object')} Decision", "hidden_decision"))

@@ -221,7 +221,8 @@ def concept_number(spec: dict) -> Image.Image:
     num = spec["number"]; f = font("mono", spec.get("number_size", 250))
     while f.getlength(num) > W * 0.6 and f.size > 120: f = font("mono", f.size - 10)
     x0, yc = 70, int(H * 0.47); tw = f.getlength(num)
-    d.text((x0, yc), num, font=f, fill=PAPER, anchor="lm")
+    # without a strike line (a figure that still holds) the number itself carries the single red signal
+    d.text((x0, yc), num, font=f, fill=PAPER if spec.get("strike", True) else SIGNAL, anchor="lm")
     if spec.get("strike", True):  # the single red element
         d.line((x0 - 16, yc + 12, x0 + tw + 16, yc - 28), fill=SIGNAL, width=max(14, f.size // 12))
     if spec.get("headline"):
