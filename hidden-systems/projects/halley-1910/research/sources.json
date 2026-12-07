@@ -1,0 +1,76 @@
+{
+  "sources": [
+    {
+      "id": "src-newark18",
+      "url": "https://www.loc.gov/resource/sn91064011/1910-05-18/ed-1/?sp=1",
+      "title": "Newark Evening Star and Newark Advertiser (N.J.), May 18, 1910, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1910-05-18",
+      "accessedAt": "2026-12-07",
+      "type": "news"
+    },
+    {
+      "id": "src-newark20",
+      "url": "https://www.loc.gov/resource/sn91064011/1910-05-20/ed-1/?sp=14",
+      "title": "Newark Evening Star and Newark Advertiser (N.J.), May 20, 1910, page 14",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1910-05-20",
+      "accessedAt": "2026-12-07",
+      "type": "news"
+    },
+    {
+      "id": "src-kennebec",
+      "url": "https://www.loc.gov/resource/sn82014248/1910-05-18/ed-1/?sp=12",
+      "title": "Daily Kennebec Journal (Augusta, Me.), May 18, 1910, page 12",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1910-05-18",
+      "accessedAt": "2026-12-07",
+      "type": "news"
+    },
+    {
+      "id": "src-breck",
+      "url": "https://www.loc.gov/resource/sn86069309/1910-05-25/ed-1/?sp=1",
+      "title": "The Breckenridge News (Cloverport, Ky.), May 25, 1910, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1910-05-25",
+      "accessedAt": "2026-12-07",
+      "type": "news"
+    },
+    {
+      "id": "src-kingstree",
+      "url": "https://www.loc.gov/resource/sn93067841/1910-02-17/ed-1/?sp=7",
+      "title": "The County Record (Kingstree, S.C.), February 17, 1910, page 7",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1910-02-17",
+      "accessedAt": "2026-12-07",
+      "type": "news"
+    },
+    {
+      "id": "src-donald",
+      "url": "https://www.loc.gov/resource/sn85034248/1910-05-14/ed-1/?sp=1",
+      "title": "The Donaldsonville Chief (La.), May 14, 1910, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1910-05-14",
+      "accessedAt": "2026-12-07",
+      "type": "news"
+    },
+    {
+      "id": "src-rock",
+      "url": "https://www.loc.gov/resource/sn92053934/1910-05-19/ed-1/?sp=6",
+      "title": "Rock Island Argus (Ill.), May 19, 1910, page 6",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1910-05-19",
+      "accessedAt": "2026-12-07",
+      "type": "news"
+    },
+    {
+      "id": "src-keokuk",
+      "url": "https://www.loc.gov/resource/sn83025182/1910-05-20/ed-1/?sp=1",
+      "title": "The Daily Gate City (Keokuk, Iowa), May 20, 1910, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1910-05-20",
+      "accessedAt": "2026-12-07",
+      "type": "news"
+    }
+  ]
+}

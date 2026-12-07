@@ -1,0 +1,895 @@
+{
+  "id": "halley-1910",
+  "title": "The Comet That Made a Man Confess to Murder",
+  "brand": "LATE EDITION",
+  "language": "en",
+  "voice": {
+    "provider": "elevenlabs",
+    "voiceId": "eQ3CIG9xw3bKocVQVkg2",
+    "stability": 0.4
+  },
+  "sound": {
+    "music": "documentary",
+    "sfx": true,
+    "musicFile": "assets/music/dvorak-american-ii.mp3",
+    "musicLevelDb": -14,
+    "muteMusicScenes": [
+      "o03",
+      "b11"
+    ],
+    "voiceFx": "natural"
+  },
+  "look": {
+    "grade": "sepia",
+    "transition": "cut",
+    "captions": "off"
+  },
+  "scenes": [
+    {
+      "id": "o01",
+      "type": "narration",
+      "narration": "May the twentieth, 1910. A newspaper in Newark, New Jersey, prints an editorial with a strange headline. How the comet revealed a homicide.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-newark-1910-05-20.jpg",
+        "aspect": 1.3683,
+        "from": {
+          "x": 0.5,
+          "y": 0.3,
+          "w": 0.7
+        },
+        "to": {
+          "x": 0.17,
+          "y": 0.37,
+          "w": 0.32
+        },
+        "highlights": [
+          {
+            "x": 0.1695,
+            "y": 0.3645,
+            "w": 0.2409,
+            "h": 0.0068,
+            "at": 0.6
+          }
+        ]
+      },
+      "visualBrief": "Newark Evening Star editorial headline",
+      "claimIds": [
+        "c-newark-headline"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "id": "o02",
+      "type": "narration",
+      "narration": "A man was being held by the Newark police for a smaller crime. And suddenly... he confessed to a murder nobody knew about. They found the body on a farm, exactly where he said it would be.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-newark-1910-05-20.jpg",
+        "aspect": 1.3683,
+        "from": {
+          "x": 0.17,
+          "y": 0.37,
+          "w": 0.32
+        },
+        "to": {
+          "x": 0.17,
+          "y": 0.385,
+          "w": 0.3
+        },
+        "highlights": [
+          {
+            "x": 0.1704,
+            "y": 0.3731,
+            "w": 0.2562,
+            "h": 0.0068,
+            "at": 0.3
+          },
+          {
+            "x": 0.1704,
+            "y": 0.3789,
+            "w": 0.2562,
+            "h": 0.0068,
+            "at": 0.4
+          },
+          {
+            "x": 0.1834,
+            "y": 0.3875,
+            "w": 0.2303,
+            "h": 0.0068,
+            "at": 0.5
+          },
+          {
+            "x": 0.1702,
+            "y": 0.3947,
+            "w": 0.2566,
+            "h": 0.0068,
+            "at": 0.62
+          },
+          {
+            "x": 0.17,
+            "y": 0.4019,
+            "w": 0.2562,
+            "h": 0.0068,
+            "at": 0.75
+          }
+        ]
+      },
+      "visualBrief": "Confession paragraph highlighted",
+      "claimIds": [
+        "c-newark-confession"
+      ]
+    },
+    {
+      "id": "o03",
+      "type": "narration",
+      "narration": "What made him talk? According to the paper... a comet.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-97506819.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "1910 Halley comet illustration",
+      "claimIds": [
+        "c-newark-confession"
+      ],
+      "sfx": "hit"
+    },
+    {
+      "id": "t01",
+      "type": "title",
+      "sfx": "hit",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-97506745.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Başlık",
+      "onScreenText": "THE COMET THAT MADE A MAN CONFESS"
+    },
+    {
+      "id": "b01",
+      "type": "narration",
+      "narration": "Three months earlier. February, 1910. Halley's comet is on its way back... and astronomers have pointed the spectroscope at it. Small-town papers across America print what they found.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-kingstree-1910-02-17.jpg",
+        "aspect": 1.5113,
+        "from": {
+          "x": 0.5,
+          "y": 0.1,
+          "w": 0.8
+        },
+        "to": {
+          "x": 0.18,
+          "y": 0.5,
+          "w": 0.3
+        },
+        "highlights": []
+      },
+      "visualBrief": "Kingstree County Record page, February 1910",
+      "claimIds": [
+        "c-cyanogen-feb"
+      ]
+    },
+    {
+      "id": "b02",
+      "type": "narration",
+      "narration": "A gas called cyanogen, around the comet. Chemists add that, mixed with air, it would poison. And near a spark... it would explode.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-kingstree-1910-02-17.jpg",
+        "aspect": 1.5113,
+        "from": {
+          "x": 0.18,
+          "y": 0.5,
+          "w": 0.3
+        },
+        "to": {
+          "x": 0.17,
+          "y": 0.575,
+          "w": 0.24
+        },
+        "highlights": [
+          {
+            "x": 0.0967,
+            "y": 0.5773,
+            "w": 0.1612,
+            "h": 0.0085,
+            "at": 0.55
+          }
+        ]
+      },
+      "visualBrief": "Cyanogen paragraph highlighted",
+      "claimIds": [
+        "c-cyanogen-feb"
+      ]
+    },
+    {
+      "id": "b03",
+      "type": "narration",
+      "narration": "Then a subheading. May kill all earth life. A chemistry professor in California says that if the astronomers' numbers are right... all animal life on this earth could be wiped out.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-kingstree-1910-02-17.jpg",
+        "aspect": 1.5113,
+        "from": {
+          "x": 0.17,
+          "y": 0.575,
+          "w": 0.24
+        },
+        "to": {
+          "x": 0.17,
+          "y": 0.6,
+          "w": 0.22
+        },
+        "highlights": [
+          {
+            "x": 0.1005,
+            "y": 0.5866,
+            "w": 0.1532,
+            "h": 0.0085,
+            "at": 0.25
+          },
+          {
+            "x": 0.1014,
+            "y": 0.5934,
+            "w": 0.1517,
+            "h": 0.0085,
+            "at": 0.5
+          }
+        ]
+      },
+      "visualBrief": "May Kill All Earth Life subheading",
+      "claimIds": [
+        "c-booth"
+      ]
+    },
+    {
+      "id": "b04",
+      "type": "narration",
+      "narration": "By May, one name is quoted everywhere. Camille Flammarion, a famous French astronomer. A reader in Louisiana writes to his local paper: Flammarion anticipates dire results from the gas.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-donaldsonville-1910-05-14.jpg",
+        "aspect": 1.2949,
+        "from": {
+          "x": 0.5,
+          "y": 0.12,
+          "w": 0.8
+        },
+        "to": {
+          "x": 0.46,
+          "y": 0.45,
+          "w": 0.22
+        },
+        "highlights": [
+          {
+            "x": 0.4618,
+            "y": 0.4179,
+            "w": 0.0661,
+            "h": 0.007,
+            "at": 0.5
+          },
+          {
+            "x": 0.4626,
+            "y": 0.4632,
+            "w": 0.1186,
+            "h": 0.007,
+            "at": 0.75
+          },
+          {
+            "x": 0.4604,
+            "y": 0.4699,
+            "w": 0.1271,
+            "h": 0.007,
+            "at": 0.82
+          }
+        ]
+      },
+      "visualBrief": "Donaldsonville Chief reader letter",
+      "claimIds": [
+        "c-flammarion"
+      ]
+    },
+    {
+      "id": "b05",
+      "type": "narration",
+      "narration": "Other scientists laugh it off. One English astronomer, Sir Robert Ball, puts it this way. As a charging rhinoceros does not fear a cobweb... neither should the earth fear the comet.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-donaldsonville-1910-05-14.jpg",
+        "aspect": 1.2949,
+        "from": {
+          "x": 0.46,
+          "y": 0.48,
+          "w": 0.22
+        },
+        "to": {
+          "x": 0.46,
+          "y": 0.53,
+          "w": 0.2
+        },
+        "highlights": [
+          {
+            "x": 0.4637,
+            "y": 0.4826,
+            "w": 0.1207,
+            "h": 0.007,
+            "at": 0.15
+          },
+          {
+            "x": 0.4607,
+            "y": 0.4891,
+            "w": 0.1269,
+            "h": 0.007,
+            "at": 0.22
+          },
+          {
+            "x": 0.4612,
+            "y": 0.5209,
+            "w": 0.1276,
+            "h": 0.007,
+            "at": 0.45
+          },
+          {
+            "x": 0.4615,
+            "y": 0.5338,
+            "w": 0.1278,
+            "h": 0.007,
+            "at": 0.6
+          },
+          {
+            "x": 0.4616,
+            "y": 0.5403,
+            "w": 0.128,
+            "h": 0.007,
+            "at": 0.7
+          },
+          {
+            "x": 0.4617,
+            "y": 0.5464,
+            "w": 0.1281,
+            "h": 0.007,
+            "at": 0.8
+          }
+        ]
+      },
+      "visualBrief": "Rhinoceros and cobweb quote highlighted",
+      "claimIds": [
+        "c-skeptics"
+      ]
+    },
+    {
+      "id": "b06",
+      "type": "narration",
+      "narration": "May the eighteenth. The night the earth is due to pass through the tail. In Newark, the front page runs a cartoon. The comet as viewed with fear by the people in 1758...",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-newark-1910-05-18.jpg",
+        "aspect": 1.3594,
+        "from": {
+          "x": 0.55,
+          "y": 0.15,
+          "w": 0.62
+        },
+        "to": {
+          "x": 0.42,
+          "y": 0.27,
+          "w": 0.3
+        },
+        "highlights": [
+          {
+            "x": 0.5039,
+            "y": 0.1148,
+            "w": 0.4159,
+            "h": 0.008,
+            "at": 0.35
+          }
+        ]
+      },
+      "visualBrief": "Newark cartoon, 1758 panel",
+      "claimIds": [
+        "c-cartoon"
+      ]
+    },
+    {
+      "id": "b07",
+      "type": "narration",
+      "narration": "...and as they look at it in 1910. In 1758, people run screaming. In 1910, they watch from the roof. Calm. Modern. The paper is sure the fear is history.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-newark-1910-05-18.jpg",
+        "aspect": 1.3594,
+        "from": {
+          "x": 0.42,
+          "y": 0.27,
+          "w": 0.3
+        },
+        "to": {
+          "x": 0.68,
+          "y": 0.27,
+          "w": 0.3
+        },
+        "highlights": [
+          {
+            "x": 0.6005,
+            "y": 0.1261,
+            "w": 0.4368,
+            "h": 0.008,
+            "at": 0.2
+          }
+        ]
+      },
+      "visualBrief": "Newark cartoon, 1910 panel",
+      "claimIds": [
+        "c-cartoon"
+      ]
+    },
+    {
+      "id": "b08",
+      "type": "narration",
+      "narration": "It wasn't. The same day, a paper in Maine runs a short item from Portland. Comet pills would sell in Portland. The approach of the comet's tail, it says, was noted by strange happenings.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-kennebec-1910-05-18.jpg",
+        "aspect": 1.3061,
+        "from": {
+          "x": 0.5,
+          "y": 0.3,
+          "w": 0.6
+        },
+        "to": {
+          "x": 0.5,
+          "y": 0.53,
+          "w": 0.2
+        },
+        "highlights": [
+          {
+            "x": 0.491,
+            "y": 0.5129,
+            "w": 0.1145,
+            "h": 0.008,
+            "at": 0.35
+          },
+          {
+            "x": 0.5106,
+            "y": 0.5257,
+            "w": 0.0991,
+            "h": 0.008,
+            "at": 0.42
+          },
+          {
+            "x": 0.5005,
+            "y": 0.5466,
+            "w": 0.1193,
+            "h": 0.007,
+            "at": 0.7
+          },
+          {
+            "x": 0.4968,
+            "y": 0.553,
+            "w": 0.1259,
+            "h": 0.007,
+            "at": 0.78
+          }
+        ]
+      },
+      "visualBrief": "Kennebec Journal Portland item",
+      "claimIds": [
+        "c-portland"
+      ]
+    },
+    {
+      "id": "b09",
+      "type": "narration",
+      "narration": "A list follows. A theft. A fall from a porch. A child out of a window. And then one last line... comet pills would find a ready sale.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-kennebec-1910-05-18.jpg",
+        "aspect": 1.3061,
+        "from": {
+          "x": 0.5,
+          "y": 0.58,
+          "w": 0.2
+        },
+        "to": {
+          "x": 0.5,
+          "y": 0.68,
+          "w": 0.2
+        },
+        "highlights": [
+          {
+            "x": 0.4995,
+            "y": 0.6797,
+            "w": 0.1206,
+            "h": 0.008,
+            "at": 0.75
+          }
+        ]
+      },
+      "visualBrief": "Comet pills line highlighted",
+      "claimIds": [
+        "c-portland"
+      ]
+    },
+    {
+      "id": "b10",
+      "type": "narration",
+      "narration": "That night, an observatory in Minnesota tracks the passage. We passed through the tail of Halley's comet, it reports, between eleven-thirty Wednesday night... and three-thirty Thursday morning.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-keokuk-1910-05-20.jpg",
+        "aspect": 1.3017,
+        "from": {
+          "x": 0.5,
+          "y": 0.2,
+          "w": 0.7
+        },
+        "to": {
+          "x": 0.22,
+          "y": 0.4,
+          "w": 0.2
+        },
+        "highlights": [
+          {
+            "x": 0.2241,
+            "y": 0.3934,
+            "w": 0.1172,
+            "h": 0.008,
+            "at": 0.45
+          },
+          {
+            "x": 0.2214,
+            "y": 0.3995,
+            "w": 0.1244,
+            "h": 0.008,
+            "at": 0.55
+          },
+          {
+            "x": 0.2211,
+            "y": 0.405,
+            "w": 0.1241,
+            "h": 0.008,
+            "at": 0.65
+          }
+        ]
+      },
+      "visualBrief": "Keokuk Gate City observatory quote",
+      "claimIds": [
+        "c-passage"
+      ]
+    },
+    {
+      "id": "b11",
+      "type": "narration",
+      "narration": "And what did people see? In Illinois, the Rock Island Argus checked with the local comet parties. They saw nothing out of the ordinary... beyond one of the most beautiful moonlight nights in months.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-rockisland-1910-05-19.jpg",
+        "aspect": 1.2574,
+        "from": {
+          "x": 0.5,
+          "y": 0.3,
+          "w": 0.7
+        },
+        "to": {
+          "x": 0.51,
+          "y": 0.64,
+          "w": 0.2
+        },
+        "highlights": [
+          {
+            "x": 0.5074,
+            "y": 0.6243,
+            "w": 0.1199,
+            "h": 0.007,
+            "at": 0.4
+          },
+          {
+            "x": 0.504,
+            "y": 0.6351,
+            "w": 0.1268,
+            "h": 0.007,
+            "at": 0.55
+          },
+          {
+            "x": 0.5039,
+            "y": 0.6409,
+            "w": 0.127,
+            "h": 0.007,
+            "at": 0.68
+          },
+          {
+            "x": 0.5128,
+            "y": 0.6463,
+            "w": 0.1091,
+            "h": 0.007,
+            "at": 0.78
+          }
+        ]
+      },
+      "visualBrief": "Rock Island Argus moonlight line",
+      "claimIds": [
+        "c-rockisland",
+        "c-passage"
+      ],
+      "sfx": "hit"
+    },
+    {
+      "id": "b12",
+      "type": "narration",
+      "narration": "A week later, in Kentucky, a reader who sat up all night and never saw a thing tells his paper what he thinks. The comet business... is a newspaper lie.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-breckenridge-1910-05-25.jpg",
+        "aspect": 1.4332,
+        "from": {
+          "x": 0.5,
+          "y": 0.2,
+          "w": 0.7
+        },
+        "to": {
+          "x": 0.11,
+          "y": 0.68,
+          "w": 0.2
+        },
+        "highlights": [
+          {
+            "x": 0.109,
+            "y": 0.6631,
+            "w": 0.1092,
+            "h": 0.008,
+            "at": 0.45
+          },
+          {
+            "x": 0.1252,
+            "y": 0.6759,
+            "w": 0.1166,
+            "h": 0.008,
+            "at": 0.8
+          }
+        ]
+      },
+      "visualBrief": "Breckenridge News: A Newspaper Lie",
+      "claimIds": [
+        "c-breck-lie"
+      ]
+    },
+    {
+      "id": "b13",
+      "type": "narration",
+      "narration": "Right below it: comet pills are bitter. Those who took them to protect themselves, the paper says, found them a bitter dose.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-breckenridge-1910-05-25.jpg",
+        "aspect": 1.4332,
+        "from": {
+          "x": 0.11,
+          "y": 0.68,
+          "w": 0.2
+        },
+        "to": {
+          "x": 0.11,
+          "y": 0.75,
+          "w": 0.2
+        },
+        "highlights": [
+          {
+            "x": 0.1091,
+            "y": 0.754,
+            "w": 0.1379,
+            "h": 0.008,
+            "at": 0.35
+          }
+        ]
+      },
+      "visualBrief": "Comet Pills Are Bitter",
+      "claimIds": [
+        "c-breck-pills"
+      ]
+    },
+    {
+      "id": "b14",
+      "type": "narration",
+      "narration": "So, the murder in New Jersey. The Newark editorial explains it. Police, it says, work on a suspect's feelings to get a confession.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-newark-1910-05-20.jpg",
+        "aspect": 1.3683,
+        "from": {
+          "x": 0.17,
+          "y": 0.4,
+          "w": 0.3
+        },
+        "to": {
+          "x": 0.17,
+          "y": 0.43,
+          "w": 0.3
+        },
+        "highlights": [
+          {
+            "x": 0.1697,
+            "y": 0.4163,
+            "w": 0.2576,
+            "h": 0.0068,
+            "at": 0.4
+          },
+          {
+            "x": 0.1696,
+            "y": 0.4231,
+            "w": 0.2578,
+            "h": 0.0068,
+            "at": 0.5
+          },
+          {
+            "x": 0.1693,
+            "y": 0.4306,
+            "w": 0.2584,
+            "h": 0.0068,
+            "at": 0.62
+          },
+          {
+            "x": 0.1701,
+            "y": 0.4379,
+            "w": 0.2568,
+            "h": 0.0068,
+            "at": 0.74
+          }
+        ]
+      },
+      "visualBrief": "Third degree paragraph highlighted",
+      "claimIds": [
+        "c-newark-method"
+      ]
+    },
+    {
+      "id": "b15",
+      "type": "narration",
+      "narration": "This time, the work was easy. Ignorant fear of a world catastrophe... furnished the material.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-newark-1910-05-20.jpg",
+        "aspect": 1.3683,
+        "from": {
+          "x": 0.17,
+          "y": 0.43,
+          "w": 0.3
+        },
+        "to": {
+          "x": 0.17,
+          "y": 0.445,
+          "w": 0.26
+        },
+        "highlights": [
+          {
+            "x": 0.1694,
+            "y": 0.445,
+            "w": 0.2562,
+            "h": 0.0068,
+            "at": 0.3
+          },
+          {
+            "x": 0.1695,
+            "y": 0.4519,
+            "w": 0.258,
+            "h": 0.0068,
+            "at": 0.5
+          }
+        ]
+      },
+      "visualBrief": "Ignorant fear line highlighted",
+      "claimIds": [
+        "c-newark-method"
+      ],
+      "sfx": "hit"
+    },
+    {
+      "id": "b16",
+      "type": "narration",
+      "narration": "The cartoon on the front page was wrong about one thing. Nobody in 1910 was running from the comet. But some of them... were still afraid of it.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-newark-1910-05-18.jpg",
+        "aspect": 1.3594,
+        "from": {
+          "x": 0.68,
+          "y": 0.27,
+          "w": 0.3
+        },
+        "to": {
+          "x": 0.55,
+          "y": 0.22,
+          "w": 0.6
+        },
+        "highlights": []
+      },
+      "visualBrief": "Cartoon pulls back",
+      "claimIds": [
+        "c-cartoon",
+        "c-newark-confession"
+      ]
+    },
+    {
+      "id": "e99",
+      "type": "title",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-97506819.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Bitiş",
+      "onScreenText": "LATE EDITION"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "short-01",
+      "title": "A Comet Made Him Confess to Murder (1910)",
+      "hook": "1910: a comet got a murder confession.",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "o01"
+        },
+        {
+          "sceneId": "o02"
+        },
+        {
+          "sceneId": "o03"
+        },
+        {
+          "sceneId": "b14"
+        },
+        {
+          "sceneId": "b15"
+        }
+      ]
+    },
+    {
+      "id": "short-02",
+      "title": "They Sold Comet Pills in 1910",
+      "hook": "1910: \"Comet pills would find a ready sale.\"",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "b02"
+        },
+        {
+          "sceneId": "b03"
+        },
+        {
+          "sceneId": "b08"
+        },
+        {
+          "sceneId": "b09"
+        },
+        {
+          "sceneId": "b13"
+        }
+      ]
+    },
+    {
+      "id": "short-03",
+      "title": "\"A Charging Rhinoceros Does Not Fear a Cobweb\"",
+      "hook": "The best answer to the 1910 comet panic.",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "b03"
+        },
+        {
+          "sceneId": "b04"
+        },
+        {
+          "sceneId": "b05"
+        },
+        {
+          "sceneId": "b11"
+        }
+      ]
+    }
+  ]
+}

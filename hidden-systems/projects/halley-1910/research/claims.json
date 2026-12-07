@@ -1,0 +1,108 @@
+{
+  "claims": [
+    {
+      "id": "c-newark-headline",
+      "text": "On May 20, 1910 the Newark Evening Star printed an editorial headed \"How the Comet Revealed a Homicide.\"",
+      "sourceIds": [
+        "src-newark20"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-newark-confession",
+      "text": "The editorial said fear of the comet extorted from a man arrested on suspicion of a lesser crime and held by the Newark police a confession to an unsuspected murder at a farm in Middlesex County, and that the body was found where he said he had placed it.",
+      "sourceIds": [
+        "src-newark20"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-newark-method",
+      "text": "The editorial said police work upon the feelings of suspects to obtain confessions, and that in this case \"ignorant fear of a world catastrophe furnished the material.\"",
+      "sourceIds": [
+        "src-newark20"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-cyanogen-feb",
+      "text": "In February 1910 American newspapers reported that the spectroscope had shown cyanogen gas around Halley's comet, and that chemists warned the gas mixed with air would poison and, near fire or a spark, explode.",
+      "sourceIds": [
+        "src-kingstree"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-booth",
+      "text": "The same reports, under the subheading \"May Kill All Earth Life\", quoted Prof. Edwin Booth of the University of California as saying that if astronomers' estimates of the cyanogen were correct, all animal life on earth might be exterminated.",
+      "sourceIds": [
+        "src-kingstree"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-flammarion",
+      "text": "A reader's letter in the Donaldsonville Chief (May 14, 1910) said Camille Flammarion anticipated dire results from the cyanogen gas in the comet's tail.",
+      "sourceIds": [
+        "src-donald"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-skeptics",
+      "text": "The same letter said a great American astronomer pooh-poohed the idea, and quoted Sir Robert Ball: as a charging rhinoceros does not fear a cobweb, neither should the earth fear collision with the comet.",
+      "sourceIds": [
+        "src-donald"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-cartoon",
+      "text": "On May 18, 1910 the Newark Evening Star's front page carried a cartoon: \"The comet as viewed with fear by the people in 1758 and as they look at it in 1910\", showing people fleeing in 1758 and calmly watching from a rooftop in 1910.",
+      "sourceIds": [
+        "src-newark18"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-portland",
+      "text": "On May 18, 1910 the Daily Kennebec Journal ran a Portland item headed \"Comet Pills Would Sell in Portland\", saying the approach of the comet's tail was noted by strange happenings, listing local accidents and an arrest, and ending \"Comet pills would find a ready sale.\"",
+      "sourceIds": [
+        "src-kennebec"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-passage",
+      "text": "Goodsell Observatory at Northfield said the earth passed through the tail of Halley's comet between 11:30 Wednesday night (May 18) and 3:30 Thursday morning, 1910.",
+      "sourceIds": [
+        "src-keokuk"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-rockisland",
+      "text": "The Rock Island Argus reported on May 19, 1910 that local comet parties saw nothing out of the ordinary, beyond one of the most beautiful moonlight nights in months.",
+      "sourceIds": [
+        "src-rock"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-breck-lie",
+      "text": "On May 25, 1910 the Breckenridge News reported that a reader who had sat up all night without seeing the comet called the comet business a newspaper lie.",
+      "sourceIds": [
+        "src-breck"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-breck-pills",
+      "text": "The same page, under \"Comet Pills Are Bitter\", said those who took comet pills to protect themselves from Halley's comet found them a bitter dose.",
+      "sourceIds": [
+        "src-breck"
+      ],
+      "status": "supported"
+    }
+  ]
+}
