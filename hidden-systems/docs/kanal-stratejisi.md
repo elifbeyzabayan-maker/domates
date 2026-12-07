@@ -117,14 +117,16 @@ Gazete sayfaları kontrol edilen konular ✔ ile işaretli.
 | 4 | Lincoln suikastı, Nisan 1865 ✔ | Haber telgrafla yayılırken gazeteler saat saat ne yazdı | *How America Found Out Lincoln Was Shot* |
 | 5 | Nobel ölüm ilanı, 1888 ✔ (hazır) | "Dinamitin mucidi öldü." Ama ölmemişti | *The Man Who Read His Own Obituary* |
 | 6 | 1907 Paniği ✔ (hazır) | Faiz %100'e çıktı, kurtarıcı tek bir bankacıydı | *Interest Hit 100%. One Man Stopped It.* |
-| 7 | 1906 San Francisco depremi | Gazeteler yanan şehirden nasıl çıktı | *The Newspaper That Printed While the City Burned* |
-| 8 | 1918 gribi | Sansür ve maskeler: gazeteler neyi söylemedi | *What the Papers Didn't Tell You in 1918* |
-| 9 | Boston melas seli, Ocak 1919 | 8 metrelik melas dalgası | *The Day a Wave of Molasses Hit Boston* |
-| 10 | Lindbergh, Mayıs 1927 | Bütün dünya aynı gün aynı manşeti attı | *The Headline Every Paper Printed* |
-| 11 | 1929 Kara Salı | Gazeteler önce "toparlanacak" dedi | *The Day After the Crash, the Papers Said Buy* |
+| 7 | 1906 San Francisco depremi ✔ | Gazeteler yanan şehirden nasıl çıktı | *The Newspaper That Printed While the City Burned* |
+| 8 | 1918 gribi ✔ | Sansür ve maskeler: gazeteler neyi söylemedi | *What the Papers Didn't Tell You in 1918* |
+| 9 | Boston melas seli, Ocak 1919 ✔ | 8 metrelik melas dalgası | *The Day a Wave of Molasses Hit Boston* |
+| 10 | Lindbergh, Mayıs 1927 ✔ | Bütün dünya aynı gün aynı manşeti attı | *The Headline Every Paper Printed* |
+| 11 | 1929 Kara Salı ✔ (Rockefeller açıklaması, 31 Ekim 1929) | Gazeteler önce "toparlanacak" dedi | *The Day After the Crash, the Papers Said Buy* |
 | 12 | Dust Bowl, Kara Pazar 1935 (mevcut) | 1935 gazetesi 1930 sonrası olduğu için yalnızca kamu malı fotoğraf ve film | *The Day the Sky Went Black* |
 
-*7–12 numaralı konuların "kanca" iddiaları üretimden önce kaynaklarla doğrulanacak. Doğrulanmayan kanca kullanılmaz.*
+*Tüm konular için gazete sayfaları bulundu (bkz. `docs/senaryolar/`). Kanca iddiaları üretimden önce kaynaklarla doğrulanır; doğrulanmayan kanca kullanılmaz.*
+
+**Durum (7 Aralık):** #1 Titanic üretime hazır (`projects/titanic-safe`, ses kredisi bekliyor). #3 Halley hazırlanıyor.
 
 ---
 

@@ -49,6 +49,12 @@ The comet came back in 1986, and it will come back again in 2061. The fear won't
 - BBC Sky at Night, *Anti-comet pills* — https://www.skyatnightmagazine.com/space-science/anti-comet-umbrellas-halley-inventions
 - arXiv (Puerto Rico mağarası makalesi, geçiş tarihi) — https://arxiv.org/pdf/2410.03259
 
+## Hassasiyet notu
+1910 ABD gazetelerindeki "comet pills" haberlerinin çoğu, Port-au-Prince'teki Haitililer hakkında aşağılayıcı dille yazılmış tek bir
+ajans haberinin kopyası. Bu haber kullanılmaz ya da kullanılırsa dönemin ırkçı basın dili olarak açıkça eleştirilerek gösterilir.
+Tercih edilen kaynaklar: Daily Kennebec Journal, 18 Mayıs 1910, s.12 ("Comet Pills Would Sell in Portland") ve
+Breckenridge News, 25 Mayıs 1910, s.1 ("Comet Pills Are Bitter").
+
 ## Üretimden önce doğrulanacak
 - Geçiş tarihi 18 mi 19 Mayıs mı (kaynaklar ayrışıyor; gazete tarihleri esas alınacak).
 - Gazetelerde gerçek "comet pills" ilanı/haberi (ALTO taraması: "comet pill").

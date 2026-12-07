@@ -1,6 +1,8 @@
 # 01 — The Night the Papers Said Titanic Was Safe
 
-**Seri:** The Papers Got It Wrong · **Hedef süre:** ~6 dk · **Durum:** taslak senaryo (üretim öncesi her iddia `claims.json`'a bağlanacak)
+**Seri:** The Papers Got It Wrong · **Hedef süre:** ~6 dk · **Durum:** ÜRETİME HAZIR — `projects/titanic-safe` (senaryo, kaynaklar, iddialar, 5 gazete sayfası koordinatlarıyla, fotoğraflar, kapaklar). Yalnızca ses kredisi bekliyor.
+
+**Bulunan ek satırlar (Wilmington, 15 Nisan 1912):** banner manşet "2000 PASSENGERS ABOARD TITANIC, SAVED AFTER SHIP ON MAIDEN VOYAGE HITS SUBMERGED ICEBERG—TOWING STEAMER IN"; "TITANIC WILL REACH PORT… being towed to Halifax by the Virginian… There is no doubt that the White Star Liner will reach port"; "the Titanic was not only afloat, but that her engines were working… her passengers are safe". Son senaryo bu satırları kullanıyor (bkz. `projects/titanic-safe/scenario.json`).
 
 **Kapak fikri:** Wilmington Evening Journal sayfasında "her passengers are safe" satırı sarı vurgulu + Titanic fotoğrafı. Yazı: **"THEY'RE SAFE"** (tırnaklı) · küçük etiket: *April 15, 1912*
 
