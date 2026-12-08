@@ -5,3 +5,4 @@ out/
 projects/*/audio/*.wav
 projects/*/assets/music/
 .kokoro/
+__pycache__/
