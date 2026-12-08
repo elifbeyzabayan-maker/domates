@@ -5,6 +5,7 @@ import {groupScenes, splitByScenes} from '../lib/chapters';
 import {join} from 'node:path';
 import {synthesizeElevenLabs} from '../lib/elevenlabs';
 import {synthesizeEspeak} from '../lib/espeak';
+import {synthesizeKokoro} from '../lib/kokoro';
 import {synthesize} from '../lib/fish-audio';
 import {CliError, Issues, log} from '../lib/log';
 import {audioDuration} from '../lib/media';
@@ -130,6 +131,10 @@ export const voice = async (slug: string, opts: {force?: boolean; dryRun?: boole
     let words: {w: string; s: number; e: number}[] | undefined;
     if (settings.provider === 'espeak') {
       audio = synthesizeEspeak(text, settings.voiceId, settings.speed);
+    } else if (settings.provider === 'kokoro') {
+      const r = synthesizeKokoro(text, settings.voiceId, settings.speed);
+      audio = r.audio;
+      words = r.words;
     } else if (settings.provider === 'elevenlabs') {
       const i = narrated.findIndex((s) => s.id === scene.id);
       const r = await synthesizeElevenLabs({

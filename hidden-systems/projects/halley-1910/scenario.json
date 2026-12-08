@@ -4,9 +4,9 @@
   "brand": "LATE EDITION",
   "language": "en",
   "voice": {
-    "provider": "elevenlabs",
-    "voiceId": "eQ3CIG9xw3bKocVQVkg2",
-    "stability": 0.4
+    "provider": "kokoro",
+    "kokoroVoice": "bm_george",
+    "speed": 0.95
   },
   "sound": {
     "music": "documentary",

@@ -180,8 +180,11 @@ export const voiceSchema = z.object({
    * fish-audio → ücretli, yüksek kalite (API anahtarı gerekir)
    * espeak     → ücretsiz, yerel (eSpeak NG), robotik ses — taslak ve deneme için
    * elevenlabs → ücretli abonelik (kredi), doğal anlatıcı sesleri
+   * kokoro     → ücretsiz, yerel, açık kaynak (Apache 2.0) Kokoro-82M; parça parça üretim + doğal duraklama
    */
-  provider: z.enum(['fish-audio', 'espeak', 'elevenlabs']),
+  provider: z.enum(['fish-audio', 'espeak', 'elevenlabs', 'kokoro']),
+  /** Kokoro ses adı (ör. "bm_george", "am_michael"). Varsayılan "bm_george". */
+  kokoroVoice: z.string().optional(),
   /** ElevenLabs ses kimliği (voice_id). Boşsa ELEVENLABS_VOICE_ID kullanılır. */
   voiceId: z.string().optional(),
   /** Fish Audio ses modeli kimliği. Boşsa FISH_AUDIO_VOICE_ID kullanılır. */

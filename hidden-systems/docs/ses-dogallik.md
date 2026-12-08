@@ -53,3 +53,14 @@
 3. Master adımına isteğe bağlı ses işleme zinciri (`sound.voiceFx: "natural"`).
 4. 10 senaryoyu metin stili kurallarına göre düzeltmek.
 5. Seçilen sesle Titanic senaryosunun 60 saniyelik açılışını üretmek.
+
+## 6. Ücretsiz çözüm: Kokoro (8 Aralık 2026)
+- ElevenLabs kredisi bittiği için açık kaynak **Kokoro-82M** (Apache 2.0, ticari kullanım serbest) yerel olarak kuruldu.
+  Kullanıcının seçtiği ses: **bm_george** (İngiliz erkek).
+- Benzer bir hazır kütüphane var: [pykokoro](https://github.com/holgern/pykokoro). Otomatik duraklama ekliyor, ama modelleri Hugging Face'ten indiriyor ve Hugging Face bu ağda kapalı.
+  Bu yüzden aynı fikir kendi kodumuzla yapıldı: `cli/py/kokoro_narrate.py`.
+  - Parça parça üretim: her cümle/ifade ayrı okunur → her biri kendi vurgusunu alır.
+  - Duraklamalar noktalamaya göre ve hafif rastgele (tekrarlanabilir) → eşit aralıklı makine ritmi yok.
+  - Kısa ifadeler (≤4 kelime) biraz daha yavaş okunur → "And nothing happened." gibi vurucu cümleler oturur.
+  - Yıllar konuşma diline çevrilir (1910 → "nineteen ten"; Kokoro aksi halde "nineteen hundred and ten" diyor).
+- Hız: 4 dakikalık bölüm ~1,5 dakikada, kredi yok.

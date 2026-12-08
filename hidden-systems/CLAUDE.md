@@ -32,8 +32,12 @@ Belgesel tarzı YouTube kanalı için Remotion + TypeScript video üretim hattı
 - Anlatım, kullanılan araçlar/sağlayıcılar hakkında doğru olmalı (ör. ses eSpeak NG ile üretildiyse "Fish Audio" deme).
 
 ## Maliyet
-- Seslendirme sağlayıcıları: `elevenlabs` (üretimde kullanılan; Starter abonelik, 40.000 kredi/ay), `espeak` (ücretsiz,
-  yerel, robotik) ve `fish-audio` (ücretli, doğrulanmadı). Kod: `cli/lib/elevenlabs.ts`, `cli/lib/espeak.ts`, `cli/lib/fish-audio.ts`;
+- Seslendirme sağlayıcıları: `kokoro` (ücretsiz, yerel, açık kaynak Kokoro-82M, Apache 2.0; kurulum `bash scripts/setup-kokoro.sh`,
+  model `.kokoro/` altında, git'e girmez; kullanıcının seçtiği ses `bm_george`), `elevenlabs` (Starter abonelik, 40.000 kredi/ay),
+  `espeak` (ücretsiz, yerel, robotik) ve `fish-audio` (ücretli, doğrulanmadı).
+- Kokoro doğallık katmanı `cli/py/kokoro_narrate.py`: metin cümle/ifade parçalarına bölünür, parçalar ayrı üretilir, noktalamaya göre
+  değişken duraklamayla ("..." uzun, nokta orta, tire kısa) ve düşük oda sesiyle birleştirilir; yıllar "nineteen ten" diye okunur.
+  Kelime zamanları parça sınırlarında gerçek, parça içinde fonem sayısına göre yaklaşıktır. Kod: `cli/lib/elevenlabs.ts`, `cli/lib/espeak.ts`, `cli/lib/fish-audio.ts`;
   sağlayıcı seçimi ve önbellek özeti `cli/lib/voice-hash.ts`.
 - Fish Audio ücretlidir. `voice` önce `--dry-run` ile çalıştırılabilir; `--force` yalnızca gerektiğinde.
 - `.env` asla commit edilmez.
