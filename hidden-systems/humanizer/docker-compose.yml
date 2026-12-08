@@ -1,0 +1,27 @@
+# docker compose -f humanizer/docker-compose.yml up -d            (CPU)
+# GPU: docker compose -f humanizer/docker-compose.yml --profile gpu up -d
+#      and set KOKOROTTS_URL=http://kokorotts-gpu:7860 (the CPU kokorotts service can then be stopped)
+services:
+  kokorotts:
+    image: hangrylabs/kokorotts:v1.0@sha256:5afef5b9f3d779e56248992274d46a66c0715110eb09e47e1332c39951361f24
+    volumes: [kokorotts_data:/app/persistent]
+    restart: unless-stopped
+  kokorotts-gpu:
+    image: hangrylabs/kokorotts:v1.0@sha256:5afef5b9f3d779e56248992274d46a66c0715110eb09e47e1332c39951361f24
+    profiles: ["gpu"]
+    volumes: [kokorotts_data:/app/persistent]
+    deploy:
+      resources:
+        reservations:
+          devices: [{driver: nvidia, count: 1, capabilities: [gpu]}]
+    restart: unless-stopped
+  humanizer:
+    build: {context: .., dockerfile: humanizer/Dockerfile}
+    ports: ["8090:8090"]
+    environment:
+      KOKOROTTS_URL: ${KOKOROTTS_URL:-http://kokorotts:7860}
+    volumes: [humanizer_data:/data]
+    restart: unless-stopped
+volumes:
+  kokorotts_data: {}
+  humanizer_data: {}

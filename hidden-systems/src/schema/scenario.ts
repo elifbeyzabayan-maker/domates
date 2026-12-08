@@ -185,6 +185,14 @@ export const voiceSchema = z.object({
   provider: z.enum(['fish-audio', 'espeak', 'elevenlabs', 'kokoro']),
   /** Kokoro ses adı (ör. "bm_george", "am_michael"). Varsayılan "bm_george". */
   kokoroVoice: z.string().optional(),
+  /** Kokoro için insanlaştırma hattı (humanizer/): prosodi planı + son işleme + QC. Varsayılan açık. */
+  humanize: z
+    .object({
+      enabled: z.boolean().optional(),
+      engine: z.enum(['auto', 'hangry', 'local']).optional(),
+      breaths: z.boolean().optional(),
+    })
+    .optional(),
   /** ElevenLabs ses kimliği (voice_id). Boşsa ELEVENLABS_VOICE_ID kullanılır. */
   voiceId: z.string().optional(),
   /** Fish Audio ses modeli kimliği. Boşsa FISH_AUDIO_VOICE_ID kullanılır. */

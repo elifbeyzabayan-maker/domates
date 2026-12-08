@@ -35,9 +35,12 @@ Belgesel tarzı YouTube kanalı için Remotion + TypeScript video üretim hattı
 - Seslendirme sağlayıcıları: `kokoro` (ücretsiz, yerel, açık kaynak Kokoro-82M, Apache 2.0; kurulum `bash scripts/setup-kokoro.sh`,
   model `.kokoro/` altında, git'e girmez; kullanıcının seçtiği ses `bm_george`), `elevenlabs` (Starter abonelik, 40.000 kredi/ay),
   `espeak` (ücretsiz, yerel, robotik) ve `fish-audio` (ücretli, doğrulanmadı).
-- Kokoro doğallık katmanı `cli/py/kokoro_narrate.py`: metin cümle/ifade parçalarına bölünür, parçalar ayrı üretilir, noktalamaya göre
-  değişken duraklamayla ("..." uzun, nokta orta, tire kısa) ve düşük oda sesiyle birleştirilir; yıllar "nineteen ten" diye okunur.
-  Kelime zamanları parça sınırlarında gerçek, parça içinde fonem sayısına göre yaklaşıktır.
+- Kokoro doğallık katmanı: Python paketi `humanizer/` (ayrıntı `docs/humanizer.md`). Prosodi planı (`prosody.py`) →
+  sentez (`engines.py`: `KOKOROTTS_URL` tanımlıysa Hangry kokoroTTS sunucusu + SSML, yoksa yerel kokoro-onnx) →
+  son işleme (`postprocess.py`: sessizlik, hafif ses şekillendirme, EQ/sıkıştırma, -16 LUFS, true peak ≤ -1.5) → QC (`qc.py`).
+  Her sahnenin işi `out/<slug>/voice-jobs/<sahne>/` altında: `original.wav` ve `processed.wav` ayrı saklanır.
+  `scenario.voice.humanize`: `{enabled, engine: auto|hangry|local, breaths}`. Humanizer kullanılan sahnelerde `sound.voiceFx: "none"`
+  olmalı (aksi halde EQ/sıkıştırma iki kez uygulanır). Testler: `.kokoro/venv/bin/python -m pytest humanizer/tests -q`.
 - Sağlayıcı kodları: `cli/lib/kokoro.ts`, `cli/lib/elevenlabs.ts`, `cli/lib/espeak.ts`, `cli/lib/fish-audio.ts`;
   sağlayıcı seçimi ve önbellek özeti `cli/lib/voice-hash.ts`.
 - Fish Audio ücretlidir. `voice` önce `--dry-run` ile çalıştırılabilir; `--force` yalnızca gerektiğinde.

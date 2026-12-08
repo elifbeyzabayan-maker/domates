@@ -6,7 +6,10 @@
   "voice": {
     "provider": "kokoro",
     "kokoroVoice": "bm_george",
-    "speed": 0.95
+    "speed": 0.95,
+    "humanize": {
+      "engine": "auto"
+    }
   },
   "sound": {
     "music": "documentary",
@@ -15,7 +18,7 @@
     "muteMusicScenes": [
       "o03"
     ],
-    "voiceFx": "natural"
+    "voiceFx": "none"
   },
   "look": {
     "grade": "sepia",

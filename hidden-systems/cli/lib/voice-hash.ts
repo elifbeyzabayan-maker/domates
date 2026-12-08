@@ -27,7 +27,7 @@ export const voiceSettings = (scenario: Scenario, opts: {allowMissingVoiceId?: b
     return {provider: 'elevenlabs', voiceId, model: process.env.ELEVENLABS_MODEL?.trim() || 'eleven_v4', speed, ...(v.stability !== undefined ? {stability: v.stability} : {})};
   }
   if (v.provider === 'kokoro') {
-    return {provider: 'kokoro', voiceId: v.kokoroVoice ?? DEFAULT_KOKORO_VOICE, model: KOKORO_MODEL, speed};
+    return {provider: 'kokoro', voiceId: v.kokoroVoice ?? DEFAULT_KOKORO_VOICE, model: `${KOKORO_MODEL}:${JSON.stringify(v.humanize ?? {})}`, speed};
   }
   if (v.provider === 'espeak') {
     return {provider: 'espeak', voiceId: v.espeakVoice ?? DEFAULT_ESPEAK_VOICE, model: `espeak-ng-${safeEspeakVersion()}`, speed};

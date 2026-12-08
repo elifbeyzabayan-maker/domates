@@ -1,0 +1,8 @@
+kokoro-onnx==0.6.1
+soundfile>=0.12
+numpy>=1.26
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9
+# optional, for word checks / alignment without a script (needs a local model dir in HUMANIZER_ASR_MODEL):
+# faster-whisper>=1.0

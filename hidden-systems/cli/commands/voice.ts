@@ -132,9 +132,10 @@ export const voice = async (slug: string, opts: {force?: boolean; dryRun?: boole
     if (settings.provider === 'espeak') {
       audio = synthesizeEspeak(text, settings.voiceId, settings.speed);
     } else if (settings.provider === 'kokoro') {
-      const r = synthesizeKokoro(text, settings.voiceId, settings.speed);
+      const r = synthesizeKokoro(text, settings.voiceId, settings.speed, join(p.paths.out, 'voice-jobs', scene.id), p.scenario.voice?.humanize);
       audio = r.audio;
       words = r.words;
+      if (r.qc !== 'ok') log.warn(`  ${scene.id}: ses QC ${r.qc} (ayrıntı: out/${p.scenario.id}/voice-jobs/${scene.id}/qc.json)`);
     } else if (settings.provider === 'elevenlabs') {
       const i = narrated.findIndex((s) => s.id === scene.id);
       const r = await synthesizeElevenLabs({
