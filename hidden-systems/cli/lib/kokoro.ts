@@ -15,7 +15,8 @@ import {encodeMp3} from './media';
 const HERE = dirname(fileURLToPath(import.meta.url));
 
 export const DEFAULT_KOKORO_VOICE = 'bm_george';
-export const KOKORO_MODEL = 'kokoro-v1.0+humanizer-1';
+/** Humanizer mantığı değişince sürümü artır: önbellek özeti değişir, sesler yeniden üretilir. */
+export const KOKORO_MODEL = 'kokoro-v1.0+humanizer-2';
 
 const kokoroDir = () => resolve(process.env.KOKORO_DIR?.trim() || join(HERE, '..', '..', '.kokoro'));
 

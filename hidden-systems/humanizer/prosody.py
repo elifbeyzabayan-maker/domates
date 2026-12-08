@@ -114,7 +114,7 @@ def _pick_emphasis(words: list[str], raw: list[str], kind: str, after_ellipsis: 
     return [], None
 
 
-def plan(text: str, *, base_pause_ms: int = 420) -> list[Segment]:
+def plan(text: str, *, base_pause_ms: int = 360) -> list[Segment]:
     text = ' '.join(text.split())
     rnd = random.Random(hashlib.sha256(text.encode()).hexdigest())
     raw_segments = split_segments(text)
@@ -164,7 +164,7 @@ def plan(text: str, *, base_pause_ms: int = 420) -> list[Segment]:
             pace -= 0.02
             reasons.append('date line, set the scene')
         pace *= 1 + rnd.uniform(-0.012, 0.012)
-        s.pace = round(min(1.04, max(0.88, pace)), 3)
+        s.pace = round(min(1.04, max(0.88, pace)), 3)  # narrate may add a small short-fragment compensation
 
         # pitch (tiny; only applied by engines that support it)
         s.pitch_st = {'neutral': 0.0, 'serious': -0.3, 'curious': 0.3, 'tense': -0.15, 'surprised': 0.2, 'reflective': -0.25}[s.tone]
@@ -176,11 +176,11 @@ def plan(text: str, *, base_pause_ms: int = 420) -> list[Segment]:
 
         # pauses
         after = {'stop': base_pause_ms, 'exclaim': base_pause_ms + 40, 'question': base_pause_ms + 140,
-                 'ellipsis': base_pause_ms + 320, 'dash': 260, 'end': 120}[kind]
+                 'ellipsis': base_pause_ms + 280, 'dash': 220, 'end': 120}[kind]
         if s.tone in ('serious', 'reflective') and kind == 'stop':
             after += 90
         if n <= 4 and kind in ('stop', 'exclaim'):
-            after += 120  # let a punchline land
+            after += 100  # let a punchline land
         after += rnd.randint(-60, 60) if kind != 'end' else 0
         s.pause_after_ms = max(80, after)
         if prev_kind == 'ellipsis':

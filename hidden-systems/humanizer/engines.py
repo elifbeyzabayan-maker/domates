@@ -34,7 +34,7 @@ MAX_PITCH_ST = 0.5
 @dataclass
 class EngineOptions:
     voice: str = 'bm_george'
-    base_speed: float = 0.95
+    base_speed: float = 1.0
     lang: str = 'en-gb'
     apply_pitch: bool = True
     emphasis: bool = True            # emphasis through segmentation (micro-break + slower, slightly louder word)
