@@ -107,7 +107,10 @@ def narrate(text: str, engine, opts: EngineOptions, *, lead_ms: int = 80, tail_m
     """cache: optional {segment_key: audio} to reuse already generated segments (regenerate = drop a key)."""
     t0 = time.time()
     planned: list[Segment] = plan(text)
-    groups = group_segments(planned) if grouping and not opts.plain else [[x] for x in planned]
+    if opts.plain:
+        groups = [planned]  # original Kokoro: the whole text in ONE request, no plan applied
+    else:
+        groups = group_segments(planned) if grouping else [[x] for x in planned]
     segs: list[Segment] = []
     for g in groups:
         m = _merge(g)

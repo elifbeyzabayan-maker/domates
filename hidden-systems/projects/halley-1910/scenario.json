@@ -6,8 +6,9 @@
   "voice": {
     "provider": "kokoro",
     "kokoroVoice": "bm_george",
-    "speed": 0.95,
+    "speed": 1.0,
     "humanize": {
+      "enabled": false,
       "engine": "auto"
     }
   },

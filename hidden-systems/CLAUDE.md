@@ -40,7 +40,8 @@ Belgesel tarzı YouTube kanalı için Remotion + TypeScript video üretim hattı
   son işleme (`postprocess.py`: sessizlik, hafif ses şekillendirme, EQ/sıkıştırma, -16 LUFS, true peak ≤ -1.5) → QC (`qc.py`).
   Her sahnenin işi `out/<slug>/voice-jobs/<sahne>/` altında: `original.wav` ve `processed.wav` ayrı saklanır.
   `scenario.voice.humanize`: `{enabled, engine: auto|hangry|local, breaths}`. Humanizer kullanılan sahnelerde `sound.voiceFx: "none"`
-  olmalı (aksi halde EQ/sıkıştırma iki kez uygulanır). Testler: `.kokoro/venv/bin/python -m pytest humanizer/tests -q`.
+  olmalı (aksi halde EQ/sıkıştırma iki kez uygulanır). **Kullanıcının seçimi (9 Aralık 2026): `humanize.enabled: false`** —
+  sahne tek istekte, plansız okunur; yalnızca ses seviyesi eşitlenir (karşılaştırmadaki "1" numaralı örnek). Testler: `.kokoro/venv/bin/python -m pytest humanizer/tests -q`.
 - Sağlayıcı kodları: `cli/lib/kokoro.ts`, `cli/lib/elevenlabs.ts`, `cli/lib/espeak.ts`, `cli/lib/fish-audio.ts`;
   sağlayıcı seçimi ve önbellek özeti `cli/lib/voice-hash.ts`.
 - Fish Audio ücretlidir. `voice` önce `--dry-run` ile çalıştırılabilir; `--force` yalnızca gerektiğinde.

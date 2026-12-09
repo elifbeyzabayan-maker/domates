@@ -16,7 +16,7 @@ const HERE = dirname(fileURLToPath(import.meta.url));
 
 export const DEFAULT_KOKORO_VOICE = 'bm_george';
 /** Humanizer mantığı değişince sürümü artır: önbellek özeti değişir, sesler yeniden üretilir. */
-export const KOKORO_MODEL = 'kokoro-v1.0+humanizer-2';
+export const KOKORO_MODEL = 'kokoro-v1.0+humanizer-3';
 
 const kokoroDir = () => resolve(process.env.KOKORO_DIR?.trim() || join(HERE, '..', '..', '.kokoro'));
 
@@ -57,8 +57,9 @@ export const synthesizeKokoro = (
       out_dir: jobDir,
       engine: !h.engine || h.engine === 'auto' ? null : h.engine,
       plain: !enabled,
-      postprocess: enabled,
-      post: {breaths: Boolean(h.breaths)},
+      // plain: only loudness normalisation (what the approved listening sample had); no EQ, compression, gain shaping or pause edits
+      postprocess: true,
+      post: enabled ? {breaths: Boolean(h.breaths)} : {eq_compress: false, volume_shaping: false, breaths: false, max_pause_ms: 10000},
     }),
     encoding: 'utf8',
     maxBuffer: 64 * 1024 * 1024,
