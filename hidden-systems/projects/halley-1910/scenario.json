@@ -832,20 +832,14 @@
     {
       "id": "short-01",
       "title": "A Comet Made Him Confess to Murder (1910)",
-      "hook": "1910: a comet got a murder confession.",
+      "hook": "A comet made him confess to murder",
       "layout": "center-crop",
       "segments": [
-        {
-          "sceneId": "o01"
-        },
         {
           "sceneId": "o02"
         },
         {
           "sceneId": "o03"
-        },
-        {
-          "sceneId": "b14"
         },
         {
           "sceneId": "b15"
@@ -855,17 +849,12 @@
     {
       "id": "short-02",
       "title": "They Sold Comet Pills in 1910",
-      "hook": "1910: \"Comet pills would find a ready sale.\"",
+      "hook": "1910: \"Comet pills would find a ready sale\"",
       "layout": "center-crop",
       "segments": [
         {
-          "sceneId": "b02"
-        },
-        {
-          "sceneId": "b03"
-        },
-        {
-          "sceneId": "b08"
+          "sceneId": "b08",
+          "trimStart": 0.94
         },
         {
           "sceneId": "b09"
@@ -877,15 +866,13 @@
     },
     {
       "id": "short-03",
-      "title": "\"A Charging Rhinoceros Does Not Fear a Cobweb\"",
-      "hook": "The best answer to the 1910 comet panic.",
+      "title": "1910: \"May Kill All Earth Life\"",
+      "hook": "1910: \"May kill all earth life\"",
       "layout": "center-crop",
       "segments": [
         {
-          "sceneId": "b03"
-        },
-        {
-          "sceneId": "b04"
+          "sceneId": "b03",
+          "trimStart": 1.22
         },
         {
           "sceneId": "b05"

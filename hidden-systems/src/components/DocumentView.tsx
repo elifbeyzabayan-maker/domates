@@ -24,7 +24,9 @@ export const DocumentView: React.FC<{visual: Doc; durationInFrames: number}> = (
   const lerp = (a: number, b: number) => a + (b - a) * t;
   // Yavaş ek yakınlaşma: durağan kalmasın
   const drift = interpolate(frame, [0, durationInFrames], [1, 1.04]);
-  const w = lerp(visual.from.w, to.w) / drift;
+  // Dikey (Short) kadrajda sayfa daha yakından: telefonda satırlar okunabilsin
+  const portraitZoom = H > W ? 0.62 : 1;
+  const w = (lerp(visual.from.w, to.w) * portraitZoom) / drift;
   const cx = lerp(visual.from.x, to.x);
   const cy = lerp(visual.from.y, to.y);
   const D = W / w; // görselin ekrandaki genişliği

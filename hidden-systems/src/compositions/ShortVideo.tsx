@@ -37,20 +37,22 @@ const Hook: React.FC<{text: string}> = ({text}) => {
   const frame = useCurrentFrame();
   const {width, height} = useVideoConfig();
   const u = unitFor(width, height);
-  const o = interpolate(frame, [0, 8, 60, 75], [0, 1, 1, 0], {extrapolateRight: 'clamp'});
+  // İlk 2,5 sn: ekranın ortasında büyük kanca, arka plan karartılır (Short akışında ilk saniye karar saniyesi)
+  const o = interpolate(frame, [0, 4, 66, 78], [0, 1, 1, 0], {extrapolateRight: 'clamp'});
   return (
-    <AbsoluteFill style={{justifyContent: 'flex-start', alignItems: 'center', paddingTop: 220 * u, opacity: o}}>
+    <AbsoluteFill style={{justifyContent: 'center', alignItems: 'center', opacity: o, backgroundColor: 'rgba(0,0,0,0.45)'}}>
       <div
         style={{
           fontFamily: fonts.sans,
-          fontWeight: 800,
-          fontSize: 76 * u,
-          lineHeight: 1.15,
-          color: colors.text,
+          fontWeight: 900,
+          fontSize: 104 * u,
+          lineHeight: 1.08,
           backgroundColor: colors.accent,
-          padding: `${18 * u}px ${32 * u}px`,
-          maxWidth: '86%',
+          padding: `${22 * u}px ${36 * u}px`,
+          maxWidth: '88%',
           textAlign: 'center',
+          marginTop: -260 * u,
+          textTransform: 'uppercase',
         }}
       >
         <span style={{color: colors.background}}>{text}</span>
