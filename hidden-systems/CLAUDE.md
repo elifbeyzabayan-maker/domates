@@ -63,6 +63,9 @@ Belgesel tarzı YouTube kanalı için Remotion + TypeScript video üretim hattı
 - ElevenLabs sesi `with-timestamps` ile üretilir; kelime zamanları `audio/manifest.json` → `words`. Altyazı bu zamanlara oturur,
   Shorts'ta o an söylenen kelime sarı vurgulanır.
 - Telif: Chronicling America'dan yalnızca 1930 ve öncesi gazeteler.
+- **Render'dan önce zorunlu:** `python3 scripts/doc_text_scan.py <slug>`. Gazete sayfalarında konuyla ilgisiz, dönemin ırkçı/aşağılayıcı
+  dilini içeren başka haberler olabiliyor; tarayıcı kameranın gösterdiği bölgedeki OCR satırlarını işaretler. İşaret varsa kamera
+  `from`/`to` kadrajı daraltılır (geniş açı da Shorts'ta yakınlaşınca okunur hale gelebilir). OCR gürültülü: kareleri gözle de kontrol et.
 
 ## Bilinen sınırlamalar
 - Kelime zamanı olmayan eski sesler için altyazı cümle/parça bazında, karakter sayısıyla orantılı dağıtılır.
