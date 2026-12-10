@@ -1,0 +1,49 @@
+{
+  "assets": [
+    {
+      "file": "assets/images/loc-eveningtimes-1897-04-13.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn84024441/1897-04-13/ed-1/?sp=5",
+      "author": "Evening Times (Washington (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: Evening Times (Washington, D.C.), April 13, 1897, page 5",
+      "attribution": "Evening Times (Washington, D.C.), April 13, 1897, page 5 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/images/loc-waterbury-1897-04-15.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/2016270502/1897-04-15/ed-1/?sp=2",
+      "author": "Waterbury Democrat (Conn.) (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: Waterbury Democrat (Conn.), April 15, 1897, page 2",
+      "attribution": "Waterbury Democrat (Conn.), April 15, 1897, page 2 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/images/loc-ardmoreite-1897-04-15.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn85042303/1897-04-15/ed-1/?sp=1",
+      "author": "Daily Ardmoreite (Ardmore (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: Daily Ardmoreite (Ardmore, Okla.), April 15, 1897, page 1",
+      "attribution": "Daily Ardmoreite (Ardmore, Okla.), April 15, 1897, page 1 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/images/loc-thibodaux-1897-04-24.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn88064492/1897-04-24/ed-2/?sp=2",
+      "author": "Weekly Thibodaux Sentinel (La.) (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: Weekly Thibodaux Sentinel (La.), April 24, 1897, page 2",
+      "attribution": "Weekly Thibodaux Sentinel (La.), April 24, 1897, page 2 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/music/beethoven-coriolan.mp3",
+      "sourceUrl": "https://archive.org/details/musopen-dvd",
+      "author": "Musopen (recording released to the public domain)",
+      "license": "public-domain",
+      "depicts": "Music recording: Beethoven: Coriolan Overture",
+      "attribution": "Beethoven: Coriolan Overture — Musopen, public domain",
+      "notes": "Musopen DVD, Public Domain Mark 1.0"
+    }
+  ]
+}

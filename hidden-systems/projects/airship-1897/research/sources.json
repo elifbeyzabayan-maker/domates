@@ -1,0 +1,40 @@
+{
+  "sources": [
+    {
+      "id": "src-et0413",
+      "url": "https://www.loc.gov/resource/sn84024441/1897-04-13/ed-1/?sp=5",
+      "title": "Evening Times (Washington, D.C.), April 13, 1897, page 5",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1897-04-13",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-wb0415",
+      "url": "https://www.loc.gov/resource/2016270502/1897-04-15/ed-1/?sp=2",
+      "title": "Waterbury Democrat (Conn.), April 15, 1897, page 2",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1897-04-15",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-ard0415",
+      "url": "https://www.loc.gov/resource/sn85042303/1897-04-15/ed-1/?sp=1",
+      "title": "Daily Ardmoreite (Ardmore, Okla.), April 15, 1897, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1897-04-15",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-th0424",
+      "url": "https://www.loc.gov/resource/sn88064492/1897-04-24/ed-2/?sp=2",
+      "title": "Weekly Thibodaux Sentinel (La.), April 24, 1897, page 2",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1897-04-24",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    }
+  ]
+}

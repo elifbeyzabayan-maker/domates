@@ -1,0 +1,639 @@
+{
+  "id": "airship-1897",
+  "title": "\"Airship Will Be Seen Here Tonight. Shall I Send Story?\" The 1897 Airship Panic",
+  "brand": "LATE EDITION",
+  "language": "en",
+  "voice": {
+    "provider": "kokoro",
+    "kokoroVoice": "bm_george",
+    "speed": 1.0,
+    "humanize": {
+      "enabled": false,
+      "engine": "auto"
+    }
+  },
+  "sound": {
+    "music": "documentary",
+    "sfx": true,
+    "musicFile": "assets/music/beethoven-coriolan.mp3",
+    "musicLevelDb": -17,
+    "muteMusicScenes": [
+      "o02",
+      "b03"
+    ],
+    "voiceFx": "none"
+  },
+  "look": {
+    "grade": "sepia",
+    "transition": "cut",
+    "captions": "off"
+  },
+  "scenes": [
+    {
+      "id": "o01",
+      "type": "narration",
+      "narration": "April, 1897. A newspaper correspondent in a small town in Indiana sends a telegram to his paper in Chicago. Airship will be seen here tonight. Shall I send story?",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-eveningtimes-1897-04-13.jpg",
+        "aspect": 1.3322,
+        "from": {
+          "x": 0.39,
+          "y": 0.29,
+          "w": 0.2
+        },
+        "to": {
+          "x": 0.385,
+          "y": 0.316,
+          "w": 0.16
+        },
+        "highlights": [
+          {
+            "x": 0.3932,
+            "y": 0.3164,
+            "w": 0.1117,
+            "h": 0.0068,
+            "at": 0.6
+          },
+          {
+            "x": 0.3506,
+            "y": 0.3209,
+            "w": 0.0403,
+            "h": 0.0068,
+            "at": 0.72
+          }
+        ]
+      },
+      "visualBrief": "Crown Point telegram",
+      "claimIds": [
+        "c-crownpoint"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "id": "o02",
+      "type": "narration",
+      "narration": "The airship had not arrived yet. But the story was ready.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-eveningtimes-1897-04-13.jpg",
+        "aspect": 1.3322,
+        "from": {
+          "x": 0.385,
+          "y": 0.316,
+          "w": 0.16
+        },
+        "to": {
+          "x": 0.39,
+          "y": 0.31,
+          "w": 0.22
+        },
+        "highlights": []
+      },
+      "visualBrief": "Telegram, hold",
+      "claimIds": [
+        "c-crownpoint"
+      ],
+      "sfx": "hit"
+    },
+    {
+      "id": "t01",
+      "type": "title",
+      "sfx": "hit",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-eveningtimes-1897-04-13.jpg",
+        "aspect": 1.3322,
+        "from": {
+          "x": 0.33,
+          "y": 0.25,
+          "w": 0.2
+        },
+        "to": {
+          "x": 0.33,
+          "y": 0.2,
+          "w": 0.24
+        },
+        "highlights": []
+      },
+      "visualBrief": "Başlık",
+      "onScreenText": "THE AIRSHIP THAT WASN'T THERE"
+    },
+    {
+      "id": "b01",
+      "type": "narration",
+      "narration": "That spring, a Washington paper ran a dispatch from Chicago. The airship coming. A mysterious western flying machine, on its way to the capital.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-eveningtimes-1897-04-13.jpg",
+        "aspect": 1.3322,
+        "from": {
+          "x": 0.38,
+          "y": 0.1,
+          "w": 0.15
+        },
+        "to": {
+          "x": 0.385,
+          "y": 0.07,
+          "w": 0.15
+        },
+        "highlights": [
+          {
+            "x": 0.3783,
+            "y": 0.0466,
+            "w": 0.0945,
+            "h": 0.0068,
+            "at": 0.4
+          },
+          {
+            "x": 0.3904,
+            "y": 0.0716,
+            "w": 0.1203,
+            "h": 0.0068,
+            "at": 0.55
+          },
+          {
+            "x": 0.3908,
+            "y": 0.0813,
+            "w": 0.1035,
+            "h": 0.0068,
+            "at": 0.62
+          }
+        ]
+      },
+      "visualBrief": "The Airship Coming headline",
+      "claimIds": [
+        "c-coming"
+      ]
+    },
+    {
+      "id": "b02",
+      "type": "narration",
+      "narration": "One Friday night, it said, not less than ten thousand people stood in the streets of Chicago, watching a slowly moving light.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-eveningtimes-1897-04-13.jpg",
+        "aspect": 1.3322,
+        "from": {
+          "x": 0.39,
+          "y": 0.34,
+          "w": 0.18
+        },
+        "to": {
+          "x": 0.39,
+          "y": 0.37,
+          "w": 0.16
+        },
+        "highlights": [
+          {
+            "x": 0.3898,
+            "y": 0.3635,
+            "w": 0.1188,
+            "h": 0.0068,
+            "at": 0.3
+          },
+          {
+            "x": 0.39,
+            "y": 0.3681,
+            "w": 0.1188,
+            "h": 0.0068,
+            "at": 0.45
+          },
+          {
+            "x": 0.3896,
+            "y": 0.3728,
+            "w": 0.1183,
+            "h": 0.0068,
+            "at": 0.58
+          }
+        ]
+      },
+      "visualBrief": "Ten thousand people lines",
+      "claimIds": [
+        "c-crowd"
+      ]
+    },
+    {
+      "id": "b03",
+      "type": "narration",
+      "narration": "But the same article explained where the airship came from. It had been discovered... in the mind of a Sacramento correspondent.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-eveningtimes-1897-04-13.jpg",
+        "aspect": 1.3322,
+        "from": {
+          "x": 0.38,
+          "y": 0.14,
+          "w": 0.14
+        },
+        "to": {
+          "x": 0.385,
+          "y": 0.165,
+          "w": 0.14
+        },
+        "highlights": [
+          {
+            "x": 0.3901,
+            "y": 0.1596,
+            "w": 0.1174,
+            "h": 0.0068,
+            "at": 0.5
+          },
+          {
+            "x": 0.4024,
+            "y": 0.165,
+            "w": 0.0946,
+            "h": 0.0068,
+            "at": 0.62
+          },
+          {
+            "x": 0.3911,
+            "y": 0.1711,
+            "w": 0.1185,
+            "h": 0.0068,
+            "at": 0.72
+          }
+        ]
+      },
+      "visualBrief": "Discovered in the mind line",
+      "claimIds": [
+        "c-mind"
+      ],
+      "sfx": "hit"
+    },
+    {
+      "id": "b04",
+      "type": "narration",
+      "narration": "Within a week of that story, the ship was seen in ten different parts of California. Then near Omaha. Then in Kansas City, where the governor of Kansas himself said he had seen it.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-eveningtimes-1897-04-13.jpg",
+        "aspect": 1.3322,
+        "from": {
+          "x": 0.39,
+          "y": 0.2,
+          "w": 0.18
+        },
+        "to": {
+          "x": 0.39,
+          "y": 0.245,
+          "w": 0.16
+        },
+        "highlights": [
+          {
+            "x": 0.3895,
+            "y": 0.2171,
+            "w": 0.1172,
+            "h": 0.0068,
+            "at": 0.15
+          },
+          {
+            "x": 0.3981,
+            "y": 0.2223,
+            "w": 0.1028,
+            "h": 0.0068,
+            "at": 0.22
+          },
+          {
+            "x": 0.3906,
+            "y": 0.227,
+            "w": 0.1182,
+            "h": 0.0068,
+            "at": 0.3
+          },
+          {
+            "x": 0.3908,
+            "y": 0.2316,
+            "w": 0.1186,
+            "h": 0.0068,
+            "at": 0.42
+          },
+          {
+            "x": 0.3904,
+            "y": 0.26,
+            "w": 0.1177,
+            "h": 0.0068,
+            "at": 0.62
+          },
+          {
+            "x": 0.39,
+            "y": 0.2646,
+            "w": 0.1188,
+            "h": 0.0068,
+            "at": 0.72
+          },
+          {
+            "x": 0.3904,
+            "y": 0.2693,
+            "w": 0.1186,
+            "h": 0.0068,
+            "at": 0.8
+          }
+        ]
+      },
+      "visualBrief": "Spread lines",
+      "claimIds": [
+        "c-spread"
+      ]
+    },
+    {
+      "id": "b05",
+      "type": "narration",
+      "narration": "In Chicago, airship news grew until it needed its own department... and a special editor.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-eveningtimes-1897-04-13.jpg",
+        "aspect": 1.3322,
+        "from": {
+          "x": 0.39,
+          "y": 0.27,
+          "w": 0.16
+        },
+        "to": {
+          "x": 0.39,
+          "y": 0.286,
+          "w": 0.15
+        },
+        "highlights": [
+          {
+            "x": 0.3892,
+            "y": 0.2839,
+            "w": 0.1169,
+            "h": 0.0068,
+            "at": 0.4
+          },
+          {
+            "x": 0.3972,
+            "y": 0.2882,
+            "w": 0.1055,
+            "h": 0.0068,
+            "at": 0.55
+          }
+        ]
+      },
+      "visualBrief": "Department and special editor",
+      "claimIds": [
+        "c-department"
+      ]
+    },
+    {
+      "id": "b06",
+      "type": "narration",
+      "narration": "Then the airship started sending mail. In Connecticut, a paper reported a message, purporting to have been dropped from the alleged airship. Its name, the message said, was Pegasus.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-waterbury-1897-04-15.jpg",
+        "aspect": 1.3598,
+        "from": {
+          "x": 0.452,
+          "y": 0.11,
+          "w": 0.15
+        },
+        "to": {
+          "x": 0.452,
+          "y": 0.1,
+          "w": 0.15
+        },
+        "highlights": [
+          {
+            "x": 0.4523,
+            "y": 0.0691,
+            "w": 0.1327,
+            "h": 0.0068,
+            "at": 0.65
+          },
+          {
+            "x": 0.4543,
+            "y": 0.1234,
+            "w": 0.1309,
+            "h": 0.0068,
+            "at": 0.35
+          },
+          {
+            "x": 0.452,
+            "y": 0.1294,
+            "w": 0.1346,
+            "h": 0.0068,
+            "at": 0.45
+          }
+        ]
+      },
+      "visualBrief": "Pegasus headline",
+      "claimIds": [
+        "c-pegasus"
+      ]
+    },
+    {
+      "id": "b07",
+      "type": "narration",
+      "narration": "And the light over the towns? In Oklahoma, a local paper reported that the bright light thousands had taken for the airship... had been identified. It was a star.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-ardmoreite-1897-04-15.jpg",
+        "aspect": 1.3676,
+        "from": {
+          "x": 0.58,
+          "y": 0.25,
+          "w": 0.25
+        },
+        "to": {
+          "x": 0.575,
+          "y": 0.216,
+          "w": 0.17
+        },
+        "highlights": [
+          {
+            "x": 0.575,
+            "y": 0.2015,
+            "w": 0.14,
+            "h": 0.0068,
+            "at": 0.2
+          },
+          {
+            "x": 0.575,
+            "y": 0.2091,
+            "w": 0.14,
+            "h": 0.0068,
+            "at": 0.3
+          },
+          {
+            "x": 0.575,
+            "y": 0.2161,
+            "w": 0.14,
+            "h": 0.0068,
+            "at": 0.4
+          },
+          {
+            "x": 0.575,
+            "y": 0.225,
+            "w": 0.14,
+            "h": 0.0068,
+            "at": 0.62
+          },
+          {
+            "x": 0.575,
+            "y": 0.2325,
+            "w": 0.14,
+            "h": 0.0068,
+            "at": 0.72
+          }
+        ]
+      },
+      "visualBrief": "Fast traveling star lines",
+      "claimIds": [
+        "c-star"
+      ]
+    },
+    {
+      "id": "b08",
+      "type": "narration",
+      "narration": "By the end of April, the papers were quoting each other again. The airship sighted in the West, said one, is a fake. Made of papier-mache, and balloon material.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-thibodaux-1897-04-24.jpg",
+        "aspect": 1.6259,
+        "from": {
+          "x": 0.35,
+          "y": 0.5,
+          "w": 0.25
+        },
+        "to": {
+          "x": 0.352,
+          "y": 0.535,
+          "w": 0.18
+        },
+        "highlights": [
+          {
+            "x": 0.356,
+            "y": 0.5254,
+            "w": 0.1611,
+            "h": 0.0068,
+            "at": 0.25
+          },
+          {
+            "x": 0.3508,
+            "y": 0.5311,
+            "w": 0.1706,
+            "h": 0.0068,
+            "at": 0.4
+          },
+          {
+            "x": 0.3485,
+            "y": 0.543,
+            "w": 0.1655,
+            "h": 0.0068,
+            "at": 0.65
+          },
+          {
+            "x": 0.3508,
+            "y": 0.5487,
+            "w": 0.1697,
+            "h": 0.0068,
+            "at": 0.75
+          }
+        ]
+      },
+      "visualBrief": "Is a fake lines",
+      "claimIds": [
+        "c-fake"
+      ]
+    },
+    {
+      "id": "b09",
+      "type": "narration",
+      "narration": "Nobody ever landed in Washington. But for a few weeks in 1897, ten thousand people looked up... because a newspaper told them to.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-eveningtimes-1897-04-13.jpg",
+        "aspect": 1.3322,
+        "from": {
+          "x": 0.39,
+          "y": 0.37,
+          "w": 0.16
+        },
+        "to": {
+          "x": 0.33,
+          "y": 0.3,
+          "w": 0.24
+        },
+        "highlights": []
+      },
+      "visualBrief": "Pull back over the page",
+      "claimIds": [
+        "c-crowd",
+        "c-mind"
+      ]
+    },
+    {
+      "id": "e99",
+      "type": "title",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-eveningtimes-1897-04-13.jpg",
+        "aspect": 1.3322,
+        "from": {
+          "x": 0.33,
+          "y": 0.25,
+          "w": 0.22
+        },
+        "to": {
+          "x": 0.33,
+          "y": 0.25,
+          "w": 0.22
+        },
+        "highlights": []
+      },
+      "visualBrief": "Bitiş",
+      "onScreenText": "LATE EDITION"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "short-01",
+      "title": "\"Airship Will Be Seen Here Tonight. Shall I Send Story?\" (1897)",
+      "hook": "1897: \"Shall I send story?\"",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "o01"
+        },
+        {
+          "sceneId": "o02"
+        },
+        {
+          "sceneId": "b03"
+        }
+      ]
+    },
+    {
+      "id": "short-02",
+      "title": "10,000 People Looked Up for an Airship. It Was a Star",
+      "hook": "1897: 10,000 people looked up",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "b02"
+        },
+        {
+          "sceneId": "b07"
+        }
+      ]
+    },
+    {
+      "id": "short-03",
+      "title": "The 1897 Airship Sent a Letter. Its Name Was \"Pegasus\"",
+      "hook": "1897: a letter \"dropped from the airship\"",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "b06"
+        },
+        {
+          "sceneId": "b08"
+        }
+      ]
+    }
+  ]
+}

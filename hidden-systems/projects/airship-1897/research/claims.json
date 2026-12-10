@@ -1,0 +1,76 @@
+{
+  "claims": [
+    {
+      "id": "c-coming",
+      "text": "On April 13, 1897 the Evening Times of Washington ran \"The Airship Coming\", a Chicago dispatch about a mysterious western flying machine said to be en route to the capital.",
+      "sourceIds": [
+        "src-et0413"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-crowd",
+      "text": "The dispatch said that on a Friday night not less than ten thousand people were in the streets of Chicago looking at a slowly moving light.",
+      "sourceIds": [
+        "src-et0413"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-mind",
+      "text": "The same dispatch said the airship was \"discovered in the mind of a Sacramento, Cal., correspondent\" three months or more earlier.",
+      "sourceIds": [
+        "src-et0413"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-spread",
+      "text": "It said that within a week of the story appearing the ship was seen in about ten different parts of California, then near Omaha, then in Kansas City, where Governor Leedy said he had seen it.",
+      "sourceIds": [
+        "src-et0413"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-department",
+      "text": "It said Chicago airship news grew until it took a department by itself and a special editor.",
+      "sourceIds": [
+        "src-et0413"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-crownpoint",
+      "text": "It said a correspondent in Crown Point, Indiana wired his Chicago paper: \"Airship will be seen here tonight. Shall I send story?\"",
+      "sourceIds": [
+        "src-et0413"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-pegasus",
+      "text": "On April 15, 1897 the Waterbury Democrat reported a message \"purporting to have been dropped from the alleged airship\", under the headline \"Pegasus Is Its Name.\"",
+      "sourceIds": [
+        "src-wb0415"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-star",
+      "text": "On April 15, 1897 the Daily Ardmoreite reported that a light thought by thousands to be the airship had been identified as a star.",
+      "sourceIds": [
+        "src-ard0415"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-fake",
+      "text": "On April 24, 1897 the Weekly Thibodaux Sentinel quoted the St. Louis Republic: the airship sighted in the West \"is a fake\", made of papier-mache and balloon material.",
+      "sourceIds": [
+        "src-th0424"
+      ],
+      "status": "supported"
+    }
+  ]
+}
