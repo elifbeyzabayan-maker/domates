@@ -6,3 +6,4 @@ projects/*/audio/*.wav
 projects/*/assets/music/
 .kokoro/
 __pycache__/
+music-library/
