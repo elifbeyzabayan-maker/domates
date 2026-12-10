@@ -98,6 +98,15 @@
       "depicts": "Music recording: Dvořák: String Quartet No. 12 \"American\", II. Lento",
       "attribution": "Dvořák: \"American\" Quartet, II. — Musopen, public domain",
       "notes": "Musopen DVD, Public Domain Mark 1.0"
+    },
+    {
+      "file": "assets/images/nungesser-thumb.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2014718786/",
+      "author": "Bain News Service, publisher",
+      "license": "public-domain",
+      "depicts": "Crop of the Bain portrait \"Capt. Chas. Nungesser\", for thumbnail",
+      "attribution": "Bain News Service, publisher / Library of Congress",
+      "notes": "kapak için kırpıldı"
     }
   ]
 }
