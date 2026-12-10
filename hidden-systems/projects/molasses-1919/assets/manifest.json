@@ -1,0 +1,67 @@
+{
+  "assets": [
+    {
+      "file": "assets/images/loc-2017679979.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2017679979/",
+      "author": "American National Red Cross photograph collection",
+      "license": "public-domain",
+      "depicts": "Boston, Mass. Boston molasses explosion: wreckage, crowds and vehicles in the street (Red Cross caption card)",
+      "attribution": "American National Red Cross photograph collection / Library of Congress",
+      "notes": "hak durumu (kaynaktan): No known restrictions on publication; LoC tarih: between 1919 and 1929; 1024px sürüm; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/images/loc-ottawa-1919-01-15.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn92053240/1919-01-15/ed-1/?sp=1",
+      "author": "Free Trader-Journal (Ottawa (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: Free Trader-Journal (Ottawa, Ill.), January 15, 1919, page 1",
+      "attribution": "Free Trader-Journal (Ottawa, Ill.), January 15, 1919, page 1 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/images/loc-arizona-1919-01-16.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn84020558/1919-01-16/ed-1/?sp=1",
+      "author": "Arizona Republican (Phoenix) (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: Arizona Republican (Phoenix), January 16, 1919, page 1",
+      "attribution": "Arizona Republican (Phoenix), January 16, 1919, page 1 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/images/loc-montgomery-1919-01-16.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn84020645/1919-01-16/ed-1/?sp=1",
+      "author": "Montgomery Advertiser (Ala.) (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: Montgomery Advertiser (Ala.), January 16, 1919, page 1",
+      "attribution": "Montgomery Advertiser (Ala.), January 16, 1919, page 1 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/images/loc-kennebec-1919-01-18.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn82014248/1919-01-18/ed-1/?sp=1",
+      "author": "Daily Kennebec Journal (Augusta (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: Daily Kennebec Journal (Augusta, Me.), January 18, 1919, page 1",
+      "attribution": "Daily Kennebec Journal (Augusta, Me.), January 18, 1919, page 1 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/images/loc-southernherald-1919-01-24.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn87007277/1919-01-24/ed-1/?sp=3",
+      "author": "Southern Herald (Liberty (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: Southern Herald (Liberty, Miss.), January 24, 1919, page 3",
+      "attribution": "Southern Herald (Liberty, Miss.), January 24, 1919, page 3 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/music/beethoven-coriolan.mp3",
+      "sourceUrl": "https://archive.org/details/musopen-dvd",
+      "author": "Musopen (recording released to the public domain)",
+      "license": "public-domain",
+      "depicts": "Music recording: Beethoven: Coriolan Overture",
+      "attribution": "Beethoven: Coriolan Overture — Musopen, public domain",
+      "notes": "Musopen DVD, Public Domain Mark 1.0"
+    }
+  ]
+}

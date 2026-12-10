@@ -1,0 +1,76 @@
+{
+  "claims": [
+    {
+      "id": "c-thirty",
+      "text": "On January 15, 1919 a Boston dispatch printed in the Ottawa Free Trader-Journal said thirty persons were killed and at least fifty injured when a huge molasses tank exploded.",
+      "sourceIds": [
+        "src-ot0115"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-damage",
+      "text": "The same dispatch said three buildings were demolished, the elevated structure partially wrecked, and the North End pier shoved into the harbor.",
+      "sourceIds": [
+        "src-ot0115"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-nine",
+      "text": "On January 16, 1919 the Arizona Republican reported the tank explosion in Boston as killing nine and injuring 50.",
+      "sourceIds": [
+        "src-az0116"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-eleven",
+      "text": "On January 16, 1919 the Montgomery Advertiser headlined \"11 Killed, 50 Hurt When Tank Bursts\", with \"Fermenting Molasses Probable Cause of Great Explosion.\"",
+      "sourceIds": [
+        "src-ma0116"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-syrup",
+      "text": "The Montgomery Advertiser reported a \"syrup flood\" in which wagons, motor trucks and trolley cars were overturned and horses killed.",
+      "sourceIds": [
+        "src-ma0116"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-thirteen",
+      "text": "On January 18, 1919 the Daily Kennebec Journal headlined \"13 Deaths from Molasses Tank Explosion.\"",
+      "sourceIds": [
+        "src-kj0118"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-roar",
+      "text": "On January 24, 1919 the Southern Herald reported that a dull, muffled roar gave but an instant's notice before the top of the tank was blown into the air, and that the cause was yet unknown.",
+      "sourceIds": [
+        "src-sh0124"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-expert",
+      "text": "The same report said the state police explosives expert thought it probable that gas fumes from fermenting molasses in the tank, which was not full and was kept warm by steam heat, caused it.",
+      "sourceIds": [
+        "src-sh0124"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-photo",
+      "text": "A Red Cross photograph in the Library of Congress shows the wreckage of the Boston molasses explosion.",
+      "sourceIds": [
+        "src-photo"
+      ],
+      "status": "supported"
+    }
+  ]
+}

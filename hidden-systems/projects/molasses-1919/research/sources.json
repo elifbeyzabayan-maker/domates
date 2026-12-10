@@ -1,0 +1,58 @@
+{
+  "sources": [
+    {
+      "id": "src-ot0115",
+      "url": "https://www.loc.gov/resource/sn92053240/1919-01-15/ed-1/?sp=1",
+      "title": "Free Trader-Journal (Ottawa, Ill.), January 15, 1919, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1919-01-15",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-az0116",
+      "url": "https://www.loc.gov/resource/sn84020558/1919-01-16/ed-1/?sp=1",
+      "title": "Arizona Republican (Phoenix), January 16, 1919, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1919-01-16",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-ma0116",
+      "url": "https://www.loc.gov/resource/sn84020645/1919-01-16/ed-1/?sp=1",
+      "title": "Montgomery Advertiser (Ala.), January 16, 1919, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1919-01-16",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-kj0118",
+      "url": "https://www.loc.gov/resource/sn82014248/1919-01-18/ed-1/?sp=1",
+      "title": "Daily Kennebec Journal (Augusta, Me.), January 18, 1919, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1919-01-18",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-sh0124",
+      "url": "https://www.loc.gov/resource/sn87007277/1919-01-24/ed-1/?sp=3",
+      "title": "Southern Herald (Liberty, Miss.), January 24, 1919, page 3",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1919-01-24",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-photo",
+      "url": "https://www.loc.gov/item/2017679979/",
+      "title": "Boston, Mass. Boston molasses explosion — American National Red Cross photograph collection",
+      "publisher": "Library of Congress",
+      "publishedAt": "1919-01-01",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    }
+  ]
+}

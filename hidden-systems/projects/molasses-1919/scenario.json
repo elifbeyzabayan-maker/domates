@@ -1,0 +1,556 @@
+{
+  "id": "molasses-1919",
+  "title": "30, 9, 11, 13: How the Newspapers Counted the Boston Molasses Flood",
+  "brand": "LATE EDITION",
+  "language": "en",
+  "voice": {
+    "provider": "kokoro",
+    "kokoroVoice": "bm_george",
+    "speed": 1.0,
+    "humanize": {
+      "enabled": false,
+      "engine": "auto"
+    }
+  },
+  "sound": {
+    "music": "documentary",
+    "sfx": true,
+    "musicFile": "assets/music/beethoven-coriolan.mp3",
+    "musicLevelDb": -17,
+    "muteMusicScenes": [
+      "o02",
+      "b05"
+    ],
+    "voiceFx": "none"
+  },
+  "look": {
+    "grade": "sepia",
+    "transition": "cut",
+    "captions": "off"
+  },
+  "scenes": [
+    {
+      "id": "o01",
+      "type": "narration",
+      "narration": "January the fifteenth, 1919. The first report out of Boston. Thirty people killed... when a huge tank of molasses exploded.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-ottawa-1919-01-15.jpg",
+        "aspect": 1.2976,
+        "from": {
+          "x": 0.82,
+          "y": 0.28,
+          "w": 0.26
+        },
+        "to": {
+          "x": 0.82,
+          "y": 0.262,
+          "w": 0.25
+        },
+        "highlights": [
+          {
+            "x": 0.8219,
+            "y": 0.2517,
+            "w": 0.2282,
+            "h": 0.0066,
+            "at": 0.45
+          },
+          {
+            "x": 0.8127,
+            "y": 0.2608,
+            "w": 0.2478,
+            "h": 0.0066,
+            "at": 0.58
+          },
+          {
+            "x": 0.8285,
+            "y": 0.2696,
+            "w": 0.2161,
+            "h": 0.0066,
+            "at": 0.7
+          }
+        ]
+      },
+      "visualBrief": "Thirty persons killed",
+      "claimIds": [
+        "c-thirty"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "id": "o02",
+      "type": "narration",
+      "narration": "The next morning, another paper said nine. Another said eleven. By the weekend, it was thirteen.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017679979.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Wreckage photograph",
+      "claimIds": [
+        "c-nine",
+        "c-eleven",
+        "c-thirteen"
+      ],
+      "sfx": "hit"
+    },
+    {
+      "id": "t01",
+      "type": "title",
+      "sfx": "hit",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017679979.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "Başlık",
+      "onScreenText": "THE MOLASSES FLOOD"
+    },
+    {
+      "id": "b01",
+      "type": "narration",
+      "narration": "The first dispatch described the damage. Three buildings demolished. The elevated railway partially wrecked. A pier... shoved into the harbor.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-ottawa-1919-01-15.jpg",
+        "aspect": 1.2976,
+        "from": {
+          "x": 0.82,
+          "y": 0.27,
+          "w": 0.25
+        },
+        "to": {
+          "x": 0.83,
+          "y": 0.306,
+          "w": 0.25
+        },
+        "highlights": [
+          {
+            "x": 0.8734,
+            "y": 0.2874,
+            "w": 0.1264,
+            "h": 0.0066,
+            "at": 0.3
+          },
+          {
+            "x": 0.8105,
+            "y": 0.304,
+            "w": 0.2515,
+            "h": 0.0066,
+            "at": 0.5
+          },
+          {
+            "x": 0.8747,
+            "y": 0.3138,
+            "w": 0.123,
+            "h": 0.0066,
+            "at": 0.62
+          }
+        ]
+      },
+      "visualBrief": "Damage lines",
+      "claimIds": [
+        "c-damage"
+      ]
+    },
+    {
+      "id": "b02",
+      "type": "narration",
+      "narration": "A paper in Arizona ran it as one line on its front page. Tank of molasses explodes in Boston, killing nine.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-arizona-1919-01-16.jpg",
+        "aspect": 1.4221,
+        "from": {
+          "x": 0.11,
+          "y": 0.8,
+          "w": 0.18
+        },
+        "to": {
+          "x": 0.105,
+          "y": 0.84,
+          "w": 0.15
+        },
+        "highlights": [
+          {
+            "x": 0.1027,
+            "y": 0.8387,
+            "w": 0.1247,
+            "h": 0.0066,
+            "at": 0.45
+          },
+          {
+            "x": 0.1142,
+            "y": 0.8431,
+            "w": 0.0898,
+            "h": 0.0066,
+            "at": 0.6
+          }
+        ]
+      },
+      "visualBrief": "Killing nine line",
+      "claimIds": [
+        "c-nine"
+      ]
+    },
+    {
+      "id": "b03",
+      "type": "narration",
+      "narration": "In Alabama: eleven killed, fifty hurt, when tank bursts. And a guess at the cause. Fermenting molasses.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-montgomery-1919-01-16.jpg",
+        "aspect": 1.4322,
+        "from": {
+          "x": 0.9,
+          "y": 0.2,
+          "w": 0.18
+        },
+        "to": {
+          "x": 0.905,
+          "y": 0.145,
+          "w": 0.16
+        },
+        "highlights": [
+          {
+            "x": 0.9034,
+            "y": 0.1058,
+            "w": 0.1297,
+            "h": 0.0066,
+            "at": 0.25
+          },
+          {
+            "x": 0.9013,
+            "y": 0.1286,
+            "w": 0.1306,
+            "h": 0.0066,
+            "at": 0.35
+          },
+          {
+            "x": 0.9013,
+            "y": 0.1508,
+            "w": 0.1306,
+            "h": 0.0066,
+            "at": 0.45
+          },
+          {
+            "x": 0.9011,
+            "y": 0.1765,
+            "w": 0.1334,
+            "h": 0.0066,
+            "at": 0.7
+          },
+          {
+            "x": 0.9119,
+            "y": 0.1866,
+            "w": 0.111,
+            "h": 0.0066,
+            "at": 0.78
+          }
+        ]
+      },
+      "visualBrief": "Eleven killed headline",
+      "claimIds": [
+        "c-eleven"
+      ]
+    },
+    {
+      "id": "b04",
+      "type": "narration",
+      "narration": "Then the strangest headline of all. Syrup flood. Wagons, motor trucks, trolley cars overturned. Horses killed.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-montgomery-1919-01-16.jpg",
+        "aspect": 1.4322,
+        "from": {
+          "x": 0.905,
+          "y": 0.2,
+          "w": 0.16
+        },
+        "to": {
+          "x": 0.9,
+          "y": 0.278,
+          "w": 0.15
+        },
+        "highlights": [
+          {
+            "x": 0.9022,
+            "y": 0.2633,
+            "w": 0.1316,
+            "h": 0.0066,
+            "at": 0.3
+          },
+          {
+            "x": 0.9017,
+            "y": 0.2784,
+            "w": 0.1322,
+            "h": 0.0066,
+            "at": 0.5
+          },
+          {
+            "x": 0.9013,
+            "y": 0.2858,
+            "w": 0.0983,
+            "h": 0.0066,
+            "at": 0.62
+          },
+          {
+            "x": 0.8912,
+            "y": 0.2928,
+            "w": 0.1116,
+            "h": 0.0066,
+            "at": 0.72
+          }
+        ]
+      },
+      "visualBrief": "Syrup flood lines",
+      "claimIds": [
+        "c-syrup"
+      ]
+    },
+    {
+      "id": "b05",
+      "type": "narration",
+      "narration": "This is what the street looked like.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017679979.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Wreckage photograph",
+      "claimIds": [
+        "c-photo"
+      ],
+      "sfx": "hit"
+    },
+    {
+      "id": "b06",
+      "type": "narration",
+      "narration": "Three days later, in Maine: thirteen deaths from molasses tank explosion.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-kennebec-1919-01-18.jpg",
+        "aspect": 1.2981,
+        "from": {
+          "x": 0.54,
+          "y": 0.36,
+          "w": 0.17
+        },
+        "to": {
+          "x": 0.537,
+          "y": 0.336,
+          "w": 0.15
+        },
+        "highlights": [
+          {
+            "x": 0.5362,
+            "y": 0.327,
+            "w": 0.1028,
+            "h": 0.0066,
+            "at": 0.4
+          },
+          {
+            "x": 0.5353,
+            "y": 0.3355,
+            "w": 0.1018,
+            "h": 0.0066,
+            "at": 0.5
+          },
+          {
+            "x": 0.5445,
+            "y": 0.3446,
+            "w": 0.1202,
+            "h": 0.0066,
+            "at": 0.6
+          }
+        ]
+      },
+      "visualBrief": "Thirteen deaths headline",
+      "claimIds": [
+        "c-thirteen"
+      ]
+    },
+    {
+      "id": "b07",
+      "type": "narration",
+      "narration": "And a week later, a weekly paper in Mississippi finally described the moment itself. A dull, muffled roar, it said, gave but an instant's notice... before the top of the tank was blown into the air.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-southernherald-1919-01-24.jpg",
+        "aspect": 1.65,
+        "from": {
+          "x": 0.49,
+          "y": 0.4,
+          "w": 0.2
+        },
+        "to": {
+          "x": 0.489,
+          "y": 0.376,
+          "w": 0.17
+        },
+        "highlights": [
+          {
+            "x": 0.4891,
+            "y": 0.3677,
+            "w": 0.1587,
+            "h": 0.0066,
+            "at": 0.35
+          },
+          {
+            "x": 0.4888,
+            "y": 0.3757,
+            "w": 0.1314,
+            "h": 0.0066,
+            "at": 0.45
+          },
+          {
+            "x": 0.4886,
+            "y": 0.3829,
+            "w": 0.1106,
+            "h": 0.0066,
+            "at": 0.55
+          }
+        ]
+      },
+      "visualBrief": "Dull muffled roar",
+      "claimIds": [
+        "c-roar"
+      ]
+    },
+    {
+      "id": "b08",
+      "type": "narration",
+      "narration": "The cause? A state police expert guessed: gas from fermenting molasses, in a tank that was not full, and was kept warm by steam heat. But the headline said it plainly. Cause yet unknown.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-southernherald-1919-01-24.jpg",
+        "aspect": 1.65,
+        "from": {
+          "x": 0.49,
+          "y": 0.45,
+          "w": 0.17
+        },
+        "to": {
+          "x": 0.49,
+          "y": 0.5,
+          "w": 0.17
+        },
+        "highlights": [
+          {
+            "x": 0.4986,
+            "y": 0.4926,
+            "w": 0.1379,
+            "h": 0.0066,
+            "at": 0.2
+          },
+          {
+            "x": 0.4879,
+            "y": 0.4989,
+            "w": 0.1592,
+            "h": 0.0066,
+            "at": 0.3
+          },
+          {
+            "x": 0.4879,
+            "y": 0.5051,
+            "w": 0.1587,
+            "h": 0.0066,
+            "at": 0.42
+          },
+          {
+            "x": 0.4876,
+            "y": 0.518,
+            "w": 0.1592,
+            "h": 0.0066,
+            "at": 0.55
+          }
+        ]
+      },
+      "visualBrief": "Expert lines",
+      "claimIds": [
+        "c-expert",
+        "c-roar"
+      ]
+    },
+    {
+      "id": "b09",
+      "type": "narration",
+      "narration": "Thirty. Nine. Eleven. Thirteen. A week after a flood of molasses swept through Boston's North End... the papers were still counting.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017679979.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "Wreckage, pull back",
+      "claimIds": [
+        "c-thirty",
+        "c-nine",
+        "c-eleven",
+        "c-thirteen"
+      ]
+    },
+    {
+      "id": "e99",
+      "type": "title",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2017679979.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Bitiş",
+      "onScreenText": "LATE EDITION"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "short-01",
+      "title": "1919: A Flood of Molasses Hit Boston",
+      "hook": "Boston, 1919: a flood of molasses",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "b04"
+        },
+        {
+          "sceneId": "b05"
+        },
+        {
+          "sceneId": "b07"
+        }
+      ]
+    },
+    {
+      "id": "short-02",
+      "title": "30? 9? 11? 13? The Molasses Flood Headlines",
+      "hook": "1919: four papers, four death tolls",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "o01"
+        },
+        {
+          "sceneId": "o02"
+        },
+        {
+          "sceneId": "b06"
+        }
+      ]
+    },
+    {
+      "id": "short-03",
+      "title": "\"Cause Yet Unknown\": The Boston Molasses Tank",
+      "hook": "Why did the molasses tank burst?",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "b07"
+        },
+        {
+          "sceneId": "b08"
+        }
+      ]
+    }
+  ]
+}
