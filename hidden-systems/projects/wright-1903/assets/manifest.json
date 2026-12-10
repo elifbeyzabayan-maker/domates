@@ -1,0 +1,85 @@
+{
+  "assets": [
+    {
+      "file": "assets/images/loc-00652085.jpg",
+      "sourceUrl": "https://www.loc.gov/item/00652085/",
+      "author": "Wright, Wilbur, 1867-1912, photographer",
+      "license": "public-domain",
+      "depicts": "[First flight, 120 feet in 12 seconds, 10:35 a.m.; Kitty Hawk, North Carolina] (1903) (Library of Congress)",
+      "attribution": "Wright, Wilbur, 1867-1912, photographer / Library of Congress",
+      "notes": "kaynak: loc #00652085; indirildi: 2026-12-10; hak durumu (kaynaktan): No known restrictions on publication."
+    },
+    {
+      "file": "assets/images/loc-2001696558.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2001696558/",
+      "author": "Wright, Wilbur, 1867-1912, photographer",
+      "license": "public-domain",
+      "depicts": "[Orville piloting the third flight of December 17, 1903; Kitty Hawk, North Carolina] (1903-01-01) (Library of Congress)",
+      "attribution": "Wright, Wilbur, 1867-1912, photographer / Library of Congress",
+      "notes": "kaynak: loc #2001696558; indirildi: 2026-12-10; hak durumu (kaynaktan): No known restrictions."
+    },
+    {
+      "file": "assets/images/loc-2001696586.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2001696586/",
+      "author": "Wright, Wilbur, 1867-1912, photographer",
+      "license": "public-domain",
+      "depicts": "[Wilbur and Orville assembling the 1903 machine in the new camp building at Kill Devil Hills. Kitty Hawk, North Carolina] (1903-01-01) (Library of Congress)",
+      "attribution": "Wright, Wilbur, 1867-1912, photographer / Library of Congress",
+      "notes": "kaynak: loc #2001696586; indirildi: 2026-12-10; hak durumu (kaynaktan): No known restrictions."
+    },
+    {
+      "file": "assets/images/loc-2001696253.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2001696253/",
+      "author": "Wright, Wilbur, 1867-1912, photographer",
+      "license": "public-domain",
+      "depicts": "[Wilbur in prone position in damaged machine on ground after unsuccessful trial of December 14, 1903; Kitty Hawk, North Carolina] (1903-01-01) (Library of Congress)",
+      "attribution": "Wright, Wilbur, 1867-1912, photographer / Library of Congress",
+      "notes": "kaynak: loc #2001696253; indirildi: 2026-12-10; hak durumu (kaynaktan): No known restrictions."
+    },
+    {
+      "file": "assets/images/loc-2001696491.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2001696491/",
+      "author": "Wright, Wilbur, 1867-1912, photographer",
+      "license": "public-domain",
+      "depicts": "[Kitty Hawk camp from top of Big Hill] (1903-01-01) (Library of Congress)",
+      "attribution": "Wright, Wilbur, 1867-1912, photographer / Library of Congress",
+      "notes": "kaynak: loc #2001696491; indirildi: 2026-12-10; hak durumu (kaynaktan): No known restrictions."
+    },
+    {
+      "file": "assets/images/loc-yorkville-1903-12-22.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn84026925/1903-12-22/ed-1/?sp=2",
+      "author": "Yorkville Enquirer (S.C.) (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: Yorkville Enquirer (S.C.), December 22, 1903, page 2",
+      "attribution": "Yorkville Enquirer (S.C.), December 22, 1903, page 2 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/images/loc-yorkville-1904-01-08.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn84026925/1904-01-08/ed-1/?sp=2",
+      "author": "Yorkville Enquirer (S.C.) (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: Yorkville Enquirer (S.C.), January 8, 1904, page 2",
+      "attribution": "Yorkville Enquirer (S.C.), January 8, 1904, page 2 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/images/loc-kennebec-1903-12-19-p4.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn82014248/1903-12-19/ed-1/?sp=4",
+      "author": "Daily Kennebec Journal (Augusta (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: Daily Kennebec Journal (Augusta, Me.), December 19, 1903, page 4",
+      "attribution": "Daily Kennebec Journal (Augusta, Me.), December 19, 1903, page 4 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/music/dvorak-american-ii.mp3",
+      "sourceUrl": "https://archive.org/details/musopen-dvd",
+      "author": "Musopen (recording released to the public domain)",
+      "license": "public-domain",
+      "depicts": "Music recording: Dvořák: String Quartet No. 12 \"American\", II. Lento",
+      "attribution": "Dvořák: String Quartet No. 12 \"American\", II. Lento — Musopen, public domain",
+      "notes": "Musopen DVD, Public Domain Mark 1.0"
+    }
+  ]
+}

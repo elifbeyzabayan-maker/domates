@@ -1,0 +1,572 @@
+{
+  "id": "wright-1903",
+  "title": "The Newspapers Said 3 Miles. The First Flight Was 120 Feet.",
+  "brand": "LATE EDITION",
+  "language": "en",
+  "voice": {
+    "provider": "kokoro",
+    "kokoroVoice": "bm_george",
+    "speed": 1.0,
+    "humanize": {
+      "enabled": false,
+      "engine": "auto"
+    }
+  },
+  "sound": {
+    "music": "documentary",
+    "sfx": true,
+    "musicFile": "assets/music/dvorak-american-ii.mp3",
+    "musicLevelDb": -15,
+    "muteMusicScenes": [
+      "o02"
+    ],
+    "voiceFx": "none"
+  },
+  "look": {
+    "grade": "sepia",
+    "transition": "cut",
+    "captions": "off"
+  },
+  "scenes": [
+    {
+      "id": "o01",
+      "type": "narration",
+      "narration": "December, 1903. Newspapers across America print the same astonishing story. Two brothers from Dayton, Ohio, have flown a machine... for three miles.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-yorkville-1903-12-22.jpg",
+        "aspect": 1.456,
+        "from": {
+          "x": 0.5,
+          "y": 0.6,
+          "w": 0.7
+        },
+        "to": {
+          "x": 0.1,
+          "y": 0.79,
+          "w": 0.2
+        },
+        "highlights": [
+          {
+            "x": 0.1062,
+            "y": 0.7758,
+            "w": 0.1504,
+            "h": 0.0072,
+            "at": 0.45
+          },
+          {
+            "x": 0.0988,
+            "y": 0.804,
+            "w": 0.1369,
+            "h": 0.0072,
+            "at": 0.75
+          }
+        ]
+      },
+      "visualBrief": "Three miles line, Yorkville Enquirer",
+      "claimIds": [
+        "c-wire-3miles"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "id": "o02",
+      "type": "narration",
+      "narration": "The real first flight lasted twelve seconds. It covered a hundred and twenty feet.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-00652085.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "First flight photograph",
+      "claimIds": [
+        "c-first-flight"
+      ],
+      "sfx": "hit"
+    },
+    {
+      "id": "t01",
+      "type": "title",
+      "sfx": "hit",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2001696491.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "Başlık",
+      "onScreenText": "THREE MILES? 120 FEET."
+    },
+    {
+      "id": "b01",
+      "type": "narration",
+      "narration": "The news came out of Norfolk, Virginia, the day after the flight. In Maine, it ran on page four. A new flying machine, said to have had a successful trial near Kitty Hawk.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-kennebec-1903-12-19-p4.jpg",
+        "aspect": 1.3123,
+        "from": {
+          "x": 0.5,
+          "y": 0.3,
+          "w": 0.7
+        },
+        "to": {
+          "x": 0.376,
+          "y": 0.13,
+          "w": 0.2
+        },
+        "highlights": [
+          {
+            "x": 0.3759,
+            "y": 0.1174,
+            "w": 0.0954,
+            "h": 0.0072,
+            "at": 0.4
+          },
+          {
+            "x": 0.3761,
+            "y": 0.1261,
+            "w": 0.1273,
+            "h": 0.0072,
+            "at": 0.55
+          },
+          {
+            "x": 0.3763,
+            "y": 0.1318,
+            "w": 0.0878,
+            "h": 0.0072,
+            "at": 0.65
+          }
+        ]
+      },
+      "visualBrief": "Kennebec page 4 headline",
+      "claimIds": [
+        "c-kennebec-p4"
+      ]
+    },
+    {
+      "id": "b02",
+      "type": "narration",
+      "narration": "The story described a launch from a platform, built on a high sand hill. The machine, it said, was released... and started down an incline.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-yorkville-1903-12-22.jpg",
+        "aspect": 1.456,
+        "from": {
+          "x": 0.1,
+          "y": 0.82,
+          "w": 0.2
+        },
+        "to": {
+          "x": 0.1,
+          "y": 0.876,
+          "w": 0.18
+        },
+        "highlights": [
+          {
+            "x": 0.0984,
+            "y": 0.8699,
+            "w": 0.1361,
+            "h": 0.0072,
+            "at": 0.4
+          },
+          {
+            "x": 0.0981,
+            "y": 0.881,
+            "w": 0.1373,
+            "h": 0.0072,
+            "at": 0.65
+          }
+        ]
+      },
+      "visualBrief": "Incline lines",
+      "claimIds": [
+        "c-incline"
+      ]
+    },
+    {
+      "id": "b03",
+      "type": "narration",
+      "narration": "It rose, the story said, to an altitude of sixty feet.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-yorkville-1903-12-22.jpg",
+        "aspect": 1.456,
+        "from": {
+          "x": 0.1,
+          "y": 0.88,
+          "w": 0.18
+        },
+        "to": {
+          "x": 0.104,
+          "y": 0.914,
+          "w": 0.16
+        },
+        "highlights": [
+          {
+            "x": 0.1043,
+            "y": 0.914,
+            "w": 0.1239,
+            "h": 0.0072,
+            "at": 0.5
+          }
+        ]
+      },
+      "visualBrief": "Sixty feet line",
+      "claimIds": [
+        "c-sixty-feet"
+      ]
+    },
+    {
+      "id": "b04",
+      "type": "narration",
+      "narration": "And it had two six-bladed propellers. One of them underneath.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-yorkville-1903-12-22.jpg",
+        "aspect": 1.456,
+        "from": {
+          "x": 0.3,
+          "y": 0.2,
+          "w": 0.5
+        },
+        "to": {
+          "x": 0.234,
+          "y": 0.072,
+          "w": 0.18
+        },
+        "highlights": [
+          {
+            "x": 0.2328,
+            "y": 0.0688,
+            "w": 0.1346,
+            "h": 0.0072,
+            "at": 0.4
+          },
+          {
+            "x": 0.2341,
+            "y": 0.0741,
+            "w": 0.1355,
+            "h": 0.0072,
+            "at": 0.6
+          }
+        ]
+      },
+      "visualBrief": "Six-bladed propellers line",
+      "claimIds": [
+        "c-propellers"
+      ]
+    },
+    {
+      "id": "b05",
+      "type": "narration",
+      "narration": "Three weeks later, the brothers answered. From Dayton, they sent the newspapers their own account. The same South Carolina paper printed it, as what they called the first correct statement of their trials.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-yorkville-1904-01-08.jpg",
+        "aspect": 1.4602,
+        "from": {
+          "x": 0.5,
+          "y": 0.4,
+          "w": 0.7
+        },
+        "to": {
+          "x": 0.098,
+          "y": 0.585,
+          "w": 0.18
+        },
+        "highlights": [
+          {
+            "x": 0.098,
+            "y": 0.5699,
+            "w": 0.1347,
+            "h": 0.0072,
+            "at": 0.35
+          },
+          {
+            "x": 0.0986,
+            "y": 0.5913,
+            "w": 0.1349,
+            "h": 0.0072,
+            "at": 0.6
+          },
+          {
+            "x": 0.0983,
+            "y": 0.5965,
+            "w": 0.1346,
+            "h": 0.0072,
+            "at": 0.7
+          }
+        ]
+      },
+      "visualBrief": "Wright statement intro",
+      "claimIds": [
+        "c-statement"
+      ]
+    },
+    {
+      "id": "b06",
+      "type": "narration",
+      "narration": "Each time, they wrote, the machine started from the level ground, by its own power. With no assistance from gravity.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-yorkville-1904-01-08.jpg",
+        "aspect": 1.4602,
+        "from": {
+          "x": 0.098,
+          "y": 0.6,
+          "w": 0.18
+        },
+        "to": {
+          "x": 0.1,
+          "y": 0.728,
+          "w": 0.16
+        },
+        "highlights": [
+          {
+            "x": 0.1059,
+            "y": 0.7254,
+            "w": 0.122,
+            "h": 0.0072,
+            "at": 0.4
+          },
+          {
+            "x": 0.0986,
+            "y": 0.7307,
+            "w": 0.1356,
+            "h": 0.0072,
+            "at": 0.6
+          }
+        ]
+      },
+      "visualBrief": "Level ground line",
+      "claimIds": [
+        "c-level-ground"
+      ],
+      "sfx": "hit"
+    },
+    {
+      "id": "b07",
+      "type": "narration",
+      "narration": "Not sixty feet up. Eight or ten.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-yorkville-1904-01-08.jpg",
+        "aspect": 1.4602,
+        "from": {
+          "x": 0.1,
+          "y": 0.73,
+          "w": 0.16
+        },
+        "to": {
+          "x": 0.098,
+          "y": 0.772,
+          "w": 0.16
+        },
+        "highlights": [
+          {
+            "x": 0.0977,
+            "y": 0.7738,
+            "w": 0.1326,
+            "h": 0.0072,
+            "at": 0.4
+          }
+        ]
+      },
+      "visualBrief": "Height line",
+      "claimIds": [
+        "c-height",
+        "c-sixty-feet"
+      ]
+    },
+    {
+      "id": "b08",
+      "type": "narration",
+      "narration": "There were four flights that morning. Two by Orville, two by Wilbur.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2001696558.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Third flight photograph",
+      "claimIds": [
+        "c-four-flights",
+        "c-third-flight"
+      ]
+    },
+    {
+      "id": "b09",
+      "type": "narration",
+      "narration": "The longest lasted fifty-nine seconds. More than eight hundred and fifty-two feet over the ground. Not three miles. But it was enough.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-yorkville-1904-01-08.jpg",
+        "aspect": 1.4602,
+        "from": {
+          "x": 0.098,
+          "y": 0.8,
+          "w": 0.18
+        },
+        "to": {
+          "x": 0.097,
+          "y": 0.89,
+          "w": 0.16
+        },
+        "highlights": [
+          {
+            "x": 0.0979,
+            "y": 0.8806,
+            "w": 0.1348,
+            "h": 0.0072,
+            "at": 0.3
+          },
+          {
+            "x": 0.0971,
+            "y": 0.8911,
+            "w": 0.1361,
+            "h": 0.0072,
+            "at": 0.5
+          },
+          {
+            "x": 0.0963,
+            "y": 0.8962,
+            "w": 0.1349,
+            "h": 0.0072,
+            "at": 0.62
+          }
+        ]
+      },
+      "visualBrief": "59 seconds line",
+      "claimIds": [
+        "c-59-seconds",
+        "c-wire-3miles"
+      ]
+    },
+    {
+      "id": "b10",
+      "type": "narration",
+      "narration": "Then, they wrote, they packed up and went home... knowing that the age of the flying machine had come at last.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-yorkville-1904-01-08.jpg",
+        "aspect": 1.4602,
+        "from": {
+          "x": 0.3,
+          "y": 0.1,
+          "w": 0.4
+        },
+        "to": {
+          "x": 0.233,
+          "y": 0.154,
+          "w": 0.18
+        },
+        "highlights": [
+          {
+            "x": 0.2335,
+            "y": 0.1516,
+            "w": 0.134,
+            "h": 0.0072,
+            "at": 0.55
+          },
+          {
+            "x": 0.2332,
+            "y": 0.157,
+            "w": 0.1353,
+            "h": 0.0072,
+            "at": 0.68
+          }
+        ]
+      },
+      "visualBrief": "Age of the flying machine line",
+      "claimIds": [
+        "c-age"
+      ]
+    },
+    {
+      "id": "b11",
+      "type": "narration",
+      "narration": "The newspapers got the details wrong. The brothers got history right. Twelve seconds. A hundred and twenty feet. December the seventeenth, 1903.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-00652085.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "First flight photograph, pull back",
+      "claimIds": [
+        "c-first-flight",
+        "c-wire-3miles"
+      ]
+    },
+    {
+      "id": "e99",
+      "type": "title",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2001696586.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Bitiş",
+      "onScreenText": "LATE EDITION"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "short-01",
+      "title": "1903 Newspapers: \"Flew Three Miles.\" Reality: 120 Feet",
+      "hook": "1903 headline: \"flew for three miles\"",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "o01"
+        },
+        {
+          "sceneId": "o02"
+        },
+        {
+          "sceneId": "b09"
+        }
+      ]
+    },
+    {
+      "id": "short-02",
+      "title": "How Newspapers Got the First Flight Wrong",
+      "hook": "The papers invented the first airplane",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "b02"
+        },
+        {
+          "sceneId": "b03"
+        },
+        {
+          "sceneId": "b04"
+        },
+        {
+          "sceneId": "b06"
+        },
+        {
+          "sceneId": "b07"
+        }
+      ]
+    },
+    {
+      "id": "short-03",
+      "title": "What the Wright Brothers Wrote After Their First Flight",
+      "hook": "The Wright brothers' own words, 1904",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "b08"
+        },
+        {
+          "sceneId": "b09"
+        },
+        {
+          "sceneId": "b10"
+        }
+      ]
+    }
+  ]
+}

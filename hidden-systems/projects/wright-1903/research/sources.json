@@ -1,0 +1,103 @@
+{
+  "sources": [
+    {
+      "id": "src-y1222",
+      "url": "https://www.loc.gov/resource/sn84026925/1903-12-22/ed-1/?sp=2",
+      "title": "Yorkville Enquirer (S.C.), December 22, 1903, page 2",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1903-12-22",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-y0108",
+      "url": "https://www.loc.gov/resource/sn84026925/1904-01-08/ed-1/?sp=2",
+      "title": "Yorkville Enquirer (S.C.), January 8, 1904, page 2",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1904-01-08",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-k1219",
+      "url": "https://www.loc.gov/resource/sn82014248/1903-12-19/ed-1/?sp=4",
+      "title": "Daily Kennebec Journal (Augusta, Me.), December 19, 1903, page 4",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1903-12-19",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-portland",
+      "url": "https://www.loc.gov/resource/sn83016025/1903-12-19/ed-1/?sp=3",
+      "title": "Portland Daily Press (Me.), December 19, 1903, page 3",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1903-12-19",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-laurens",
+      "url": "https://www.loc.gov/resource/sn93067760/1903-12-23/ed-1/?sp=1",
+      "title": "Laurens Advertiser (S.C.), December 23, 1903, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1903-12-23",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-newberry",
+      "url": "https://www.loc.gov/resource/sn86063758/1903-12-22/ed-1/?sp=1",
+      "title": "Herald and News (Newberry, S.C.), December 22, 1903, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1903-12-22",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-riverpress",
+      "url": "https://www.loc.gov/resource/sn85053157/1903-12-23/ed-1/?sp=1",
+      "title": "River Press (Fort Benton, Mont.), December 23, 1903, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1903-12-23",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-aberdeen",
+      "url": "https://www.loc.gov/resource/sn98069055/1903-12-25/ed-1/?sp=7",
+      "title": "Aberdeen Democrat (S.D.), December 25, 1903, page 7",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1903-12-25",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-wichita",
+      "url": "https://www.loc.gov/resource/sn82014635/1904-01-07/ed-1/?sp=1",
+      "title": "Wichita Daily Eagle (Kan.), January 7, 1904, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1904-01-07",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-photo-00652085",
+      "url": "https://www.loc.gov/item/00652085/",
+      "title": "First flight, 120 feet in 12 seconds, 10:35 a.m.; Kitty Hawk, North Carolina (December 17, 1903) — Wright brothers negatives",
+      "publisher": "Library of Congress",
+      "publishedAt": "1903-12-17",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-photo-2001696558",
+      "url": "https://www.loc.gov/item/2001696558/",
+      "title": "Orville piloting the third flight of December 17, 1903; Kitty Hawk, North Carolina — Wright brothers negatives",
+      "publisher": "Library of Congress",
+      "publishedAt": "1903-12-17",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    }
+  ]
+}

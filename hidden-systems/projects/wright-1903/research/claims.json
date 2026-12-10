@@ -1,0 +1,115 @@
+{
+  "claims": [
+    {
+      "id": "c-wire-3miles",
+      "text": "In December 1903 many American newspapers printed a dispatch from Norfolk, Va., saying the Wright brothers' machine flew for three miles in the face of a wind of about 21 miles an hour.",
+      "sourceIds": [
+        "src-y1222",
+        "src-portland",
+        "src-laurens",
+        "src-newberry",
+        "src-riverpress",
+        "src-aberdeen"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-first-flight",
+      "text": "The Library of Congress photograph of the first flight is captioned \"First flight, 120 feet in 12 seconds, 10:35 a.m.; Kitty Hawk, North Carolina.\"",
+      "sourceIds": [
+        "src-photo-00652085"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-kennebec-p4",
+      "text": "The Daily Kennebec Journal printed the story on page 4 on December 19, 1903, headed \"A New Flying Machine — Said to Have Had a Successful Trial Near Kitty Hawk, N.C.\", datelined Norfolk.",
+      "sourceIds": [
+        "src-k1219"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-incline",
+      "text": "The December story said the machine was placed on a platform built on a high sand hill, released, and started down an incline.",
+      "sourceIds": [
+        "src-y1222"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-sixty-feet",
+      "text": "The December story said the machine rose to an altitude of sixty feet.",
+      "sourceIds": [
+        "src-y1222"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-propellers",
+      "text": "The December story said the machine had two six-bladed propellers, one arranged just below the centre of the frame.",
+      "sourceIds": [
+        "src-y1222"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-statement",
+      "text": "In January 1904 the Wright brothers issued a statement from Dayton, printed by the Yorkville Enquirer on January 8, 1904 as what they called the first correct statement of their trials.",
+      "sourceIds": [
+        "src-y0108",
+        "src-wichita"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-level-ground",
+      "text": "The statement said that each time the machine started from the level ground by its own power, with no assistance from gravity or any other source.",
+      "sourceIds": [
+        "src-y0108"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-height",
+      "text": "The statement said the machine climbed to a height of eight or ten feet.",
+      "sourceIds": [
+        "src-y0108"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-four-flights",
+      "text": "The statement said four flights were made on the morning of December 17, two by Orville and two by Wilbur.",
+      "sourceIds": [
+        "src-y0108"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-59-seconds",
+      "text": "The statement said the fourth flight lasted 59 seconds and covered more than 852 feet over the ground (a little more than half a mile through the air).",
+      "sourceIds": [
+        "src-y0108",
+        "src-wichita"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-age",
+      "text": "The statement said they returned home knowing that the age of the flying machine had come at last.",
+      "sourceIds": [
+        "src-y0108"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-third-flight",
+      "text": "A Library of Congress photograph shows Orville piloting the third flight of December 17, 1903.",
+      "sourceIds": [
+        "src-photo-2001696558"
+      ],
+      "status": "supported"
+    }
+  ]
+}
