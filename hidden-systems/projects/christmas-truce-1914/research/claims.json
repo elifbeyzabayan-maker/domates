@@ -1,0 +1,87 @@
+{
+  "claims": [
+    {
+      "id": "c-ht-headline",
+      "text": "On January 30, 1915 the Hattiesburg News headlined a war report \"No Holiday Truce, Soldier Declares\", with the subheading \"Foes Met on Battlefield, Exchanged Greetings and Presents.\"",
+      "sourceIds": [
+        "src-ht0130"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-letter",
+      "text": "On January 4, 1915 the Evening Public Ledger printed, under \"A Christmas Truce\", a letter from an officer of the Queen's Westminster Rifles calling it the funniest and most amusing Christmas he had ever spent.",
+      "sourceIds": [
+        "src-l0104"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-own-truce",
+      "text": "The officer wrote that the official armistice did not come off, but the men made one of their own.",
+      "sourceIds": [
+        "src-l0104"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-lights",
+      "text": "He wrote that there was singing, cheering and trumpet calls in both lines, and that the Germans had lights all along their front.",
+      "sourceIds": [
+        "src-l0104"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-edges",
+      "text": "On January 9, 1915 the Harrisburg Telegraph reported that in one part of the line British and German soldiers sat on the edges of their trenches in mutual agreement not to fire.",
+      "sourceIds": [
+        "src-h0109"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-tacit",
+      "text": "A correspondent serving with the British army wrote that although no formal truce was declared, the fighters had several days of quiet by tacit consent.",
+      "sourceIds": [
+        "src-y0122",
+        "src-ht0130"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-met",
+      "text": "He wrote that Germans and Englishmen met between the lines, shook hands, swapped tobacco, told stories, and were planning an international football game when the weather turned bad.",
+      "sourceIds": [
+        "src-y0122",
+        "src-ht0130"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-candles",
+      "text": "He wrote that on Christmas Eve both sides placed candles and little bonfires as Christmas lights along the top of the trenches.",
+      "sourceIds": [
+        "src-y0122"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-carols",
+      "text": "He wrote that soldiers greeted each other with wishes of a Merry Christmas across a two hundred yard field, and that the Englishmen sang hymns including Lead Kindly Light and Abide With Me.",
+      "sourceIds": [
+        "src-y0122"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-same-account",
+      "text": "The Hattiesburg News printed the same correspondent's account, beginning \"Although there was no formal truce declared during the holiday season\", under its \"No Holiday Truce\" headline.",
+      "sourceIds": [
+        "src-ht0130",
+        "src-y0122"
+      ],
+      "status": "supported"
+    }
+  ]
+}

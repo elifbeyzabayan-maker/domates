@@ -1,0 +1,67 @@
+{
+  "assets": [
+    {
+      "file": "assets/images/loc-2014699064.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2014699064/",
+      "author": "Bain News Service, publisher",
+      "license": "public-domain",
+      "depicts": "A quiet moment in German trenches (1914-01-01) (Library of Congress)",
+      "attribution": "Bain News Service, publisher / Library of Congress",
+      "notes": "kaynak: loc #2014699064; indirildi: 2026-12-10; hak durumu (kaynaktan): No known restrictions on publication. For more information, see George Grantham Bain Collection - Rights and Restrictions Information https://www.loc.gov/rr/print/res/274_bain.html; TEMSİLÎ: 1914 Alman siperi fotoğrafı (Bain News Service); Noel ateşkesinin kendisini göstermez"
+    },
+    {
+      "file": "assets/images/loc-2014699692.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2014699692/",
+      "author": "Bain News Service, publisher",
+      "license": "public-domain",
+      "depicts": "German trenches on the Aisne (1914-01-01) (Library of Congress)",
+      "attribution": "Bain News Service, publisher / Library of Congress",
+      "notes": "kaynak: loc #2014699692; indirildi: 2026-12-10; hak durumu (kaynaktan): No known restrictions on publication. For more information, see George Grantham Bain Collection - Rights and Restrictions Information https://www.loc.gov/rr/print/res/274_bain.html; TEMSİLÎ: 1914 Alman siperi fotoğrafı (Bain News Service); Noel ateşkesinin kendisini göstermez"
+    },
+    {
+      "file": "assets/images/loc-ledger-1915-01-04.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn83045211/1915-01-04/ed-1/?sp=5",
+      "author": "Evening Public Ledger (Philadelphia) (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: Evening Public Ledger (Philadelphia), January 4, 1915, page 5",
+      "attribution": "Evening Public Ledger (Philadelphia), January 4, 1915, page 5 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/images/loc-harrisburg-1915-01-09.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn85038411/1915-01-09/ed-1/?sp=7",
+      "author": "Harrisburg Telegraph (Pa.) (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: Harrisburg Telegraph (Pa.), January 9, 1915, page 7",
+      "attribution": "Harrisburg Telegraph (Pa.), January 9, 1915, page 7 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/images/loc-yorkville-1915-01-22.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn84026925/1915-01-22/ed-1/?sp=4",
+      "author": "Yorkville Enquirer (S.C.) (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: Yorkville Enquirer (S.C.), January 22, 1915, page 4",
+      "attribution": "Yorkville Enquirer (S.C.), January 22, 1915, page 4 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/images/loc-hattiesburg-1915-01-30.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn87065167/1915-01-30/ed-1/?sp=6",
+      "author": "Hattiesburg News (Miss.) (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: Hattiesburg News (Miss.), January 30, 1915, page 6",
+      "attribution": "Hattiesburg News (Miss.), January 30, 1915, page 6 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/music/suk-meditation.mp3",
+      "sourceUrl": "https://archive.org/details/musopen-dvd",
+      "author": "Musopen (recording released to the public domain)",
+      "license": "public-domain",
+      "depicts": "Music recording: Suk: Meditation on an Old Czech Hymn",
+      "attribution": "Suk: Meditation on an Old Czech Hymn — Musopen, public domain",
+      "notes": "Musopen DVD, Public Domain Mark 1.0"
+    }
+  ]
+}

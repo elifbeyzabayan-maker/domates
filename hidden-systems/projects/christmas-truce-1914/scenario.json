@@ -1,0 +1,608 @@
+{
+  "id": "christmas-truce-1914",
+  "title": "\"No Holiday Truce\": How a Headline Got the Christmas Truce Backwards",
+  "brand": "LATE EDITION",
+  "language": "en",
+  "voice": {
+    "provider": "kokoro",
+    "kokoroVoice": "bm_george",
+    "speed": 1.0,
+    "humanize": {
+      "enabled": false,
+      "engine": "auto"
+    }
+  },
+  "sound": {
+    "music": "documentary",
+    "sfx": true,
+    "musicFile": "assets/music/suk-meditation.mp3",
+    "musicLevelDb": -15,
+    "muteMusicScenes": [
+      "o02"
+    ],
+    "voiceFx": "none"
+  },
+  "look": {
+    "grade": "sepia",
+    "transition": "cut",
+    "captions": "off"
+  },
+  "scenes": [
+    {
+      "id": "o01",
+      "type": "narration",
+      "narration": "January, 1915. A newspaper in Mississippi prints a headline about the war in France. No holiday truce, soldier declares.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-hattiesburg-1915-01-30.jpg",
+        "aspect": 1.2779,
+        "from": {
+          "x": 0.37,
+          "y": 0.15,
+          "w": 0.3
+        },
+        "to": {
+          "x": 0.375,
+          "y": 0.085,
+          "w": 0.18
+        },
+        "highlights": [
+          {
+            "x": 0.3622,
+            "y": 0.0728,
+            "w": 0.1044,
+            "h": 0.0072,
+            "at": 0.5
+          },
+          {
+            "x": 0.39,
+            "y": 0.0919,
+            "w": 0.0991,
+            "h": 0.0072,
+            "at": 0.65
+          }
+        ]
+      },
+      "visualBrief": "No Holiday Truce headline",
+      "claimIds": [
+        "c-ht-headline"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "id": "o02",
+      "type": "narration",
+      "narration": "And right underneath it: foes met on battlefield... exchanged greetings and presents.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-hattiesburg-1915-01-30.jpg",
+        "aspect": 1.2779,
+        "from": {
+          "x": 0.375,
+          "y": 0.09,
+          "w": 0.18
+        },
+        "to": {
+          "x": 0.375,
+          "y": 0.13,
+          "w": 0.17
+        },
+        "highlights": [
+          {
+            "x": 0.374,
+            "y": 0.1202,
+            "w": 0.1272,
+            "h": 0.0072,
+            "at": 0.3
+          },
+          {
+            "x": 0.3748,
+            "y": 0.1304,
+            "w": 0.1062,
+            "h": 0.0072,
+            "at": 0.45
+          },
+          {
+            "x": 0.3751,
+            "y": 0.1409,
+            "w": 0.0418,
+            "h": 0.0072,
+            "at": 0.6
+          }
+        ]
+      },
+      "visualBrief": "Exchanged greetings subheading",
+      "claimIds": [
+        "c-ht-headline"
+      ],
+      "sfx": "hit"
+    },
+    {
+      "id": "t01",
+      "type": "title",
+      "sfx": "hit",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2014699692.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "Başlık",
+      "onScreenText": "\"NO HOLIDAY TRUCE\"?"
+    },
+    {
+      "id": "b01",
+      "type": "narration",
+      "narration": "The story of Christmas, 1914, reached America weeks late... in soldiers' letters home. On January the fourth, a Philadelphia paper printed one, from a British officer.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-ledger-1915-01-04.jpg",
+        "aspect": 1.3451,
+        "from": {
+          "x": 0.72,
+          "y": 0.3,
+          "w": 0.25
+        },
+        "to": {
+          "x": 0.72,
+          "y": 0.24,
+          "w": 0.18
+        },
+        "highlights": [
+          {
+            "x": 0.699,
+            "y": 0.2331,
+            "w": 0.0622,
+            "h": 0.0072,
+            "at": 0.45
+          },
+          {
+            "x": 0.7292,
+            "y": 0.2394,
+            "w": 0.1226,
+            "h": 0.0072,
+            "at": 0.65
+          }
+        ]
+      },
+      "visualBrief": "A Christmas Truce letter",
+      "claimIds": [
+        "c-letter"
+      ]
+    },
+    {
+      "id": "b02",
+      "type": "narration",
+      "narration": "I really must tell you, he wrote, about the funniest and most amusing Christmas I have ever spent. The official armistice did not come off... but the men made one of their own.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-ledger-1915-01-04.jpg",
+        "aspect": 1.3451,
+        "from": {
+          "x": 0.72,
+          "y": 0.24,
+          "w": 0.18
+        },
+        "to": {
+          "x": 0.725,
+          "y": 0.26,
+          "w": 0.16
+        },
+        "highlights": [
+          {
+            "x": 0.7276,
+            "y": 0.248,
+            "w": 0.12,
+            "h": 0.0072,
+            "at": 0.15
+          },
+          {
+            "x": 0.7387,
+            "y": 0.2533,
+            "w": 0.1033,
+            "h": 0.0072,
+            "at": 0.25
+          },
+          {
+            "x": 0.7357,
+            "y": 0.2642,
+            "w": 0.1085,
+            "h": 0.0072,
+            "at": 0.6
+          },
+          {
+            "x": 0.71,
+            "y": 0.2696,
+            "w": 0.0848,
+            "h": 0.0072,
+            "at": 0.75
+          }
+        ]
+      },
+      "visualBrief": "Funniest Christmas lines",
+      "claimIds": [
+        "c-letter",
+        "c-own-truce"
+      ]
+    },
+    {
+      "id": "b03",
+      "type": "narration",
+      "narration": "All the time there were singing, cheering and trumpet calls in both lines. And the Germans had lights all along their front.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-ledger-1915-01-04.jpg",
+        "aspect": 1.3451,
+        "from": {
+          "x": 0.725,
+          "y": 0.27,
+          "w": 0.16
+        },
+        "to": {
+          "x": 0.73,
+          "y": 0.302,
+          "w": 0.16
+        },
+        "highlights": [
+          {
+            "x": 0.7288,
+            "y": 0.297,
+            "w": 0.1224,
+            "h": 0.0072,
+            "at": 0.4
+          },
+          {
+            "x": 0.7387,
+            "y": 0.308,
+            "w": 0.1025,
+            "h": 0.0072,
+            "at": 0.65
+          }
+        ]
+      },
+      "visualBrief": "Lights along their front",
+      "claimIds": [
+        "c-lights"
+      ]
+    },
+    {
+      "id": "b04",
+      "type": "narration",
+      "narration": "Days later, a Pennsylvania paper reported something even stranger. In one part of the line, British and German soldiers sat on the edges of their trenches... in mutual agreement not to fire.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-harrisburg-1915-01-09.jpg",
+        "aspect": 1.3722,
+        "from": {
+          "x": 0.49,
+          "y": 0.8,
+          "w": 0.25
+        },
+        "to": {
+          "x": 0.49,
+          "y": 0.84,
+          "w": 0.17
+        },
+        "highlights": [
+          {
+            "x": 0.4804,
+            "y": 0.8149,
+            "w": 0.0991,
+            "h": 0.0072,
+            "at": 0.2
+          },
+          {
+            "x": 0.5041,
+            "y": 0.8189,
+            "w": 0.1102,
+            "h": 0.0072,
+            "at": 0.3
+          },
+          {
+            "x": 0.4953,
+            "y": 0.8468,
+            "w": 0.1279,
+            "h": 0.0072,
+            "at": 0.6
+          },
+          {
+            "x": 0.4952,
+            "y": 0.8511,
+            "w": 0.1281,
+            "h": 0.0072,
+            "at": 0.68
+          },
+          {
+            "x": 0.4801,
+            "y": 0.8554,
+            "w": 0.0973,
+            "h": 0.0072,
+            "at": 0.76
+          }
+        ]
+      },
+      "visualBrief": "Both sides stop firing",
+      "claimIds": [
+        "c-edges"
+      ]
+    },
+    {
+      "id": "b05",
+      "type": "narration",
+      "narration": "Then came the fullest account, from a correspondent serving with the British army. Although there was no formal truce, he wrote, the fighters had several days of quiet... by tacit consent.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-yorkville-1915-01-22.jpg",
+        "aspect": 1.3664,
+        "from": {
+          "x": 0.34,
+          "y": 0.32,
+          "w": 0.22
+        },
+        "to": {
+          "x": 0.336,
+          "y": 0.285,
+          "w": 0.17
+        },
+        "highlights": [
+          {
+            "x": 0.3348,
+            "y": 0.2796,
+            "w": 0.109,
+            "h": 0.0072,
+            "at": 0.5
+          },
+          {
+            "x": 0.3384,
+            "y": 0.2842,
+            "w": 0.1253,
+            "h": 0.0072,
+            "at": 0.6
+          }
+        ]
+      },
+      "visualBrief": "No formal truce lines",
+      "claimIds": [
+        "c-tacit"
+      ]
+    },
+    {
+      "id": "b06",
+      "type": "narration",
+      "narration": "Germans and Englishmen met on the field between the lines. They shook hands, swapped tobacco, told stories... and were even planning an international football game, when the weather turned bad.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-yorkville-1915-01-22.jpg",
+        "aspect": 1.3664,
+        "from": {
+          "x": 0.336,
+          "y": 0.29,
+          "w": 0.17
+        },
+        "to": {
+          "x": 0.334,
+          "y": 0.312,
+          "w": 0.16
+        },
+        "highlights": [
+          {
+            "x": 0.3355,
+            "y": 0.2997,
+            "w": 0.1104,
+            "h": 0.0072,
+            "at": 0.15
+          },
+          {
+            "x": 0.3325,
+            "y": 0.3093,
+            "w": 0.1157,
+            "h": 0.0072,
+            "at": 0.35
+          },
+          {
+            "x": 0.333,
+            "y": 0.3197,
+            "w": 0.1145,
+            "h": 0.0072,
+            "at": 0.6
+          },
+          {
+            "x": 0.332,
+            "y": 0.3248,
+            "w": 0.1172,
+            "h": 0.0072,
+            "at": 0.72
+          }
+        ]
+      },
+      "visualBrief": "Shook hands, football",
+      "claimIds": [
+        "c-met"
+      ]
+    },
+    {
+      "id": "b07",
+      "type": "narration",
+      "narration": "On Christmas Eve, both sides placed candles and little bonfires as Christmas lights, along the top of the trenches.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2014699064.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Quiet moment in German trenches (1914)",
+      "claimIds": [
+        "c-candles"
+      ]
+    },
+    {
+      "id": "b08",
+      "type": "narration",
+      "narration": "Across a two hundred yard field, they wished each other a Merry Christmas. And the Englishmen got out their hymn books.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-yorkville-1915-01-22.jpg",
+        "aspect": 1.3664,
+        "from": {
+          "x": 0.334,
+          "y": 0.39,
+          "w": 0.17
+        },
+        "to": {
+          "x": 0.334,
+          "y": 0.44,
+          "w": 0.16
+        },
+        "highlights": [
+          {
+            "x": 0.3326,
+            "y": 0.4251,
+            "w": 0.1155,
+            "h": 0.0072,
+            "at": 0.3
+          },
+          {
+            "x": 0.3341,
+            "y": 0.4289,
+            "w": 0.1205,
+            "h": 0.0072,
+            "at": 0.42
+          },
+          {
+            "x": 0.3328,
+            "y": 0.4556,
+            "w": 0.1151,
+            "h": 0.0072,
+            "at": 0.75
+          }
+        ]
+      },
+      "visualBrief": "Merry Christmas and hymns",
+      "claimIds": [
+        "c-carols"
+      ]
+    },
+    {
+      "id": "b09",
+      "type": "narration",
+      "narration": "A week later, that same account ran in Mississippi. The same words. Under a headline that said: no holiday truce.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-hattiesburg-1915-01-30.jpg",
+        "aspect": 1.2779,
+        "from": {
+          "x": 0.375,
+          "y": 0.2,
+          "w": 0.2
+        },
+        "to": {
+          "x": 0.375,
+          "y": 0.09,
+          "w": 0.2
+        },
+        "highlights": [
+          {
+            "x": 0.3749,
+            "y": 0.2497,
+            "w": 0.1268,
+            "h": 0.0072,
+            "at": 0.15
+          },
+          {
+            "x": 0.3622,
+            "y": 0.0728,
+            "w": 0.1044,
+            "h": 0.0072,
+            "at": 0.7
+          },
+          {
+            "x": 0.39,
+            "y": 0.0919,
+            "w": 0.0991,
+            "h": 0.0072,
+            "at": 0.78
+          }
+        ]
+      },
+      "visualBrief": "Back to the headline",
+      "claimIds": [
+        "c-same-account"
+      ]
+    },
+    {
+      "id": "b10",
+      "type": "narration",
+      "narration": "The headline took the first words. No formal truce. The story underneath told the rest. Candles on the trenches. Hymns across the field. And men who had been shooting at each other... shaking hands.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2014699692.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "Trenches on the Aisne, pull back",
+      "claimIds": [
+        "c-same-account",
+        "c-candles",
+        "c-carols",
+        "c-met"
+      ]
+    },
+    {
+      "id": "e99",
+      "type": "title",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2014699064.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Bitiş",
+      "onScreenText": "LATE EDITION"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "short-01",
+      "title": "1915 Headline: \"No Holiday Truce.\" The Story Said Otherwise",
+      "hook": "1915 headline: \"No holiday truce\"",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "o01"
+        },
+        {
+          "sceneId": "o02"
+        },
+        {
+          "sceneId": "b06"
+        }
+      ]
+    },
+    {
+      "id": "short-02",
+      "title": "\"The Funniest Christmas I Have Ever Spent\" — A Soldier in 1914",
+      "hook": "A letter from the trenches, Christmas 1914",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "b02"
+        },
+        {
+          "sceneId": "b03"
+        }
+      ]
+    },
+    {
+      "id": "short-03",
+      "title": "Christmas 1914: Candles on the Trenches",
+      "hook": "Christmas Eve, 1914, the front line",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "b07"
+        },
+        {
+          "sceneId": "b08"
+        }
+      ]
+    }
+  ]
+}
