@@ -1,0 +1,85 @@
+{
+  "assets": [
+    {
+      "file": "assets/images/loc-96519247.jpg",
+      "sourceUrl": "https://www.loc.gov/item/96519247/",
+      "author": "Library of Congress",
+      "license": "public-domain",
+      "depicts": "[Houdini makes spirit hands] (1923) (Library of Congress)",
+      "attribution": "Library of Congress / Library of Congress",
+      "notes": "kaynak: loc #96519247; indirildi: 2026-12-10; hak durumu (kaynaktan): No known restrictions on publication."
+    },
+    {
+      "file": "assets/images/loc-96518797.jpg",
+      "sourceUrl": "https://www.loc.gov/item/96518797/",
+      "author": "Library of Congress",
+      "license": "public-domain",
+      "depicts": "[Harry Houdini, half-length portrait, facing front] (1906-01-01) (Library of Congress)",
+      "attribution": "Library of Congress / Library of Congress",
+      "notes": "kaynak: loc #96518797; indirildi: 2026-12-10; hak durumu (kaynaktan): No known restrictions on publication."
+    },
+    {
+      "file": "assets/images/loc-96518842.jpg",
+      "sourceUrl": "https://www.loc.gov/item/96518842/",
+      "author": "Library of Congress",
+      "license": "public-domain",
+      "depicts": "[Harry and Beatrice Houdini, half-length portrait, seated] (1922-01-01) (Library of Congress)",
+      "attribution": "Library of Congress / Library of Congress",
+      "notes": "kaynak: loc #96518842; indirildi: 2026-12-10; hak durumu (kaynaktan): No known restrictions on publication."
+    },
+    {
+      "file": "assets/images/loc-kennebec-1924-12-31.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn82014248/1924-12-31/ed-1/?sp=1",
+      "author": "Daily Kennebec Journal (Augusta (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: Daily Kennebec Journal (Augusta, Me.), December 31, 1924, page 1",
+      "attribution": "Daily Kennebec Journal (Augusta, Me.), December 31, 1924, page 1 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/images/loc-southbend-1926-11-01.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn87055779/1926-11-01/ed-1/?sp=1",
+      "author": "South Bend News-Times (Ind.) (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: South Bend News-Times (Ind.), November 1, 1926, page 1",
+      "attribution": "South Bend News-Times (Ind.), November 1, 1926, page 1 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/images/loc-douglas-1926-11-23.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn84020064/1926-11-23/ed-1/?sp=1",
+      "author": "Douglas Daily Dispatch (Ariz.) (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: Douglas Daily Dispatch (Ariz.), November 23, 1926, page 1",
+      "attribution": "Douglas Daily Dispatch (Ariz.), November 23, 1926, page 1 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/images/loc-kennebec-1926-11-23-p5.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn82014248/1926-11-23/ed-1/?sp=5",
+      "author": "Daily Kennebec Journal (Augusta (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: Daily Kennebec Journal (Augusta, Me.), November 23, 1926, page 5",
+      "attribution": "Daily Kennebec Journal (Augusta, Me.), November 23, 1926, page 5 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/images/loc-azminer-1927-03-05.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn95060856/1927-03-05/ed-1/?sp=8",
+      "author": "Arizona State Miner (Wickenburg) (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: Arizona State Miner (Wickenburg), March 5, 1927, page 8",
+      "attribution": "Arizona State Miner (Wickenburg), March 5, 1927, page 8 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/music/grieg-aase-death.mp3",
+      "sourceUrl": "https://archive.org/details/musopen-dvd",
+      "author": "Musopen (recording released to the public domain)",
+      "license": "public-domain",
+      "depicts": "Music recording: Grieg: Peer Gynt Suite No. 1 — Aase's Death",
+      "attribution": "Grieg: Aase's Death — Musopen, public domain",
+      "notes": "Musopen DVD, Public Domain Mark 1.0"
+    }
+  ]
+}

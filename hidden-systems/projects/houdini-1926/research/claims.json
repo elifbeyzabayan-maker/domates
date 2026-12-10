@@ -1,0 +1,87 @@
+{
+  "claims": [
+    {
+      "id": "c-houdini-lives",
+      "text": "In November 1926 newspapers reported a message received by a medium through automatic writing, presented as from Houdini, which ended \"tell them Houdini lives.\" The Douglas Daily Dispatch said the medium, in Attleboro, Mass., received it on November 2, 1926.",
+      "sourceIds": [
+        "src-k261123",
+        "src-dd261123"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-exposer",
+      "text": "Houdini had spent years exposing fraudulent practices of mediums.",
+      "sourceIds": [
+        "src-dd261123",
+        "src-k241231"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-death",
+      "text": "Harry Houdini died on October 31, 1926.",
+      "sourceIds": [
+        "src-sb261101",
+        "src-dd261123"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-denies",
+      "text": "On December 31, 1924 the Daily Kennebec Journal headlined \"Houdini Denies Medium's Claim of Spirit Communication.\"",
+      "sourceIds": [
+        "src-k241231"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-challenge",
+      "text": "Houdini challenged the Boston medium Mrs. Crandon and deposited $10,000 with Mayor James M. Curley, claiming he could duplicate every manifestation she produced.",
+      "sourceIds": [
+        "src-k241231"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-spirithands",
+      "text": "A Library of Congress photograph shows Houdini making \"spirit hands\".",
+      "sourceIds": [
+        "src-spirithands"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-code",
+      "text": "His wife said Houdini had three compacts for trying to send messages from the spirit world, including a ten-word quotation known only to her.",
+      "sourceIds": [
+        "src-dd261123"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-dozens",
+      "text": "Mrs. Houdini said she had received dozens and dozens of messages from mediums, and that not one held the key words.",
+      "sourceIds": [
+        "src-dd261123"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-denied",
+      "text": "The Attleboro medium's messages were read to Mrs. Houdini by telephone; she denied they contained anything similar to the agreed quotation.",
+      "sourceIds": [
+        "src-k261123"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-fails",
+      "text": "On March 5, 1927 the Arizona State Miner headlined \"Houdini Fails to Send Widow Code Message\", saying the mediums' messages had not tallied with the code.",
+      "sourceIds": [
+        "src-az270305"
+      ],
+      "status": "supported"
+    }
+  ]
+}

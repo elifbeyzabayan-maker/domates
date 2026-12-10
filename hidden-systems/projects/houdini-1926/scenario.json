@@ -1,0 +1,573 @@
+{
+  "id": "houdini-1926",
+  "title": "\"Tell Them Houdini Lives\": The Message Houdini Never Sent",
+  "brand": "LATE EDITION",
+  "language": "en",
+  "voice": {
+    "provider": "kokoro",
+    "kokoroVoice": "bm_george",
+    "speed": 1.0,
+    "humanize": {
+      "enabled": false,
+      "engine": "auto"
+    }
+  },
+  "sound": {
+    "music": "documentary",
+    "sfx": true,
+    "musicFile": "assets/music/grieg-aase-death.mp3",
+    "musicLevelDb": -15,
+    "muteMusicScenes": [
+      "o02",
+      "b07"
+    ],
+    "voiceFx": "none"
+  },
+  "look": {
+    "grade": "sepia",
+    "transition": "cut",
+    "captions": "off"
+  },
+  "scenes": [
+    {
+      "id": "o01",
+      "type": "narration",
+      "narration": "November, 1926. Newspapers print a message that a medium in Massachusetts says she received from the other side. It ends: tell them Houdini lives.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-kennebec-1926-11-23-p5.jpg",
+        "aspect": 1.3456,
+        "from": {
+          "x": 0.16,
+          "y": 0.11,
+          "w": 0.16
+        },
+        "to": {
+          "x": 0.155,
+          "y": 0.133,
+          "w": 0.14
+        },
+        "highlights": [
+          {
+            "x": 0.1624,
+            "y": 0.0883,
+            "w": 0.1207,
+            "h": 0.0068,
+            "at": 0.3
+          },
+          {
+            "x": 0.1495,
+            "y": 0.1373,
+            "w": 0.0948,
+            "h": 0.0068,
+            "at": 0.7
+          }
+        ]
+      },
+      "visualBrief": "Tell them Houdini lives",
+      "claimIds": [
+        "c-houdini-lives"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "id": "o02",
+      "type": "narration",
+      "narration": "Harry Houdini had spent years proving that messages like this were fakes. And two days before she received it... he had died.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-96519247.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Houdini makes spirit hands",
+      "claimIds": [
+        "c-exposer",
+        "c-death",
+        "c-spirithands"
+      ],
+      "sfx": "hit"
+    },
+    {
+      "id": "t01",
+      "type": "title",
+      "sfx": "hit",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-96518797.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "Başlık",
+      "onScreenText": "\"HOUDINI LIVES\"?"
+    },
+    {
+      "id": "b01",
+      "type": "narration",
+      "narration": "Two years earlier, he had been in the papers for a different reason. Houdini denies medium's claim of spirit communication.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-kennebec-1924-12-31.jpg",
+        "aspect": 1.3273,
+        "from": {
+          "x": 0.29,
+          "y": 0.36,
+          "w": 0.16
+        },
+        "to": {
+          "x": 0.29,
+          "y": 0.333,
+          "w": 0.14
+        },
+        "highlights": [
+          {
+            "x": 0.2811,
+            "y": 0.3229,
+            "w": 0.0789,
+            "h": 0.0068,
+            "at": 0.35
+          },
+          {
+            "x": 0.283,
+            "y": 0.3317,
+            "w": 0.082,
+            "h": 0.0068,
+            "at": 0.5
+          },
+          {
+            "x": 0.2975,
+            "y": 0.3401,
+            "w": 0.1113,
+            "h": 0.0068,
+            "at": 0.62
+          }
+        ]
+      },
+      "visualBrief": "Houdini Denies headline",
+      "claimIds": [
+        "c-denies"
+      ]
+    },
+    {
+      "id": "b02",
+      "type": "narration",
+      "narration": "He challenged a famous Boston medium, and deposited ten thousand dollars with the mayor... claiming he could duplicate every manifestation she produced.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-kennebec-1924-12-31.jpg",
+        "aspect": 1.3273,
+        "from": {
+          "x": 0.3,
+          "y": 0.345,
+          "w": 0.14
+        },
+        "to": {
+          "x": 0.3,
+          "y": 0.383,
+          "w": 0.14
+        },
+        "highlights": [
+          {
+            "x": 0.301,
+            "y": 0.3535,
+            "w": 0.1174,
+            "h": 0.0068,
+            "at": 0.2
+          },
+          {
+            "x": 0.2995,
+            "y": 0.3847,
+            "w": 0.1208,
+            "h": 0.0068,
+            "at": 0.5
+          },
+          {
+            "x": 0.2995,
+            "y": 0.3896,
+            "w": 0.1208,
+            "h": 0.0068,
+            "at": 0.62
+          },
+          {
+            "x": 0.2995,
+            "y": 0.3941,
+            "w": 0.1208,
+            "h": 0.0068,
+            "at": 0.72
+          }
+        ]
+      },
+      "visualBrief": "Ten thousand dollars lines",
+      "claimIds": [
+        "c-challenge"
+      ]
+    },
+    {
+      "id": "b03",
+      "type": "narration",
+      "narration": "Spirit hands, voices, messages. Whatever the mediums did, Houdini said, he could do too.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-96519247.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "Spirit hands photograph",
+      "claimIds": [
+        "c-challenge",
+        "c-spirithands"
+      ]
+    },
+    {
+      "id": "b04",
+      "type": "narration",
+      "narration": "Then, on October the thirty-first, 1926, the front pages carried different news. Harry Houdini loses valiant fight for life.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-southbend-1926-11-01.jpg",
+        "aspect": 1.313,
+        "from": {
+          "x": 0.11,
+          "y": 0.2,
+          "w": 0.18
+        },
+        "to": {
+          "x": 0.1,
+          "y": 0.168,
+          "w": 0.14
+        },
+        "highlights": [
+          {
+            "x": 0.1001,
+            "y": 0.1509,
+            "w": 0.1137,
+            "h": 0.0068,
+            "at": 0.4
+          },
+          {
+            "x": 0.1005,
+            "y": 0.1678,
+            "w": 0.1144,
+            "h": 0.0068,
+            "at": 0.55
+          },
+          {
+            "x": 0.1001,
+            "y": 0.1848,
+            "w": 0.1137,
+            "h": 0.0068,
+            "at": 0.7
+          }
+        ]
+      },
+      "visualBrief": "Houdini loses fight for life",
+      "claimIds": [
+        "c-death"
+      ]
+    },
+    {
+      "id": "b05",
+      "type": "narration",
+      "narration": "But before he died, his wife said, the two of them had made a plan.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-96518842.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Harry and Beatrice Houdini",
+      "claimIds": [
+        "c-code"
+      ]
+    },
+    {
+      "id": "b06",
+      "type": "narration",
+      "narration": "Houdini had three compacts, she told reporters, for trying to get a message back from the spirit world. And a quotation of ten words... that only she knew.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-douglas-1926-11-23.jpg",
+        "aspect": 1.2782,
+        "from": {
+          "x": 0.37,
+          "y": 0.66,
+          "w": 0.16
+        },
+        "to": {
+          "x": 0.373,
+          "y": 0.72,
+          "w": 0.15
+        },
+        "highlights": [
+          {
+            "x": 0.3581,
+            "y": 0.6735,
+            "w": 0.0958,
+            "h": 0.0068,
+            "at": 0.15
+          },
+          {
+            "x": 0.3721,
+            "y": 0.6824,
+            "w": 0.0975,
+            "h": 0.0068,
+            "at": 0.22
+          },
+          {
+            "x": 0.3879,
+            "y": 0.6914,
+            "w": 0.0917,
+            "h": 0.0068,
+            "at": 0.3
+          },
+          {
+            "x": 0.3718,
+            "y": 0.7153,
+            "w": 0.124,
+            "h": 0.0068,
+            "at": 0.5
+          },
+          {
+            "x": 0.3726,
+            "y": 0.7513,
+            "w": 0.1247,
+            "h": 0.0068,
+            "at": 0.75
+          }
+        ]
+      },
+      "visualBrief": "Three compacts and ten words",
+      "claimIds": [
+        "c-code"
+      ]
+    },
+    {
+      "id": "b07",
+      "type": "narration",
+      "narration": "In the weeks after his death, mediums sent her dozens and dozens of messages. Not one held the key words.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-douglas-1926-11-23.jpg",
+        "aspect": 1.2782,
+        "from": {
+          "x": 0.373,
+          "y": 0.74,
+          "w": 0.15
+        },
+        "to": {
+          "x": 0.373,
+          "y": 0.78,
+          "w": 0.15
+        },
+        "highlights": [
+          {
+            "x": 0.3719,
+            "y": 0.7667,
+            "w": 0.1238,
+            "h": 0.0068,
+            "at": 0.3
+          },
+          {
+            "x": 0.3725,
+            "y": 0.7878,
+            "w": 0.125,
+            "h": 0.0068,
+            "at": 0.6
+          },
+          {
+            "x": 0.3725,
+            "y": 0.7927,
+            "w": 0.125,
+            "h": 0.0068,
+            "at": 0.7
+          }
+        ]
+      },
+      "visualBrief": "Dozens of messages, no key words",
+      "claimIds": [
+        "c-dozens"
+      ],
+      "sfx": "hit"
+    },
+    {
+      "id": "b08",
+      "type": "narration",
+      "narration": "Even the message that said Houdini lives. It was read to her over the telephone. She denied it contained anything like the words they had agreed.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-kennebec-1926-11-23-p5.jpg",
+        "aspect": 1.3456,
+        "from": {
+          "x": 0.16,
+          "y": 0.13,
+          "w": 0.14
+        },
+        "to": {
+          "x": 0.163,
+          "y": 0.16,
+          "w": 0.14
+        },
+        "highlights": [
+          {
+            "x": 0.1495,
+            "y": 0.1373,
+            "w": 0.0948,
+            "h": 0.0068,
+            "at": 0.15
+          },
+          {
+            "x": 0.163,
+            "y": 0.1601,
+            "w": 0.1205,
+            "h": 0.0068,
+            "at": 0.5
+          },
+          {
+            "x": 0.163,
+            "y": 0.1643,
+            "w": 0.1208,
+            "h": 0.0068,
+            "at": 0.62
+          }
+        ]
+      },
+      "visualBrief": "She denied",
+      "claimIds": [
+        "c-denied",
+        "c-houdini-lives"
+      ]
+    },
+    {
+      "id": "b09",
+      "type": "narration",
+      "narration": "By March, 1927, a paper in Arizona put it plainly. Houdini fails to send widow code message. The messages had not tallied with the code.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-azminer-1927-03-05.jpg",
+        "aspect": 1.5011,
+        "from": {
+          "x": 0.42,
+          "y": 0.74,
+          "w": 0.17
+        },
+        "to": {
+          "x": 0.42,
+          "y": 0.76,
+          "w": 0.16
+        },
+        "highlights": [
+          {
+            "x": 0.4027,
+            "y": 0.729,
+            "w": 0.1197,
+            "h": 0.0068,
+            "at": 0.2
+          },
+          {
+            "x": 0.4347,
+            "y": 0.7347,
+            "w": 0.1149,
+            "h": 0.0068,
+            "at": 0.3
+          },
+          {
+            "x": 0.4176,
+            "y": 0.7783,
+            "w": 0.1501,
+            "h": 0.0068,
+            "at": 0.55
+          },
+          {
+            "x": 0.3962,
+            "y": 0.8215,
+            "w": 0.1058,
+            "h": 0.0068,
+            "at": 0.78
+          }
+        ]
+      },
+      "visualBrief": "Houdini fails headline",
+      "claimIds": [
+        "c-fails"
+      ]
+    },
+    {
+      "id": "b10",
+      "type": "narration",
+      "narration": "Houdini spent his life showing how people could be fooled by messages from the dead. And after he was gone, the one message that mattered... never came.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-96518797.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Houdini portrait",
+      "claimIds": [
+        "c-exposer",
+        "c-fails",
+        "c-code"
+      ]
+    },
+    {
+      "id": "e99",
+      "type": "title",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-96518842.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Bitiş",
+      "onScreenText": "LATE EDITION"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "short-01",
+      "title": "\"Tell Them Houdini Lives\": A Message From 1926",
+      "hook": "1926: \"Tell them Houdini lives\"",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "o01"
+        },
+        {
+          "sceneId": "o02"
+        },
+        {
+          "sceneId": "b07"
+        }
+      ]
+    },
+    {
+      "id": "short-02",
+      "title": "Houdini Left His Wife a Secret Code",
+      "hook": "Houdini left his wife a secret code",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "b05"
+        },
+        {
+          "sceneId": "b06"
+        },
+        {
+          "sceneId": "b09"
+        }
+      ]
+    },
+    {
+      "id": "short-03",
+      "title": "Houdini Bet $10,000 Against a Medium",
+      "hook": "1924: Houdini puts up $10,000",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "b01"
+        },
+        {
+          "sceneId": "b02"
+        },
+        {
+          "sceneId": "b03"
+        }
+      ]
+    }
+  ]
+}

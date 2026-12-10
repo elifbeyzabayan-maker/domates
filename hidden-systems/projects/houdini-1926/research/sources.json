@@ -1,0 +1,58 @@
+{
+  "sources": [
+    {
+      "id": "src-k241231",
+      "url": "https://www.loc.gov/resource/sn82014248/1924-12-31/ed-1/?sp=1",
+      "title": "Daily Kennebec Journal (Augusta, Me.), December 31, 1924, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1924-12-31",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-sb261101",
+      "url": "https://www.loc.gov/resource/sn87055779/1926-11-01/ed-1/?sp=1",
+      "title": "South Bend News-Times (Ind.), November 1, 1926, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1926-11-01",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-dd261123",
+      "url": "https://www.loc.gov/resource/sn84020064/1926-11-23/ed-1/?sp=1",
+      "title": "Douglas Daily Dispatch (Ariz.), November 23, 1926, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1926-11-23",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-k261123",
+      "url": "https://www.loc.gov/resource/sn82014248/1926-11-23/ed-1/?sp=5",
+      "title": "Daily Kennebec Journal (Augusta, Me.), November 23, 1926, page 5",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1926-11-23",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-az270305",
+      "url": "https://www.loc.gov/resource/sn95060856/1927-03-05/ed-1/?sp=8",
+      "title": "Arizona State Miner (Wickenburg), March 5, 1927, page 8",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1927-03-05",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-spirithands",
+      "url": "https://www.loc.gov/item/96519247/",
+      "title": "[Houdini makes spirit hands] — photograph, Library of Congress",
+      "publisher": "Library of Congress",
+      "publishedAt": "1923-01-01",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    }
+  ]
+}
