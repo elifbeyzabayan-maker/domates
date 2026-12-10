@@ -57,13 +57,14 @@ def main(slugs):
             if not m: continue
             lines = alto_lines(m.group(1), cache)
             if lines is None: print(f'{slug}/{s["id"]}: no OCR available — check frames by eye'); continue
-            boxes = [view(v['from'], v['aspect']), view(v.get('to') or v['from'], v['aspect'])]
+            to = v.get('to') or v['from']
+            # sample the camera path (DocumentView interpolates from→to linearly)
+            path = [{k: v['from'][k] + (to[k] - v['from'][k]) * i / 20 for k in ('x', 'y', 'w')} for i in range(21)]
+            boxes = [view(f, v['aspect']) for f in path]
             if s['id'] in short_ids:
-                boxes += [view(v['from'], v['aspect'], True), view(v.get('to') or v['from'], v['aspect'], True)]
-            # union bounding box of the camera path (it interpolates linearly between the two)
-            bx = (min(b[0] for b in boxes), min(b[1] for b in boxes), max(b[2] for b in boxes), max(b[3] for b in boxes))
+                boxes += [view(f, v['aspect'], True) for f in path]
             for (x0, y0, x1, y1, txt) in lines:
-                if x1 < bx[0] or x0 > bx[2] or y1 < bx[1] or y0 > bx[3]: continue
+                if not any(not (x1 < b[0] or x0 > b[2] or y1 < b[1] or y0 > b[3]) for b in boxes): continue
                 if FLAG.search(txt):
                     found += 1
                     print(f'{slug}/{s["id"]}: y={y0:.3f} x={x0:.3f} | {txt[:90]}')

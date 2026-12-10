@@ -97,3 +97,10 @@ Bu, tek tek videolardan çok **kanal düzeyinde** "seri üretim" sinyali verir.
 | Özgün vs popüler konu karşılaştırması | İzlenme/gösterim oranı ayrı tabloda tutulur |
 
 İki hafta sonunda özgün konular popüler konulardan daha iyi tutuyorsa takvim tamamen özgün konulara kayar.
+
+## 6. Düzeltme (10 Aralık 2026): video uzunlukları
+
+İlk 12 "uzun" video 1,5–3,5 dakika çıktı; bu, strateji belgelerindeki 8–10 dakikalık hedefle çelişiyor. Karar:
+- Bu videolar "mini dosya" olarak, haftada en fazla 1 tane ve yıl dönümlerine denk getirilerek yüklenir.
+- Yeni özgün videolar "takip" formatında 6–9 dakika hedeflenir (Deniz yılanı 6:22). Weston (4:10) kullanıcı onaylarsa 7–8 dakikaya uzatılır.
+- Kanalın büyüme aracı Short'lar; uzun videolar izleyiciyi kanala bağlayan derinlik katmanı.
