@@ -80,6 +80,15 @@
       "depicts": "Music recording: Grieg: Peer Gynt Suite No. 1 — Aase's Death",
       "attribution": "Grieg: Aase's Death — Musopen, public domain",
       "notes": "Musopen DVD, Public Domain Mark 1.0"
+    },
+    {
+      "file": "assets/images/houdini-thumb.jpg",
+      "sourceUrl": "https://www.loc.gov/item/96519247/",
+      "author": "Library of Congress",
+      "license": "public-domain",
+      "depicts": "Crop of the photograph of Houdini making spirit hands, for thumbnail",
+      "attribution": "Library of Congress / Library of Congress",
+      "notes": "kapak için kırpıldı"
     }
   ]
 }
