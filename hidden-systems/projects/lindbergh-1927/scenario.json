@@ -1,0 +1,559 @@
+{
+  "id": "lindbergh-1927",
+  "title": "Two Weeks Before Lindbergh, the Papers Tracked a Plane That Never Arrived",
+  "brand": "LATE EDITION",
+  "language": "en",
+  "voice": {
+    "provider": "kokoro",
+    "kokoroVoice": "bm_george",
+    "speed": 1.0,
+    "humanize": {
+      "enabled": false,
+      "engine": "auto"
+    }
+  },
+  "sound": {
+    "music": "documentary",
+    "sfx": true,
+    "musicFile": "assets/music/dvorak-american-ii.mp3",
+    "musicLevelDb": -15,
+    "muteMusicScenes": [
+      "o03",
+      "b04",
+      "b07"
+    ],
+    "voiceFx": "none"
+  },
+  "look": {
+    "grade": "sepia",
+    "transition": "cut",
+    "captions": "off"
+  },
+  "scenes": [
+    {
+      "id": "o01",
+      "type": "narration",
+      "narration": "May the ninth, 1927. The United States Navy receives a message. At three-oh-three this afternoon... the French plane passed the Isle of Shoals.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-cordele-1927-05-09.jpg",
+        "aspect": 1.293,
+        "from": {
+          "x": 0.105,
+          "y": 0.25,
+          "w": 0.14
+        },
+        "to": {
+          "x": 0.105,
+          "y": 0.297,
+          "w": 0.14
+        },
+        "highlights": [
+          {
+            "x": 0.1065,
+            "y": 0.2907,
+            "w": 0.1002,
+            "h": 0.0068,
+            "at": 0.55
+          },
+          {
+            "x": 0.108,
+            "y": 0.2977,
+            "w": 0.1149,
+            "h": 0.0068,
+            "at": 0.65
+          },
+          {
+            "x": 0.0622,
+            "y": 0.3042,
+            "w": 0.0237,
+            "h": 0.0068,
+            "at": 0.72
+          }
+        ]
+      },
+      "visualBrief": "At 3:03 message",
+      "claimIds": [
+        "c-shoals"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "id": "o02",
+      "type": "narration",
+      "narration": "Searchlights are switched on along the coast of New England... to guide it in to New York.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-cordele-1927-05-09.jpg",
+        "aspect": 1.293,
+        "from": {
+          "x": 0.105,
+          "y": 0.3,
+          "w": 0.14
+        },
+        "to": {
+          "x": 0.105,
+          "y": 0.222,
+          "w": 0.14
+        },
+        "highlights": [
+          {
+            "x": 0.1044,
+            "y": 0.2103,
+            "w": 0.1223,
+            "h": 0.0068,
+            "at": 0.5
+          },
+          {
+            "x": 0.1077,
+            "y": 0.2317,
+            "w": 0.1161,
+            "h": 0.0068,
+            "at": 0.62
+          }
+        ]
+      },
+      "visualBrief": "Search lights headline",
+      "claimIds": [
+        "c-searchlights"
+      ]
+    },
+    {
+      "id": "o03",
+      "type": "narration",
+      "narration": "The plane never arrived.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2014718786.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Nungesser portrait",
+      "claimIds": [
+        "c-abandon",
+        "c-still-lost"
+      ],
+      "sfx": "hit"
+    },
+    {
+      "id": "t01",
+      "type": "title",
+      "sfx": "hit",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-92520351.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "Başlık",
+      "onScreenText": "THE PLANE THAT NEVER CAME"
+    },
+    {
+      "id": "b01",
+      "type": "narration",
+      "narration": "Two days earlier, two French airmen, Charles Nungesser and Francois Coli, had taken off from Paris in a biplane called the White Bird. Their goal: the first non-stop flight from Paris to New York.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-newbritain-1927-05-09.jpg",
+        "aspect": 1.2965,
+        "from": {
+          "x": 0.45,
+          "y": 0.3,
+          "w": 0.6
+        },
+        "to": {
+          "x": 0.45,
+          "y": 0.22,
+          "w": 0.4
+        },
+        "highlights": [
+          {
+            "x": 0.4453,
+            "y": 0.193,
+            "w": 0.3144,
+            "h": 0.0068,
+            "at": 0.45
+          }
+        ]
+      },
+      "visualBrief": "Start of flight transmitted by radio",
+      "claimIds": [
+        "c-takeoff"
+      ]
+    },
+    {
+      "id": "b02",
+      "type": "narration",
+      "narration": "In New York, a great reception was ready. Nungesser, reports said, planned to land in New York bay, within sight of the Statue of Liberty.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-montgomery-1927-05-09-p2.jpg",
+        "aspect": 1.4211,
+        "from": {
+          "x": 0.236,
+          "y": 0.12,
+          "w": 0.16
+        },
+        "to": {
+          "x": 0.236,
+          "y": 0.093,
+          "w": 0.15
+        },
+        "highlights": [
+          {
+            "x": 0.2386,
+            "y": 0.0806,
+            "w": 0.1265,
+            "h": 0.0068,
+            "at": 0.2
+          },
+          {
+            "x": 0.2353,
+            "y": 0.0846,
+            "w": 0.133,
+            "h": 0.0068,
+            "at": 0.28
+          },
+          {
+            "x": 0.2352,
+            "y": 0.09,
+            "w": 0.1333,
+            "h": 0.0068,
+            "at": 0.36
+          },
+          {
+            "x": 0.2352,
+            "y": 0.098,
+            "w": 0.1333,
+            "h": 0.0068,
+            "at": 0.6
+          },
+          {
+            "x": 0.2351,
+            "y": 0.1019,
+            "w": 0.1335,
+            "h": 0.0068,
+            "at": 0.68
+          },
+          {
+            "x": 0.186,
+            "y": 0.1065,
+            "w": 0.0348,
+            "h": 0.0068,
+            "at": 0.75
+          }
+        ]
+      },
+      "visualBrief": "Reception and Statue of Liberty lines",
+      "claimIds": [
+        "c-reception"
+      ]
+    },
+    {
+      "id": "b03",
+      "type": "narration",
+      "narration": "Then the sightings. Over Portland, Maine, the navy reported. Then the Isle of Shoals. Officers calculated he would be in New York soon after five.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-cordele-1927-05-09.jpg",
+        "aspect": 1.293,
+        "from": {
+          "x": 0.11,
+          "y": 0.42,
+          "w": 0.15
+        },
+        "to": {
+          "x": 0.108,
+          "y": 0.33,
+          "w": 0.15
+        },
+        "highlights": [
+          {
+            "x": 0.1075,
+            "y": 0.4303,
+            "w": 0.1159,
+            "h": 0.0068,
+            "at": 0.15
+          },
+          {
+            "x": 0.1031,
+            "y": 0.3365,
+            "w": 0.106,
+            "h": 0.0068,
+            "at": 0.6
+          },
+          {
+            "x": 0.1075,
+            "y": 0.339,
+            "w": 0.1159,
+            "h": 0.0068,
+            "at": 0.7
+          }
+        ]
+      },
+      "visualBrief": "Portland and estimate lines",
+      "claimIds": [
+        "c-searchlights",
+        "c-estimate"
+      ]
+    },
+    {
+      "id": "b04",
+      "type": "narration",
+      "narration": "Five o'clock came. Then night. Then fog.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2014718786.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "Nungesser portrait",
+      "claimIds": [
+        "c-abandon"
+      ]
+    },
+    {
+      "id": "b05",
+      "type": "narration",
+      "narration": "Three days later, the headline. Abandon hope for Nungesser, Coli.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-milwaukee-1927-05-12.jpg",
+        "aspect": 1.3466,
+        "from": {
+          "x": 0.5,
+          "y": 0.25,
+          "w": 0.8
+        },
+        "to": {
+          "x": 0.49,
+          "y": 0.19,
+          "w": 0.6
+        },
+        "highlights": [
+          {
+            "x": 0.4931,
+            "y": 0.1801,
+            "w": 0.7051,
+            "h": 0.0068,
+            "at": 0.5
+          }
+        ]
+      },
+      "visualBrief": "Abandon Hope headline",
+      "claimIds": [
+        "c-abandon"
+      ],
+      "sfx": "hit"
+    },
+    {
+      "id": "b06",
+      "type": "narration",
+      "narration": "Ten days later, a young American took off alone, in the other direction. And the papers waited again. Lucky Lindbergh, nearing Paris in non-stop flight.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-montgomery-1927-05-21.jpg",
+        "aspect": 1.4294,
+        "from": {
+          "x": 0.89,
+          "y": 0.2,
+          "w": 0.18
+        },
+        "to": {
+          "x": 0.895,
+          "y": 0.125,
+          "w": 0.15
+        },
+        "highlights": [
+          {
+            "x": 0.8916,
+            "y": 0.0991,
+            "w": 0.1201,
+            "h": 0.0068,
+            "at": 0.45
+          },
+          {
+            "x": 0.8984,
+            "y": 0.1182,
+            "w": 0.1137,
+            "h": 0.0068,
+            "at": 0.55
+          },
+          {
+            "x": 0.9061,
+            "y": 0.1373,
+            "w": 0.1147,
+            "h": 0.0068,
+            "at": 0.65
+          }
+        ]
+      },
+      "visualBrief": "Lucky Lindbergh headline",
+      "claimIds": [
+        "c-lucky"
+      ]
+    },
+    {
+      "id": "b07",
+      "type": "narration",
+      "narration": "This time, the plane arrived.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2002721493.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Lindbergh portrait",
+      "claimIds": [
+        "c-triumph"
+      ],
+      "sfx": "hit"
+    },
+    {
+      "id": "b08",
+      "type": "narration",
+      "narration": "Lindbergh triumphant in Paris flight. Hailed as greatest hero of aviation.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-montgomery-1927-05-22.jpg",
+        "aspect": 1.4264,
+        "from": {
+          "x": 0.5,
+          "y": 0.3,
+          "w": 0.9
+        },
+        "to": {
+          "x": 0.5,
+          "y": 0.125,
+          "w": 0.95
+        },
+        "highlights": [
+          {
+            "x": 0.4938,
+            "y": 0.1045,
+            "w": 0.9449,
+            "h": 0.0068,
+            "at": 0.3
+          },
+          {
+            "x": 0.4929,
+            "y": 0.1436,
+            "w": 0.9431,
+            "h": 0.0068,
+            "at": 0.55
+          }
+        ]
+      },
+      "visualBrief": "Triumphant headline",
+      "claimIds": [
+        "c-triumph"
+      ]
+    },
+    {
+      "id": "b09",
+      "type": "narration",
+      "narration": "In September, the papers were still writing about the lost expedition of Nungesser and Coli. The White Bird was still missing. The searchlights had been on for a plane... that never came.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-wolfpoint-1927-09-16.jpg",
+        "aspect": 1.3604,
+        "from": {
+          "x": 0.75,
+          "y": 0.62,
+          "w": 0.17
+        },
+        "to": {
+          "x": 0.75,
+          "y": 0.605,
+          "w": 0.15
+        },
+        "highlights": [
+          {
+            "x": 0.7499,
+            "y": 0.6024,
+            "w": 0.1194,
+            "h": 0.0068,
+            "at": 0.45
+          },
+          {
+            "x": 0.7512,
+            "y": 0.6081,
+            "w": 0.122,
+            "h": 0.0068,
+            "at": 0.55
+          }
+        ]
+      },
+      "visualBrief": "Lost expedition lines",
+      "claimIds": [
+        "c-still-lost",
+        "c-searchlights"
+      ]
+    },
+    {
+      "id": "e99",
+      "type": "title",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-92520351.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Bitiş",
+      "onScreenText": "LATE EDITION"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "short-01",
+      "title": "1927: \"The French Plane Passed the Isle of Shoals.\" It Never Arrived",
+      "hook": "May 9, 1927: \"the French plane passed\"",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "o01"
+        },
+        {
+          "sceneId": "o02"
+        },
+        {
+          "sceneId": "o03"
+        },
+        {
+          "sceneId": "b05"
+        }
+      ]
+    },
+    {
+      "id": "short-02",
+      "title": "Before Lindbergh, There Was the White Bird",
+      "hook": "The flight before Lindbergh",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "b01"
+        },
+        {
+          "sceneId": "b02"
+        },
+        {
+          "sceneId": "b05"
+        }
+      ]
+    },
+    {
+      "id": "short-03",
+      "title": "\"Lucky Lindbergh\" — The Headlines of May 1927",
+      "hook": "May 21, 1927: \"Lucky Lindbergh\"",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "b06"
+        },
+        {
+          "sceneId": "b07"
+        },
+        {
+          "sceneId": "b08"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "claims": [
+    {
+      "id": "c-shoals",
+      "text": "On May 9, 1927 an AP report said the Navy Department received a message: \"At 3:03 this afternoon the French plane passed the Isle of Shoals.\"",
+      "sourceIds": [
+        "src-cd0509"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-searchlights",
+      "text": "The same report said searchlights were ordered turned on along the New England coast to aid the fliers, and that the navy reported the plane had passed over Portland, Maine.",
+      "sourceIds": [
+        "src-cd0509"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-estimate",
+      "text": "Naval officers estimated the plane should reach New York soon after five o'clock.",
+      "sourceIds": [
+        "src-cd0509"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-takeoff",
+      "text": "Captains Charles Nungesser and Francois Coli took off from Le Bourget near Paris in the biplane \"White Bird\", attempting a non-stop flight to New York.",
+      "sourceIds": [
+        "src-nb0509",
+        "src-seward"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-reception",
+      "text": "Preparations for a great reception had been made at Mitchel Field, though reports from France said Nungesser intended to alight in New York bay within range of the Statue of Liberty.",
+      "sourceIds": [
+        "src-ma0509"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-abandon",
+      "text": "By May 12, 1927 the Milwaukee Leader headlined \"Abandon Hope for Nungesser, Coli\", with fog and rain blocking the search.",
+      "sourceIds": [
+        "src-ml0512"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-lucky",
+      "text": "On May 21, 1927 the Montgomery Advertiser headlined \"Lucky Lindbergh Nearing Paris in Non-Stop Flight\", calling him the \"lone horseman of the air\".",
+      "sourceIds": [
+        "src-ma0521"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-triumph",
+      "text": "On May 22, 1927 it headlined \"Lindbergh Triumphant in Paris Flight; Hailed as Greatest Hero of Aviation.\"",
+      "sourceIds": [
+        "src-ma0522"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-still-lost",
+      "text": "In September 1927 newspapers still referred to \"the lost expedition of Nungesser and Coli.\"",
+      "sourceIds": [
+        "src-wp0916"
+      ],
+      "status": "supported"
+    }
+  ]
+}

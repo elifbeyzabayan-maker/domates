@@ -1,0 +1,76 @@
+{
+  "sources": [
+    {
+      "id": "src-cd0509",
+      "url": "https://www.loc.gov/resource/2022239700/1927-05-09/ed-1/?sp=1",
+      "title": "Cordele Dispatch (Ga.), May 9, 1927, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1927-05-09",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-nb0509",
+      "url": "https://www.loc.gov/resource/sn82014519/1927-05-09/ed-1/?sp=1",
+      "title": "New Britain Herald (Conn.), May 9, 1927, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1927-05-09",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-ma0509",
+      "url": "https://www.loc.gov/resource/sn84020645/1927-05-09/ed-1/?sp=2",
+      "title": "Montgomery Advertiser (Ala.), May 9, 1927, page 2",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1927-05-09",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-ml0512",
+      "url": "https://www.loc.gov/resource/sn83045293/1927-05-12/ed-1/?sp=1",
+      "title": "Milwaukee Leader (Wis.), May 12, 1927, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1927-05-12",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-ma0521",
+      "url": "https://www.loc.gov/resource/sn84020645/1927-05-21/ed-1/?sp=1",
+      "title": "Montgomery Advertiser (Ala.), May 21, 1927, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1927-05-21",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-ma0522",
+      "url": "https://www.loc.gov/resource/sn84020645/1927-05-22/ed-1/?sp=1",
+      "title": "Montgomery Advertiser (Ala.), May 22, 1927, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1927-05-22",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-wp0916",
+      "url": "https://www.loc.gov/resource/sn86075272/1927-09-16/ed-1/?sp=1",
+      "title": "Wolf Point Herald (Mont.), September 16, 1927, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1927-09-16",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-seward",
+      "url": "https://www.loc.gov/resource/sn87062169/1927-05-09/ed-1/?sp=1",
+      "title": "Seward Daily Gateway (Alaska), May 9, 1927, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1927-05-09",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    }
+  ]
+}
