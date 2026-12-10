@@ -1,0 +1,88 @@
+{
+  "claims": [
+    {
+      "id": "c-and",
+      "text": "Anderson Intelligencer, April 5, 1893: 'Separated by a Ghost — Grounds on Which an Illinois Woman Applies for Divorce.'",
+      "sourceIds": [
+        "src-and"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-story",
+      "text": "Attributed to a Lanark Junction, Ill. correspondent of the Philadelphia Times: a divorce suit on grounds 'probably the most extraordinary in the annals of the law' — 'a bona fide ghost'; plaintiff Mrs. Theresa Baldwin, nee Rippledeane, married Dec. 14 to Philip Baldwin; alleges the ghost of his first wife Rosamond haunts their home, persecutes her and forces her to live apart from him.",
+      "sourceIds": [
+        "src-nnw",
+        "src-and"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-white",
+      "text": "On returning from the wedding tour she saw a lady in a loose white robe seated as if at home; her husband said no one was there; the maid turned pale and admitted the description was an exact likeness of her predecessor.",
+      "sourceIds": [
+        "src-nnw"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-mirror",
+      "text": "Brushing her hair at the mirror while alone she saw the figure at her elbow with an angry countenance; she ran screaming to the bedroom door and found it still locked.",
+      "sourceIds": [
+        "src-nnw"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-pinch",
+      "text": "The ghost pinched her arms and neck; a lady caller testified she saw the flesh of her hand 'caught up as by a vicious grasp' and a purple bruise appear that had not been there a moment before.",
+      "sourceIds": [
+        "src-nnw"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-promise",
+      "text": "It was 'understood' that Mr. Baldwin promised his dying first wife never to marry again; interviewed about the suit he said he had nothing to say.",
+      "sourceIds": [
+        "src-nnw"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-column",
+      "text": "The New North-West printed it under the heading 'True Stories and Fanciful Yarns Illustrative of Modern Life and Character.'",
+      "sourceIds": [
+        "src-nnw"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-sister",
+      "text": "In the April version she sent for her sister Anna Belle, 'a sprightly miss of 16', to keep her company, telling her nothing.",
+      "sourceIds": [
+        "src-nnw"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-msg",
+      "text": "Democratic Messenger, May 27, 1893, front page: 'Peculiar Ground for Divorce'; in this version she sent for her sister 'to collect further evidence', and Mr. Baldwin was made to go and look under the bed.",
+      "sourceIds": [
+        "src-msg"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-spread",
+      "text": "The story appeared in South Carolina (Apr 5), Montana (Apr 22), Texas (May 24) and Maryland (May 27), 1893; none of these versions reports a court date, lawyer or verdict.",
+      "sourceIds": [
+        "src-and",
+        "src-nnw",
+        "src-fw",
+        "src-msg"
+      ],
+      "status": "supported"
+    }
+  ]
+}

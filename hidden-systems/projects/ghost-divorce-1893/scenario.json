@@ -1,0 +1,783 @@
+{
+  "id": "ghost-divorce-1893",
+  "title": "1893: She Filed for Divorce Because of a Ghost",
+  "brand": "LATE EDITION",
+  "language": "en",
+  "voice": {
+    "provider": "kokoro",
+    "kokoroVoice": "bm_george",
+    "speed": 1.0,
+    "humanize": {
+      "enabled": false,
+      "engine": "auto"
+    }
+  },
+  "sound": {
+    "music": "documentary",
+    "sfx": true,
+    "musicFile": "assets/music/schubert-d958-adagio.mp3",
+    "musicLevelDb": -19,
+    "muteMusicScenes": [
+      "n01"
+    ],
+    "voiceFx": "none"
+  },
+  "look": {
+    "grade": "sepia",
+    "transition": "dip",
+    "captions": "off"
+  },
+  "scenes": [
+    {
+      "id": "o01",
+      "type": "narration",
+      "narration": "April, 1893. A newspaper in South Carolina. Separated by a ghost. Grounds on which an Illinois woman applies for divorce.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-anderson-1893-04-05-p4.jpg",
+        "aspect": 1.3183,
+        "from": {
+          "x": 0.28,
+          "y": 0.04,
+          "w": 0.13
+        },
+        "to": {
+          "x": 0.28,
+          "y": 0.05,
+          "w": 0.12
+        },
+        "highlights": [
+          {
+            "x": 0.2806,
+            "y": 0.0201,
+            "w": 0.0784,
+            "h": 0.0055,
+            "at": 0.2
+          },
+          {
+            "x": 0.2797,
+            "y": 0.031,
+            "w": 0.1066,
+            "h": 0.0055,
+            "at": 0.48
+          },
+          {
+            "x": 0.2804,
+            "y": 0.0358,
+            "w": 0.0446,
+            "h": 0.0055,
+            "at": 0.75
+          }
+        ]
+      },
+      "visualBrief": "Anderson Intelligencer: \"Separated by a Ghost\"",
+      "claimIds": [
+        "c-and"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "id": "o02",
+      "type": "narration",
+      "narration": "The grounds, the story said, were probably the most extraordinary in the annals of the law. A bona fide ghost.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-newnorthwest-1893-04-22-p8.jpg",
+        "aspect": 1.3853,
+        "from": {
+          "x": 0.128,
+          "y": 0.13,
+          "w": 0.14
+        },
+        "to": {
+          "x": 0.128,
+          "y": 0.14,
+          "w": 0.13
+        },
+        "highlights": [
+          {
+            "x": 0.1271,
+            "y": 0.1278,
+            "w": 0.139,
+            "h": 0.0055,
+            "at": 0.2
+          },
+          {
+            "x": 0.1272,
+            "y": 0.1331,
+            "w": 0.1392,
+            "h": 0.0055,
+            "at": 0.42
+          },
+          {
+            "x": 0.1273,
+            "y": 0.1379,
+            "w": 0.139,
+            "h": 0.0055,
+            "at": 0.63
+          },
+          {
+            "x": 0.1269,
+            "y": 0.143,
+            "w": 0.1386,
+            "h": 0.0055,
+            "at": 0.85
+          }
+        ]
+      },
+      "visualBrief": "New North-West: \"a bona fide ghost\"",
+      "claimIds": [
+        "c-story"
+      ]
+    },
+    {
+      "id": "t01",
+      "type": "title",
+      "sfx": "hit",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-newnorthwest-1893-04-22-p8.jpg",
+        "aspect": 1.3853,
+        "from": {
+          "x": 0.2,
+          "y": 0.09,
+          "w": 0.32
+        },
+        "to": {
+          "x": 0.2,
+          "y": 0.09,
+          "w": 0.3
+        },
+        "highlights": []
+      },
+      "visualBrief": "Column header",
+      "onScreenText": "THE GHOST DIVORCE"
+    },
+    {
+      "id": "b01",
+      "type": "narration",
+      "narration": "The plaintiff: Mrs. Theresa Baldwin. Married in December to Philip Baldwin, a widower. Her complaint: the ghost of his first wife, Rosamond, haunts their home, persecutes her, and forces her to live apart from him.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-newnorthwest-1893-04-22-p8.jpg",
+        "aspect": 1.3853,
+        "from": {
+          "x": 0.128,
+          "y": 0.165,
+          "w": 0.14
+        },
+        "to": {
+          "x": 0.128,
+          "y": 0.19,
+          "w": 0.13
+        },
+        "highlights": [
+          {
+            "x": 0.1264,
+            "y": 0.1628,
+            "w": 0.1368,
+            "h": 0.0055,
+            "at": 0.1
+          },
+          {
+            "x": 0.1274,
+            "y": 0.1731,
+            "w": 0.1392,
+            "h": 0.0055,
+            "at": 0.3
+          },
+          {
+            "x": 0.1305,
+            "y": 0.1829,
+            "w": 0.1331,
+            "h": 0.0055,
+            "at": 0.5
+          },
+          {
+            "x": 0.1259,
+            "y": 0.1882,
+            "w": 0.1362,
+            "h": 0.0055,
+            "at": 0.7
+          },
+          {
+            "x": 0.1271,
+            "y": 0.1932,
+            "w": 0.139,
+            "h": 0.0055,
+            "at": 0.9
+          }
+        ]
+      },
+      "visualBrief": "Theresa Baldwin; ghost of Rosamond Baldwin",
+      "claimIds": [
+        "c-story"
+      ]
+    },
+    {
+      "id": "b02",
+      "type": "narration",
+      "narration": "It began the day they came home from the wedding trip. Sitting in the room, as if she were at home, was a lady in a loose white robe. Her husband said there was no one there. But the maid turned pale. The description, she finally admitted, was an exact likeness of the first Mrs. Baldwin.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-newnorthwest-1893-04-22-p8.jpg",
+        "aspect": 1.3853,
+        "from": {
+          "x": 0.128,
+          "y": 0.29,
+          "w": 0.14
+        },
+        "to": {
+          "x": 0.128,
+          "y": 0.335,
+          "w": 0.13
+        },
+        "highlights": [
+          {
+            "x": 0.1276,
+            "y": 0.289,
+            "w": 0.1392,
+            "h": 0.0055,
+            "at": 0.08
+          },
+          {
+            "x": 0.1275,
+            "y": 0.3037,
+            "w": 0.1394,
+            "h": 0.0055,
+            "at": 0.19
+          },
+          {
+            "x": 0.1241,
+            "y": 0.3092,
+            "w": 0.1327,
+            "h": 0.0055,
+            "at": 0.3
+          },
+          {
+            "x": 0.1275,
+            "y": 0.3191,
+            "w": 0.1394,
+            "h": 0.0055,
+            "at": 0.42
+          },
+          {
+            "x": 0.1276,
+            "y": 0.3345,
+            "w": 0.1397,
+            "h": 0.0055,
+            "at": 0.53
+          },
+          {
+            "x": 0.1275,
+            "y": 0.3392,
+            "w": 0.1394,
+            "h": 0.0055,
+            "at": 0.64
+          },
+          {
+            "x": 0.1276,
+            "y": 0.3444,
+            "w": 0.1392,
+            "h": 0.0055,
+            "at": 0.75
+          }
+        ]
+      },
+      "visualBrief": "The woman in the white robe",
+      "claimIds": [
+        "c-white"
+      ]
+    },
+    {
+      "id": "b03",
+      "type": "narration",
+      "narration": "Days later, alone, brushing her hair at the mirror, she saw the figure at her elbow, staring at her with an angry face. She ran screaming to the bedroom door. It was still locked.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-newnorthwest-1893-04-22-p8.jpg",
+        "aspect": 1.3853,
+        "from": {
+          "x": 0.128,
+          "y": 0.48,
+          "w": 0.14
+        },
+        "to": {
+          "x": 0.128,
+          "y": 0.525,
+          "w": 0.13
+        },
+        "highlights": [
+          {
+            "x": 0.1282,
+            "y": 0.4708,
+            "w": 0.139,
+            "h": 0.0055,
+            "at": 0.08
+          },
+          {
+            "x": 0.1283,
+            "y": 0.4762,
+            "w": 0.1388,
+            "h": 0.0055,
+            "at": 0.2
+          },
+          {
+            "x": 0.1281,
+            "y": 0.4966,
+            "w": 0.1388,
+            "h": 0.0055,
+            "at": 0.33
+          },
+          {
+            "x": 0.1282,
+            "y": 0.5013,
+            "w": 0.139,
+            "h": 0.0055,
+            "at": 0.45
+          },
+          {
+            "x": 0.1274,
+            "y": 0.5065,
+            "w": 0.1362,
+            "h": 0.0055,
+            "at": 0.58
+          },
+          {
+            "x": 0.1284,
+            "y": 0.5216,
+            "w": 0.1381,
+            "h": 0.0055,
+            "at": 0.7
+          },
+          {
+            "x": 0.1277,
+            "y": 0.5265,
+            "w": 0.1381,
+            "h": 0.0055,
+            "at": 0.83
+          },
+          {
+            "x": 0.1293,
+            "y": 0.5319,
+            "w": 0.1412,
+            "h": 0.0055,
+            "at": 0.95
+          }
+        ]
+      },
+      "visualBrief": "The mirror; the locked door",
+      "claimIds": [
+        "c-mirror"
+      ]
+    },
+    {
+      "id": "b04",
+      "type": "narration",
+      "narration": "Then came the pinches. Invisible fingers on her arms and neck. A visitor testified that she watched the flesh of Mrs. Baldwin's hand caught up as by a vicious grasp, and a purple bruise appear that had not been there a moment before.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-newnorthwest-1893-04-22-p8.jpg",
+        "aspect": 1.3853,
+        "from": {
+          "x": 0.129,
+          "y": 0.83,
+          "w": 0.14
+        },
+        "to": {
+          "x": 0.129,
+          "y": 0.885,
+          "w": 0.13
+        },
+        "highlights": [
+          {
+            "x": 0.129,
+            "y": 0.8251,
+            "w": 0.1394,
+            "h": 0.0055,
+            "at": 0.08
+          },
+          {
+            "x": 0.129,
+            "y": 0.8296,
+            "w": 0.1386,
+            "h": 0.0055,
+            "at": 0.22
+          },
+          {
+            "x": 0.1321,
+            "y": 0.8647,
+            "w": 0.132,
+            "h": 0.0055,
+            "at": 0.37
+          },
+          {
+            "x": 0.1295,
+            "y": 0.8912,
+            "w": 0.139,
+            "h": 0.0055,
+            "at": 0.52
+          },
+          {
+            "x": 0.1294,
+            "y": 0.8953,
+            "w": 0.1384,
+            "h": 0.0055,
+            "at": 0.66
+          },
+          {
+            "x": 0.1295,
+            "y": 0.9045,
+            "w": 0.139,
+            "h": 0.0055,
+            "at": 0.8
+          },
+          {
+            "x": 0.1294,
+            "y": 0.9084,
+            "w": 0.1379,
+            "h": 0.0055,
+            "at": 0.95
+          }
+        ]
+      },
+      "visualBrief": "Pinches and the bruise",
+      "claimIds": [
+        "c-pinch"
+      ]
+    },
+    {
+      "id": "b05",
+      "type": "narration",
+      "narration": "Mr. Baldwin, it was said, had promised his dying first wife that he would never marry again. Asked about the suit, he said he had nothing to say.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-newnorthwest-1893-04-22-p8.jpg",
+        "aspect": 1.3853,
+        "from": {
+          "x": 0.274,
+          "y": 0.16,
+          "w": 0.14
+        },
+        "to": {
+          "x": 0.274,
+          "y": 0.172,
+          "w": 0.13
+        },
+        "highlights": [
+          {
+            "x": 0.2754,
+            "y": 0.1602,
+            "w": 0.13,
+            "h": 0.0055,
+            "at": 0.1
+          },
+          {
+            "x": 0.2736,
+            "y": 0.165,
+            "w": 0.1384,
+            "h": 0.0055,
+            "at": 0.26
+          },
+          {
+            "x": 0.2736,
+            "y": 0.1696,
+            "w": 0.1388,
+            "h": 0.0055,
+            "at": 0.43
+          },
+          {
+            "x": 0.2736,
+            "y": 0.1738,
+            "w": 0.1384,
+            "h": 0.0055,
+            "at": 0.59
+          },
+          {
+            "x": 0.2738,
+            "y": 0.1783,
+            "w": 0.1386,
+            "h": 0.0055,
+            "at": 0.76
+          },
+          {
+            "x": 0.2148,
+            "y": 0.1824,
+            "w": 0.021,
+            "h": 0.0055,
+            "at": 0.92
+          }
+        ]
+      },
+      "visualBrief": "He had promised never to remarry; \"nothing to say\"",
+      "claimIds": [
+        "c-promise"
+      ]
+    },
+    {
+      "id": "b06",
+      "type": "narration",
+      "narration": "Now look at where this story was printed. In Montana, it ran under a heading: True stories, and fanciful yarns.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-newnorthwest-1893-04-22-p8.jpg",
+        "aspect": 1.3853,
+        "from": {
+          "x": 0.2,
+          "y": 0.1,
+          "w": 0.3
+        },
+        "to": {
+          "x": 0.2,
+          "y": 0.088,
+          "w": 0.26
+        },
+        "highlights": [
+          {
+            "x": 0.1999,
+            "y": 0.0849,
+            "w": 0.2842,
+            "h": 0.0055,
+            "at": 0.45
+          },
+          {
+            "x": 0.1994,
+            "y": 0.095,
+            "w": 0.1546,
+            "h": 0.0055,
+            "at": 0.7
+          }
+        ]
+      },
+      "visualBrief": "Column heading: \"True Stories and Fanciful Yarns\"",
+      "claimIds": [
+        "c-column"
+      ]
+    },
+    {
+      "id": "b07",
+      "type": "narration",
+      "narration": "By late May, it was on the front page of a paper in Maryland. Peculiar ground for divorce. Shorter, and slightly different.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-messenger-1893-05-27-p1.jpg",
+        "aspect": 1.2706,
+        "from": {
+          "x": 0.885,
+          "y": 0.12,
+          "w": 0.12
+        },
+        "to": {
+          "x": 0.885,
+          "y": 0.13,
+          "w": 0.11
+        },
+        "highlights": [
+          {
+            "x": 0.8859,
+            "y": 0.1071,
+            "w": 0.0976,
+            "h": 0.0055,
+            "at": 0.2
+          },
+          {
+            "x": 0.8876,
+            "y": 0.1245,
+            "w": 0.1011,
+            "h": 0.0055,
+            "at": 0.38
+          },
+          {
+            "x": 0.8852,
+            "y": 0.129,
+            "w": 0.1058,
+            "h": 0.0055,
+            "at": 0.55
+          },
+          {
+            "x": 0.8851,
+            "y": 0.1373,
+            "w": 0.1056,
+            "h": 0.0055,
+            "at": 0.72
+          },
+          {
+            "x": 0.885,
+            "y": 0.1417,
+            "w": 0.1058,
+            "h": 0.0055,
+            "at": 0.9
+          }
+        ]
+      },
+      "visualBrief": "Democratic Messenger front page, May 27",
+      "claimIds": [
+        "c-msg"
+      ]
+    },
+    {
+      "id": "b08",
+      "type": "narration",
+      "narration": "In April, Mrs. Baldwin had sent for her sixteen-year-old sister just to keep her company. In the May version, she sent for her to collect further evidence. And Mr. Baldwin was now made to go and look under the bed.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-messenger-1893-05-27-p1.jpg",
+        "aspect": 1.2706,
+        "from": {
+          "x": 0.885,
+          "y": 0.25,
+          "w": 0.12
+        },
+        "to": {
+          "x": 0.885,
+          "y": 0.27,
+          "w": 0.11
+        },
+        "highlights": [
+          {
+            "x": 0.8874,
+            "y": 0.243,
+            "w": 0.1001,
+            "h": 0.0055,
+            "at": 0.35
+          },
+          {
+            "x": 0.8849,
+            "y": 0.2474,
+            "w": 0.105,
+            "h": 0.0055,
+            "at": 0.49
+          },
+          {
+            "x": 0.8852,
+            "y": 0.2517,
+            "w": 0.1048,
+            "h": 0.0055,
+            "at": 0.64
+          },
+          {
+            "x": 0.8851,
+            "y": 0.2726,
+            "w": 0.105,
+            "h": 0.0055,
+            "at": 0.78
+          },
+          {
+            "x": 0.8851,
+            "y": 0.2767,
+            "w": 0.1056,
+            "h": 0.0055,
+            "at": 0.92
+          }
+        ]
+      },
+      "visualBrief": "\"To collect further evidence\"",
+      "claimIds": [
+        "c-msg",
+        "c-sister"
+      ]
+    },
+    {
+      "id": "n01",
+      "type": "narration",
+      "narration": "Editor's note. Every version credits a correspondent of the Philadelphia Times. We found the story in papers in at least four states, between April and the end of May, 1893. Not one of them gave a court date, a lawyer, or a verdict. We can't tell you whether Theresa Baldwin ever existed. We can tell you how far her ghost traveled.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-newnorthwest-1893-04-22-p8.jpg",
+        "aspect": 1.3853,
+        "from": {
+          "x": 0.128,
+          "y": 0.12,
+          "w": 0.14
+        },
+        "to": {
+          "x": 0.128,
+          "y": 0.125,
+          "w": 0.13
+        },
+        "highlights": [
+          {
+            "x": 0.1278,
+            "y": 0.1182,
+            "w": 0.1331,
+            "h": 0.0055,
+            "at": 0.25
+          },
+          {
+            "x": 0.1391,
+            "y": 0.123,
+            "w": 0.1154,
+            "h": 0.0055,
+            "at": 0.42
+          },
+          {
+            "x": 0.1271,
+            "y": 0.1278,
+            "w": 0.139,
+            "h": 0.0055,
+            "at": 0.6
+          }
+        ]
+      },
+      "visualBrief": "\"correspondent of the Philadelphia Times\"",
+      "claimIds": [
+        "c-spread",
+        "c-story"
+      ]
+    },
+    {
+      "id": "e99",
+      "type": "title",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-anderson-1893-04-05-p4.jpg",
+        "aspect": 1.3183,
+        "from": {
+          "x": 0.28,
+          "y": 0.03,
+          "w": 0.2
+        },
+        "to": {
+          "x": 0.28,
+          "y": 0.03,
+          "w": 0.18
+        },
+        "highlights": []
+      },
+      "visualBrief": "Bitiş",
+      "onScreenText": "LATE EDITION"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "short-01",
+      "title": "1893: She Sued for Divorce. The Reason Was a Ghost.",
+      "hook": "1893: divorce on the grounds of a ghost",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "b01"
+        },
+        {
+          "sceneId": "b02"
+        }
+      ]
+    },
+    {
+      "id": "short-02",
+      "title": "The Ghost Divorce Story Changed as It Spread (1893)",
+      "hook": "The same ghost story, six weeks apart",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "b06"
+        },
+        {
+          "sceneId": "b08"
+        }
+      ]
+    }
+  ]
+}

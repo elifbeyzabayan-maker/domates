@@ -1,0 +1,40 @@
+{
+  "assets": [
+    {
+      "file": "assets/images/loc-anderson-1893-04-05-p4.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn84026965/1893-04-05/ed-1/?sp=4",
+      "author": "Anderson Intelligencer (S.C.) (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: Anderson Intelligencer (S.C.), April 5, 1893, page 4",
+      "attribution": "Anderson Intelligencer (S.C.), April 5, 1893, page 4 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/images/loc-newnorthwest-1893-04-22-p8.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn84038125/1893-04-22/ed-1/?sp=8",
+      "author": "The New North-West (Deer Lodge (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: The New North-West (Deer Lodge, Mont.), April 22, 1893, page 8",
+      "attribution": "The New North-West (Deer Lodge, Mont.), April 22, 1893, page 8 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/images/loc-messenger-1893-05-27-p1.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn84026758/1893-05-27/ed-1/?sp=1",
+      "author": "Democratic Messenger (Snow Hill (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: Democratic Messenger (Snow Hill, Md.), May 27, 1893, page 1",
+      "attribution": "Democratic Messenger (Snow Hill, Md.), May 27, 1893, page 1 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/music/schubert-d958-adagio.mp3",
+      "sourceUrl": "https://archive.org/details/musopen-dvd",
+      "author": "Musopen (recording released to the public domain)",
+      "license": "public-domain",
+      "depicts": "Music recording: Schubert: Piano Sonata D.958, Adagio",
+      "attribution": "Schubert: Piano Sonata D.958, Adagio — Musopen, public domain",
+      "notes": "Musopen DVD, Public Domain Mark 1.0"
+    }
+  ]
+}

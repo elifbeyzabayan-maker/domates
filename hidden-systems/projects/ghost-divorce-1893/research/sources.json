@@ -1,0 +1,40 @@
+{
+  "sources": [
+    {
+      "id": "src-and",
+      "url": "https://www.loc.gov/resource/sn84026965/1893-04-05/ed-1/?sp=4",
+      "title": "Anderson Intelligencer (S.C.), April 5, 1893, page 4",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1893-04-05",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-nnw",
+      "url": "https://www.loc.gov/resource/sn84038125/1893-04-22/ed-1/?sp=8",
+      "title": "The New North-West (Deer Lodge, Mont.), April 22, 1893, page 8",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1893-04-22",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-msg",
+      "url": "https://www.loc.gov/resource/sn84026758/1893-05-27/ed-1/?sp=1",
+      "title": "Democratic Messenger (Snow Hill, Md.), May 27, 1893, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1893-05-27",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-fw",
+      "url": "https://www.loc.gov/resource/sn86071158/1893-05-24/ed-1/?sp=7",
+      "title": "Fort Worth Gazette (Tex.), May 24, 1893, page 7",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1893-05-24",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    }
+  ]
+}
