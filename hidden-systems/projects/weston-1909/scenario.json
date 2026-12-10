@@ -1205,7 +1205,8 @@
       "layout": "center-crop",
       "segments": [
         {
-          "sceneId": "b01"
+          "sceneId": "b01",
+          "trimStart": 1.45
         },
         {
           "sceneId": "b02"
@@ -1222,7 +1223,8 @@
       "layout": "center-crop",
       "segments": [
         {
-          "sceneId": "b09"
+          "sceneId": "b09",
+          "trimStart": 1.8
         },
         {
           "sceneId": "b12"
