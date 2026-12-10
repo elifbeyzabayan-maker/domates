@@ -80,6 +80,15 @@
       "depicts": "Music recording: Brahms: Tragic Overture, Op. 81",
       "attribution": "Brahms: Tragic Overture — Musopen, public domain",
       "notes": "Musopen DVD, Public Domain Mark 1.0"
+    },
+    {
+      "file": "assets/images/crash-thumb.jpg",
+      "sourceUrl": "https://www.loc.gov/item/99471695/",
+      "author": "Library of Congress",
+      "license": "public-domain",
+      "depicts": "Crop of the 1929 photograph of the crowd outside the New York Stock Exchange, for thumbnail",
+      "attribution": "Library of Congress / Library of Congress",
+      "notes": "kapak için kırpıldı"
     }
   ]
 }
