@@ -1,0 +1,595 @@
+{
+  "id": "crash-1929",
+  "title": "\"There Will Be No Panic\": What the Newspapers Said After the 1929 Crash",
+  "brand": "LATE EDITION",
+  "language": "en",
+  "voice": {
+    "provider": "kokoro",
+    "kokoroVoice": "bm_george",
+    "speed": 1.0,
+    "humanize": {
+      "enabled": false,
+      "engine": "auto"
+    }
+  },
+  "sound": {
+    "music": "documentary",
+    "sfx": true,
+    "musicFile": "assets/music/brahms-tragic-overture.mp3",
+    "musicLevelDb": -16,
+    "muteMusicScenes": [
+      "o02",
+      "b04"
+    ],
+    "voiceFx": "none"
+  },
+  "look": {
+    "grade": "sepia",
+    "transition": "cut",
+    "captions": "off"
+  },
+  "scenes": [
+    {
+      "id": "o01",
+      "type": "narration",
+      "narration": "October the thirtieth, 1929. Newspapers carry what an Alabama paper is telling its readers. There will be no panic, it says... because the United States has gotten beyond that stage in its economic development.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-newbritain-1929-10-30-p12.jpg",
+        "aspect": 1.3338,
+        "from": {
+          "x": 0.44,
+          "y": 0.15,
+          "w": 0.15
+        },
+        "to": {
+          "x": 0.44,
+          "y": 0.173,
+          "w": 0.14
+        },
+        "highlights": [
+          {
+            "x": 0.4425,
+            "y": 0.1681,
+            "w": 0.1024,
+            "h": 0.0066,
+            "at": 0.45
+          },
+          {
+            "x": 0.4392,
+            "y": 0.1728,
+            "w": 0.1094,
+            "h": 0.0066,
+            "at": 0.55
+          },
+          {
+            "x": 0.4392,
+            "y": 0.1779,
+            "w": 0.1094,
+            "h": 0.0066,
+            "at": 0.65
+          }
+        ]
+      },
+      "visualBrief": "There will be no panic",
+      "claimIds": [
+        "c-nopanic"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "id": "o02",
+      "type": "narration",
+      "narration": "The day before, this was the headline.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-indytimes-1929-10-29.jpg",
+        "aspect": 1.3239,
+        "from": {
+          "x": 0.5,
+          "y": 0.2,
+          "w": 0.9
+        },
+        "to": {
+          "x": 0.5,
+          "y": 0.13,
+          "w": 0.95
+        },
+        "highlights": [
+          {
+            "x": 0.504,
+            "y": 0.1291,
+            "w": 0.9143,
+            "h": 0.0066,
+            "at": 0.4
+          }
+        ]
+      },
+      "visualBrief": "Stock Crash Greatest in History",
+      "claimIds": [
+        "c-greatest"
+      ],
+      "sfx": "hit"
+    },
+    {
+      "id": "t01",
+      "type": "title",
+      "sfx": "hit",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-99471695.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "Başlık",
+      "onScreenText": "\"THERE WILL BE NO PANIC\""
+    },
+    {
+      "id": "b01",
+      "type": "narration",
+      "narration": "It started on Thursday, October the twenty-fourth. Nation's worst collapse in stock market history... halted by bank leaders.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-newbritain-1929-10-24.jpg",
+        "aspect": 1.3348,
+        "from": {
+          "x": 0.15,
+          "y": 0.2,
+          "w": 0.3
+        },
+        "to": {
+          "x": 0.15,
+          "y": 0.116,
+          "w": 0.26
+        },
+        "highlights": [
+          {
+            "x": 0.1431,
+            "y": 0.0945,
+            "w": 0.2093,
+            "h": 0.0066,
+            "at": 0.35
+          },
+          {
+            "x": 0.1524,
+            "y": 0.1157,
+            "w": 0.2089,
+            "h": 0.0066,
+            "at": 0.45
+          },
+          {
+            "x": 0.1599,
+            "y": 0.1378,
+            "w": 0.2085,
+            "h": 0.0066,
+            "at": 0.6
+          }
+        ]
+      },
+      "visualBrief": "Worst collapse headline",
+      "claimIds": [
+        "c-oct24"
+      ]
+    },
+    {
+      "id": "b02",
+      "type": "narration",
+      "narration": "A panic, the paper said, appeared to have been checked... as leading bankers issued reassurances.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-newbritain-1929-10-24.jpg",
+        "aspect": 1.3348,
+        "from": {
+          "x": 0.1,
+          "y": 0.29,
+          "w": 0.16
+        },
+        "to": {
+          "x": 0.092,
+          "y": 0.327,
+          "w": 0.15
+        },
+        "highlights": [
+          {
+            "x": 0.0921,
+            "y": 0.3226,
+            "w": 0.112,
+            "h": 0.0066,
+            "at": 0.3
+          },
+          {
+            "x": 0.092,
+            "y": 0.3274,
+            "w": 0.1118,
+            "h": 0.0066,
+            "at": 0.45
+          },
+          {
+            "x": 0.092,
+            "y": 0.3325,
+            "w": 0.1122,
+            "h": 0.0066,
+            "at": 0.6
+          }
+        ]
+      },
+      "visualBrief": "Bankers reassurances",
+      "claimIds": [
+        "c-oct24"
+      ]
+    },
+    {
+      "id": "b03",
+      "type": "narration",
+      "narration": "Two days later, an editorial. The crash was the worst in our history. But basic industrial conditions, it said, are sound, according to the President and business leaders.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-indytimes-1929-10-26-p4.jpg",
+        "aspect": 1.3351,
+        "from": {
+          "x": 0.12,
+          "y": 0.7,
+          "w": 0.2
+        },
+        "to": {
+          "x": 0.12,
+          "y": 0.745,
+          "w": 0.18
+        },
+        "highlights": [
+          {
+            "x": 0.1185,
+            "y": 0.7363,
+            "w": 0.0891,
+            "h": 0.0066,
+            "at": 0.15
+          },
+          {
+            "x": 0.1232,
+            "y": 0.7414,
+            "w": 0.1572,
+            "h": 0.0066,
+            "at": 0.3
+          },
+          {
+            "x": 0.1184,
+            "y": 0.7477,
+            "w": 0.1668,
+            "h": 0.0066,
+            "at": 0.55
+          },
+          {
+            "x": 0.1186,
+            "y": 0.754,
+            "w": 0.1665,
+            "h": 0.0066,
+            "at": 0.68
+          }
+        ]
+      },
+      "visualBrief": "Basic conditions sound",
+      "claimIds": [
+        "c-sound"
+      ]
+    },
+    {
+      "id": "b04",
+      "type": "narration",
+      "narration": "Then came Tuesday.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-96516489.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Oct. 29 Dies Irae lithograph",
+      "claimIds": [
+        "c-greatest"
+      ],
+      "sfx": "hit"
+    },
+    {
+      "id": "b05",
+      "type": "narration",
+      "narration": "The next day, the Associated Press collected what newspaper editorials across the country were saying. The headline: editorial writers still optimists. Little cause for alarm.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-newbritain-1929-10-30-p12.jpg",
+        "aspect": 1.3338,
+        "from": {
+          "x": 0.44,
+          "y": 0.1,
+          "w": 0.16
+        },
+        "to": {
+          "x": 0.44,
+          "y": 0.08,
+          "w": 0.14
+        },
+        "highlights": [
+          {
+            "x": 0.4362,
+            "y": 0.0543,
+            "w": 0.1082,
+            "h": 0.0066,
+            "at": 0.3
+          },
+          {
+            "x": 0.4472,
+            "y": 0.0693,
+            "w": 0.0901,
+            "h": 0.0066,
+            "at": 0.4
+          },
+          {
+            "x": 0.4379,
+            "y": 0.0921,
+            "w": 0.1104,
+            "h": 0.0066,
+            "at": 0.6
+          },
+          {
+            "x": 0.4379,
+            "y": 0.1029,
+            "w": 0.075,
+            "h": 0.0066,
+            "at": 0.7
+          }
+        ]
+      },
+      "visualBrief": "Editorial writers still optimists",
+      "claimIds": [
+        "c-optimists"
+      ]
+    },
+    {
+      "id": "b06",
+      "type": "narration",
+      "narration": "No thoughtful person, said one, can regard what has taken place as less than good and hopeful. The country had gone speculation mad.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-newbritain-1929-10-30-p12.jpg",
+        "aspect": 1.3338,
+        "from": {
+          "x": 0.44,
+          "y": 0.11,
+          "w": 0.14
+        },
+        "to": {
+          "x": 0.44,
+          "y": 0.134,
+          "w": 0.13
+        },
+        "highlights": [
+          {
+            "x": 0.4385,
+            "y": 0.1238,
+            "w": 0.0959,
+            "h": 0.0066,
+            "at": 0.1
+          },
+          {
+            "x": 0.4386,
+            "y": 0.1286,
+            "w": 0.1094,
+            "h": 0.0066,
+            "at": 0.3
+          },
+          {
+            "x": 0.4385,
+            "y": 0.1385,
+            "w": 0.1096,
+            "h": 0.0066,
+            "at": 0.5
+          },
+          {
+            "x": 0.4387,
+            "y": 0.1435,
+            "w": 0.1096,
+            "h": 0.0066,
+            "at": 0.65
+          }
+        ]
+      },
+      "visualBrief": "Good and hopeful",
+      "claimIds": [
+        "c-hopeful"
+      ]
+    },
+    {
+      "id": "b07",
+      "type": "narration",
+      "narration": "The next morning, a columnist agreed. The crash, he wrote, has spent itself. Financial leaders are correct in pronouncing the situation safe for investment buyers.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-indytimes-1929-10-31-p4.jpg",
+        "aspect": 1.3358,
+        "from": {
+          "x": 0.43,
+          "y": 0.1,
+          "w": 0.15
+        },
+        "to": {
+          "x": 0.43,
+          "y": 0.163,
+          "w": 0.14
+        },
+        "highlights": [
+          {
+            "x": 0.4304,
+            "y": 0.0796,
+            "w": 0.1085,
+            "h": 0.0066,
+            "at": 0.15
+          },
+          {
+            "x": 0.433,
+            "y": 0.1567,
+            "w": 0.1034,
+            "h": 0.0066,
+            "at": 0.45
+          },
+          {
+            "x": 0.4298,
+            "y": 0.1664,
+            "w": 0.1098,
+            "h": 0.0066,
+            "at": 0.62
+          },
+          {
+            "x": 0.4155,
+            "y": 0.1714,
+            "w": 0.0812,
+            "h": 0.0066,
+            "at": 0.72
+          }
+        ]
+      },
+      "visualBrief": "Crash has spent itself",
+      "claimIds": [
+        "c-spent"
+      ]
+    },
+    {
+      "id": "b08",
+      "type": "narration",
+      "narration": "But that same day, in Washington, one senator disagreed. It was common knowledge, he said, that a persistent economic depression had long gripped smaller businesses... and agriculture.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-seward-1929-10-31.jpg",
+        "aspect": 1.3666,
+        "from": {
+          "x": 0.2,
+          "y": 0.72,
+          "w": 0.16
+        },
+        "to": {
+          "x": 0.198,
+          "y": 0.758,
+          "w": 0.15
+        },
+        "highlights": [
+          {
+            "x": 0.2023,
+            "y": 0.7267,
+            "w": 0.1265,
+            "h": 0.0066,
+            "at": 0.15
+          },
+          {
+            "x": 0.1985,
+            "y": 0.7594,
+            "w": 0.1343,
+            "h": 0.0066,
+            "at": 0.45
+          },
+          {
+            "x": 0.1987,
+            "y": 0.7661,
+            "w": 0.1343,
+            "h": 0.0066,
+            "at": 0.55
+          },
+          {
+            "x": 0.1986,
+            "y": 0.7725,
+            "w": 0.1341,
+            "h": 0.0066,
+            "at": 0.65
+          },
+          {
+            "x": 0.1985,
+            "y": 0.779,
+            "w": 0.1341,
+            "h": 0.0066,
+            "at": 0.75
+          }
+        ]
+      },
+      "visualBrief": "Persistent economic depression",
+      "claimIds": [
+        "c-robinson"
+      ]
+    },
+    {
+      "id": "b09",
+      "type": "narration",
+      "narration": "The editorials said there would be no panic. The word the senator used... was depression.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-99471695.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Crowd outside the Stock Exchange, 1929",
+      "claimIds": [
+        "c-nopanic",
+        "c-robinson",
+        "c-crowd"
+      ]
+    },
+    {
+      "id": "e99",
+      "type": "title",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-96516489.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "Bitiş",
+      "onScreenText": "LATE EDITION"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "short-01",
+      "title": "October 1929: \"There Will Be No Panic\"",
+      "hook": "Oct 30, 1929: \"There will be no panic\"",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "o01"
+        },
+        {
+          "sceneId": "o02"
+        },
+        {
+          "sceneId": "b09"
+        }
+      ]
+    },
+    {
+      "id": "short-02",
+      "title": "The 1929 Editorials That Said \"Little Cause for Alarm\"",
+      "hook": "1929: \"Little cause for alarm\"",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "b05"
+        },
+        {
+          "sceneId": "b06"
+        },
+        {
+          "sceneId": "b07"
+        }
+      ]
+    },
+    {
+      "id": "short-03",
+      "title": "The Senator Who Said \"Depression\" in October 1929",
+      "hook": "Oct 31, 1929: one senator disagreed",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "b07"
+        },
+        {
+          "sceneId": "b08"
+        },
+        {
+          "sceneId": "b09"
+        }
+      ]
+    }
+  ]
+}

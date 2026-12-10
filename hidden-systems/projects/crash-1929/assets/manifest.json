@@ -1,0 +1,85 @@
+{
+  "assets": [
+    {
+      "file": "assets/images/loc-99471695.jpg",
+      "sourceUrl": "https://www.loc.gov/item/99471695/",
+      "author": "Library of Congress",
+      "license": "public-domain",
+      "depicts": "[Crowd of people gather outside the New York Stock Exchange following the Crash of 1929] (1929-01-01) (Library of Congress)",
+      "attribution": "Library of Congress / Library of Congress",
+      "notes": "kaynak: loc #99471695; indirildi: 2026-12-10; hak durumu (kaynaktan): No known restrictions on publication. No copyright renewal found in U.S. Copyright Office, 2012."
+    },
+    {
+      "file": "assets/images/loc-96516489.jpg",
+      "sourceUrl": "https://www.loc.gov/item/96516489/",
+      "author": "Rosenberg, James N. (James Naumburg), 1874-, artist",
+      "license": "public-domain",
+      "depicts": "Oct. 29 dies irae (1929) (Library of Congress)",
+      "attribution": "Rosenberg, James N. (James Naumburg), 1874-, artist / Library of Congress",
+      "notes": "kaynak: loc #96516489; indirildi: 2026-12-10; hak durumu (kaynaktan): No known restrictions on publication."
+    },
+    {
+      "file": "assets/images/loc-newbritain-1929-10-24.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn82014519/1929-10-24/ed-1/?sp=1",
+      "author": "New Britain Herald (Conn.) (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: New Britain Herald (Conn.), October 24, 1929, page 1",
+      "attribution": "New Britain Herald (Conn.), October 24, 1929, page 1 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/images/loc-indytimes-1929-10-26-p4.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn82015313/1929-10-26/ed-1/?sp=4",
+      "author": "Indianapolis Times (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: Indianapolis Times, October 26, 1929, page 4",
+      "attribution": "Indianapolis Times, October 26, 1929, page 4 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/images/loc-indytimes-1929-10-29.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn82015313/1929-10-29/ed-1/?sp=1",
+      "author": "Indianapolis Times (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: Indianapolis Times, October 29, 1929, page 1",
+      "attribution": "Indianapolis Times, October 29, 1929, page 1 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/images/loc-newbritain-1929-10-30-p12.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn82014519/1929-10-30/ed-1/?sp=12",
+      "author": "New Britain Herald (Conn.) (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: New Britain Herald (Conn.), October 30, 1929, page 12",
+      "attribution": "New Britain Herald (Conn.), October 30, 1929, page 12 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/images/loc-indytimes-1929-10-31-p4.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn82015313/1929-10-31/ed-1/?sp=4",
+      "author": "Indianapolis Times (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: Indianapolis Times, October 31, 1929, page 4",
+      "attribution": "Indianapolis Times, October 31, 1929, page 4 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/images/loc-seward-1929-10-31.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn87062169/1929-10-31/ed-1/?sp=1",
+      "author": "Seward Daily Gateway (Alaska) (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: Seward Daily Gateway (Alaska), October 31, 1929, page 1",
+      "attribution": "Seward Daily Gateway (Alaska), October 31, 1929, page 1 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/music/brahms-tragic-overture.mp3",
+      "sourceUrl": "https://archive.org/details/musopen-dvd",
+      "author": "Musopen (recording released to the public domain)",
+      "license": "public-domain",
+      "depicts": "Music recording: Brahms: Tragic Overture, Op. 81",
+      "attribution": "Brahms: Tragic Overture — Musopen, public domain",
+      "notes": "Musopen DVD, Public Domain Mark 1.0"
+    }
+  ]
+}

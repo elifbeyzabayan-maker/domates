@@ -1,0 +1,76 @@
+{
+  "claims": [
+    {
+      "id": "c-nopanic",
+      "text": "On October 30, 1929 the New Britain Herald printed an Associated Press roundup of editorials, including the Birmingham Age-Herald: \"There will be no panic, because the United States has gotten beyond that stage in its economic development.\"",
+      "sourceIds": [
+        "src-nb1030"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-greatest",
+      "text": "On October 29, 1929 the Indianapolis Times front page headlined \"Stock Crash Greatest in History.\"",
+      "sourceIds": [
+        "src-it1029"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-oct24",
+      "text": "On October 24, 1929 the New Britain Herald headlined \"Nation's Worst Collapse in Stock Market History Halted by Bank Leaders\", reporting that a panic appeared to have been checked as leading bankers issued reassurances.",
+      "sourceIds": [
+        "src-nb1024"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-sound",
+      "text": "On October 26, 1929 an Indianapolis Times editorial called the crash the worst in history, but said basic industrial conditions were sound, according to the President and business leaders.",
+      "sourceIds": [
+        "src-it1026"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-optimists",
+      "text": "The October 30 roundup ran under the headline \"Editorial Writers Still Optimists — Comment on Stock Crash See Little Cause for Alarm.\"",
+      "sourceIds": [
+        "src-nb1030"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-hopeful",
+      "text": "The Birmingham Age-Herald was quoted saying no thoughtful person could regard what had happened as less than good and hopeful, because the country had gone speculation mad.",
+      "sourceIds": [
+        "src-nb1030"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-spent",
+      "text": "On October 31, 1929 an Indianapolis Times columnist wrote that the crash had spent itself and that financial leaders were correct in pronouncing the situation safe for investment buyers.",
+      "sourceIds": [
+        "src-it1031"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-robinson",
+      "text": "On October 31, 1929 the Seward Daily Gateway reported that Senator Robinson asserted it was common knowledge that a persistent economic depression had long gripped smaller business industries and agriculture.",
+      "sourceIds": [
+        "src-sw1031"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-crowd",
+      "text": "A Library of Congress photograph shows a crowd gathered outside the New York Stock Exchange following the Crash of 1929.",
+      "sourceIds": [
+        "src-crowd"
+      ],
+      "status": "supported"
+    }
+  ]
+}

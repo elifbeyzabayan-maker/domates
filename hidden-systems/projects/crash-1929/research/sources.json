@@ -1,0 +1,67 @@
+{
+  "sources": [
+    {
+      "id": "src-nb1024",
+      "url": "https://www.loc.gov/resource/sn82014519/1929-10-24/ed-1/?sp=1",
+      "title": "New Britain Herald (Conn.), October 24, 1929, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1929-10-24",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-it1026",
+      "url": "https://www.loc.gov/resource/sn82015313/1929-10-26/ed-1/?sp=4",
+      "title": "Indianapolis Times, October 26, 1929, page 4",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1929-10-26",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-it1029",
+      "url": "https://www.loc.gov/resource/sn82015313/1929-10-29/ed-1/?sp=1",
+      "title": "Indianapolis Times, October 29, 1929, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1929-10-29",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-nb1030",
+      "url": "https://www.loc.gov/resource/sn82014519/1929-10-30/ed-1/?sp=12",
+      "title": "New Britain Herald (Conn.), October 30, 1929, page 12",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1929-10-30",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-it1031",
+      "url": "https://www.loc.gov/resource/sn82015313/1929-10-31/ed-1/?sp=4",
+      "title": "Indianapolis Times, October 31, 1929, page 4",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1929-10-31",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-sw1031",
+      "url": "https://www.loc.gov/resource/sn87062169/1929-10-31/ed-1/?sp=1",
+      "title": "Seward Daily Gateway (Alaska), October 31, 1929, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1929-10-31",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-crowd",
+      "url": "https://www.loc.gov/item/99471695/",
+      "title": "Crowd of people gather outside the New York Stock Exchange following the Crash of 1929 — Library of Congress",
+      "publisher": "Library of Congress",
+      "publishedAt": "1929-01-01",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    }
+  ]
+}
