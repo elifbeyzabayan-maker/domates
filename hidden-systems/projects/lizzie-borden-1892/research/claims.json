@@ -1,0 +1,116 @@
+{
+  "claims": [
+    {
+      "id": "c-murders",
+      "text": "On August 4, 1892, Andrew J. Borden and his wife were murdered in their home in Fall River, Massachusetts.",
+      "sourceIds": [
+        "src-k0805"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-poison-headline",
+      "text": "On August 6, 1892 the Portland Daily Press ran the headline \"She Bought Poison\", saying Lizzie Borden was the subject of a terrible suspicion.",
+      "sourceIds": [
+        "src-p0806"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-arrests-tomorrow",
+      "text": "The same article said the mystery \"came very close to solution\" and that, unless all signs failed, there would be arrests the next day.",
+      "sourceIds": [
+        "src-p0806"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-drug-clerk",
+      "text": "The article, citing the Fall River Globe, said police learned from a drug clerk that Miss Borden had inquired for a certain poison.",
+      "sourceIds": [
+        "src-p0806"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-poison-disproved",
+      "text": "On August 8, 1892 the Daily Kennebec Journal reported that the poison theory was now thought to be disproved.",
+      "sourceIds": [
+        "src-k0808"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-arrest",
+      "text": "On August 12, 1892 the Portland Daily Press reported under \"At Last\" that Lizzie Borden had been placed under arrest.",
+      "sourceIds": [
+        "src-p0812"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-circumstantial",
+      "text": "The same report called it a case of circumstantial evidence that \"needs much strengthening\" and referred to the flimsy nature of the testimony.",
+      "sourceIds": [
+        "src-p0812"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-favor",
+      "text": "On August 14, 1892 The Sun (New York) ran \"In Lizzie Borden's Favor\", reporting that two men said they were first into the barn and found evidence someone had slept in the hay the night before the murder, and saying police had not followed up an earlier clue.",
+      "sourceIds": [
+        "src-s0814"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-no-poison",
+      "text": "On August 15, 1892 the Daily Kennebec Journal reported that no poison was found in the bodies, and that this was thought to weaken the government's case.",
+      "sourceIds": [
+        "src-k0815"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-medium",
+      "text": "On August 15, 1892 The Sun reported that a New Bedford medium declared she had a chat with Andrew J. Borden, who was trying to help unravel the mystery and save his daughter.",
+      "sourceIds": [
+        "src-s0815"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-trial-drawing",
+      "text": "Frank Leslie's Illustrated Weekly (June 29, 1893) printed a drawing made in the courtroom of Lizzie Borden with her counsel, ex-Governor Robinson.",
+      "sourceIds": [
+        "src-leslie"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-verdict",
+      "text": "On June 20, 1893 the jury returned a verdict of not guilty; the Daily Kennebec Journal reported it took only one hour to decide.",
+      "sourceIds": [
+        "src-k930621"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-public-opinion",
+      "text": "On June 21, 1893 the Portland Daily Press wrote that the public had been remarkably steadfast in the opinion that Lizzie Borden would not be convicted.",
+      "sourceIds": [
+        "src-p930621"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-netflix",
+      "text": "In 2026 Netflix released a series about the case, Monster: The Lizzie Borden Story.",
+      "sourceIds": [
+        "src-netflix"
+      ],
+      "status": "supported"
+    }
+  ]
+}

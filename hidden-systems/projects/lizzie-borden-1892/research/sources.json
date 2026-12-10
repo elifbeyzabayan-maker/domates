@@ -1,0 +1,103 @@
+{
+  "sources": [
+    {
+      "id": "src-k0805",
+      "url": "https://www.loc.gov/resource/sn82014248/1892-08-05/ed-1/?sp=1",
+      "title": "Daily Kennebec Journal (Augusta, Me.), August 5, 1892, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1892-08-05",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-p0806",
+      "url": "https://www.loc.gov/resource/sn83016025/1892-08-06/ed-1/?sp=1",
+      "title": "Portland Daily Press (Me.), August 6, 1892, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1892-08-06",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-k0808",
+      "url": "https://www.loc.gov/resource/sn82014248/1892-08-08/ed-1/?sp=1",
+      "title": "Daily Kennebec Journal (Augusta, Me.), August 8, 1892, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1892-08-08",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-p0812",
+      "url": "https://www.loc.gov/resource/sn83016025/1892-08-12/ed-1/?sp=1",
+      "title": "Portland Daily Press (Me.), August 12, 1892, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1892-08-12",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-s0814",
+      "url": "https://www.loc.gov/resource/sn83030272/1892-08-14/ed-1/?sp=2",
+      "title": "The Sun (New York), August 14, 1892, page 2",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1892-08-14",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-k0815",
+      "url": "https://www.loc.gov/resource/sn82014248/1892-08-15/ed-1/?sp=1",
+      "title": "Daily Kennebec Journal (Augusta, Me.), August 15, 1892, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1892-08-15",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-s0815",
+      "url": "https://www.loc.gov/resource/sn83030272/1892-08-15/ed-1/?sp=2",
+      "title": "The Sun (New York), August 15, 1892, page 2",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1892-08-15",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-k930621",
+      "url": "https://www.loc.gov/resource/sn82014248/1893-06-21/ed-1/?sp=1",
+      "title": "Daily Kennebec Journal (Augusta, Me.), June 21, 1893, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1893-06-21",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-p930621",
+      "url": "https://www.loc.gov/resource/sn83016025/1893-06-21/ed-1/?sp=4",
+      "title": "Portland Daily Press (Me.), June 21, 1893, page 4",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1893-06-21",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-leslie",
+      "url": "https://www.loc.gov/item/99403183/",
+      "title": "The Borden murder trial — A scene in the court-room before the acquittal (Frank Leslie's Illustrated Weekly, June 29, 1893)",
+      "publisher": "Library of Congress",
+      "publishedAt": "1893-06-29",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-netflix",
+      "url": "https://www.netflix.com/tudum/articles/monster-the-lizzie-borden-story-trailer",
+      "title": "Monster: The Lizzie Borden Story (Netflix Tudum)",
+      "publisher": "Netflix",
+      "publishedAt": "2026-08-11",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    }
+  ]
+}
