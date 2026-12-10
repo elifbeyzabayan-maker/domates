@@ -1,0 +1,1772 @@
+{
+  "id": "serpent-1888",
+  "title": "The Sea Serpent Was Made of Straw",
+  "brand": "LATE EDITION",
+  "language": "en",
+  "voice": {
+    "provider": "kokoro",
+    "kokoroVoice": "bm_george",
+    "speed": 1.0,
+    "humanize": {
+      "enabled": false,
+      "engine": "auto"
+    }
+  },
+  "sound": {
+    "music": "documentary",
+    "sfx": true,
+    "musicFile": "assets/music/grieg-anitra.mp3",
+    "musicLevelDb": -18,
+    "muteMusicScenes": [
+      "n01"
+    ],
+    "voiceFx": "none"
+  },
+  "look": {
+    "grade": "cool",
+    "transition": "cut",
+    "captions": "on"
+  },
+  "scenes": [
+    {
+      "id": "o01",
+      "type": "narration",
+      "narration": "December, 1888. A steamship docks across the river from New York. On board, a famous showman takes a letter from his waistcoat pocket. He hesitates. He fumbles with it for a long quarter of a minute. Then he bursts out: We've caught the sea serpent!",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-sun-1888-12-17-p2.jpg",
+        "aspect": 1.2403,
+        "from": {
+          "x": 0.378,
+          "y": 0.47,
+          "w": 0.13
+        },
+        "to": {
+          "x": 0.378,
+          "y": 0.478,
+          "w": 0.12
+        },
+        "highlights": [
+          {
+            "x": 0.3767,
+            "y": 0.4566,
+            "w": 0.1215,
+            "h": 0.0055,
+            "at": 0.25
+          },
+          {
+            "x": 0.3764,
+            "y": 0.4603,
+            "w": 0.1213,
+            "h": 0.0055,
+            "at": 0.38
+          },
+          {
+            "x": 0.3828,
+            "y": 0.4636,
+            "w": 0.1139,
+            "h": 0.0055,
+            "at": 0.5
+          },
+          {
+            "x": 0.3778,
+            "y": 0.4671,
+            "w": 0.1243,
+            "h": 0.0055,
+            "at": 0.63
+          },
+          {
+            "x": 0.3777,
+            "y": 0.4711,
+            "w": 0.1241,
+            "h": 0.0055,
+            "at": 0.75
+          },
+          {
+            "x": 0.3792,
+            "y": 0.4783,
+            "w": 0.1181,
+            "h": 0.0055,
+            "at": 0.88
+          }
+        ]
+      },
+      "visualBrief": "The Sun: Boyton takes out the letter, \"We've caught the sea serpent\"",
+      "claimIds": [
+        "c-sun-caught"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "id": "o02",
+      "type": "narration",
+      "narration": "Within a week, the news had reached Texas. Captain Paul Boyton, the famous swimmer, announces that his agent has captured a sea serpent, sixty-three feet long.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-fortworth-1888-12-25-p4.jpg",
+        "aspect": 1.4571,
+        "from": {
+          "x": 0.74,
+          "y": 0.31,
+          "w": 0.17
+        },
+        "to": {
+          "x": 0.74,
+          "y": 0.318,
+          "w": 0.15
+        },
+        "highlights": [
+          {
+            "x": 0.7333,
+            "y": 0.305,
+            "w": 0.1316,
+            "h": 0.0055,
+            "at": 0.3
+          },
+          {
+            "x": 0.7299,
+            "y": 0.3194,
+            "w": 0.1385,
+            "h": 0.0055,
+            "at": 0.55
+          },
+          {
+            "x": 0.7391,
+            "y": 0.324,
+            "w": 0.1569,
+            "h": 0.0055,
+            "at": 0.8
+          }
+        ]
+      },
+      "visualBrief": "Fort Worth Gazette: 63-foot sea serpent",
+      "claimIds": [
+        "c-fw"
+      ]
+    },
+    {
+      "id": "o03",
+      "type": "narration",
+      "narration": "Four years later, another newspaper printed the rest of the story. Paul Boyton's big fake. It was not captured in the Caribbean Sea. It was constructed on the Bowery, and stuffed with straw.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-savannah-1893-02-23-p3.jpg",
+        "aspect": 1.3122,
+        "from": {
+          "x": 0.095,
+          "y": 0.08,
+          "w": 0.15
+        },
+        "to": {
+          "x": 0.095,
+          "y": 0.075,
+          "w": 0.13
+        },
+        "highlights": [
+          {
+            "x": 0.0913,
+            "y": 0.0498,
+            "w": 0.1206,
+            "h": 0.0055,
+            "at": 0.15
+          },
+          {
+            "x": 0.0934,
+            "y": 0.0824,
+            "w": 0.1172,
+            "h": 0.0055,
+            "at": 0.34
+          },
+          {
+            "x": 0.0936,
+            "y": 0.0881,
+            "w": 0.1173,
+            "h": 0.0055,
+            "at": 0.53
+          },
+          {
+            "x": 0.0935,
+            "y": 0.0939,
+            "w": 0.1171,
+            "h": 0.0055,
+            "at": 0.71
+          },
+          {
+            "x": 0.059,
+            "y": 0.1002,
+            "w": 0.0479,
+            "h": 0.0055,
+            "at": 0.9
+          }
+        ]
+      },
+      "visualBrief": "Savannah Morning News 1893: \"Paul Boyton's Big Fake\"",
+      "claimIds": [
+        "c-confess"
+      ],
+      "sfx": "hit"
+    },
+    {
+      "id": "t01",
+      "type": "title",
+      "sfx": "hit",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2003680172.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "1848 engraving of the \"great sea serpent\" (illustrative, not Boyton's)",
+      "onScreenText": "THE SEA SERPENT OF THE BOWERY"
+    },
+    {
+      "id": "b01",
+      "type": "narration",
+      "narration": "Paul Boyton was already a celebrity. He floated and paddled long distances in a rubber suit, with the American flag waving from the toe of his boot.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2018646103.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "1887 card: Paul Boyton, champion deep sea swimmer",
+      "claimIds": [
+        "c-boyton"
+      ]
+    },
+    {
+      "id": "b02",
+      "type": "narration",
+      "narration": "The Sun found him on board the steamship that brought him home. The sea serpent caught, the headline said. Body may arrive by schooner at any hour. Boyton told the reporter he was going to establish a monster aquatic museum in the city, to contain all the wonders of the deep.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-sun-1888-12-17-p2.jpg",
+        "aspect": 1.2403,
+        "from": {
+          "x": 0.384,
+          "y": 0.06,
+          "w": 0.14
+        },
+        "to": {
+          "x": 0.384,
+          "y": 0.09,
+          "w": 0.13
+        },
+        "highlights": [
+          {
+            "x": 0.3839,
+            "y": 0.0371,
+            "w": 0.1226,
+            "h": 0.0055,
+            "at": 0.08
+          },
+          {
+            "x": 0.3841,
+            "y": 0.051,
+            "w": 0.123,
+            "h": 0.0055,
+            "at": 0.2
+          },
+          {
+            "x": 0.386,
+            "y": 0.0787,
+            "w": 0.1181,
+            "h": 0.0055,
+            "at": 0.32
+          },
+          {
+            "x": 0.3832,
+            "y": 0.0839,
+            "w": 0.1232,
+            "h": 0.0055,
+            "at": 0.44
+          },
+          {
+            "x": 0.3831,
+            "y": 0.0886,
+            "w": 0.1234,
+            "h": 0.0055,
+            "at": 0.56
+          },
+          {
+            "x": 0.3829,
+            "y": 0.0937,
+            "w": 0.1234,
+            "h": 0.0055,
+            "at": 0.68
+          },
+          {
+            "x": 0.3886,
+            "y": 0.0983,
+            "w": 0.1113,
+            "h": 0.0055,
+            "at": 0.8
+          },
+          {
+            "x": 0.3829,
+            "y": 0.1031,
+            "w": 0.1232,
+            "h": 0.0055,
+            "at": 0.92
+          }
+        ]
+      },
+      "visualBrief": "The Sun: \"The Sea Serpent Caught\"",
+      "claimIds": [
+        "c-boyton",
+        "c-sun-caught"
+      ]
+    },
+    {
+      "id": "b03",
+      "type": "narration",
+      "narration": "Then he let him read the letter. Dear Captain, I have captured something wonderful. When the people hear of it, they will say I am crazy. We sighted a school of porpoises. Suddenly, the porpoises disappeared, and a hideous head appeared above the water and came toward us, swimming with an up and down motion. We fired a bomb at it.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-sun-1888-12-17-p2.jpg",
+        "aspect": 1.2403,
+        "from": {
+          "x": 0.377,
+          "y": 0.595,
+          "w": 0.13
+        },
+        "to": {
+          "x": 0.377,
+          "y": 0.625,
+          "w": 0.12
+        },
+        "highlights": [
+          {
+            "x": 0.3788,
+            "y": 0.5875,
+            "w": 0.1185,
+            "h": 0.0055,
+            "at": 0.06
+          },
+          {
+            "x": 0.3764,
+            "y": 0.591,
+            "w": 0.1232,
+            "h": 0.0055,
+            "at": 0.16
+          },
+          {
+            "x": 0.3764,
+            "y": 0.5948,
+            "w": 0.1232,
+            "h": 0.0055,
+            "at": 0.25
+          },
+          {
+            "x": 0.3765,
+            "y": 0.5988,
+            "w": 0.123,
+            "h": 0.0055,
+            "at": 0.35
+          },
+          {
+            "x": 0.3763,
+            "y": 0.6094,
+            "w": 0.123,
+            "h": 0.0055,
+            "at": 0.44
+          },
+          {
+            "x": 0.3753,
+            "y": 0.6172,
+            "w": 0.1213,
+            "h": 0.0055,
+            "at": 0.54
+          },
+          {
+            "x": 0.3835,
+            "y": 0.6203,
+            "w": 0.1079,
+            "h": 0.0055,
+            "at": 0.63
+          },
+          {
+            "x": 0.3762,
+            "y": 0.624,
+            "w": 0.1226,
+            "h": 0.0055,
+            "at": 0.73
+          },
+          {
+            "x": 0.3762,
+            "y": 0.628,
+            "w": 0.1232,
+            "h": 0.0055,
+            "at": 0.82
+          },
+          {
+            "x": 0.3762,
+            "y": 0.6348,
+            "w": 0.1232,
+            "h": 0.0055,
+            "at": 0.92
+          }
+        ]
+      },
+      "visualBrief": "The Sun: the letter describing the capture",
+      "claimIds": [
+        "c-letter"
+      ]
+    },
+    {
+      "id": "b04",
+      "type": "narration",
+      "narration": "It measures sixty-three feet seven inches in length. Its eyes are about the size of small saucers. Its head is something like a horse. It has two rows of sharp-pointed teeth.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-sun-1888-12-17-p2.jpg",
+        "aspect": 1.2403,
+        "from": {
+          "x": 0.377,
+          "y": 0.66,
+          "w": 0.12
+        },
+        "to": {
+          "x": 0.377,
+          "y": 0.675,
+          "w": 0.11
+        },
+        "highlights": [
+          {
+            "x": 0.3785,
+            "y": 0.6642,
+            "w": 0.1183,
+            "h": 0.0055,
+            "at": 0.08
+          },
+          {
+            "x": 0.3761,
+            "y": 0.6678,
+            "w": 0.1232,
+            "h": 0.0055,
+            "at": 0.24
+          },
+          {
+            "x": 0.3748,
+            "y": 0.6718,
+            "w": 0.1211,
+            "h": 0.0055,
+            "at": 0.41
+          },
+          {
+            "x": 0.3843,
+            "y": 0.675,
+            "w": 0.1056,
+            "h": 0.0055,
+            "at": 0.57
+          },
+          {
+            "x": 0.3759,
+            "y": 0.6786,
+            "w": 0.1232,
+            "h": 0.0055,
+            "at": 0.74
+          },
+          {
+            "x": 0.3759,
+            "y": 0.6826,
+            "w": 0.1228,
+            "h": 0.0055,
+            "at": 0.9
+          }
+        ]
+      },
+      "visualBrief": "The Sun: 63 feet 7 inches",
+      "claimIds": [
+        "c-letter"
+      ]
+    },
+    {
+      "id": "b05",
+      "type": "narration",
+      "narration": "And the letter ended with a line that was very hard to argue with. What the thing is, I will let the scientists of America tell.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-sun-1888-12-17-p2.jpg",
+        "aspect": 1.2403,
+        "from": {
+          "x": 0.377,
+          "y": 0.71,
+          "w": 0.12
+        },
+        "to": {
+          "x": 0.377,
+          "y": 0.722,
+          "w": 0.1
+        },
+        "highlights": [
+          {
+            "x": 0.3755,
+            "y": 0.7187,
+            "w": 0.1228,
+            "h": 0.0055,
+            "at": 0.4
+          },
+          {
+            "x": 0.3744,
+            "y": 0.7231,
+            "w": 0.1205,
+            "h": 0.0055,
+            "at": 0.65
+          },
+          {
+            "x": 0.3823,
+            "y": 0.7262,
+            "w": 0.1088,
+            "h": 0.0055,
+            "at": 0.9
+          }
+        ]
+      },
+      "visualBrief": "The Sun: \"let the scientists of America tell\"",
+      "claimIds": [
+        "c-letter"
+      ]
+    },
+    {
+      "id": "b06",
+      "type": "narration",
+      "narration": "The story said it had been killed off the Isle of Pines, south of Cuba. Then a telegram announced its arrival in Philadelphia. And then, New York.",
+      "visual": {
+        "kind": "map",
+        "theme": "paper",
+        "view": {
+          "center": [
+            -82.85,
+            21.75
+          ],
+          "zoom": 6
+        },
+        "viewEnd": {
+          "center": [
+            -77,
+            33
+          ],
+          "zoom": 3.6
+        },
+        "routes": [
+          {
+            "points": [
+              [
+                -82.85,
+                21.75
+              ],
+              [
+                -75.16,
+                39.95
+              ],
+              [
+                -74.0,
+                40.71
+              ]
+            ],
+            "color": "accent",
+            "drawFrom": 0.3,
+            "drawTo": 0.9
+          }
+        ],
+        "markers": [
+          {
+            "at": [
+              -82.85,
+              21.75
+            ],
+            "label": "Isle of Pines",
+            "pulse": true
+          },
+          {
+            "at": [
+              -75.16,
+              39.95
+            ],
+            "label": "Philadelphia"
+          },
+          {
+            "at": [
+              -74.0,
+              40.71
+            ],
+            "label": "New York"
+          }
+        ]
+      },
+      "visualBrief": "Map: Isle of Pines to Philadelphia to New York (as the story claimed)",
+      "claimIds": [
+        "c-t2",
+        "c-t6-phil"
+      ]
+    },
+    {
+      "id": "b07",
+      "type": "narration",
+      "narration": "On New Year's Day, the Evening World could not keep a straight face. Mr. Boyton's sea serpent, it said, entirely explodes the accepted zoology of the present day. This, however, is nothing. It is about forty feet long, and has the wings of a bat.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-eveningworld-1889-01-01-p4.jpg",
+        "aspect": 1.2107,
+        "from": {
+          "x": 0.515,
+          "y": 0.51,
+          "w": 0.13
+        },
+        "to": {
+          "x": 0.515,
+          "y": 0.59,
+          "w": 0.12
+        },
+        "highlights": [
+          {
+            "x": 0.5149,
+            "y": 0.5015,
+            "w": 0.0828,
+            "h": 0.0055,
+            "at": 0.08
+          },
+          {
+            "x": 0.5158,
+            "y": 0.5459,
+            "w": 0.1276,
+            "h": 0.0055,
+            "at": 0.24
+          },
+          {
+            "x": 0.516,
+            "y": 0.5518,
+            "w": 0.1276,
+            "h": 0.0055,
+            "at": 0.41
+          },
+          {
+            "x": 0.4987,
+            "y": 0.5574,
+            "w": 0.0933,
+            "h": 0.0055,
+            "at": 0.57
+          },
+          {
+            "x": 0.5166,
+            "y": 0.6078,
+            "w": 0.1272,
+            "h": 0.0055,
+            "at": 0.74
+          },
+          {
+            "x": 0.5168,
+            "y": 0.6117,
+            "w": 0.1276,
+            "h": 0.0055,
+            "at": 0.9
+          }
+        ]
+      },
+      "visualBrief": "Evening World: \"explodes the accepted zoology\"",
+      "claimIds": [
+        "c-ew"
+      ]
+    },
+    {
+      "id": "b08",
+      "type": "narration",
+      "narration": "The next day, the New-York Tribune. Sea serpent, or something else. Whatever it is, Captain Boyton brought it here. And it was already on show: the veritable sea serpent, at Doris's Eighth Avenue Dime Museum.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-tribune-1889-01-02-p5.jpg",
+        "aspect": 1.4815,
+        "from": {
+          "x": 0.73,
+          "y": 0.18,
+          "w": 0.15
+        },
+        "to": {
+          "x": 0.73,
+          "y": 0.2,
+          "w": 0.14
+        },
+        "highlights": [
+          {
+            "x": 0.7301,
+            "y": 0.1678,
+            "w": 0.1334,
+            "h": 0.0055,
+            "at": 0.08
+          },
+          {
+            "x": 0.7302,
+            "y": 0.1785,
+            "w": 0.1483,
+            "h": 0.0055,
+            "at": 0.24
+          },
+          {
+            "x": 0.73,
+            "y": 0.1847,
+            "w": 0.1342,
+            "h": 0.0055,
+            "at": 0.41
+          },
+          {
+            "x": 0.7301,
+            "y": 0.1904,
+            "w": 0.0793,
+            "h": 0.0055,
+            "at": 0.57
+          },
+          {
+            "x": 0.7293,
+            "y": 0.2049,
+            "w": 0.1487,
+            "h": 0.0055,
+            "at": 0.74
+          },
+          {
+            "x": 0.7293,
+            "y": 0.2095,
+            "w": 0.1488,
+            "h": 0.0055,
+            "at": 0.9
+          }
+        ]
+      },
+      "visualBrief": "Tribune Jan 2: \"Sea-serpent or something else\"",
+      "claimIds": [
+        "c-t2"
+      ]
+    },
+    {
+      "id": "b09",
+      "type": "narration",
+      "narration": "The Tribune's reporter went to look. He rapped the back of the beast with his knuckles. There was a hollow, vibrating sound, such as is produced by knocking on wood. And the museum's owner was frank. I don't say it is a sea serpent. When I have obtained a fair return for my outlay, I shall present it to the Natural History Museum.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-tribune-1889-01-02-p5.jpg",
+        "aspect": 1.4815,
+        "from": {
+          "x": 0.88,
+          "y": 0.08,
+          "w": 0.15
+        },
+        "to": {
+          "x": 0.88,
+          "y": 0.105,
+          "w": 0.14
+        },
+        "highlights": [
+          {
+            "x": 0.8762,
+            "y": 0.0846,
+            "w": 0.1391,
+            "h": 0.0055,
+            "at": 0.08
+          },
+          {
+            "x": 0.8751,
+            "y": 0.0882,
+            "w": 0.1288,
+            "h": 0.0055,
+            "at": 0.2
+          },
+          {
+            "x": 0.8848,
+            "y": 0.0916,
+            "w": 0.1487,
+            "h": 0.0055,
+            "at": 0.32
+          },
+          {
+            "x": 0.8847,
+            "y": 0.0925,
+            "w": 0.1498,
+            "h": 0.0055,
+            "at": 0.44
+          },
+          {
+            "x": 0.88,
+            "y": 0.0984,
+            "w": 0.1385,
+            "h": 0.0055,
+            "at": 0.56
+          },
+          {
+            "x": 0.8852,
+            "y": 0.1128,
+            "w": 0.1485,
+            "h": 0.0055,
+            "at": 0.68
+          },
+          {
+            "x": 0.8852,
+            "y": 0.1198,
+            "w": 0.1485,
+            "h": 0.0055,
+            "at": 0.8
+          },
+          {
+            "x": 0.8475,
+            "y": 0.1234,
+            "w": 0.0732,
+            "h": 0.0055,
+            "at": 0.92
+          }
+        ]
+      },
+      "visualBrief": "Tribune Jan 2: knocking on the serpent, \"hollow sound\"",
+      "claimIds": [
+        "c-t2-knock"
+      ]
+    },
+    {
+      "id": "b10",
+      "type": "narration",
+      "narration": "Four days later, the same paper told the scientists' side. The tale of a sea serpent. Disappointed men of science. They could not achieve immortality through a papier-mâché horror.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-tribune-1889-01-06-p17.jpg",
+        "aspect": 1.4708,
+        "from": {
+          "x": 0.256,
+          "y": 0.47,
+          "w": 0.16
+        },
+        "to": {
+          "x": 0.256,
+          "y": 0.478,
+          "w": 0.15
+        },
+        "highlights": [
+          {
+            "x": 0.2561,
+            "y": 0.4561,
+            "w": 0.1518,
+            "h": 0.0055,
+            "at": 0.15
+          },
+          {
+            "x": 0.2558,
+            "y": 0.4676,
+            "w": 0.1159,
+            "h": 0.0055,
+            "at": 0.35
+          },
+          {
+            "x": 0.2559,
+            "y": 0.4764,
+            "w": 0.152,
+            "h": 0.0055,
+            "at": 0.55
+          },
+          {
+            "x": 0.2557,
+            "y": 0.4821,
+            "w": 0.118,
+            "h": 0.0055,
+            "at": 0.75
+          }
+        ]
+      },
+      "visualBrief": "Tribune Jan 6: \"papier-mache horror\"",
+      "claimIds": [
+        "c-t6"
+      ]
+    },
+    {
+      "id": "b11",
+      "type": "narration",
+      "narration": "Weeks earlier, a man calling himself S. C. Freeman, Boyton's agent, had shown the Museum of Natural History the letter. One curator was greatly interested. And the museum's president agreed: a discovery like that should be secured at once, and never permitted to enter a dime museum.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-tribune-1889-01-06-p17.jpg",
+        "aspect": 1.4708,
+        "from": {
+          "x": 0.256,
+          "y": 0.525,
+          "w": 0.16
+        },
+        "to": {
+          "x": 0.256,
+          "y": 0.665,
+          "w": 0.15
+        },
+        "highlights": [
+          {
+            "x": 0.2554,
+            "y": 0.5213,
+            "w": 0.1516,
+            "h": 0.0055,
+            "at": 0.1
+          },
+          {
+            "x": 0.2557,
+            "y": 0.5252,
+            "w": 0.1516,
+            "h": 0.0055,
+            "at": 0.24
+          },
+          {
+            "x": 0.2557,
+            "y": 0.5291,
+            "w": 0.1523,
+            "h": 0.0055,
+            "at": 0.37
+          },
+          {
+            "x": 0.2591,
+            "y": 0.6574,
+            "w": 0.1445,
+            "h": 0.0055,
+            "at": 0.51
+          },
+          {
+            "x": 0.2555,
+            "y": 0.6617,
+            "w": 0.1518,
+            "h": 0.0055,
+            "at": 0.65
+          },
+          {
+            "x": 0.255,
+            "y": 0.666,
+            "w": 0.1515,
+            "h": 0.0055,
+            "at": 0.78
+          },
+          {
+            "x": 0.2552,
+            "y": 0.6704,
+            "w": 0.152,
+            "h": 0.0055,
+            "at": 0.92
+          }
+        ]
+      },
+      "visualBrief": "Tribune Jan 6: Freeman visits the museum; Jesup",
+      "claimIds": [
+        "c-t6-freeman"
+      ]
+    },
+    {
+      "id": "b12",
+      "type": "narration",
+      "narration": "Then a telegram said it had reached Philadelphia. One of the scientists groaned in despair. He was sure a rival in Philadelphia would get the glory of naming the sea serpent.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-tribune-1889-01-06-p17.jpg",
+        "aspect": 1.4708,
+        "from": {
+          "x": 0.255,
+          "y": 0.69,
+          "w": 0.15
+        },
+        "to": {
+          "x": 0.255,
+          "y": 0.7,
+          "w": 0.14
+        },
+        "highlights": [
+          {
+            "x": 0.2552,
+            "y": 0.6792,
+            "w": 0.1521,
+            "h": 0.0055,
+            "at": 0.1
+          },
+          {
+            "x": 0.2552,
+            "y": 0.6836,
+            "w": 0.1521,
+            "h": 0.0055,
+            "at": 0.29
+          },
+          {
+            "x": 0.2548,
+            "y": 0.6879,
+            "w": 0.1508,
+            "h": 0.0055,
+            "at": 0.47
+          },
+          {
+            "x": 0.2556,
+            "y": 0.692,
+            "w": 0.1513,
+            "h": 0.0055,
+            "at": 0.66
+          },
+          {
+            "x": 0.2552,
+            "y": 0.7009,
+            "w": 0.1516,
+            "h": 0.0055,
+            "at": 0.85
+          }
+        ]
+      },
+      "visualBrief": "Tribune Jan 6: fear a rival would name it",
+      "claimIds": [
+        "c-t6-phil"
+      ]
+    },
+    {
+      "id": "b13",
+      "type": "narration",
+      "narration": "So a party of scientific men went to the dime museum, planning to name the creature after their museum's president. Inside, they met Mr. Freeman, who blushed. A professor walked up to the sixty-three feet of sea serpent and thumped it. The body gave out a hollow sound. And they went quietly away.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-tribune-1889-01-06-p17.jpg",
+        "aspect": 1.4708,
+        "from": {
+          "x": 0.255,
+          "y": 0.825,
+          "w": 0.15
+        },
+        "to": {
+          "x": 0.255,
+          "y": 0.85,
+          "w": 0.14
+        },
+        "highlights": [
+          {
+            "x": 0.2551,
+            "y": 0.8216,
+            "w": 0.1516,
+            "h": 0.0055,
+            "at": 0.08
+          },
+          {
+            "x": 0.2551,
+            "y": 0.8259,
+            "w": 0.1516,
+            "h": 0.0055,
+            "at": 0.2
+          },
+          {
+            "x": 0.2546,
+            "y": 0.8304,
+            "w": 0.1507,
+            "h": 0.0055,
+            "at": 0.32
+          },
+          {
+            "x": 0.2543,
+            "y": 0.8351,
+            "w": 0.1523,
+            "h": 0.0055,
+            "at": 0.44
+          },
+          {
+            "x": 0.2544,
+            "y": 0.8437,
+            "w": 0.1521,
+            "h": 0.0055,
+            "at": 0.56
+          },
+          {
+            "x": 0.2545,
+            "y": 0.852,
+            "w": 0.1518,
+            "h": 0.0055,
+            "at": 0.68
+          },
+          {
+            "x": 0.2547,
+            "y": 0.8564,
+            "w": 0.1518,
+            "h": 0.0055,
+            "at": 0.8
+          },
+          {
+            "x": 0.2545,
+            "y": 0.8602,
+            "w": 0.1524,
+            "h": 0.0055,
+            "at": 0.92
+          }
+        ]
+      },
+      "visualBrief": "Tribune Jan 6: the scientists thump it; hollow sound",
+      "claimIds": [
+        "c-t6-visit"
+      ]
+    },
+    {
+      "id": "b14",
+      "type": "narration",
+      "narration": "In February 1893, the story came out in full. It was signed Sam Freeman. Boyton's famous sea serpent, he wrote, was one of the cleverest humbugs since the days of the Cardiff Giant.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-savannah-1893-02-23-p3.jpg",
+        "aspect": 1.3122,
+        "from": {
+          "x": 0.092,
+          "y": 0.11,
+          "w": 0.14
+        },
+        "to": {
+          "x": 0.092,
+          "y": 0.47,
+          "w": 0.13
+        },
+        "highlights": [
+          {
+            "x": 0.0897,
+            "y": 0.1055,
+            "w": 0.1049,
+            "h": 0.0055,
+            "at": 0.15
+          },
+          {
+            "x": 0.0901,
+            "y": 0.4689,
+            "w": 0.1231,
+            "h": 0.0055,
+            "at": 0.34
+          },
+          {
+            "x": 0.0901,
+            "y": 0.4731,
+            "w": 0.1231,
+            "h": 0.0055,
+            "at": 0.53
+          },
+          {
+            "x": 0.0901,
+            "y": 0.4777,
+            "w": 0.1234,
+            "h": 0.0055,
+            "at": 0.71
+          },
+          {
+            "x": 0.0474,
+            "y": 0.4819,
+            "w": 0.0377,
+            "h": 0.0055,
+            "at": 0.9
+          }
+        ]
+      },
+      "visualBrief": "Savannah 1893: signed Sam Freeman; \"cleverest humbugs\"",
+      "claimIds": [
+        "c-confess"
+      ]
+    },
+    {
+      "id": "b15",
+      "type": "narration",
+      "narration": "Boyton, he said, had never come across a sea serpent in all his voyages. So they found a man on the Bowery who made curiosities for a museum there. The same man, Freeman claimed, who had once put together a mermaid that Barnum exhibited. The order: sixty feet long, and it had to look genuine.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-savannah-1893-02-23-p3.jpg",
+        "aspect": 1.3122,
+        "from": {
+          "x": 0.092,
+          "y": 0.585,
+          "w": 0.13
+        },
+        "to": {
+          "x": 0.092,
+          "y": 0.61,
+          "w": 0.12
+        },
+        "highlights": [
+          {
+            "x": 0.0935,
+            "y": 0.5911,
+            "w": 0.1186,
+            "h": 0.0055,
+            "at": 0.3
+          },
+          {
+            "x": 0.0909,
+            "y": 0.5953,
+            "w": 0.1237,
+            "h": 0.0055,
+            "at": 0.41
+          },
+          {
+            "x": 0.0904,
+            "y": 0.5999,
+            "w": 0.1233,
+            "h": 0.0055,
+            "at": 0.52
+          },
+          {
+            "x": 0.091,
+            "y": 0.6042,
+            "w": 0.1234,
+            "h": 0.0055,
+            "at": 0.62
+          },
+          {
+            "x": 0.0906,
+            "y": 0.6128,
+            "w": 0.123,
+            "h": 0.0055,
+            "at": 0.73
+          },
+          {
+            "x": 0.0912,
+            "y": 0.6175,
+            "w": 0.1234,
+            "h": 0.0055,
+            "at": 0.84
+          },
+          {
+            "x": 0.091,
+            "y": 0.6219,
+            "w": 0.1235,
+            "h": 0.0055,
+            "at": 0.95
+          }
+        ]
+      },
+      "visualBrief": "Savannah 1893: the Bowery maker; sixty feet",
+      "claimIds": [
+        "c-maker"
+      ]
+    },
+    {
+      "id": "b16",
+      "type": "narration",
+      "narration": "Here is the recipe. A two-inch rope, sixty feet long. Long straw, tightly bound around it. Ordinary coffee sacking over that, soaked in chemicals until it looked like dried or preserved skin.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-savannah-1893-02-23-p3.jpg",
+        "aspect": 1.3122,
+        "from": {
+          "x": 0.092,
+          "y": 0.645,
+          "w": 0.13
+        },
+        "to": {
+          "x": 0.092,
+          "y": 0.665,
+          "w": 0.12
+        },
+        "highlights": [
+          {
+            "x": 0.0939,
+            "y": 0.6437,
+            "w": 0.1177,
+            "h": 0.0055,
+            "at": 0.1
+          },
+          {
+            "x": 0.0909,
+            "y": 0.6482,
+            "w": 0.1228,
+            "h": 0.0055,
+            "at": 0.22
+          },
+          {
+            "x": 0.091,
+            "y": 0.6521,
+            "w": 0.1226,
+            "h": 0.0055,
+            "at": 0.33
+          },
+          {
+            "x": 0.0908,
+            "y": 0.6613,
+            "w": 0.1226,
+            "h": 0.0055,
+            "at": 0.45
+          },
+          {
+            "x": 0.0908,
+            "y": 0.6656,
+            "w": 0.1221,
+            "h": 0.0055,
+            "at": 0.57
+          },
+          {
+            "x": 0.091,
+            "y": 0.6698,
+            "w": 0.1221,
+            "h": 0.0055,
+            "at": 0.69
+          },
+          {
+            "x": 0.0913,
+            "y": 0.6743,
+            "w": 0.1228,
+            "h": 0.0055,
+            "at": 0.8
+          },
+          {
+            "x": 0.0912,
+            "y": 0.6785,
+            "w": 0.1226,
+            "h": 0.0055,
+            "at": 0.92
+          }
+        ]
+      },
+      "visualBrief": "Savannah 1893: rope, straw, coffee sacking",
+      "claimIds": [
+        "c-recipe"
+      ]
+    },
+    {
+      "id": "b17",
+      "type": "narration",
+      "narration": "The horns on its back were made of rooster's spurs. So were the teeth. And from the examination of those teeth, Freeman wrote, several scientists gravely decided that the serpent was carnivorous.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-savannah-1893-02-23-p3.jpg",
+        "aspect": 1.3122,
+        "from": {
+          "x": 0.092,
+          "y": 0.72,
+          "w": 0.13
+        },
+        "to": {
+          "x": 0.092,
+          "y": 0.745,
+          "w": 0.12
+        },
+        "highlights": [
+          {
+            "x": 0.0933,
+            "y": 0.7138,
+            "w": 0.1166,
+            "h": 0.0055,
+            "at": 0.08
+          },
+          {
+            "x": 0.0907,
+            "y": 0.718,
+            "w": 0.1215,
+            "h": 0.0055,
+            "at": 0.19
+          },
+          {
+            "x": 0.0905,
+            "y": 0.7224,
+            "w": 0.121,
+            "h": 0.0055,
+            "at": 0.3
+          },
+          {
+            "x": 0.0907,
+            "y": 0.7395,
+            "w": 0.1215,
+            "h": 0.0055,
+            "at": 0.41
+          },
+          {
+            "x": 0.0908,
+            "y": 0.7441,
+            "w": 0.1217,
+            "h": 0.0055,
+            "at": 0.52
+          },
+          {
+            "x": 0.0908,
+            "y": 0.7487,
+            "w": 0.1217,
+            "h": 0.0055,
+            "at": 0.62
+          },
+          {
+            "x": 0.0909,
+            "y": 0.7528,
+            "w": 0.1219,
+            "h": 0.0055,
+            "at": 0.73
+          },
+          {
+            "x": 0.0903,
+            "y": 0.7575,
+            "w": 0.1208,
+            "h": 0.0055,
+            "at": 0.84
+          },
+          {
+            "x": 0.0908,
+            "y": 0.7618,
+            "w": 0.1217,
+            "h": 0.0055,
+            "at": 0.95
+          }
+        ]
+      },
+      "visualBrief": "Savannah 1893: rooster spurs; \"carnivorous\"",
+      "claimIds": [
+        "c-recipe"
+      ]
+    },
+    {
+      "id": "b18",
+      "type": "narration",
+      "narration": "One quiet Sunday night, it was carried from the Bowery to the dime museum. Before the doors opened on Monday morning, great crowds had gathered outside.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-savannah-1893-02-23-p3.jpg",
+        "aspect": 1.3122,
+        "from": {
+          "x": 0.221,
+          "y": 0.235,
+          "w": 0.13
+        },
+        "to": {
+          "x": 0.221,
+          "y": 0.255,
+          "w": 0.12
+        },
+        "highlights": [
+          {
+            "x": 0.2236,
+            "y": 0.2223,
+            "w": 0.1179,
+            "h": 0.0055,
+            "at": 0.08
+          },
+          {
+            "x": 0.221,
+            "y": 0.2268,
+            "w": 0.1237,
+            "h": 0.0055,
+            "at": 0.22
+          },
+          {
+            "x": 0.2211,
+            "y": 0.2313,
+            "w": 0.1234,
+            "h": 0.0055,
+            "at": 0.36
+          },
+          {
+            "x": 0.2208,
+            "y": 0.2358,
+            "w": 0.1233,
+            "h": 0.0055,
+            "at": 0.5
+          },
+          {
+            "x": 0.2208,
+            "y": 0.2446,
+            "w": 0.1241,
+            "h": 0.0055,
+            "at": 0.64
+          },
+          {
+            "x": 0.2209,
+            "y": 0.2487,
+            "w": 0.1235,
+            "h": 0.0055,
+            "at": 0.78
+          },
+          {
+            "x": 0.2207,
+            "y": 0.2534,
+            "w": 0.1235,
+            "h": 0.0055,
+            "at": 0.92
+          }
+        ]
+      },
+      "visualBrief": "Savannah 1893: moved to Doris' museum; crowds",
+      "claimIds": [
+        "c-crowds"
+      ]
+    },
+    {
+      "id": "b19",
+      "type": "narration",
+      "narration": "Then it went on tour. Everywhere, scientific men turned up with knives and saws. They were told it had already been pronounced genuine, but they could cut it to pieces, if they put up a forfeit of ten thousand dollars. They never did.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-savannah-1893-02-23-p3.jpg",
+        "aspect": 1.3122,
+        "from": {
+          "x": 0.221,
+          "y": 0.615,
+          "w": 0.13
+        },
+        "to": {
+          "x": 0.221,
+          "y": 0.64,
+          "w": 0.12
+        },
+        "highlights": [
+          {
+            "x": 0.2215,
+            "y": 0.6116,
+            "w": 0.1241,
+            "h": 0.0055,
+            "at": 0.08
+          },
+          {
+            "x": 0.2217,
+            "y": 0.6161,
+            "w": 0.1241,
+            "h": 0.0055,
+            "at": 0.19
+          },
+          {
+            "x": 0.2214,
+            "y": 0.6203,
+            "w": 0.1235,
+            "h": 0.0055,
+            "at": 0.3
+          },
+          {
+            "x": 0.2215,
+            "y": 0.6248,
+            "w": 0.1237,
+            "h": 0.0055,
+            "at": 0.41
+          },
+          {
+            "x": 0.2213,
+            "y": 0.6338,
+            "w": 0.1239,
+            "h": 0.0055,
+            "at": 0.52
+          },
+          {
+            "x": 0.2215,
+            "y": 0.6375,
+            "w": 0.1237,
+            "h": 0.0055,
+            "at": 0.62
+          },
+          {
+            "x": 0.2213,
+            "y": 0.6424,
+            "w": 0.1239,
+            "h": 0.0055,
+            "at": 0.73
+          },
+          {
+            "x": 0.2213,
+            "y": 0.6511,
+            "w": 0.123,
+            "h": 0.0055,
+            "at": 0.84
+          },
+          {
+            "x": 0.2212,
+            "y": 0.6556,
+            "w": 0.1241,
+            "h": 0.0055,
+            "at": 0.95
+          }
+        ]
+      },
+      "visualBrief": "Savannah 1893: the $10,000 forfeit",
+      "claimIds": [
+        "c-tour"
+      ]
+    },
+    {
+      "id": "b20",
+      "type": "narration",
+      "narration": "After a season in the museums, the serpent began to wear out. It was sold to someone who took it to the country fairs, until it finally fell to pieces, and was left to rot in the woods near Muncie, Indiana.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-savannah-1893-02-23-p3.jpg",
+        "aspect": 1.3122,
+        "from": {
+          "x": 0.221,
+          "y": 0.69,
+          "w": 0.13
+        },
+        "to": {
+          "x": 0.221,
+          "y": 0.697,
+          "w": 0.12
+        },
+        "highlights": [
+          {
+            "x": 0.224,
+            "y": 0.6861,
+            "w": 0.1186,
+            "h": 0.0055,
+            "at": 0.1
+          },
+          {
+            "x": 0.2207,
+            "y": 0.6906,
+            "w": 0.1239,
+            "h": 0.0055,
+            "at": 0.3
+          },
+          {
+            "x": 0.221,
+            "y": 0.695,
+            "w": 0.1246,
+            "h": 0.0055,
+            "at": 0.5
+          },
+          {
+            "x": 0.2209,
+            "y": 0.6994,
+            "w": 0.1243,
+            "h": 0.0055,
+            "at": 0.7
+          },
+          {
+            "x": 0.2085,
+            "y": 0.7035,
+            "w": 0.0995,
+            "h": 0.0055,
+            "at": 0.9
+          }
+        ]
+      },
+      "visualBrief": "Savannah 1893: left to rot near Muncie",
+      "claimIds": [
+        "c-end"
+      ]
+    },
+    {
+      "id": "n01",
+      "type": "narration",
+      "narration": "Editor's note. The two accounts don't agree. In 1889, the museum's own men denied ever accepting it as genuine, and one of them laughed at it. In 1893, Freeman said New York's scientists had raised money to buy it. He also told a story about a famous professor who examined it and promised to keep the secret. That story appears only in Freeman's account. We could not confirm it.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-tribune-1889-01-06-p17.jpg",
+        "aspect": 1.4708,
+        "from": {
+          "x": 0.256,
+          "y": 0.5,
+          "w": 0.15
+        },
+        "to": {
+          "x": 0.256,
+          "y": 0.51,
+          "w": 0.14
+        },
+        "highlights": [
+          {
+            "x": 0.2597,
+            "y": 0.4873,
+            "w": 0.144,
+            "h": 0.0055,
+            "at": 0.1
+          },
+          {
+            "x": 0.2559,
+            "y": 0.4918,
+            "w": 0.1516,
+            "h": 0.0055,
+            "at": 0.2
+          },
+          {
+            "x": 0.2559,
+            "y": 0.496,
+            "w": 0.1516,
+            "h": 0.0055,
+            "at": 0.3
+          },
+          {
+            "x": 0.2556,
+            "y": 0.5084,
+            "w": 0.1518,
+            "h": 0.0055,
+            "at": 0.4
+          },
+          {
+            "x": 0.2555,
+            "y": 0.5127,
+            "w": 0.1518,
+            "h": 0.0055,
+            "at": 0.5
+          },
+          {
+            "x": 0.2558,
+            "y": 0.517,
+            "w": 0.1515,
+            "h": 0.0055,
+            "at": 0.6
+          }
+        ]
+      },
+      "visualBrief": "Tribune Jan 6: the museum denies the endorsement",
+      "claimIds": [
+        "c-t6",
+        "c-disagree"
+      ]
+    },
+    {
+      "id": "n02",
+      "type": "narration",
+      "narration": "Even the monster kept changing size. Sixty-three feet seven inches in the letter. About forty feet in the Evening World. Sixty feet in the confession. And Boyton's agent in 1889 was S. C. Freeman. The confession in 1893 was signed Sam Freeman. No paper we found says whether they were the same man.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2001695531.jpg",
+        "motion": "pan-right"
+      },
+      "visualBrief": "1860 print of another \"great sea-serpent\" (illustrative)",
+      "claimIds": [
+        "c-letter",
+        "c-ew",
+        "c-recipe",
+        "c-t6-freeman",
+        "c-confess"
+      ]
+    },
+    {
+      "id": "e99",
+      "type": "title",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2003680172.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "Bitiş",
+      "onScreenText": "LATE EDITION"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "short-01",
+      "title": "1888: The 60-Foot Sea Serpent Was Rope and Straw",
+      "hook": "1888: a sea serpent made of rope and straw",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "b16"
+        },
+        {
+          "sceneId": "b17"
+        }
+      ]
+    },
+    {
+      "id": "short-02",
+      "title": "Scientists Came to Name the Sea Serpent. It Sounded Hollow.",
+      "hook": "1889: scientists came to name it. It sounded hollow.",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "b12"
+        },
+        {
+          "sceneId": "b13"
+        }
+      ]
+    },
+    {
+      "id": "short-03",
+      "title": "\"We've Caught the Sea Serpent!\" (1888)",
+      "hook": "1888: \"We've caught the sea serpent!\"",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "o01"
+        },
+        {
+          "sceneId": "b04"
+        },
+        {
+          "sceneId": "o03"
+        }
+      ]
+    }
+  ]
+}

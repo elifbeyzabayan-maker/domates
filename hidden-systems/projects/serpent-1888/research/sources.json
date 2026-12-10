@@ -1,0 +1,58 @@
+{
+  "sources": [
+    {
+      "id": "src-sun",
+      "url": "https://www.loc.gov/resource/sn83030272/1888-12-17/ed-1/?sp=2",
+      "title": "The Sun (New York), December 17, 1888, page 2",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1888-12-17",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-fw",
+      "url": "https://www.loc.gov/resource/sn86064205/1888-12-25/ed-1/?sp=4",
+      "title": "Fort Worth Daily Gazette, December 25, 1888, page 4",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1888-12-25",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-ew",
+      "url": "https://www.loc.gov/resource/sn83030193/1889-01-01/ed-3/?sp=4",
+      "title": "The Evening World (New York), January 1, 1889, page 4",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1889-01-01",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-t2",
+      "url": "https://www.loc.gov/resource/sn83030214/1889-01-02/ed-1/?sp=5",
+      "title": "New-York Tribune, January 2, 1889, page 5",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1889-01-02",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-t6",
+      "url": "https://www.loc.gov/resource/sn83030214/1889-01-06/ed-1/?sp=17",
+      "title": "New-York Tribune, January 6, 1889, page 17",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1889-01-06",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-sav",
+      "url": "https://www.loc.gov/resource/sn86063034/1893-02-23/ed-1/?sp=3",
+      "title": "Morning News (Savannah, Ga.), February 23, 1893, page 3 (reprinted from the New York Advertiser)",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1893-02-23",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    }
+  ]
+}

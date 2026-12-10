@@ -1,0 +1,149 @@
+{
+  "claims": [
+    {
+      "id": "c-sun-caught",
+      "text": "The Sun, Dec 17, 1888 ('The Sea Serpent Caught — Body May Arrive by Schooner at Any Hour'): Boyton, interviewed on board the steamship Trave at Hoboken, took a letter from his waistcoat pocket, fumbled it for a long quarter of a minute and burst out: \"We've caught the sea serpent!\"",
+      "sourceIds": [
+        "src-sun"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-boyton",
+      "text": "The Sun described Boyton as the man who floats and paddles long distances in a rubber suit with the American flag waving from the toe of his boot, and said he planned a monster aquatic museum in the city to contain all the wonders of the deep.",
+      "sourceIds": [
+        "src-sun"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-letter",
+      "text": "The letter (dated October) described sighting porpoises, a hideous head appearing and swimming with an up-and-down motion, firing a bomb, harpooning it; it measured 63 feet 7 inches, eyes the size of small saucers, head like a horse, two rows of sharp-pointed teeth; 'What the thing is I will let the scientists of America tell.' The letter also said 'they will say I am crazy.'",
+      "sourceIds": [
+        "src-sun"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-fw",
+      "text": "Fort Worth Daily Gazette, Dec 25, 1888: Captain Paul Boyton, the famous swimmer, announced his agent had captured in the tropics a sea serpent sixty-three feet long.",
+      "sourceIds": [
+        "src-fw"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-ew",
+      "text": "Evening World, Jan 1, 1889 ('Mr. Boyton's Sea Serpent'): it 'entirely explodes the accepted zoology of the present day. This, however, is nothing'; about forty feet long, with the wings of a bat.",
+      "sourceIds": [
+        "src-ew"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-t2",
+      "text": "New-York Tribune, Jan 2, 1889: 'Sea-Serpent or Something Else — Whatever It Is, Captain Boyton Brought It Here'; advertised at Doris's Eighth Avenue Dime Museum; said to be captured off the Isle of Pines during Boyton's Caribbean expedition in the schooner Huntress.",
+      "sourceIds": [
+        "src-t2"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-t2-knock",
+      "text": "The Tribune reporter rapped the back of the beast with his knuckles; there was a hollow, vibrating sound such as is produced by knocking on wood. Mr. Doris: 'I don't say [it] is a sea-serpent... When I have obtained what I think a fair return for my outlay I shall present it to the Natural History Museum.'",
+      "sourceIds": [
+        "src-t2"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-t6",
+      "text": "New-York Tribune, Jan 6, 1889: 'The Tale of a Sea-Serpent — Disappointed Men of Science — They Could Not Achieve Immortality Through a Papier-Mache Horror'; Museum of Natural History staff deny having accepted it as genuine.",
+      "sourceIds": [
+        "src-t6"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-t6-freeman",
+      "text": "A man representing himself as S. C. Freeman, Boyton's agent, showed the Museum a letter about the capture; Professor Allen was greatly interested; museum president Morris K. Jesup agreed such a discovery, if genuine, should be secured at once and never permitted to enter a dime museum.",
+      "sourceIds": [
+        "src-t6"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-t6-phil",
+      "text": "A telegraphic dispatch announced Boyton's arrival with his captive in Philadelphia; Allen groaned in despair, sure Professor Cope of Philadelphia would get the glory of naming it.",
+      "sourceIds": [
+        "src-t6"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-t6-visit",
+      "text": "A party of scientific men went to the dime museum; Allen suggested naming it after the museum's president; they encountered Mr. Freeman, who blushed; Professor Richardson laughed, thumped the 'sixty-three feet of sea-serpent', the body gave a hollow sound, and the party went quietly away.",
+      "sourceIds": [
+        "src-t6"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-confess",
+      "text": "Morning News (Savannah), Feb 23, 1893, reprinting Sam Freeman in the New York Advertiser: 'Paul Boyton's Big Fake' — not captured in the Caribbean but constructed on the Bowery and stuffed with straw; 'one of the cleverest humbugs since the days of the Cardiff giant.'",
+      "sourceIds": [
+        "src-sav"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-maker",
+      "text": "Per Freeman: Boyton had never chanced across a sea serpent in his voyages; they engaged a man (OCR: Schueckelberger) making curiosities for a Bowery museum, credited (by Freeman) with assembling the mermaid Barnum exhibited; to build one sixty feet long that would look genuine.",
+      "sourceIds": [
+        "src-sav"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-recipe",
+      "text": "Per Freeman: a 2-inch rope sixty feet long bound with long straw, covered with coffee sacking saturated with chemicals to look like dried or preserved skin; horns and teeth of rooster's spurs; several scientists from examining the teeth decided it was carnivorous.",
+      "sourceIds": [
+        "src-sav"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-crowds",
+      "text": "Per Freeman: one Sunday night it was moved from the Bowery to Doris' museum; before the doors opened Monday morning great crowds gathered.",
+      "sourceIds": [
+        "src-sav"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-tour",
+      "text": "Per Freeman: on the museum circuit scientific men came with knives and saws; told it had been pronounced genuine, they could cut it up if they put up a $10,000 forfeit; they never did.",
+      "sourceIds": [
+        "src-sav"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-end",
+      "text": "Per Freeman: after a season it wore out, was sold to a party who took it to country fairs, and finally fell to pieces and was left to rot in the woods near Muncie, Ind.",
+      "sourceIds": [
+        "src-sav"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-disagree",
+      "text": "Freeman (1893) said New York scientists raised a purse of $10,000 to purchase it and that a prominent professor examined it and promised secrecy; the 1889 Tribune reported Museum staff denied accepting it. The professor episode appears only in Freeman's account.",
+      "sourceIds": [
+        "src-sav",
+        "src-t6"
+      ],
+      "status": "supported"
+    }
+  ]
+}

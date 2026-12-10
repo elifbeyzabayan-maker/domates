@@ -7,7 +7,7 @@ i.e. slightly conservative), and print visible lines that contain flagged words.
 OCR is noisy: a hit means "look at this frame", not proof; a miss is not a guarantee.
 """
 import json, re, subprocess, sys, os
-FLAG = re.compile(r"\b(negro(es)?|nigger|darky|darkey|darkies|coon|pickaninny|chinaman|chink|jap(s)?|wop|dago|kike|sheeny|squaw|half-?breed|savages?|redskins?|mulatto|colored (man|woman|boy|girl|people)|hebrew|greaser|gypsy|gyp)\b", re.I)
+FLAG = re.compile(r"\b(negro(es)?|nigger|darky|darkey|darkies|coon|pickaninny|chinaman|chink|jap(s)?|wop|dago|kike|sheeny|squaw|half-?breed|savages?|redskins?|mulatto|colored (man|woman|boy|girl|people)|hebrew|greaser|gypsy|gyp|dusky)\b", re.I)
 W, H = 1920, 1080
 
 def alto_lines(rid, cache):
@@ -33,7 +33,12 @@ def alto_lines(rid, cache):
         out.append((x0/PW, y0/PH, (x0+w)/PW, (y0+h)/PH, ' '.join(re.findall(r'CONTENT="([^"]*)"', body))))
     cache[rid] = out; return out
 
-def view(f, aspect):
+def view(f, aspect, portrait=False):
+    if portrait:  # Shorts: 1080x1920 frame, DocumentView zooms in by 0.62
+        w = f['w'] * 0.62
+        span_x = w / 2
+        span_y = (1920 / (1080 / w * aspect)) / 2
+        return f['x'] - span_x, f['y'] - span_y, f['x'] + span_x, f['y'] + span_y
     span_x = f['w'] / 2
     span_y = (H / (W / f['w'] * aspect)) / 2
     return f['x'] - span_x, f['y'] - span_y, f['x'] + span_x, f['y'] + span_y
@@ -44,6 +49,7 @@ def main(slugs):
     for slug in slugs:
         sc = json.load(open(os.path.join(root, slug, 'scenario.json')))
         man = {a['file']: a for a in json.load(open(os.path.join(root, slug, 'assets', 'manifest.json')))['assets']}
+        short_ids = {seg['sceneId'] for sh in sc.get('shorts', []) for seg in sh.get('segments', [])}
         for s in sc['scenes']:
             v = s.get('visual') or {}
             if v.get('kind') != 'document': continue
@@ -52,6 +58,8 @@ def main(slugs):
             lines = alto_lines(m.group(1), cache)
             if lines is None: print(f'{slug}/{s["id"]}: no OCR available — check frames by eye'); continue
             boxes = [view(v['from'], v['aspect']), view(v.get('to') or v['from'], v['aspect'])]
+            if s['id'] in short_ids:
+                boxes += [view(v['from'], v['aspect'], True), view(v.get('to') or v['from'], v['aspect'], True)]
             # union bounding box of the camera path (it interpolates linearly between the two)
             bx = (min(b[0] for b in boxes), min(b[1] for b in boxes), max(b[2] for b in boxes), max(b[3] for b in boxes))
             for (x0, y0, x1, y1, txt) in lines:

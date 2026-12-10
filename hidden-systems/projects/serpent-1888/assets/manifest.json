@@ -1,0 +1,94 @@
+{
+  "assets": [
+    {
+      "file": "assets/images/loc-2018646103.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2018646103/",
+      "author": "W.S. Kimball, sponsor",
+      "license": "public-domain",
+      "depicts": "Paul Boynton [i.e. Boyton], champion deep sea swimmer (1887) (Library of Congress)",
+      "attribution": "W.S. Kimball, sponsor / Library of Congress",
+      "notes": "kaynak: loc #2018646103; indirildi: 2026-12-10; hak durumu (kaynaktan): No known restrictions on publication."
+    },
+    {
+      "file": "assets/images/loc-2001695531.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2001695531/",
+      "author": "Library of Congress",
+      "license": "public-domain",
+      "depicts": "The great sea-serpent, found in Hungary Bay, Bermuda, on January 22, 1860 / from a sketch by W.D. Munro. (1860-01-01) (Library of Congress)",
+      "attribution": "Library of Congress / Library of Congress",
+      "notes": "kaynak: loc #2001695531; indirildi: 2026-12-10; hak durumu (kaynaktan): No known restrictions on publication.; başka bir deniz yılanı tasviri — Boyton'unkini göstermez (temsilî)"
+    },
+    {
+      "file": "assets/images/loc-2003680172.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2003680172/",
+      "author": "Library of Congress",
+      "license": "public-domain",
+      "depicts": "The great sea serpent. The sea serpent when first seen from H[er] M[ajesty's] S[hip] DAEDALUS (1848-01-01) (Library of Congress)",
+      "attribution": "Library of Congress / Library of Congress",
+      "notes": "kaynak: loc #2003680172; indirildi: 2026-12-10; hak durumu (kaynaktan): No known restrictions on publication.; başka bir deniz yılanı tasviri — Boyton'unkini göstermez (temsilî)"
+    },
+    {
+      "file": "assets/images/loc-sun-1888-12-17-p2.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn83030272/1888-12-17/ed-1/?sp=2",
+      "author": "The Sun (New York) (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: The Sun (New York), December 17, 1888, page 2",
+      "attribution": "The Sun (New York), December 17, 1888, page 2 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/images/loc-fortworth-1888-12-25-p4.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn86064205/1888-12-25/ed-1/?sp=4",
+      "author": "Fort Worth Daily Gazette (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: Fort Worth Daily Gazette, December 25, 1888, page 4",
+      "attribution": "Fort Worth Daily Gazette, December 25, 1888, page 4 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/images/loc-eveningworld-1889-01-01-p4.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn83030193/1889-01-01/ed-3/?sp=4",
+      "author": "The Evening World (New York) (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: The Evening World (New York), January 1, 1889, page 4",
+      "attribution": "The Evening World (New York), January 1, 1889, page 4 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/images/loc-tribune-1889-01-02-p5.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn83030214/1889-01-02/ed-1/?sp=5",
+      "author": "New-York Tribune (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: New-York Tribune, January 2, 1889, page 5",
+      "attribution": "New-York Tribune, January 2, 1889, page 5 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/images/loc-tribune-1889-01-06-p17.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn83030214/1889-01-06/ed-1/?sp=17",
+      "author": "New-York Tribune (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: New-York Tribune, January 6, 1889, page 17",
+      "attribution": "New-York Tribune, January 6, 1889, page 17 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/images/loc-savannah-1893-02-23-p3.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn86063034/1893-02-23/ed-1/?sp=3",
+      "author": "Morning News (Savannah (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: Morning News (Savannah, Ga.), February 23, 1893, page 3 (reprinted from the New York Advertiser)",
+      "attribution": "Morning News (Savannah, Ga.), February 23, 1893, page 3 (reprinted from the New York Advertiser) — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/music/grieg-anitra.mp3",
+      "sourceUrl": "https://archive.org/details/musopen-dvd",
+      "author": "Musopen (recording released to the public domain)",
+      "license": "public-domain",
+      "depicts": "Music recording: Grieg: Peer Gynt, Anitra's Dance",
+      "attribution": "Grieg: Anitra's Dance — Musopen, public domain",
+      "notes": "Musopen DVD, Public Domain Mark 1.0"
+    }
+  ]
+}
