@@ -1,0 +1,532 @@
+{
+  "id": "prohibition-1920",
+  "title": "The Day America Held a Funeral for Alcohol",
+  "brand": "LATE EDITION",
+  "language": "en",
+  "voice": {
+    "provider": "kokoro",
+    "kokoroVoice": "bm_george",
+    "speed": 1.0,
+    "humanize": {
+      "enabled": false,
+      "engine": "auto"
+    }
+  },
+  "sound": {
+    "music": "documentary",
+    "sfx": true,
+    "musicFile": "assets/music/mozart-40-i.mp3",
+    "musicLevelDb": -17,
+    "muteMusicScenes": [
+      "o02"
+    ],
+    "voiceFx": "none"
+  },
+  "look": {
+    "grade": "sepia",
+    "transition": "cut",
+    "captions": "off"
+  },
+  "scenes": [
+    {
+      "id": "o01",
+      "type": "narration",
+      "narration": "January, 1920. Three airplanes fly over Atlanta. It's a funeral. And from the lead plane, a giant biplane, they scatter the ashes... of John Barleycorn.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-chattanooga-1920-01-16-p15.jpg",
+        "aspect": 1.3236,
+        "from": {
+          "x": 0.1,
+          "y": 0.2,
+          "w": 0.16
+        },
+        "to": {
+          "x": 0.095,
+          "y": 0.205,
+          "w": 0.14
+        },
+        "highlights": [
+          {
+            "x": 0.0944,
+            "y": 0.1774,
+            "w": 0.1149,
+            "h": 0.0062,
+            "at": 0.2
+          },
+          {
+            "x": 0.0934,
+            "y": 0.1886,
+            "w": 0.1161,
+            "h": 0.0062,
+            "at": 0.35
+          },
+          {
+            "x": 0.0927,
+            "y": 0.2156,
+            "w": 0.1161,
+            "h": 0.0062,
+            "at": 0.62
+          },
+          {
+            "x": 0.0927,
+            "y": 0.2201,
+            "w": 0.1161,
+            "h": 0.0062,
+            "at": 0.72
+          }
+        ]
+      },
+      "visualBrief": "Airplane funeral lines",
+      "claimIds": [
+        "c-airplane"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "id": "o02",
+      "type": "narration",
+      "narration": "John Barleycorn was not a person. He was alcohol. And at midnight, America was burying him.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2016830750.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Men pouring liquor into a storm drain (1921, representative)",
+      "claimIds": [
+        "c-funeral",
+        "c-states",
+        "c-pour"
+      ],
+      "sfx": "hit"
+    },
+    {
+      "id": "t01",
+      "type": "title",
+      "sfx": "hit",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-99405169.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "Başlık",
+      "onScreenText": "THE FUNERAL FOR ALCOHOL"
+    },
+    {
+      "id": "b01",
+      "type": "narration",
+      "narration": "January the sixteenth, 1920. A paper in Tennessee: last joyous rites over corpse of old John Barleycorn. A tearless funeral.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-chattanooga-1920-01-16-p15.jpg",
+        "aspect": 1.3236,
+        "from": {
+          "x": 0.1,
+          "y": 0.14,
+          "w": 0.16
+        },
+        "to": {
+          "x": 0.096,
+          "y": 0.115,
+          "w": 0.14
+        },
+        "highlights": [
+          {
+            "x": 0.0966,
+            "y": 0.1018,
+            "w": 0.1151,
+            "h": 0.0062,
+            "at": 0.35
+          },
+          {
+            "x": 0.0962,
+            "y": 0.1099,
+            "w": 0.0911,
+            "h": 0.0062,
+            "at": 0.45
+          },
+          {
+            "x": 0.0952,
+            "y": 0.133,
+            "w": 0.1159,
+            "h": 0.0062,
+            "at": 0.62
+          }
+        ]
+      },
+      "visualBrief": "Tearless funeral headline",
+      "claimIds": [
+        "c-funeral"
+      ]
+    },
+    {
+      "id": "b02",
+      "type": "narration",
+      "narration": "In Atlanta, thousands stood in the streets and craned their necks to watch the funeral planes. The ashes they scattered were leaflets... from the Anti-Saloon League.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-chattanooga-1920-01-16-p15.jpg",
+        "aspect": 1.3236,
+        "from": {
+          "x": 0.095,
+          "y": 0.19,
+          "w": 0.14
+        },
+        "to": {
+          "x": 0.095,
+          "y": 0.205,
+          "w": 0.14
+        },
+        "highlights": [
+          {
+            "x": 0.0962,
+            "y": 0.2018,
+            "w": 0.1098,
+            "h": 0.0062,
+            "at": 0.3
+          },
+          {
+            "x": 0.093,
+            "y": 0.2064,
+            "w": 0.1161,
+            "h": 0.0062,
+            "at": 0.42
+          }
+        ]
+      },
+      "visualBrief": "Thousands craned their necks",
+      "claimIds": [
+        "c-airplane"
+      ]
+    },
+    {
+      "id": "b03",
+      "type": "narration",
+      "narration": "In New York, it was a wake. The city's drinkers, one paper said, stayed up all night in the cafes and hotels along the White Way... preparing for the final burial at midnight.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-newsscimitar-1920-01-16-p20.jpg",
+        "aspect": 1.3655,
+        "from": {
+          "x": 0.1,
+          "y": 0.56,
+          "w": 0.15
+        },
+        "to": {
+          "x": 0.093,
+          "y": 0.595,
+          "w": 0.13
+        },
+        "highlights": [
+          {
+            "x": 0.0953,
+            "y": 0.5841,
+            "w": 0.1071,
+            "h": 0.0062,
+            "at": 0.2
+          },
+          {
+            "x": 0.0925,
+            "y": 0.5917,
+            "w": 0.1119,
+            "h": 0.0062,
+            "at": 0.35
+          },
+          {
+            "x": 0.1052,
+            "y": 0.5955,
+            "w": 0.0884,
+            "h": 0.0062,
+            "at": 0.45
+          },
+          {
+            "x": 0.0925,
+            "y": 0.6029,
+            "w": 0.1127,
+            "h": 0.0062,
+            "at": 0.6
+          },
+          {
+            "x": 0.0677,
+            "y": 0.6065,
+            "w": 0.0625,
+            "h": 0.0062,
+            "at": 0.7
+          }
+        ]
+      },
+      "visualBrief": "Wake of John Barleycorn",
+      "claimIds": [
+        "c-wake"
+      ]
+    },
+    {
+      "id": "b04",
+      "type": "narration",
+      "narration": "Liquor, it said, brought almost unbelievably high prices. And at midnight, the churches would ring their chimes. Ring out the old... and ring in the new.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-newsscimitar-1920-01-16-p20.jpg",
+        "aspect": 1.3655,
+        "from": {
+          "x": 0.093,
+          "y": 0.62,
+          "w": 0.13
+        },
+        "to": {
+          "x": 0.093,
+          "y": 0.65,
+          "w": 0.13
+        },
+        "highlights": [
+          {
+            "x": 0.1015,
+            "y": 0.633,
+            "w": 0.0963,
+            "h": 0.0062,
+            "at": 0.15
+          },
+          {
+            "x": 0.0929,
+            "y": 0.6365,
+            "w": 0.1127,
+            "h": 0.0062,
+            "at": 0.28
+          },
+          {
+            "x": 0.0932,
+            "y": 0.6588,
+            "w": 0.1128,
+            "h": 0.0062,
+            "at": 0.62
+          },
+          {
+            "x": 0.0931,
+            "y": 0.6628,
+            "w": 0.1123,
+            "h": 0.0062,
+            "at": 0.75
+          }
+        ]
+      },
+      "visualBrief": "High prices and chimes",
+      "claimIds": [
+        "c-prices"
+      ]
+    },
+    {
+      "id": "b05",
+      "type": "narration",
+      "narration": "And the new, the newspapers promised, was already here. In Missouri, a jailer had gone back to making cigars... because there were so few prisoners, the job didn't pay.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-kennebec-1920-01-16-p4.jpg",
+        "aspect": 1.2838,
+        "from": {
+          "x": 0.2,
+          "y": 0.2,
+          "w": 0.15
+        },
+        "to": {
+          "x": 0.205,
+          "y": 0.236,
+          "w": 0.14
+        },
+        "highlights": [
+          {
+            "x": 0.2048,
+            "y": 0.2313,
+            "w": 0.1186,
+            "h": 0.0062,
+            "at": 0.3
+          },
+          {
+            "x": 0.2048,
+            "y": 0.2365,
+            "w": 0.1186,
+            "h": 0.0062,
+            "at": 0.45
+          },
+          {
+            "x": 0.2049,
+            "y": 0.2413,
+            "w": 0.1184,
+            "h": 0.0062,
+            "at": 0.6
+          }
+        ]
+      },
+      "visualBrief": "Jailer back to cigar-making",
+      "claimIds": [
+        "c-jailer"
+      ]
+    },
+    {
+      "id": "b06",
+      "type": "narration",
+      "narration": "A sheriff said prohibition had cut his prisoners in half. And a mission in New York said it had virtually eliminated the bum... and the bread line.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-kennebec-1920-01-16-p4.jpg",
+        "aspect": 1.2838,
+        "from": {
+          "x": 0.2,
+          "y": 0.28,
+          "w": 0.14
+        },
+        "to": {
+          "x": 0.204,
+          "y": 0.33,
+          "w": 0.14
+        },
+        "highlights": [
+          {
+            "x": 0.1964,
+            "y": 0.291,
+            "w": 0.1017,
+            "h": 0.0062,
+            "at": 0.2
+          },
+          {
+            "x": 0.2034,
+            "y": 0.3406,
+            "w": 0.1153,
+            "h": 0.0062,
+            "at": 0.6
+          },
+          {
+            "x": 0.2036,
+            "y": 0.3456,
+            "w": 0.1155,
+            "h": 0.0062,
+            "at": 0.72
+          }
+        ]
+      },
+      "visualBrief": "Bread line quote",
+      "claimIds": [
+        "c-jailer",
+        "c-breadline"
+      ]
+    },
+    {
+      "id": "b07",
+      "type": "narration",
+      "narration": "Forty-five of the forty-eight states had voted for it. At midnight, the Eighteenth Amendment took hold.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-kennebec-1920-01-16-p4.jpg",
+        "aspect": 1.2838,
+        "from": {
+          "x": 0.204,
+          "y": 0.35,
+          "w": 0.14
+        },
+        "to": {
+          "x": 0.205,
+          "y": 0.378,
+          "w": 0.14
+        },
+        "highlights": [
+          {
+            "x": 0.2065,
+            "y": 0.3755,
+            "w": 0.1101,
+            "h": 0.0062,
+            "at": 0.4
+          },
+          {
+            "x": 0.2036,
+            "y": 0.3802,
+            "w": 0.1152,
+            "h": 0.0062,
+            "at": 0.55
+          }
+        ]
+      },
+      "visualBrief": "45 of 48 states",
+      "claimIds": [
+        "c-states"
+      ]
+    },
+    {
+      "id": "b08",
+      "type": "narration",
+      "narration": "Empty jails. No more bread lines. That was the promise printed on the day America buried alcohol.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-99405169.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Agents pouring liquor, New York, 1921 (representative)",
+      "claimIds": [
+        "c-jailer",
+        "c-breadline",
+        "c-pour"
+      ]
+    },
+    {
+      "id": "e99",
+      "type": "title",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2003669765.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Bitiş",
+      "onScreenText": "LATE EDITION"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "short-01",
+      "title": "1920: Atlanta Held an Airplane Funeral for Alcohol",
+      "hook": "1920: a funeral for alcohol, by airplane",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "o01"
+        },
+        {
+          "sceneId": "o02"
+        },
+        {
+          "sceneId": "b02"
+        }
+      ]
+    },
+    {
+      "id": "short-02",
+      "title": "New York's Last Night Before Prohibition",
+      "hook": "January 16, 1920, New York",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "b03"
+        },
+        {
+          "sceneId": "b04"
+        }
+      ]
+    },
+    {
+      "id": "short-03",
+      "title": "1920: \"Prohibition Has Eliminated the Bread Line\"",
+      "hook": "What they promised in 1920",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "b05"
+        },
+        {
+          "sceneId": "b06"
+        },
+        {
+          "sceneId": "b08"
+        }
+      ]
+    }
+  ]
+}

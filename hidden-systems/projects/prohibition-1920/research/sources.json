@@ -1,0 +1,40 @@
+{
+  "sources": [
+    {
+      "id": "src-ch0116",
+      "url": "https://www.loc.gov/resource/sn85038531/1920-01-16/ed-1/?sp=15",
+      "title": "Chattanooga News (Tenn.), January 16, 1920, page 15",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1920-01-16",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-ns0116",
+      "url": "https://www.loc.gov/resource/sn98069867/1920-01-16/ed-1/?sp=20",
+      "title": "News Scimitar (Memphis, Tenn.), January 16, 1920, page 20",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1920-01-16",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-kj0116",
+      "url": "https://www.loc.gov/resource/sn82014248/1920-01-16/ed-1/?sp=4",
+      "title": "Daily Kennebec Journal (Augusta, Me.), January 16, 1920, page 4",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1920-01-16",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-pour",
+      "url": "https://www.loc.gov/item/99405169/",
+      "title": "New York City Deputy Police Commissioner John A. Leach watching agents pour liquor into sewer (1921) — Library of Congress",
+      "publisher": "Library of Congress",
+      "publishedAt": "1921-01-01",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    }
+  ]
+}

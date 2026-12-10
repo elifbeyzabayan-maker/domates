@@ -1,0 +1,67 @@
+{
+  "assets": [
+    {
+      "file": "assets/images/loc-99405169.jpg",
+      "sourceUrl": "https://www.loc.gov/item/99405169/",
+      "author": "Library of Congress",
+      "license": "public-domain",
+      "depicts": "[New York City Deputy Police Commissioner John A. Leach, right, watching agents pour liquor into sewer following a raid during the height of prohibition] (1921) (Library of Congress)",
+      "attribution": "Library of Congress / Library of Congress",
+      "notes": "kaynak: loc #99405169; indirildi: 2026-12-10; hak durumu (kaynaktan): No known restrictions on publication.; 1921 fotoğrafı — 16 Ocak 1920 gecesinin kendisini göstermez (temsilî)"
+    },
+    {
+      "file": "assets/images/loc-2003669765.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2003669765/",
+      "author": "Library of Congress",
+      "license": "public-domain",
+      "depicts": "Wayne Bidwell Wheeler (1920-01-01) (Library of Congress)",
+      "attribution": "Library of Congress / Library of Congress",
+      "notes": "kaynak: loc #2003669765; indirildi: 2026-12-10; hak durumu (kaynaktan): No known restrictions on publication."
+    },
+    {
+      "file": "assets/images/loc-2016830750.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2016830750/",
+      "author": "Library of Congress",
+      "license": "public-domain",
+      "depicts": "[Two men pouring liquor into storm drain], 7/8/21 (1921-01-01) (Library of Congress)",
+      "attribution": "Library of Congress / Library of Congress",
+      "notes": "kaynak: loc #2016830750; indirildi: 2026-12-10; hak durumu (kaynaktan): No known restrictions on publication. For more information, see National Photo Company Collection - Rights and Restrictions Information https://www.loc.gov/rr/print/res/275_npco.html; 1921 fotoğrafı — 16 Ocak 1920 gecesinin kendisini göstermez (temsilî)"
+    },
+    {
+      "file": "assets/images/loc-chattanooga-1920-01-16-p15.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn85038531/1920-01-16/ed-1/?sp=15",
+      "author": "Chattanooga News (Tenn.) (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: Chattanooga News (Tenn.), January 16, 1920, page 15",
+      "attribution": "Chattanooga News (Tenn.), January 16, 1920, page 15 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/images/loc-newsscimitar-1920-01-16-p20.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn98069867/1920-01-16/ed-1/?sp=20",
+      "author": "News Scimitar (Memphis (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: News Scimitar (Memphis, Tenn.), January 16, 1920, page 20",
+      "attribution": "News Scimitar (Memphis, Tenn.), January 16, 1920, page 20 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/images/loc-kennebec-1920-01-16-p4.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn82014248/1920-01-16/ed-1/?sp=4",
+      "author": "Daily Kennebec Journal (Augusta (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: Daily Kennebec Journal (Augusta, Me.), January 16, 1920, page 4",
+      "attribution": "Daily Kennebec Journal (Augusta, Me.), January 16, 1920, page 4 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-10"
+    },
+    {
+      "file": "assets/music/mozart-40-i.mp3",
+      "sourceUrl": "https://archive.org/details/musopen-dvd",
+      "author": "Musopen (recording released to the public domain)",
+      "license": "public-domain",
+      "depicts": "Music recording: Mozart: Symphony No. 40, I.",
+      "attribution": "Mozart: Symphony No. 40, I. — Musopen, public domain",
+      "notes": "Musopen DVD, Public Domain Mark 1.0"
+    }
+  ]
+}

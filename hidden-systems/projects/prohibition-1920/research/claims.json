@@ -1,0 +1,69 @@
+{
+  "claims": [
+    {
+      "id": "c-funeral",
+      "text": "On January 16, 1920 the Chattanooga News ran \"Last 'Joyous' Rites Over Corpse of Old John Barleycorn — Tearless Funeral.\"",
+      "sourceIds": [
+        "src-ch0116"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-airplane",
+      "text": "It reported that in Atlanta, with a triple airplane funeral, the \"ashes of John Barleycorn\" were scattered over the city from the air, led by a giant Curtiss biplane, while thousands craned their necks in the streets; the \"ashes\" were Anti-Saloon League propaganda.",
+      "sourceIds": [
+        "src-ch0116",
+        "src-ns0116"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-wake",
+      "text": "The News Scimitar reported that New York's \"bibulous fraternity\" stayed up all night at the wake of John Barleycorn in the cafes and hotels along the White Way, preparing for final obsequies at midnight.",
+      "sourceIds": [
+        "src-ns0116"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-prices",
+      "text": "It reported that liquor brought almost unbelievably high prices, and that churches would hold special services with chimes at midnight to \"ring out the old and ring in the new.\"",
+      "sourceIds": [
+        "src-ns0116"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-jailer",
+      "text": "On January 16, 1920 the Daily Kennebec Journal printed reports that a jailer in Hannibal, Mo. had returned to cigar-making because prisoners were so few, and that a sheriff said prohibition had reduced prisoners by 50 per cent.",
+      "sourceIds": [
+        "src-kj0116"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-breadline",
+      "text": "The same article quoted the Bowery Mission: the war, better wages and prohibition had \"virtually eliminated the bum and the bread line.\"",
+      "sourceIds": [
+        "src-kj0116"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-states",
+      "text": "The article noted that 45 of the 48 states had ratified the 18th Amendment.",
+      "sourceIds": [
+        "src-kj0116"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-pour",
+      "text": "A 1921 Library of Congress photograph shows agents pouring liquor into a sewer in New York City.",
+      "sourceIds": [
+        "src-pour"
+      ],
+      "status": "supported"
+    }
+  ]
+}
