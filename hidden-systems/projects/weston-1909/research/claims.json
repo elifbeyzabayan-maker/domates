@@ -1,0 +1,129 @@
+{
+  "claims": [
+    {
+      "id": "c-letter",
+      "text": "On July 15, 1909 in San Francisco, Weston handed Postmaster Arthur Fisk the letter given him by Postmaster Morgan of New York on March 15.",
+      "sourceIds": [
+        "src-sl"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-late",
+      "text": "The Salt Lake Tribune reported he was five days behind the record he had set for himself but was not downhearted, quoting him: \"It was a great walk... but for unforeseen hardships in the last three weeks of my journey I would have been here on the hundredth day. Still, I am feeling fine and could do it over again.\"",
+      "sourceIds": [
+        "src-sl"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-born",
+      "text": "Library of Congress catalogues Edward Payson Weston as 1839-1929.",
+      "sourceIds": [
+        "src-locp"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-start",
+      "text": "Perth Amboy Evening News, March 15, 1909: 'Weston Begins a Long Tramp — Veteran Starts from New York and Will Walk to San Francisco — Seventieth Birthday'; he began at the New York post office; his age is 'probably the most astonishing feature of his venture'; route more than 4,000 miles in 100 days excluding Sundays.",
+      "sourceIds": [
+        "src-pa"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-judges",
+      "text": "The Ogden Standard reported a 4,300-mile walk within one hundred days, Sundays excluded, accompanied by an attendant and two judges who would follow him the entire distance, with a route via Buffalo and a circuitous route to Chicago.",
+      "sourceIds": [
+        "src-og"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-record",
+      "text": "Weston said it was probably the first attempt to cross America under surveillance during the entire trip and 'I intend to create a record for younger men to aim at.'",
+      "sourceIds": [
+        "src-pa"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-71",
+      "text": "Albuquerque Citizen, March 19, 1909 printed sketches of Weston and quoted: \"I'm 71, but feel as young as I ever did... I want this walk to be the crowning achievement of my life.\"",
+      "sourceIds": [
+        "src-alb"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-route",
+      "text": "The planned route went via Buffalo and a circuitous route to Chicago, then west to San Francisco.",
+      "sourceIds": [
+        "src-og",
+        "src-alb"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-heat",
+      "text": "Silver State News, June 29, 1909: 'Weston Fails to Arrive on Time' in Winnemucca; bothered by excessive heat, he was walking nights and resting days; he reached Battle Mountain that morning.",
+      "sourceIds": [
+        "src-ss"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-last",
+      "text": "East Oregonian, Jan 31, 1910: 'Pedestrian Will Take a Last Hike'; past 71; made the trip before in 105 days (March 15 to July 14, 1909); would start westward to Santa Monica so the ocean-to-ocean circuit is literally covered, then turn east, hoping for 100 days.",
+      "sourceIds": [
+        "src-eo"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-wt",
+      "text": "Washington Times, May 2, 1910, front page: 'With Firm Steps Weston Reels Off Last Lap of Walk — Thousands Cheer As Aged Pedestrian Completes 3,600 Mile Tramp — Record May Stand For Years To Come'; schedule time ninety walking days.",
+      "sourceIds": [
+        "src-wt"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-ny",
+      "text": "Yakima Herald, May 4, 1910: in New York he cut his way through 20,000 people, white head bared to the breeze; ascended the steps of city hall at 8:10 p.m. after 77 walking days, 'a feat without parallel in the annals of pedestrianism'; welcomed by Mayor Gaynor.",
+      "sourceIds": [
+        "src-yak"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-crowd",
+      "text": "When the journey resumed at one o'clock the crowd had grown to nearly 50,000 and police were powerless to clear the way.",
+      "sourceIds": [
+        "src-yak"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-dist",
+      "text": "Reported distances differ: more than 4,000 miles (Perth Amboy) and 4,300 (Ogden) for 1909; 3,600 (Washington Times) for 1910; the Yakima Herald figure is illegible in the scan.",
+      "sourceIds": [
+        "src-pa",
+        "src-og",
+        "src-wt",
+        "src-yak"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-sched",
+      "text": "In January 1910 he hoped for 100 days; the Washington Times listed a schedule of ninety walking days.",
+      "sourceIds": [
+        "src-eo",
+        "src-wt"
+      ],
+      "status": "supported"
+    }
+  ]
+}

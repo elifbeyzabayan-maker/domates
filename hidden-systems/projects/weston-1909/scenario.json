@@ -1,0 +1,1247 @@
+{
+  "id": "weston-1909",
+  "title": "At 70, He Walked Across America. Then He Walked Back.",
+  "brand": "LATE EDITION",
+  "language": "en",
+  "voice": {
+    "provider": "kokoro",
+    "kokoroVoice": "bm_george",
+    "speed": 1.0,
+    "humanize": {
+      "enabled": false,
+      "engine": "auto"
+    }
+  },
+  "sound": {
+    "music": "documentary",
+    "sfx": true,
+    "musicFile": "assets/music/borodin-steppes.mp3",
+    "musicLevelDb": -18,
+    "muteMusicScenes": [
+      "n02"
+    ],
+    "voiceFx": "none"
+  },
+  "look": {
+    "grade": "none",
+    "transition": "dip",
+    "captions": "on"
+  },
+  "scenes": [
+    {
+      "id": "o01",
+      "type": "narration",
+      "narration": "San Francisco, July 1909. An old man walks into the post office and hands over a letter. He has carried it from New York. On foot. And by his own count, he is five days late.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-saltlake-1909-07-16-p10.jpg",
+        "aspect": 1.2968,
+        "from": {
+          "x": 0.105,
+          "y": 0.235,
+          "w": 0.2
+        },
+        "to": {
+          "x": 0.105,
+          "y": 0.262,
+          "w": 0.17
+        },
+        "highlights": [
+          {
+            "x": 0.1216,
+            "y": 0.2276,
+            "w": 0.1268,
+            "h": 0.006,
+            "at": 0.12
+          },
+          {
+            "x": 0.1042,
+            "y": 0.2328,
+            "w": 0.1621,
+            "h": 0.006,
+            "at": 0.2
+          },
+          {
+            "x": 0.1216,
+            "y": 0.2391,
+            "w": 0.1268,
+            "h": 0.006,
+            "at": 0.28
+          },
+          {
+            "x": 0.104,
+            "y": 0.2441,
+            "w": 0.1619,
+            "h": 0.006,
+            "at": 0.36
+          },
+          {
+            "x": 0.1037,
+            "y": 0.2613,
+            "w": 0.1615,
+            "h": 0.006,
+            "at": 0.78
+          },
+          {
+            "x": 0.1037,
+            "y": 0.2675,
+            "w": 0.1615,
+            "h": 0.006,
+            "at": 0.86
+          }
+        ]
+      },
+      "visualBrief": "Salt Lake Tribune: Weston hands the letter to Postmaster Fisk; five days behind",
+      "claimIds": [
+        "c-letter",
+        "c-late"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "id": "o02",
+      "type": "narration",
+      "narration": "His name was Edward Payson Weston. He was seventy years old. And a year later, he would set a record that one paper said may stand for years to come.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2003678165.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Portrait of Edward Payson Weston, 1909",
+      "claimIds": [
+        "c-born",
+        "c-start",
+        "c-wt"
+      ],
+      "sfx": "hit"
+    },
+    {
+      "id": "t01",
+      "type": "title",
+      "sfx": "hit",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2003678166.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "Weston walking on a road (1908)",
+      "onScreenText": "70 YEARS OLD. 4,000 MILES. ON FOOT."
+    },
+    {
+      "id": "b01",
+      "type": "narration",
+      "narration": "Four months earlier. March the fifteenth, 1909. A New Jersey paper: Weston begins a long tramp. Veteran starts from New York, and will walk to San Francisco. And the detail every reader noticed: today is Mr. Weston's seventieth birthday.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-perthamboy-1909-03-15-p2.jpg",
+        "aspect": 1.3282,
+        "from": {
+          "x": 0.12,
+          "y": 0.185,
+          "w": 0.17
+        },
+        "to": {
+          "x": 0.12,
+          "y": 0.25,
+          "w": 0.15
+        },
+        "highlights": [
+          {
+            "x": 0.1115,
+            "y": 0.1459,
+            "w": 0.1359,
+            "h": 0.006,
+            "at": 0.12
+          },
+          {
+            "x": 0.1254,
+            "y": 0.1654,
+            "w": 0.108,
+            "h": 0.006,
+            "at": 0.2
+          },
+          {
+            "x": 0.1208,
+            "y": 0.1894,
+            "w": 0.1177,
+            "h": 0.006,
+            "at": 0.3
+          },
+          {
+            "x": 0.1194,
+            "y": 0.1988,
+            "w": 0.0949,
+            "h": 0.006,
+            "at": 0.36
+          },
+          {
+            "x": 0.1201,
+            "y": 0.2081,
+            "w": 0.0598,
+            "h": 0.006,
+            "at": 0.42
+          },
+          {
+            "x": 0.1203,
+            "y": 0.2229,
+            "w": 0.1175,
+            "h": 0.006,
+            "at": 0.6
+          },
+          {
+            "x": 0.1226,
+            "y": 0.2674,
+            "w": 0.1129,
+            "h": 0.006,
+            "at": 0.82
+          },
+          {
+            "x": 0.1198,
+            "y": 0.2727,
+            "w": 0.1181,
+            "h": 0.006,
+            "at": 0.9
+          }
+        ]
+      },
+      "visualBrief": "Perth Amboy Evening News: Weston begins a long tramp; seventieth birthday",
+      "claimIds": [
+        "c-start"
+      ]
+    },
+    {
+      "id": "b02",
+      "type": "narration",
+      "narration": "His age, the paper wrote, is probably the most astonishing feature of his venture. The route: more than four thousand miles. The deadline: one hundred days. Sundays excluded.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-perthamboy-1909-03-15-p2.jpg",
+        "aspect": 1.3282,
+        "from": {
+          "x": 0.12,
+          "y": 0.28,
+          "w": 0.15
+        },
+        "to": {
+          "x": 0.12,
+          "y": 0.305,
+          "w": 0.14
+        },
+        "highlights": [
+          {
+            "x": 0.1198,
+            "y": 0.2727,
+            "w": 0.1181,
+            "h": 0.006,
+            "at": 0.05
+          },
+          {
+            "x": 0.1197,
+            "y": 0.2778,
+            "w": 0.1179,
+            "h": 0.006,
+            "at": 0.15
+          },
+          {
+            "x": 0.1193,
+            "y": 0.3036,
+            "w": 0.1183,
+            "h": 0.006,
+            "at": 0.5
+          },
+          {
+            "x": 0.1193,
+            "y": 0.3087,
+            "w": 0.1183,
+            "h": 0.006,
+            "at": 0.62
+          },
+          {
+            "x": 0.0899,
+            "y": 0.314,
+            "w": 0.0591,
+            "h": 0.006,
+            "at": 0.85
+          }
+        ]
+      },
+      "visualBrief": "Perth Amboy: more than 4,000 miles in 100 days, excluding Sundays",
+      "claimIds": [
+        "c-start"
+      ]
+    },
+    {
+      "id": "b03",
+      "type": "narration",
+      "narration": "He didn't call it a stunt. He called it a record. Two judges would follow him the entire distance. I intend, he said, to create a record for younger men to aim at.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-perthamboy-1909-03-15-p2.jpg",
+        "aspect": 1.3282,
+        "from": {
+          "x": 0.12,
+          "y": 0.355,
+          "w": 0.15
+        },
+        "to": {
+          "x": 0.12,
+          "y": 0.378,
+          "w": 0.14
+        },
+        "highlights": [
+          {
+            "x": 0.1213,
+            "y": 0.3501,
+            "w": 0.1131,
+            "h": 0.006,
+            "at": 0.2
+          },
+          {
+            "x": 0.1189,
+            "y": 0.3554,
+            "w": 0.1183,
+            "h": 0.006,
+            "at": 0.28
+          },
+          {
+            "x": 0.117,
+            "y": 0.3604,
+            "w": 0.1221,
+            "h": 0.006,
+            "at": 0.36
+          },
+          {
+            "x": 0.1186,
+            "y": 0.3709,
+            "w": 0.1185,
+            "h": 0.006,
+            "at": 0.62
+          },
+          {
+            "x": 0.1183,
+            "y": 0.3762,
+            "w": 0.1189,
+            "h": 0.006,
+            "at": 0.72
+          },
+          {
+            "x": 0.1182,
+            "y": 0.3811,
+            "w": 0.119,
+            "h": 0.006,
+            "at": 0.8
+          }
+        ]
+      },
+      "visualBrief": "Perth Amboy: \"a record for younger men to aim at\"",
+      "claimIds": [
+        "c-judges",
+        "c-record"
+      ]
+    },
+    {
+      "id": "b04",
+      "type": "narration",
+      "narration": "Four days in, a paper in New Mexico printed sketches of him on the road. And a quote. I'm seventy-one, but feel as young as I ever did. I want this walk to be the crowning achievement of my life.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-albuquerque-1909-03-19-p6.jpg",
+        "aspect": 1.2348,
+        "from": {
+          "x": 0.2,
+          "y": 0.2,
+          "w": 0.32
+        },
+        "to": {
+          "x": 0.12,
+          "y": 0.43,
+          "w": 0.15
+        },
+        "highlights": [
+          {
+            "x": 0.2086,
+            "y": 0.074,
+            "w": 0.279,
+            "h": 0.006,
+            "at": 0.08
+          },
+          {
+            "x": 0.2934,
+            "y": 0.0909,
+            "w": 0.2711,
+            "h": 0.006,
+            "at": 0.14
+          },
+          {
+            "x": 0.1242,
+            "y": 0.4068,
+            "w": 0.1163,
+            "h": 0.006,
+            "at": 0.5
+          },
+          {
+            "x": 0.1208,
+            "y": 0.4121,
+            "w": 0.1227,
+            "h": 0.006,
+            "at": 0.6
+          },
+          {
+            "x": 0.1244,
+            "y": 0.4392,
+            "w": 0.1152,
+            "h": 0.006,
+            "at": 0.82
+          },
+          {
+            "x": 0.1119,
+            "y": 0.4447,
+            "w": 0.0772,
+            "h": 0.006,
+            "at": 0.9
+          }
+        ]
+      },
+      "visualBrief": "Albuquerque Citizen: sketches of Weston; \"I'm 71 but feel as young\"",
+      "claimIds": [
+        "c-71"
+      ]
+    },
+    {
+      "id": "b05",
+      "type": "narration",
+      "narration": "The plan: across New York State to Buffalo, a long loop to Chicago, and then west, across half a continent, toward the Pacific.",
+      "visual": {
+        "kind": "map",
+        "theme": "paper",
+        "view": {
+          "center": [
+            -96,
+            40
+          ],
+          "zoom": 3.2
+        },
+        "viewEnd": {
+          "center": [
+            -100,
+            40
+          ],
+          "zoom": 3
+        },
+        "routes": [
+          {
+            "points": [
+              [
+                -74.0,
+                40.71
+              ],
+              [
+                -78.88,
+                42.89
+              ],
+              [
+                -87.63,
+                41.88
+              ],
+              [
+                -116.93,
+                40.64
+              ],
+              [
+                -122.42,
+                37.77
+              ]
+            ],
+            "color": "accent",
+            "drawFrom": 0.1,
+            "drawTo": 0.9
+          }
+        ],
+        "markers": [
+          {
+            "at": [
+              -74.0,
+              40.71
+            ],
+            "label": "New York"
+          },
+          {
+            "at": [
+              -87.63,
+              41.88
+            ],
+            "label": "Chicago"
+          },
+          {
+            "at": [
+              -122.42,
+              37.77
+            ],
+            "label": "San Francisco",
+            "pulse": true
+          }
+        ]
+      },
+      "visualBrief": "Schematic route map: New York, Buffalo, Chicago, Nevada, San Francisco (only sourced points, straight lines)",
+      "claimIds": [
+        "c-route",
+        "c-heat"
+      ]
+    },
+    {
+      "id": "b06",
+      "type": "narration",
+      "narration": "By June, he was in the Nevada desert. And on June the twenty-ninth, a front page in Winnemucca: Weston fails to arrive on time. Bothered by the excessive heat, he was now walking nights, and resting days.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-silverstate-1909-06-29-p1.jpg",
+        "aspect": 1.4596,
+        "from": {
+          "x": 0.13,
+          "y": 0.18,
+          "w": 0.2
+        },
+        "to": {
+          "x": 0.13,
+          "y": 0.2,
+          "w": 0.17
+        },
+        "highlights": [
+          {
+            "x": 0.1201,
+            "y": 0.1274,
+            "w": 0.1466,
+            "h": 0.006,
+            "at": 0.3
+          },
+          {
+            "x": 0.1219,
+            "y": 0.1469,
+            "w": 0.1288,
+            "h": 0.006,
+            "at": 0.38
+          },
+          {
+            "x": 0.1199,
+            "y": 0.1916,
+            "w": 0.147,
+            "h": 0.006,
+            "at": 0.6
+          },
+          {
+            "x": 0.12,
+            "y": 0.1995,
+            "w": 0.1468,
+            "h": 0.006,
+            "at": 0.68
+          },
+          {
+            "x": 0.12,
+            "y": 0.2073,
+            "w": 0.1468,
+            "h": 0.006,
+            "at": 0.76
+          },
+          {
+            "x": 0.1201,
+            "y": 0.2152,
+            "w": 0.1466,
+            "h": 0.006,
+            "at": 0.84
+          }
+        ]
+      },
+      "visualBrief": "Silver State News: Weston fails to arrive on time; walking nights",
+      "claimIds": [
+        "c-heat"
+      ]
+    },
+    {
+      "id": "b07",
+      "type": "narration",
+      "narration": "He reached San Francisco on July the fourteenth. The next day he delivered the letter New York's postmaster had handed him on the first morning.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-saltlake-1909-07-16-p10.jpg",
+        "aspect": 1.2968,
+        "from": {
+          "x": 0.13,
+          "y": 0.12,
+          "w": 0.24
+        },
+        "to": {
+          "x": 0.11,
+          "y": 0.225,
+          "w": 0.17
+        },
+        "highlights": [
+          {
+            "x": 0.1252,
+            "y": 0.222,
+            "w": 0.1194,
+            "h": 0.006,
+            "at": 0.55
+          },
+          {
+            "x": 0.1216,
+            "y": 0.2276,
+            "w": 0.1268,
+            "h": 0.006,
+            "at": 0.65
+          },
+          {
+            "x": 0.1042,
+            "y": 0.2328,
+            "w": 0.1621,
+            "h": 0.006,
+            "at": 0.74
+          },
+          {
+            "x": 0.1216,
+            "y": 0.2391,
+            "w": 0.1268,
+            "h": 0.006,
+            "at": 0.82
+          },
+          {
+            "x": 0.104,
+            "y": 0.2441,
+            "w": 0.1619,
+            "h": 0.006,
+            "at": 0.9
+          }
+        ]
+      },
+      "visualBrief": "Salt Lake Tribune: Weston delivers Morgan's letter",
+      "claimIds": [
+        "c-letter",
+        "c-last"
+      ]
+    },
+    {
+      "id": "b08",
+      "type": "narration",
+      "narration": "He was five days behind the record he had set for himself. And he was not downhearted. It was a great walk, he said. But for unforeseen hardships in the last three weeks, I would have been here on the hundredth day. Still, I am feeling fine, and could do it over again.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-saltlake-1909-07-16-p10.jpg",
+        "aspect": 1.2968,
+        "from": {
+          "x": 0.105,
+          "y": 0.268,
+          "w": 0.17
+        },
+        "to": {
+          "x": 0.105,
+          "y": 0.292,
+          "w": 0.16
+        },
+        "highlights": [
+          {
+            "x": 0.1037,
+            "y": 0.2613,
+            "w": 0.1615,
+            "h": 0.006,
+            "at": 0.08
+          },
+          {
+            "x": 0.1037,
+            "y": 0.2675,
+            "w": 0.1615,
+            "h": 0.006,
+            "at": 0.15
+          },
+          {
+            "x": 0.0924,
+            "y": 0.2733,
+            "w": 0.1848,
+            "h": 0.006,
+            "at": 0.25
+          },
+          {
+            "x": 0.1033,
+            "y": 0.2781,
+            "w": 0.1625,
+            "h": 0.006,
+            "at": 0.35
+          },
+          {
+            "x": 0.1032,
+            "y": 0.2841,
+            "w": 0.1623,
+            "h": 0.006,
+            "at": 0.45
+          },
+          {
+            "x": 0.1211,
+            "y": 0.291,
+            "w": 0.1268,
+            "h": 0.006,
+            "at": 0.55
+          },
+          {
+            "x": 0.1029,
+            "y": 0.296,
+            "w": 0.1626,
+            "h": 0.006,
+            "at": 0.65
+          },
+          {
+            "x": 0.1245,
+            "y": 0.3014,
+            "w": 0.12,
+            "h": 0.006,
+            "at": 0.82
+          },
+          {
+            "x": 0.0515,
+            "y": 0.3056,
+            "w": 0.0604,
+            "h": 0.006,
+            "at": 0.9
+          }
+        ]
+      },
+      "visualBrief": "Salt Lake Tribune: \"could do it over again\"",
+      "claimIds": [
+        "c-late"
+      ]
+    },
+    {
+      "id": "b09",
+      "type": "narration",
+      "narration": "Six months later, he did. January 1910, Los Angeles. Pedestrian will take a last hike. Past seventy-one years of age. Made same trip before in one hundred and five days. This time, he would walk the other way. And to make it truly ocean to ocean, he would first walk west, to Santa Monica, with the Pacific rolling at his feet.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-eastoregonian-1910-01-31-p6.jpg",
+        "aspect": 1.4769,
+        "from": {
+          "x": 0.16,
+          "y": 0.11,
+          "w": 0.17
+        },
+        "to": {
+          "x": 0.16,
+          "y": 0.245,
+          "w": 0.15
+        },
+        "highlights": [
+          {
+            "x": 0.1439,
+            "y": 0.0676,
+            "w": 0.1023,
+            "h": 0.006,
+            "at": 0.06
+          },
+          {
+            "x": 0.1765,
+            "y": 0.0858,
+            "w": 0.1084,
+            "h": 0.006,
+            "at": 0.12
+          },
+          {
+            "x": 0.1635,
+            "y": 0.1456,
+            "w": 0.1253,
+            "h": 0.006,
+            "at": 0.25
+          },
+          {
+            "x": 0.146,
+            "y": 0.1524,
+            "w": 0.0904,
+            "h": 0.006,
+            "at": 0.32
+          },
+          {
+            "x": 0.1617,
+            "y": 0.1959,
+            "w": 0.1374,
+            "h": 0.006,
+            "at": 0.45
+          },
+          {
+            "x": 0.1661,
+            "y": 0.2326,
+            "w": 0.1292,
+            "h": 0.006,
+            "at": 0.62
+          },
+          {
+            "x": 0.1619,
+            "y": 0.238,
+            "w": 0.137,
+            "h": 0.006,
+            "at": 0.7
+          },
+          {
+            "x": 0.1623,
+            "y": 0.2484,
+            "w": 0.1368,
+            "h": 0.006,
+            "at": 0.78
+          },
+          {
+            "x": 0.1622,
+            "y": 0.2535,
+            "w": 0.1366,
+            "h": 0.006,
+            "at": 0.84
+          },
+          {
+            "x": 0.1622,
+            "y": 0.2586,
+            "w": 0.1374,
+            "h": 0.006,
+            "at": 0.9
+          }
+        ]
+      },
+      "visualBrief": "East Oregonian: Pedestrian will take a last hike; 105 days",
+      "claimIds": [
+        "c-last"
+      ]
+    },
+    {
+      "id": "b10",
+      "type": "narration",
+      "narration": "Then he turned around, and started walking east.",
+      "visual": {
+        "kind": "map",
+        "theme": "paper",
+        "view": {
+          "center": [
+            -118.49,
+            34.02
+          ],
+          "zoom": 6
+        },
+        "viewEnd": {
+          "center": [
+            -96,
+            39
+          ],
+          "zoom": 3
+        },
+        "markers": [
+          {
+            "at": [
+              -118.49,
+              34.02
+            ],
+            "label": "Santa Monica",
+            "pulse": true
+          },
+          {
+            "at": [
+              -74.0,
+              40.71
+            ],
+            "label": "New York"
+          }
+        ]
+      },
+      "visualBrief": "Map: Santa Monica to New York (markers only)",
+      "claimIds": [
+        "c-last",
+        "c-wt"
+      ]
+    },
+    {
+      "id": "b11",
+      "type": "narration",
+      "narration": "May the second, 1910. The front page of the Washington Times. With firm steps, Weston reels off last lap of walk. Thousands cheer as aged pedestrian completes thirty-six-hundred-mile tramp. Record may stand for years to come.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-washtimes-1910-05-02-p1.jpg",
+        "aspect": 1.2665,
+        "from": {
+          "x": 0.35,
+          "y": 0.1,
+          "w": 0.5
+        },
+        "to": {
+          "x": 0.12,
+          "y": 0.18,
+          "w": 0.16
+        },
+        "highlights": [
+          {
+            "x": 0.1061,
+            "y": 0.1163,
+            "w": 0.1016,
+            "h": 0.006,
+            "at": 0.3
+          },
+          {
+            "x": 0.1168,
+            "y": 0.1382,
+            "w": 0.1144,
+            "h": 0.006,
+            "at": 0.37
+          },
+          {
+            "x": 0.1251,
+            "y": 0.1602,
+            "w": 0.1099,
+            "h": 0.006,
+            "at": 0.44
+          },
+          {
+            "x": 0.1169,
+            "y": 0.1899,
+            "w": 0.1253,
+            "h": 0.006,
+            "at": 0.6
+          },
+          {
+            "x": 0.1165,
+            "y": 0.2003,
+            "w": 0.0954,
+            "h": 0.006,
+            "at": 0.67
+          },
+          {
+            "x": 0.1159,
+            "y": 0.2108,
+            "w": 0.0839,
+            "h": 0.006,
+            "at": 0.74
+          },
+          {
+            "x": 0.1109,
+            "y": 0.2281,
+            "w": 0.1155,
+            "h": 0.006,
+            "at": 0.84
+          },
+          {
+            "x": 0.1204,
+            "y": 0.2382,
+            "w": 0.1153,
+            "h": 0.006,
+            "at": 0.91
+          }
+        ]
+      },
+      "visualBrief": "Washington Times front page: Weston reels off last lap",
+      "claimIds": [
+        "c-wt"
+      ]
+    },
+    {
+      "id": "b12",
+      "type": "narration",
+      "narration": "In New York, he cut his way through twenty thousand people, his white head bared to the breeze. He climbed the steps of City Hall at ten past eight in the evening. Seventy-seven walking days. A feat, the paper said, without parallel in the annals of pedestrianism.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-yakima-1910-05-04-p2.jpg",
+        "aspect": 1.2948,
+        "from": {
+          "x": 0.165,
+          "y": 0.215,
+          "w": 0.16
+        },
+        "to": {
+          "x": 0.165,
+          "y": 0.25,
+          "w": 0.14
+        },
+        "highlights": [
+          {
+            "x": 0.1655,
+            "y": 0.2106,
+            "w": 0.1086,
+            "h": 0.006,
+            "at": 0.05
+          },
+          {
+            "x": 0.1616,
+            "y": 0.2165,
+            "w": 0.116,
+            "h": 0.006,
+            "at": 0.12
+          },
+          {
+            "x": 0.1619,
+            "y": 0.2217,
+            "w": 0.1158,
+            "h": 0.006,
+            "at": 0.2
+          },
+          {
+            "x": 0.1617,
+            "y": 0.2483,
+            "w": 0.1154,
+            "h": 0.006,
+            "at": 0.42
+          },
+          {
+            "x": 0.1619,
+            "y": 0.2534,
+            "w": 0.1154,
+            "h": 0.006,
+            "at": 0.5
+          },
+          {
+            "x": 0.1616,
+            "y": 0.2581,
+            "w": 0.1152,
+            "h": 0.006,
+            "at": 0.66
+          },
+          {
+            "x": 0.1616,
+            "y": 0.263,
+            "w": 0.1156,
+            "h": 0.006,
+            "at": 0.78
+          },
+          {
+            "x": 0.1307,
+            "y": 0.268,
+            "w": 0.0535,
+            "h": 0.006,
+            "at": 0.86
+          }
+        ]
+      },
+      "visualBrief": "Yakima Herald: 20,000 people; 77 walking days",
+      "claimIds": [
+        "c-ny"
+      ]
+    },
+    {
+      "id": "b13",
+      "type": "narration",
+      "narration": "By one o'clock that afternoon, the crowd had grown to nearly fifty thousand, and the police were powerless to clear the way. At City Hall, the mayor was waiting.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-yakima-1910-05-04-p2.jpg",
+        "aspect": 1.2948,
+        "from": {
+          "x": 0.163,
+          "y": 0.37,
+          "w": 0.15
+        },
+        "to": {
+          "x": 0.163,
+          "y": 0.28,
+          "w": 0.14
+        },
+        "highlights": [
+          {
+            "x": 0.1617,
+            "y": 0.3654,
+            "w": 0.1158,
+            "h": 0.006,
+            "at": 0.1
+          },
+          {
+            "x": 0.1616,
+            "y": 0.3705,
+            "w": 0.1156,
+            "h": 0.006,
+            "at": 0.2
+          },
+          {
+            "x": 0.1614,
+            "y": 0.3754,
+            "w": 0.1156,
+            "h": 0.006,
+            "at": 0.32
+          },
+          {
+            "x": 0.1652,
+            "y": 0.2727,
+            "w": 0.1084,
+            "h": 0.006,
+            "at": 0.75
+          },
+          {
+            "x": 0.1617,
+            "y": 0.2779,
+            "w": 0.115,
+            "h": 0.006,
+            "at": 0.85
+          }
+        ]
+      },
+      "visualBrief": "Yakima Herald: crowd of nearly 50,000; Mayor Gaynor",
+      "claimIds": [
+        "c-crowd",
+        "c-ny"
+      ]
+    },
+    {
+      "id": "b14",
+      "type": "narration",
+      "narration": "The year before, he had been five days late. This time, he finished well inside his schedule. He was seventy-one years old.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2014693040.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Weston in 1913, greeted by a crowd (later photo, representative)",
+      "claimIds": [
+        "c-wt",
+        "c-ny",
+        "c-last"
+      ]
+    },
+    {
+      "id": "n01",
+      "type": "narration",
+      "narration": "Editor's note. The papers never agreed on the numbers. The first walk was more than four thousand miles in one paper, forty-three hundred in another. The second was thirty-six hundred here, with a schedule of ninety walking days, though in January it had been a hundred. Even his age: a seventieth birthday on the first day, and four days later, he told a reporter he was seventy-one.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-washtimes-1910-05-02-p1.jpg",
+        "aspect": 1.2665,
+        "from": {
+          "x": 0.11,
+          "y": 0.33,
+          "w": 0.14
+        },
+        "to": {
+          "x": 0.11,
+          "y": 0.345,
+          "w": 0.13
+        },
+        "highlights": [
+          {
+            "x": 0.097,
+            "y": 0.323,
+            "w": 0.0692,
+            "h": 0.006,
+            "at": 0.3
+          },
+          {
+            "x": 0.1177,
+            "y": 0.3297,
+            "w": 0.1111,
+            "h": 0.006,
+            "at": 0.4
+          },
+          {
+            "x": 0.1175,
+            "y": 0.3553,
+            "w": 0.1105,
+            "h": 0.006,
+            "at": 0.62
+          },
+          {
+            "x": 0.0648,
+            "y": 0.3614,
+            "w": 0.0162,
+            "h": 0.006,
+            "at": 0.7
+          }
+        ]
+      },
+      "visualBrief": "Washington Times: 'Distance 3,600 miles', 'Schedule time ninety walking days'",
+      "claimIds": [
+        "c-dist",
+        "c-sched",
+        "c-start",
+        "c-71"
+      ]
+    },
+    {
+      "id": "n02",
+      "type": "narration",
+      "narration": "And the one paper that printed an exact distance for the walk back? On the surviving scan, the figure is a smudge. What every paper agreed on is simpler. In 1909, he was late. In 1910, he was early.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-yakima-1910-05-04-p2.jpg",
+        "aspect": 1.2948,
+        "from": {
+          "x": 0.165,
+          "y": 0.258,
+          "w": 0.12
+        },
+        "to": {
+          "x": 0.165,
+          "y": 0.258,
+          "w": 0.1
+        },
+        "highlights": [
+          {
+            "x": 0.1616,
+            "y": 0.2581,
+            "w": 0.1152,
+            "h": 0.006,
+            "at": 0.25
+          }
+        ]
+      },
+      "visualBrief": "Yakima Herald: the illegible distance figure",
+      "claimIds": [
+        "c-dist",
+        "c-late",
+        "c-wt",
+        "c-ny"
+      ]
+    },
+    {
+      "id": "e99",
+      "type": "title",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2003678165.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "Bitiş",
+      "onScreenText": "LATE EDITION"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "short-01",
+      "title": "At 70 He Walked 4,000 Miles — and Was 5 Days Late",
+      "hook": "1909: 70 years old, walking to San Francisco",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "b01"
+        },
+        {
+          "sceneId": "b02"
+        },
+        {
+          "sceneId": "b08"
+        }
+      ]
+    },
+    {
+      "id": "short-02",
+      "title": "At 71 He Walked Back Across America",
+      "hook": "1910: 20,000 people waited for a 71-year-old",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "b09"
+        },
+        {
+          "sceneId": "b12"
+        }
+      ]
+    },
+    {
+      "id": "short-03",
+      "title": "1909: Walking Across Nevada at Night",
+      "hook": "Too hot to walk by day. So he walked at night.",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "b06"
+        },
+        {
+          "sceneId": "b07"
+        }
+      ]
+    }
+  ]
+}

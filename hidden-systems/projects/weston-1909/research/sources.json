@@ -1,0 +1,85 @@
+{
+  "sources": [
+    {
+      "id": "src-sl",
+      "url": "https://www.loc.gov/resource/sn83045396/1909-07-16/ed-1/?sp=10",
+      "title": "Salt Lake Tribune, July 16, 1909, page 10",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1909-07-16",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-pa",
+      "url": "https://www.loc.gov/resource/sn85035720/1909-03-15/ed-2/?sp=2",
+      "title": "Perth Amboy Evening News (N.J.), March 15, 1909, page 2",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1909-03-15",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-og",
+      "url": "https://www.loc.gov/resource/sn85058398/1909-03-15/ed-1/?sp=7",
+      "title": "Ogden Standard (Utah), March 15, 1909, page 7",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1909-03-15",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-alb",
+      "url": "https://www.loc.gov/resource/sn84020616/1909-03-19/ed-1/?sp=6",
+      "title": "Albuquerque Citizen (N.M.), March 19, 1909, page 6",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1909-03-19",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-ss",
+      "url": "https://www.loc.gov/resource/sn86076356/1909-06-29/ed-1/?sp=1",
+      "title": "Silver State News (Winnemucca, Nev.), June 29, 1909, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1909-06-29",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-eo",
+      "url": "https://www.loc.gov/resource/sn88086023/1910-01-31/ed-1/?sp=6",
+      "title": "Daily East Oregonian (Pendleton, Or.), January 31, 1910, page 6",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1910-01-31",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-wt",
+      "url": "https://www.loc.gov/resource/sn84026749/1910-05-02/ed-1/?sp=1",
+      "title": "Washington Times (D.C.), May 2, 1910, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1910-05-02",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-yak",
+      "url": "https://www.loc.gov/resource/sn88085523/1910-05-04/ed-1/?sp=2",
+      "title": "Yakima Herald (Wash.), May 4, 1910, page 2",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1910-05-04",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-locp",
+      "url": "https://www.loc.gov/item/2003678165/",
+      "title": "Edward Payson Weston, 1839-1929 (photograph, 1909), Library of Congress Prints and Photographs",
+      "publisher": "Library of Congress",
+      "accessedAt": "2026-12-10",
+      "type": "other",
+      "publishedAt": "1909-01-01"
+    }
+  ]
+}
