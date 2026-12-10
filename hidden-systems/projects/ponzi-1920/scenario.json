@@ -1,0 +1,621 @@
+{
+  "id": "ponzi-1920",
+  "title": "\"No Flaw in His Scheme Yet Found\": The Newspapers and Charles Ponzi",
+  "brand": "LATE EDITION",
+  "language": "en",
+  "voice": {
+    "provider": "kokoro",
+    "kokoroVoice": "bm_george",
+    "speed": 1.0,
+    "humanize": {
+      "enabled": false,
+      "engine": "auto"
+    }
+  },
+  "sound": {
+    "music": "documentary",
+    "sfx": true,
+    "musicFile": "assets/music/mozart-40-i.mp3",
+    "musicLevelDb": -16,
+    "muteMusicScenes": [
+      "o02",
+      "b07"
+    ],
+    "voiceFx": "none"
+  },
+  "look": {
+    "grade": "sepia",
+    "transition": "cut",
+    "captions": "off"
+  },
+  "scenes": [
+    {
+      "id": "o01",
+      "type": "narration",
+      "narration": "July, 1920. A newspaper reports on a man in Boston who promises fifty per cent interest... in forty-five days. And the headline adds: no flaw in his scheme yet found.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-farmer-1920-07-30.jpg",
+        "aspect": 1.2068,
+        "from": {
+          "x": 0.5,
+          "y": 0.3,
+          "w": 0.7
+        },
+        "to": {
+          "x": 0.12,
+          "y": 0.225,
+          "w": 0.18
+        },
+        "highlights": [
+          {
+            "x": 0.1248,
+            "y": 0.2166,
+            "w": 0.1105,
+            "h": 0.0072,
+            "at": 0.45
+          },
+          {
+            "x": 0.1196,
+            "y": 0.226,
+            "w": 0.0997,
+            "h": 0.0072,
+            "at": 0.55
+          },
+          {
+            "x": 0.1247,
+            "y": 0.2353,
+            "w": 0.1114,
+            "h": 0.0072,
+            "at": 0.72
+          },
+          {
+            "x": 0.0967,
+            "y": 0.2447,
+            "w": 0.0542,
+            "h": 0.0072,
+            "at": 0.8
+          }
+        ]
+      },
+      "visualBrief": "No flaw headline",
+      "claimIds": [
+        "c-noflaw"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "id": "o02",
+      "type": "narration",
+      "narration": "His name was Charles Ponzi. Two weeks later, he was under arrest.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2014711137.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Ponzi portrait",
+      "claimIds": [
+        "c-portrait",
+        "c-arrest"
+      ],
+      "sfx": "hit"
+    },
+    {
+      "id": "t01",
+      "type": "title",
+      "sfx": "hit",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2014711137.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "Başlık",
+      "onScreenText": "\"NO FLAW YET FOUND\""
+    },
+    {
+      "id": "b01",
+      "type": "narration",
+      "narration": "That summer, Boston went wild over him. There were near riots outside his office, as frightened investors demanded their money back. And Ponzi was paying all the claims in full.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-farmer-1920-07-30.jpg",
+        "aspect": 1.2068,
+        "from": {
+          "x": 0.12,
+          "y": 0.26,
+          "w": 0.18
+        },
+        "to": {
+          "x": 0.12,
+          "y": 0.31,
+          "w": 0.17
+        },
+        "highlights": [
+          {
+            "x": 0.1206,
+            "y": 0.2822,
+            "w": 0.1204,
+            "h": 0.0072,
+            "at": 0.3
+          },
+          {
+            "x": 0.1207,
+            "y": 0.326,
+            "w": 0.1202,
+            "h": 0.0072,
+            "at": 0.62
+          },
+          {
+            "x": 0.1073,
+            "y": 0.3309,
+            "w": 0.0918,
+            "h": 0.0072,
+            "at": 0.72
+          }
+        ]
+      },
+      "visualBrief": "Near riot and paying claims lines",
+      "claimIds": [
+        "c-riots"
+      ]
+    },
+    {
+      "id": "b02",
+      "type": "narration",
+      "narration": "How? Ponzi said his profits came from buying and selling international postal reply coupons.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-keowee-1920-08-11.jpg",
+        "aspect": 1.4278,
+        "from": {
+          "x": 0.5,
+          "y": 0.4,
+          "w": 0.7
+        },
+        "to": {
+          "x": 0.262,
+          "y": 0.62,
+          "w": 0.2
+        },
+        "highlights": []
+      },
+      "visualBrief": "Keowee Courier Ponzi article",
+      "claimIds": [
+        "c-coupons"
+      ]
+    },
+    {
+      "id": "b03",
+      "type": "narration",
+      "narration": "On August the fifth, with federal auditors going through his books, he announced a brand new company. He could get, he said, a four hundred thousand dollar return... on ten thousand.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-keowee-1920-08-11.jpg",
+        "aspect": 1.4278,
+        "from": {
+          "x": 0.262,
+          "y": 0.62,
+          "w": 0.2
+        },
+        "to": {
+          "x": 0.262,
+          "y": 0.605,
+          "w": 0.2
+        },
+        "highlights": [
+          {
+            "x": 0.2614,
+            "y": 0.5893,
+            "w": 0.1565,
+            "h": 0.0072,
+            "at": 0.35
+          },
+          {
+            "x": 0.2626,
+            "y": 0.5999,
+            "w": 0.1592,
+            "h": 0.0072,
+            "at": 0.55
+          },
+          {
+            "x": 0.2616,
+            "y": 0.6055,
+            "w": 0.0853,
+            "h": 0.0072,
+            "at": 0.62
+          },
+          {
+            "x": 0.2668,
+            "y": 0.6971,
+            "w": 0.15,
+            "h": 0.0072,
+            "at": 0.2
+          }
+        ]
+      },
+      "visualBrief": "New company headline",
+      "claimIds": [
+        "c-newcompany"
+      ]
+    },
+    {
+      "id": "b04",
+      "type": "narration",
+      "narration": "Three days later, a New York paper ran a long story about him. The headline: Ponzi, money wizard, proves man of one idea wins.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-sun-1920-08-08-p47.jpg",
+        "aspect": 1.4151,
+        "from": {
+          "x": 0.5,
+          "y": 0.5,
+          "w": 0.9
+        },
+        "to": {
+          "x": 0.54,
+          "y": 0.645,
+          "w": 0.8
+        },
+        "highlights": [
+          {
+            "x": 0.5422,
+            "y": 0.6419,
+            "w": 0.7565,
+            "h": 0.0072,
+            "at": 0.6
+          }
+        ]
+      },
+      "visualBrief": "Money Wizard headline",
+      "claimIds": [
+        "c-wizard"
+      ]
+    },
+    {
+      "id": "b05",
+      "type": "narration",
+      "narration": "But a few paragraphs down, federal officials said they could not believe Ponzi was sincere. There simply hadn't been enough trading in those coupons... to cover the smallest fraction of the money he was handling.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-sun-1920-08-08-p47.jpg",
+        "aspect": 1.4151,
+        "from": {
+          "x": 0.4,
+          "y": 0.66,
+          "w": 0.3
+        },
+        "to": {
+          "x": 0.236,
+          "y": 0.717,
+          "w": 0.18
+        },
+        "highlights": [
+          {
+            "x": 0.2353,
+            "y": 0.7014,
+            "w": 0.1451,
+            "h": 0.0072,
+            "at": 0.2
+          },
+          {
+            "x": 0.2354,
+            "y": 0.7064,
+            "w": 0.1449,
+            "h": 0.0072,
+            "at": 0.28
+          },
+          {
+            "x": 0.2354,
+            "y": 0.7221,
+            "w": 0.1445,
+            "h": 0.0072,
+            "at": 0.52
+          },
+          {
+            "x": 0.2354,
+            "y": 0.7278,
+            "w": 0.1449,
+            "h": 0.0072,
+            "at": 0.6
+          },
+          {
+            "x": 0.2354,
+            "y": 0.7326,
+            "w": 0.1453,
+            "h": 0.0072,
+            "at": 0.68
+          },
+          {
+            "x": 0.2352,
+            "y": 0.7382,
+            "w": 0.1449,
+            "h": 0.0072,
+            "at": 0.76
+          }
+        ]
+      },
+      "visualBrief": "Officials paragraph",
+      "claimIds": [
+        "c-officials"
+      ]
+    },
+    {
+      "id": "b06",
+      "type": "narration",
+      "narration": "When the reporter raised it, Ponzi smiled. There you touch upon my secret. And it shall remain my secret. Today, he added, I am worth at least ten million dollars.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-sun-1920-08-08-p47.jpg",
+        "aspect": 1.4151,
+        "from": {
+          "x": 0.236,
+          "y": 0.74,
+          "w": 0.18
+        },
+        "to": {
+          "x": 0.24,
+          "y": 0.766,
+          "w": 0.17
+        },
+        "highlights": [
+          {
+            "x": 0.2388,
+            "y": 0.7588,
+            "w": 0.1381,
+            "h": 0.0072,
+            "at": 0.3
+          },
+          {
+            "x": 0.2458,
+            "y": 0.7691,
+            "w": 0.1237,
+            "h": 0.0072,
+            "at": 0.5
+          },
+          {
+            "x": 0.2428,
+            "y": 0.7743,
+            "w": 0.1297,
+            "h": 0.0072,
+            "at": 0.7
+          }
+        ]
+      },
+      "visualBrief": "My secret quote",
+      "claimIds": [
+        "c-secret"
+      ],
+      "sfx": "hit"
+    },
+    {
+      "id": "b07",
+      "type": "narration",
+      "narration": "Four days later. Ponzi is arrested, on a fraud charge. He gave himself up... asking the authorities to detain him, when he could not pay his notes.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-ledger-1920-08-12.jpg",
+        "aspect": 1.271,
+        "from": {
+          "x": 0.5,
+          "y": 0.3,
+          "w": 0.7
+        },
+        "to": {
+          "x": 0.293,
+          "y": 0.145,
+          "w": 0.18
+        },
+        "highlights": [
+          {
+            "x": 0.2897,
+            "y": 0.1015,
+            "w": 0.1086,
+            "h": 0.0072,
+            "at": 0.3
+          },
+          {
+            "x": 0.294,
+            "y": 0.1223,
+            "w": 0.1071,
+            "h": 0.0072,
+            "at": 0.4
+          },
+          {
+            "x": 0.2972,
+            "y": 0.1435,
+            "w": 0.1043,
+            "h": 0.0072,
+            "at": 0.5
+          },
+          {
+            "x": 0.2929,
+            "y": 0.1708,
+            "w": 0.1136,
+            "h": 0.0072,
+            "at": 0.68
+          },
+          {
+            "x": 0.2929,
+            "y": 0.1886,
+            "w": 0.052,
+            "h": 0.0072,
+            "at": 0.78
+          }
+        ]
+      },
+      "visualBrief": "Ponzi Is Arrested headline",
+      "claimIds": [
+        "c-arrest"
+      ]
+    },
+    {
+      "id": "b08",
+      "type": "narration",
+      "narration": "About forty thousand investors. Liabilities, an examiner said, of seven million dollars.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-newberry-1920-08-17.jpg",
+        "aspect": 1.3464,
+        "from": {
+          "x": 0.5,
+          "y": 0.3,
+          "w": 0.7
+        },
+        "to": {
+          "x": 0.095,
+          "y": 0.08,
+          "w": 0.18
+        },
+        "highlights": [
+          {
+            "x": 0.0925,
+            "y": 0.0945,
+            "w": 0.1368,
+            "h": 0.0072,
+            "at": 0.35
+          },
+          {
+            "x": 0.0993,
+            "y": 0.1082,
+            "w": 0.0641,
+            "h": 0.0072,
+            "at": 0.6
+          }
+        ]
+      },
+      "visualBrief": "40,000 investors headline",
+      "claimIds": [
+        "c-investors"
+      ]
+    },
+    {
+      "id": "b09",
+      "type": "narration",
+      "narration": "And his wife told reporters her faith in him was unshaken. She had known, she said, before they were married... that he had served prison terms in Montreal and Atlanta.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-newberry-1920-08-17.jpg",
+        "aspect": 1.3464,
+        "from": {
+          "x": 0.095,
+          "y": 0.1,
+          "w": 0.18
+        },
+        "to": {
+          "x": 0.095,
+          "y": 0.2,
+          "w": 0.18
+        },
+        "highlights": [
+          {
+            "x": 0.0932,
+            "y": 0.1285,
+            "w": 0.135,
+            "h": 0.0072,
+            "at": 0.2
+          },
+          {
+            "x": 0.0933,
+            "y": 0.2047,
+            "w": 0.1356,
+            "h": 0.0072,
+            "at": 0.6
+          },
+          {
+            "x": 0.0725,
+            "y": 0.2121,
+            "w": 0.0912,
+            "h": 0.0072,
+            "at": 0.68
+          },
+          {
+            "x": 0.0977,
+            "y": 0.2194,
+            "w": 0.1272,
+            "h": 0.0072,
+            "at": 0.78
+          }
+        ]
+      },
+      "visualBrief": "Wife quote lines",
+      "claimIds": [
+        "c-wife"
+      ]
+    },
+    {
+      "id": "b10",
+      "type": "narration",
+      "narration": "Two weeks earlier, a newspaper had found no flaw in his scheme. But the flaw had been printed all along... in the money wizard's own interview. There were never enough coupons.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2014711137.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "Ponzi portrait pull back",
+      "claimIds": [
+        "c-noflaw",
+        "c-officials"
+      ]
+    },
+    {
+      "id": "e99",
+      "type": "title",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2014711137.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Bitiş",
+      "onScreenText": "LATE EDITION"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "short-01",
+      "title": "1920 Headline: \"No Flaw in His Scheme Yet Found\"",
+      "hook": "1920: \"No flaw in his scheme yet found\"",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "o01"
+        },
+        {
+          "sceneId": "o02"
+        },
+        {
+          "sceneId": "b07"
+        }
+      ]
+    },
+    {
+      "id": "short-02",
+      "title": "\"There You Touch Upon My Secret\" — Charles Ponzi, 1920",
+      "hook": "Ponzi, 4 days before his arrest",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "b05"
+        },
+        {
+          "sceneId": "b06"
+        }
+      ]
+    },
+    {
+      "id": "short-03",
+      "title": "Ponzi's Wife Knew He'd Been to Prison",
+      "hook": "1920: \"I knew before we were married\"",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "b08"
+        },
+        {
+          "sceneId": "b09"
+        }
+      ]
+    }
+  ]
+}

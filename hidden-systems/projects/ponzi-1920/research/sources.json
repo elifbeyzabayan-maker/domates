@@ -1,0 +1,58 @@
+{
+  "sources": [
+    {
+      "id": "src-f0730",
+      "url": "https://www.loc.gov/resource/sn82015536/1920-07-30/ed-1/?sp=7",
+      "title": "Republican Farmer (Danbury, Conn.), July 30, 1920, page 7",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1920-07-30",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-k0811",
+      "url": "https://www.loc.gov/resource/sn84026912/1920-08-11/ed-1/?sp=7",
+      "title": "Keowee Courier (Pickens, S.C.), August 11, 1920, page 7",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1920-08-11",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-s0808",
+      "url": "https://www.loc.gov/resource/sn83030273/1920-08-08/ed-1/?sp=47",
+      "title": "The Sun and the New York Herald, August 8, 1920, page 47",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1920-08-08",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-l0812",
+      "url": "https://www.loc.gov/resource/sn83045211/1920-08-12/ed-1/?sp=1",
+      "title": "Evening Public Ledger (Philadelphia), August 12, 1920, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1920-08-12",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-n0817",
+      "url": "https://www.loc.gov/resource/sn86063758/1920-08-17/ed-1/?sp=2",
+      "title": "Herald and News (Newberry, S.C.), August 17, 1920, page 2",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1920-08-17",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    },
+    {
+      "id": "src-portrait",
+      "url": "https://www.loc.gov/item/2014711137/",
+      "title": "Chas. Ponzi — Bain News Service photograph",
+      "publisher": "Library of Congress",
+      "publishedAt": "1915-01-01",
+      "accessedAt": "2026-12-10",
+      "type": "news"
+    }
+  ]
+}

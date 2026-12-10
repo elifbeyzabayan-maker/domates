@@ -1,0 +1,93 @@
+{
+  "claims": [
+    {
+      "id": "c-noflaw",
+      "text": "On July 30, 1920 the Republican Farmer reported from Boston that Charles Ponzi promised 50 per cent interest in 45 days, under the headline \"No Flaw in His Scheme Yet Found.\"",
+      "sourceIds": [
+        "src-f0730"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-riots",
+      "text": "The same report said there had been near riots around his School Street office as frightened noteholders demanded payment, and that Ponzi was paying all the claims in full.",
+      "sourceIds": [
+        "src-f0730"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-portrait",
+      "text": "The Library of Congress holds a Bain News Service portrait photograph of Charles Ponzi.",
+      "sourceIds": [
+        "src-portrait"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-newcompany",
+      "text": "On August 5, 1920 Ponzi announced he would start a new company, saying he could obtain a $400,000 return on $10,000, while a federal audit of his accounts was under way.",
+      "sourceIds": [
+        "src-k0811"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-coupons",
+      "text": "Ponzi insisted all his profits came from buying and selling international postal reply coupons.",
+      "sourceIds": [
+        "src-k0811",
+        "src-n0817"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-wizard",
+      "text": "On August 8, 1920 The Sun and New York Herald ran the headline \"Ponzi, Money Wizard, Proves Man of One Idea Wins.\"",
+      "sourceIds": [
+        "src-s0808"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-officials",
+      "text": "The same article said U.S. postal and treasury officials could not believe Ponzi was sincere, because there had not been enough trading in the coupons to cover the smallest fraction of the money he was handling.",
+      "sourceIds": [
+        "src-s0808"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-secret",
+      "text": "Asked about this, Ponzi replied: \"There you touch upon my secret,\" and \"it shall remain my secret,\" adding that he was worth at least $10,000,000.",
+      "sourceIds": [
+        "src-s0808"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-arrest",
+      "text": "On August 12, 1920 Ponzi surrendered to the U.S. marshal and was arrested, charged with using the mails to defraud; the Evening Public Ledger reported he asked authorities to detain him when he could not pay his notes.",
+      "sourceIds": [
+        "src-l0812"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-investors",
+      "text": "Reports said about 40,000 investors were involved and an examiner put his liabilities at $7,000,000.",
+      "sourceIds": [
+        "src-n0817"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-wife",
+      "text": "His wife said her faith in him was unshaken and that she had known before they married that he had served prison terms in Montreal and Atlanta.",
+      "sourceIds": [
+        "src-n0817"
+      ],
+      "status": "supported"
+    }
+  ]
+}
