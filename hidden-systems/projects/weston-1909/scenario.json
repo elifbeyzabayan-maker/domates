@@ -1733,7 +1733,7 @@
     {
       "id": "b12",
       "type": "narration",
-      "narration": "In New York, he cut his way through twenty thousand people, his white head bared to the breeze. He climbed the steps of City Hall at ten past eight in the evening. Seventy-seven walking days. A feat, the paper said, without parallel in the annals of pedestrianism.",
+      "narration": "In New York, he cut his way through twenty thousand people, his white head bared to the breeze. He climbed the steps of City Hall at ten past three in the afternoon. Seventy-seven walking days. A feat, the paper said, without parallel in the annals of pedestrianism.",
       "visual": {
         "kind": "document",
         "src": "assets/images/loc-yakima-1910-05-04-p2.jpg",
@@ -1951,7 +1951,7 @@
     {
       "id": "n02",
       "type": "narration",
-      "narration": "And the one paper that printed an exact distance for the walk back? On the surviving scan, the figure is a smudge. What every paper agreed on is simpler. In 1909, he was late. In 1910, he was early.",
+      "narration": "And the one paper that printed an exact distance for the walk back? Five thousand, four hundred and eighty-three miles. Nearly two thousand more than the Washington Times. One of them is a misprint. What every paper agreed on is simpler. In 1909, he was late. In 1910, he was early.",
       "visual": {
         "kind": "document",
         "src": "assets/images/loc-yakima-1910-05-04-p2.jpg",
@@ -1976,7 +1976,7 @@
           }
         ]
       },
-      "visualBrief": "Yakima Herald: the illegible distance figure",
+      "visualBrief": "Yakima Herald: "5,483 miles"",
       "claimIds": [
         "c-dist",
         "c-late",
