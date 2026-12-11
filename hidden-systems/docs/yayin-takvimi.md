@@ -17,7 +17,7 @@
 |---|---|---|---|
 | Cuma 11 Ara | **Deniz yılanı 1888** — *The Sea Serpent Was Made of Straw* (6:22) | Özgün | Kanalın yeni yüzü; en uzun ve en güçlü özgün video |
 | Çarş. 16 Ara | **Wright kardeşler** — *The Newspapers Said 3 Miles…* | Mini | 17 Aralık yıl dönümünden bir gün önce |
-| Cuma 18 Ara | **Weston 1909–1910** — *At 70, He Walked Across America…* (6:28, uzun sürüm) | Özgün | |
+| Cuma 18 Ara | **Weston 1909–1910** — *At 70, He Walked Across America…* (6:33, düzeltilmiş uzun sürüm) | Özgün | |
 | Salı 22 Ara | **Noel ateşkesi** — *"No Holiday Truce"* | Mini | Noel haftası |
 | Cmt 26 Ara | **Hayalet boşanması 1893** — *She Filed for Divorce Because of a Ghost* (2:27) | Özgün (mini dosya) | Tatil, hafif konu |
 | Salı 29 Ara | **1929 çöküşü** — *"There Will Be No Panic"* | Mini | Yıl sonu |
@@ -55,6 +55,6 @@ Short'ları (konu başına en fazla 1) kullanılır.
 ## Önemli
 - **Halley ve Lizzie Borden:** yalnızca **düzeltilmiş** sürümleri kullan.
 - **Titanic:** yeni (yol üzerinde örnekleyen) taramadan geçti, temiz. b01 sahnesi için OCR yok, kareler gözle kontrol edildi.
-- **Weston:** yalnızca 6:28'lik uzun sürümü kullan (eski 4 dakikalık dosya iptal).
+- **Weston:** yalnızca 11 Aralık'ta gönderilen 6:33'lük düzeltilmiş sürümü kullan.
 - **Ölçüm:** her Short'un 48. saatinde Studio → "İzlemeye devam edenler" oranını bana gönder. Özgün ve popüler konuları
   ayrı karşılaştıracağım; iki hafta sonra takvimi buna göre değiştiririm.
