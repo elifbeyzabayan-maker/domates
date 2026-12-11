@@ -17,13 +17,13 @@
 |---|---|---|---|
 | Cuma 11 Ara | **Deniz yılanı 1888** — *The Sea Serpent Was Made of Straw* (6:22) | Özgün | Kanalın yeni yüzü; en uzun ve en güçlü özgün video |
 | Çarş. 16 Ara | **Wright kardeşler** — *The Newspapers Said 3 Miles…* | Mini | 17 Aralık yıl dönümünden bir gün önce |
-| Cuma 18 Ara | **Weston 1909–1910** — *At 70, He Walked Across America…* (4:10) | Özgün | |
+| Cuma 18 Ara | **Weston 1909–1910** — *At 70, He Walked Across America…* (6:28, uzun sürüm) | Özgün | |
 | Salı 22 Ara | **Noel ateşkesi** — *"No Holiday Truce"* | Mini | Noel haftası |
 | Cmt 26 Ara | **Hayalet boşanması 1893** — *She Filed for Divorce Because of a Ghost* (2:27) | Özgün (mini dosya) | Tatil, hafif konu |
 | Salı 29 Ara | **1929 çöküşü** — *"There Will Be No Panic"* | Mini | Yıl sonu |
 | Cmt 2 Oca | **Halley 1910** (düzeltilmiş sürüm) | Mini | |
 | Çarş. 6 Oca | **Ponzi** | Mini | |
-| Cuma 8 Oca | *(yeni özgün video — üretiyorum)* | Özgün | |
+| Cuma 8 Oca | **Hipnotik uykuda gömülenler 1896–1902** — *Buried Alive in a "Hypnotic Sleep"…* (4:25) | Özgün | |
 | Çarş. 13 Oca | **Pekmez seli** — *30, 9, 11, 13* | Mini | 15 Ocak yıl dönümü haftası |
 | Cmt 16 Oca | **İçki Yasağı** — *The Day America Held a Funeral for Alcohol* | Mini | 16 Ocak, yasağın başladığı gün |
 | 20 Oca sonrası | Houdini, Lizzie Borden (düzeltilmiş), Hava gemisi, Titanic | Mini | Her hafta 1 mini + 1 özgün |
@@ -54,6 +54,6 @@ Short'ları (konu başına en fazla 1) kullanılır.
 ## Önemli
 - **Halley ve Lizzie Borden:** yalnızca **düzeltilmiş** sürümleri kullan.
 - **Titanic:** yeni (yol üzerinde örnekleyen) taramadan geçti, temiz. b01 sahnesi için OCR yok, kareler gözle kontrol edildi.
-- **Weston:** 4 dakikalık sürüm hazır. 7–8 dakikalık genişletilmiş sürüm senin onayını bekliyor; onaylarsan 18 Aralık'a yetişir.
+- **Weston:** yalnızca 6:28'lik uzun sürümü kullan (eski 4 dakikalık dosya iptal).
 - **Ölçüm:** her Short'un 48. saatinde Studio → "İzlemeye devam edenler" oranını bana gönder. Özgün ve popüler konuları
   ayrı karşılaştıracağım; iki hafta sonra takvimi buna göre değiştiririm.
