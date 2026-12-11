@@ -341,6 +341,135 @@
       ]
     },
     {
+      "id": "b03a",
+      "type": "narration",
+      "narration": "A paper in Idaho described how he walked. His stride is almost a shuffle. Two or three ordinary steps, then a little trot. A trick, the paper said, to relieve the strain on the leg muscles. And it gets him over the ground amazingly fast.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-emmett-1909-03-25-p5.jpg",
+        "aspect": 1.4286,
+        "from": {
+          "x": 0.706,
+          "y": 0.755,
+          "w": 0.15
+        },
+        "to": {
+          "x": 0.706,
+          "y": 0.77,
+          "w": 0.14
+        },
+        "highlights": [
+          {
+            "x": 0.7102,
+            "y": 0.7501,
+            "w": 0.1275,
+            "h": 0.0055,
+            "at": 0.08
+          },
+          {
+            "x": 0.7051,
+            "y": 0.756,
+            "w": 0.1317,
+            "h": 0.0055,
+            "at": 0.22
+          },
+          {
+            "x": 0.7066,
+            "y": 0.762,
+            "w": 0.135,
+            "h": 0.0055,
+            "at": 0.36
+          },
+          {
+            "x": 0.7064,
+            "y": 0.7674,
+            "w": 0.135,
+            "h": 0.0055,
+            "at": 0.5
+          },
+          {
+            "x": 0.7061,
+            "y": 0.773,
+            "w": 0.135,
+            "h": 0.0055,
+            "at": 0.64
+          },
+          {
+            "x": 0.7061,
+            "y": 0.7791,
+            "w": 0.135,
+            "h": 0.0055,
+            "at": 0.78
+          },
+          {
+            "x": 0.7059,
+            "y": 0.7848,
+            "w": 0.1355,
+            "h": 0.0055,
+            "at": 0.92
+          }
+        ]
+      },
+      "visualBrief": "Emmett Index: his stride",
+      "claimIds": [
+        "c-stride"
+      ]
+    },
+    {
+      "id": "b03b",
+      "type": "narration",
+      "narration": "He also had advice for young men. Don't smoke cigarettes. Eat prunes daily. Take a cold sponge bath each morning. Walk to and from work.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-emmett-1909-03-25-p5.jpg",
+        "aspect": 1.4286,
+        "from": {
+          "x": 0.705,
+          "y": 0.835,
+          "w": 0.15
+        },
+        "to": {
+          "x": 0.705,
+          "y": 0.845,
+          "w": 0.14
+        },
+        "highlights": [
+          {
+            "x": 0.7172,
+            "y": 0.8302,
+            "w": 0.1107,
+            "h": 0.0055,
+            "at": 0.1
+          },
+          {
+            "x": 0.7047,
+            "y": 0.8363,
+            "w": 0.1353,
+            "h": 0.0055,
+            "at": 0.35
+          },
+          {
+            "x": 0.7047,
+            "y": 0.842,
+            "w": 0.1348,
+            "h": 0.0055,
+            "at": 0.6
+          },
+          {
+            "x": 0.7042,
+            "y": 0.8472,
+            "w": 0.1344,
+            "h": 0.0055,
+            "at": 0.85
+          }
+        ]
+      },
+      "visualBrief": "Emmett Index: advice to young men",
+      "claimIds": [
+        "c-advice"
+      ]
+    },
+    {
       "id": "b04",
       "type": "narration",
       "narration": "Four days in, a paper in New Mexico printed sketches of him on the road. And a quote. I'm seventy-one, but feel as young as I ever did. I want this walk to be the crowning achievement of my life.",
@@ -490,6 +619,259 @@
       ]
     },
     {
+      "id": "b05a",
+      "type": "narration",
+      "narration": "April the twenty-ninth. He left St. Louis at five in the morning, heading west, with a plan to call on the governor of Missouri along the way.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-topeka-1909-04-29-p1.jpg",
+        "aspect": 1.1969,
+        "from": {
+          "x": 0.775,
+          "y": 0.92,
+          "w": 0.15
+        },
+        "to": {
+          "x": 0.775,
+          "y": 0.935,
+          "w": 0.14
+        },
+        "highlights": [
+          {
+            "x": 0.7725,
+            "y": 0.9242,
+            "w": 0.0851,
+            "h": 0.0055,
+            "at": 0.05
+          },
+          {
+            "x": 0.7762,
+            "y": 0.9295,
+            "w": 0.1176,
+            "h": 0.0055,
+            "at": 0.2
+          },
+          {
+            "x": 0.7802,
+            "y": 0.9337,
+            "w": 0.1092,
+            "h": 0.0055,
+            "at": 0.34
+          },
+          {
+            "x": 0.7727,
+            "y": 0.9383,
+            "w": 0.125,
+            "h": 0.0055,
+            "at": 0.48
+          },
+          {
+            "x": 0.7727,
+            "y": 0.9425,
+            "w": 0.1247,
+            "h": 0.0055,
+            "at": 0.63
+          },
+          {
+            "x": 0.7727,
+            "y": 0.9469,
+            "w": 0.125,
+            "h": 0.0055,
+            "at": 0.78
+          },
+          {
+            "x": 0.7729,
+            "y": 0.9516,
+            "w": 0.125,
+            "h": 0.0055,
+            "at": 0.92
+          }
+        ]
+      },
+      "visualBrief": "Topeka State Journal: Weston crossing Missouri",
+      "claimIds": [
+        "c-stlouis"
+      ]
+    },
+    {
+      "id": "b05b",
+      "type": "narration",
+      "narration": "May the twenty-seventh, Denver. Sixty-three days out from New York, and two thousand four hundred and seventy-nine miles behind him. All the way down Colfax Avenue, crowds lined the curb, and scores of people walked along with him.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-laramie-1909-05-27-p1.jpg",
+        "aspect": 1.415,
+        "from": {
+          "x": 0.573,
+          "y": 0.73,
+          "w": 0.16
+        },
+        "to": {
+          "x": 0.573,
+          "y": 0.85,
+          "w": 0.15
+        },
+        "highlights": [
+          {
+            "x": 0.5713,
+            "y": 0.6733,
+            "w": 0.1479,
+            "h": 0.0055,
+            "at": 0.05
+          },
+          {
+            "x": 0.5733,
+            "y": 0.6826,
+            "w": 0.1222,
+            "h": 0.0055,
+            "at": 0.15
+          },
+          {
+            "x": 0.5726,
+            "y": 0.781,
+            "w": 0.1498,
+            "h": 0.0055,
+            "at": 0.25
+          },
+          {
+            "x": 0.5712,
+            "y": 0.7889,
+            "w": 0.147,
+            "h": 0.0055,
+            "at": 0.35
+          },
+          {
+            "x": 0.571,
+            "y": 0.8093,
+            "w": 0.1473,
+            "h": 0.0055,
+            "at": 0.45
+          },
+          {
+            "x": 0.5773,
+            "y": 0.8452,
+            "w": 0.1404,
+            "h": 0.0055,
+            "at": 0.55
+          },
+          {
+            "x": 0.5736,
+            "y": 0.8524,
+            "w": 0.1477,
+            "h": 0.0055,
+            "at": 0.65
+          },
+          {
+            "x": 0.5737,
+            "y": 0.865,
+            "w": 0.1473,
+            "h": 0.0055,
+            "at": 0.75
+          },
+          {
+            "x": 0.5703,
+            "y": 0.8719,
+            "w": 0.1458,
+            "h": 0.0055,
+            "at": 0.85
+          },
+          {
+            "x": 0.5704,
+            "y": 0.8781,
+            "w": 0.1461,
+            "h": 0.0055,
+            "at": 0.95
+          }
+        ]
+      },
+      "visualBrief": "Laramie Republican: Denver, 2,479 miles, crowds",
+      "claimIds": [
+        "c-denver"
+      ]
+    },
+    {
+      "id": "b05c",
+      "type": "narration",
+      "narration": "June, Utah. Weston the walker is coming. By Ogden, he would have covered thirty-four hundred of his forty-three hundred miles. He expected to be in San Francisco by July the eighth.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-ogden-1909-06-17-p1.jpg",
+        "aspect": 1.4059,
+        "from": {
+          "x": 0.35,
+          "y": 0.8,
+          "w": 0.14
+        },
+        "to": {
+          "x": 0.35,
+          "y": 0.905,
+          "w": 0.13
+        },
+        "highlights": [
+          {
+            "x": 0.3507,
+            "y": 0.7564,
+            "w": 0.1331,
+            "h": 0.0055,
+            "at": 0.05
+          },
+          {
+            "x": 0.3485,
+            "y": 0.7831,
+            "w": 0.108,
+            "h": 0.0055,
+            "at": 0.18
+          },
+          {
+            "x": 0.3483,
+            "y": 0.8042,
+            "w": 0.0691,
+            "h": 0.0055,
+            "at": 0.31
+          },
+          {
+            "x": 0.3513,
+            "y": 0.9065,
+            "w": 0.1214,
+            "h": 0.0055,
+            "at": 0.44
+          },
+          {
+            "x": 0.3478,
+            "y": 0.9115,
+            "w": 0.1287,
+            "h": 0.0055,
+            "at": 0.56
+          },
+          {
+            "x": 0.3477,
+            "y": 0.9165,
+            "w": 0.1282,
+            "h": 0.0055,
+            "at": 0.69
+          },
+          {
+            "x": 0.3516,
+            "y": 0.9213,
+            "w": 0.137,
+            "h": 0.0055,
+            "at": 0.82
+          },
+          {
+            "x": 0.3432,
+            "y": 0.9262,
+            "w": 0.1198,
+            "h": 0.0055,
+            "at": 0.95
+          }
+        ]
+      },
+      "visualBrief": "Ogden Standard: 3,400 of 4,300 miles",
+      "claimIds": [
+        "c-ogden"
+      ]
+    },
+    {
       "id": "b06",
       "type": "narration",
       "narration": "By June, he was in the Nevada desert. And on June the twenty-ninth, a front page in Winnemucca: Weston fails to arrive on time. Bothered by the excessive heat, he was now walking nights, and resting days.",
@@ -555,6 +937,184 @@
       "visualBrief": "Silver State News: Weston fails to arrive on time; walking nights",
       "claimIds": [
         "c-heat"
+      ]
+    },
+    {
+      "id": "b06a",
+      "type": "narration",
+      "narration": "Four days later, the same paper was blunt. Weston late, and still losing. Nearly three days behind his schedule. The veteran traveler, who has never known defeat, has finally been conquered by the elements. To arrive on time, he would have to walk thirteen hours a day, and climb the Sierra Nevada.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-silverstate-1909-07-03-p1.jpg",
+        "aspect": 1.4552,
+        "from": {
+          "x": 0.882,
+          "y": 0.17,
+          "w": 0.17
+        },
+        "to": {
+          "x": 0.882,
+          "y": 0.27,
+          "w": 0.16
+        },
+        "highlights": [
+          {
+            "x": 0.8811,
+            "y": 0.125,
+            "w": 0.1484,
+            "h": 0.0055,
+            "at": 0.05
+          },
+          {
+            "x": 0.9082,
+            "y": 0.1375,
+            "w": 0.1584,
+            "h": 0.0055,
+            "at": 0.14
+          },
+          {
+            "x": 0.8805,
+            "y": 0.1861,
+            "w": 0.1484,
+            "h": 0.0055,
+            "at": 0.23
+          },
+          {
+            "x": 0.8804,
+            "y": 0.1928,
+            "w": 0.1482,
+            "h": 0.0055,
+            "at": 0.32
+          },
+          {
+            "x": 0.8806,
+            "y": 0.1993,
+            "w": 0.1486,
+            "h": 0.0055,
+            "at": 0.41
+          },
+          {
+            "x": 0.8805,
+            "y": 0.2058,
+            "w": 0.1484,
+            "h": 0.0055,
+            "at": 0.5
+          },
+          {
+            "x": 0.8806,
+            "y": 0.2122,
+            "w": 0.1486,
+            "h": 0.0055,
+            "at": 0.59
+          },
+          {
+            "x": 0.8808,
+            "y": 0.2836,
+            "w": 0.149,
+            "h": 0.0055,
+            "at": 0.68
+          },
+          {
+            "x": 0.8765,
+            "y": 0.2901,
+            "w": 0.1403,
+            "h": 0.0055,
+            "at": 0.77
+          },
+          {
+            "x": 0.8809,
+            "y": 0.316,
+            "w": 0.1492,
+            "h": 0.0055,
+            "at": 0.86
+          },
+          {
+            "x": 0.8807,
+            "y": 0.3228,
+            "w": 0.1488,
+            "h": 0.0055,
+            "at": 0.95
+          }
+        ]
+      },
+      "visualBrief": "Silver State News: \"Weston late and still losing\"",
+      "claimIds": [
+        "c-losing"
+      ]
+    },
+    {
+      "id": "b06b",
+      "type": "narration",
+      "narration": "On July the tenth, in the California hills, he was slightly overcome by heat and fatigue. He rested until five minutes past midnight. Then he planned to walk seventy-eight miles in a day.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-tonopah-1909-07-11-p1.jpg",
+        "aspect": 1.4787,
+        "from": {
+          "x": 0.876,
+          "y": 0.36,
+          "w": 0.15
+        },
+        "to": {
+          "x": 0.876,
+          "y": 0.42,
+          "w": 0.14
+        },
+        "highlights": [
+          {
+            "x": 0.8703,
+            "y": 0.3225,
+            "w": 0.1353,
+            "h": 0.0055,
+            "at": 0.05
+          },
+          {
+            "x": 0.8993,
+            "y": 0.3402,
+            "w": 0.0962,
+            "h": 0.0055,
+            "at": 0.2
+          },
+          {
+            "x": 0.8752,
+            "y": 0.3798,
+            "w": 0.1431,
+            "h": 0.0055,
+            "at": 0.34
+          },
+          {
+            "x": 0.8749,
+            "y": 0.3864,
+            "w": 0.1436,
+            "h": 0.0055,
+            "at": 0.48
+          },
+          {
+            "x": 0.8749,
+            "y": 0.4119,
+            "w": 0.1436,
+            "h": 0.0055,
+            "at": 0.63
+          },
+          {
+            "x": 0.8746,
+            "y": 0.4374,
+            "w": 0.1438,
+            "h": 0.0055,
+            "at": 0.78
+          },
+          {
+            "x": 0.8745,
+            "y": 0.4437,
+            "w": 0.1436,
+            "h": 0.0055,
+            "at": 0.92
+          }
+        ]
+      },
+      "visualBrief": "Tonopah Daily Bonanza: Weston overcome by the heat",
+      "claimIds": [
+        "c-heat2"
       ]
     },
     {
@@ -850,6 +1410,245 @@
       ]
     },
     {
+      "id": "b10a",
+      "type": "narration",
+      "narration": "Late February, Albuquerque again. This time, three thousand people welcomed him. He walked sixty miles that day. The week before, he had averaged sixty miles a day. He was four days ahead of his schedule.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-azrepublican-1910-03-01-p1.jpg",
+        "aspect": 1.2622,
+        "from": {
+          "x": 0.266,
+          "y": 0.83,
+          "w": 0.13
+        },
+        "to": {
+          "x": 0.266,
+          "y": 0.86,
+          "w": 0.12
+        },
+        "highlights": [
+          {
+            "x": 0.2663,
+            "y": 0.8095,
+            "w": 0.0762,
+            "h": 0.0055,
+            "at": 0.05
+          },
+          {
+            "x": 0.2691,
+            "y": 0.8351,
+            "w": 0.1117,
+            "h": 0.0055,
+            "at": 0.2
+          },
+          {
+            "x": 0.2749,
+            "y": 0.8401,
+            "w": 0.1009,
+            "h": 0.0055,
+            "at": 0.35
+          },
+          {
+            "x": 0.2768,
+            "y": 0.8701,
+            "w": 0.0972,
+            "h": 0.0055,
+            "at": 0.5
+          },
+          {
+            "x": 0.2731,
+            "y": 0.8751,
+            "w": 0.1048,
+            "h": 0.0055,
+            "at": 0.65
+          },
+          {
+            "x": 0.2662,
+            "y": 0.8804,
+            "w": 0.1181,
+            "h": 0.0055,
+            "at": 0.8
+          },
+          {
+            "x": 0.2414,
+            "y": 0.885,
+            "w": 0.0684,
+            "h": 0.0055,
+            "at": 0.95
+          }
+        ]
+      },
+      "visualBrief": "Arizona Republican: 3,000 welcome Weston; 60 miles a day",
+      "claimIds": [
+        "c-abq10"
+      ]
+    },
+    {
+      "id": "b10b",
+      "type": "narration",
+      "narration": "In March, Dodge City, Kansas. The human walking machine, the paper called him. The next day was his birthday, and he had decided to walk a mile for each year of his life. He did it, and was back on the road after a few hours' sleep.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-dodgecity-1910-03-17-p1.jpg",
+        "aspect": 1.5837,
+        "from": {
+          "x": 0.135,
+          "y": 0.2,
+          "w": 0.15
+        },
+        "to": {
+          "x": 0.135,
+          "y": 0.34,
+          "w": 0.14
+        },
+        "highlights": [
+          {
+            "x": 0.1319,
+            "y": 0.12,
+            "w": 0.1386,
+            "h": 0.0055,
+            "at": 0.05
+          },
+          {
+            "x": 0.1365,
+            "y": 0.2383,
+            "w": 0.1289,
+            "h": 0.0055,
+            "at": 0.16
+          },
+          {
+            "x": 0.1437,
+            "y": 0.3234,
+            "w": 0.1073,
+            "h": 0.0055,
+            "at": 0.27
+          },
+          {
+            "x": 0.1319,
+            "y": 0.3308,
+            "w": 0.1404,
+            "h": 0.0055,
+            "at": 0.39
+          },
+          {
+            "x": 0.1311,
+            "y": 0.3382,
+            "w": 0.1397,
+            "h": 0.0055,
+            "at": 0.5
+          },
+          {
+            "x": 0.1291,
+            "y": 0.3456,
+            "w": 0.146,
+            "h": 0.0055,
+            "at": 0.61
+          },
+          {
+            "x": 0.132,
+            "y": 0.353,
+            "w": 0.1402,
+            "h": 0.0055,
+            "at": 0.72
+          },
+          {
+            "x": 0.132,
+            "y": 0.3751,
+            "w": 0.1406,
+            "h": 0.0055,
+            "at": 0.84
+          },
+          {
+            "x": 0.0916,
+            "y": 0.3828,
+            "w": 0.0599,
+            "h": 0.0055,
+            "at": 0.95
+          }
+        ]
+      },
+      "visualBrief": "Globe-Republican: \"a mile for each year of his life\"",
+      "claimIds": [
+        "c-dodge"
+      ]
+    },
+    {
+      "id": "b10c",
+      "type": "narration",
+      "narration": "March the twenty-fourth, Missouri. He had spent the night at a farmhouse, and was walking again at a quarter past six. Ten days ahead of his schedule, and apparently in fine condition.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-topeka-1910-03-24-p1.jpg",
+        "aspect": 1.1454,
+        "from": {
+          "x": 0.375,
+          "y": 0.91,
+          "w": 0.14
+        },
+        "to": {
+          "x": 0.375,
+          "y": 0.94,
+          "w": 0.13
+        },
+        "highlights": [
+          {
+            "x": 0.3733,
+            "y": 0.8883,
+            "w": 0.113,
+            "h": 0.0055,
+            "at": 0.05
+          },
+          {
+            "x": 0.3752,
+            "y": 0.9072,
+            "w": 0.1262,
+            "h": 0.0055,
+            "at": 0.2
+          },
+          {
+            "x": 0.375,
+            "y": 0.9133,
+            "w": 0.0719,
+            "h": 0.0055,
+            "at": 0.35
+          },
+          {
+            "x": 0.3752,
+            "y": 0.9489,
+            "w": 0.1258,
+            "h": 0.0055,
+            "at": 0.5
+          },
+          {
+            "x": 0.3374,
+            "y": 0.9536,
+            "w": 0.0503,
+            "h": 0.0055,
+            "at": 0.65
+          },
+          {
+            "x": 0.3781,
+            "y": 0.9579,
+            "w": 0.12,
+            "h": 0.0055,
+            "at": 0.8
+          },
+          {
+            "x": 0.3659,
+            "y": 0.9626,
+            "w": 0.1073,
+            "h": 0.0055,
+            "at": 0.95
+          }
+        ]
+      },
+      "visualBrief": "Topeka State Journal: ten days ahead",
+      "claimIds": [
+        "c-ahead"
+      ]
+    },
+    {
       "id": "b11",
       "type": "narration",
       "narration": "May the second, 1910. The front page of the Washington Times. With firm steps, Weston reels off last lap of walk. Thousands cheer as aged pedestrian completes thirty-six-hundred-mile tramp. Record may stand for years to come.",
@@ -1094,7 +1893,7 @@
     {
       "id": "n01",
       "type": "narration",
-      "narration": "Editor's note. The papers never agreed on the numbers. The first walk was more than four thousand miles in one paper, forty-three hundred in another. The second was thirty-six hundred here, with a schedule of ninety walking days, though in January it had been a hundred. Even his age: a seventieth birthday on the first day, and four days later, he told a reporter he was seventy-one.",
+      "narration": "Editor's note. The papers never agreed on the numbers. The first walk was more than four thousand miles in one paper, forty-three hundred in another. The second was thirty-six hundred here, with a schedule of ninety walking days, though in January it had been a hundred. Even his age. A seventieth birthday on the first day. Four days later, he told a reporter he was seventy-one. And a year after that, a Kansas paper made him seventy-two.",
       "visual": {
         "kind": "document",
         "src": "assets/images/loc-washtimes-1910-05-02-p1.jpg",
@@ -1145,7 +1944,8 @@
         "c-dist",
         "c-sched",
         "c-start",
-        "c-71"
+        "c-71",
+        "c-dodge"
       ]
     },
     {
@@ -1233,15 +2033,15 @@
     },
     {
       "id": "short-03",
-      "title": "1909: Walking Across Nevada at Night",
-      "hook": "Too hot to walk by day. So he walked at night.",
+      "title": "1909: \"Finally Conquered by the Elements\"",
+      "hook": "1909: a 70-year-old, losing to the desert",
       "layout": "center-crop",
       "segments": [
         {
-          "sceneId": "b06"
+          "sceneId": "b06a"
         },
         {
-          "sceneId": "b07"
+          "sceneId": "b06b"
         }
       ]
     }

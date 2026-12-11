@@ -124,6 +124,86 @@
         "src-wt"
       ],
       "status": "supported"
+    },
+    {
+      "id": "c-stride",
+      "text": "Emmett Index, Mar 25, 1909: Weston's stride is almost a shuffle — two or three steps of ordinary length then a dog trot, a trick to relieve the strain on the leg muscles; it gets him over the ground amazingly fast.",
+      "sourceIds": [
+        "src-em"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-advice",
+      "text": "Same article: Weston's advice to young men: don't smoke cigarettes; eat prunes daily; take a cold sponge bath each morning; walk to and from work.",
+      "sourceIds": [
+        "src-em"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-stlouis",
+      "text": "Topeka State Journal, Apr 29, 1909: Weston left St. Louis at 5 a.m. for the west; route to Kansas City through Jefferson City, where he planned to call on Governor Hadley.",
+      "sourceIds": [
+        "src-tp9"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-denver",
+      "text": "Laramie Republican, May 27, 1909: at Denver, sixty-three days out from New York, having covered 2,479 miles; down Colfax avenue he was accompanied by scores of pedestrians and cheered by crowds that lined the curbing.",
+      "sourceIds": [
+        "src-lar"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-ogden",
+      "text": "Ogden Standard, June 17, 1909: 'Weston the Walker is Coming'; at Ogden he would have covered 3,400 of his 4,300-mile walk; expected in San Francisco by July 8.",
+      "sourceIds": [
+        "src-og"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-losing",
+      "text": "Silver State News, July 3, 1909: 'Weston Late and Still Losing' — nearly three days behind schedule; 'the veteran traveler, who has never known defeat, has finally been conquered by the elements'; would need 13 hours a day; ahead lay the ascent of the Sierra Nevadas.",
+      "sourceIds": [
+        "src-ss3"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-heat2",
+      "text": "Tonopah Daily Bonanza, July 11, 1909 (AP, Sacramento, July 10): Weston was slightly overcome by heat and fatigue at Clipper Gap; reached Roseville at midnight to remain until 12:05 Monday morning; planned to cover seventy-eight miles that day.",
+      "sourceIds": [
+        "src-ton"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-abq10",
+      "text": "Arizona Republican, Mar 1, 1910: three thousand people welcomed Weston at Albuquerque; he walked sixty miles during the day, had averaged sixty miles a day the previous week, and was four days ahead of schedule.",
+      "sourceIds": [
+        "src-azr"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-dodge",
+      "text": "Globe-Republican (Dodge City), Mar 17, 1910: called him a 'human walking machine' 'at 72 years of age'; the following day was to be his 72nd birthday and he determined the day before to walk a mile for each year of his life, which he carried out, rising again after a few hours sleep.",
+      "sourceIds": [
+        "src-dc"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-ahead",
+      "text": "Topeka State Journal, Mar 24, 1910: Weston spent the night at a farm house near Atherton, Mo., resumed at 6:15 a.m., and was 10 days ahead of his schedule and apparently in fine condition.",
+      "sourceIds": [
+        "src-tp10"
+      ],
+      "status": "supported"
     }
   ]
 }

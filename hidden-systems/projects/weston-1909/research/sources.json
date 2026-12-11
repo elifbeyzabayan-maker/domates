@@ -80,6 +80,78 @@
       "accessedAt": "2026-12-10",
       "type": "other",
       "publishedAt": "1909-01-01"
+    },
+    {
+      "id": "src-em",
+      "url": "https://www.loc.gov/resource/sn86091145/1909-03-25/ed-1/?sp=5",
+      "title": "Emmett Index (Idaho), March 25, 1909, page 5",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1909-03-25",
+      "accessedAt": "2026-12-11",
+      "type": "news"
+    },
+    {
+      "id": "src-tp9",
+      "url": "https://www.loc.gov/resource/sn82016014/1909-04-29/ed-1/?sp=1",
+      "title": "Topeka State Journal, April 29, 1909, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1909-04-29",
+      "accessedAt": "2026-12-11",
+      "type": "news"
+    },
+    {
+      "id": "src-lar",
+      "url": "https://www.loc.gov/resource/sn92066979/1909-05-27/ed-1/?sp=1",
+      "title": "Laramie Republican (Wyo.), May 27, 1909, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1909-05-27",
+      "accessedAt": "2026-12-11",
+      "type": "news"
+    },
+    {
+      "id": "src-ss3",
+      "url": "https://www.loc.gov/resource/sn86076356/1909-07-03/ed-1/?sp=1",
+      "title": "Silver State News (Winnemucca, Nev.), July 3, 1909, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1909-07-03",
+      "accessedAt": "2026-12-11",
+      "type": "news"
+    },
+    {
+      "id": "src-ton",
+      "url": "https://www.loc.gov/resource/sn86076142/1909-07-11/ed-1/?sp=1",
+      "title": "Tonopah Daily Bonanza (Nev.), July 11, 1909, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1909-07-11",
+      "accessedAt": "2026-12-11",
+      "type": "news"
+    },
+    {
+      "id": "src-azr",
+      "url": "https://www.loc.gov/resource/sn84020558/1910-03-01/ed-1/?sp=1",
+      "title": "Arizona Republican (Phoenix), March 1, 1910, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1910-03-01",
+      "accessedAt": "2026-12-11",
+      "type": "news"
+    },
+    {
+      "id": "src-dc",
+      "url": "https://www.loc.gov/resource/sn84029853/1910-03-17/ed-1/?sp=1",
+      "title": "Globe-Republican (Dodge City, Kan.), March 17, 1910, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1910-03-17",
+      "accessedAt": "2026-12-11",
+      "type": "news"
+    },
+    {
+      "id": "src-tp10",
+      "url": "https://www.loc.gov/resource/sn82016014/1910-03-24/ed-1/?sp=1",
+      "title": "Topeka State Journal, March 24, 1910, page 1",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1910-03-24",
+      "accessedAt": "2026-12-11",
+      "type": "news"
     }
   ]
 }
