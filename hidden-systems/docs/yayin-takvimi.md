@@ -37,7 +37,7 @@
 | 12 Ara | Deniz yılanı — short-01 *The 60-Foot Sea Serpent Was Rope and Straw* |
 | 13 Ara | Deniz yılanı — short-02 *Scientists Came to Name the Sea Serpent…* |
 | 14 Ara | Wright — short-01 (uzun video 16'sında; önceden en fazla 1 Short) |
-| 15 Ara | Weston — short-03 *Walking Across Nevada at Night* (uzun video 18'inde) |
+| 15 Ara | Weston — short-03 *"Finally Conquered by the Elements"* (uzun video 18'inde) |
 | 16 Ara | Wright — short-02 |
 | 17 Ara | Wright — short-03 (yıl dönümü günü) |
 | 18 Ara | Weston — short-01 *At 70 He Walked 4,000 Miles — and Was 5 Days Late* |
