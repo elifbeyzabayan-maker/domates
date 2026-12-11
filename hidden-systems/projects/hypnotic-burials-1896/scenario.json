@@ -1,0 +1,1393 @@
+{
+  "id": "hypnotic-burials-1896",
+  "title": "Buried Alive in a \"Hypnotic Sleep\" — Until Someone Checked",
+  "brand": "LATE EDITION",
+  "language": "en",
+  "voice": {
+    "provider": "kokoro",
+    "kokoroVoice": "bm_george",
+    "speed": 1.0,
+    "humanize": {
+      "enabled": false,
+      "engine": "auto"
+    }
+  },
+  "sound": {
+    "music": "documentary",
+    "sfx": true,
+    "musicFile": "assets/music/brahms-4-andante.mp3",
+    "musicLevelDb": -19,
+    "muteMusicScenes": [
+      "n01"
+    ],
+    "voiceFx": "none"
+  },
+  "look": {
+    "grade": "none",
+    "transition": "cut",
+    "captions": "on"
+  },
+  "scenes": [
+    {
+      "id": "o01",
+      "type": "narration",
+      "narration": "One night in November, 1902, in Emporia, Kansas, a reporter and the night marshal caught a man passing food down an eight-inch air shaft. Into the ground. To his wife. He had buried her a few days earlier, in what he called a hypnotic sleep.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-mexicomo-1902-11-27-p8.jpg",
+        "aspect": 1.4229,
+        "from": {
+          "x": 0.15,
+          "y": 0.2,
+          "w": 0.15
+        },
+        "to": {
+          "x": 0.15,
+          "y": 0.215,
+          "w": 0.14
+        },
+        "highlights": [
+          {
+            "x": 0.1543,
+            "y": 0.201,
+            "w": 0.1273,
+            "h": 0.0055,
+            "at": 0.2
+          },
+          {
+            "x": 0.1498,
+            "y": 0.2083,
+            "w": 0.1363,
+            "h": 0.0055,
+            "at": 0.34
+          },
+          {
+            "x": 0.1499,
+            "y": 0.2158,
+            "w": 0.1369,
+            "h": 0.0055,
+            "at": 0.48
+          },
+          {
+            "x": 0.1598,
+            "y": 0.2231,
+            "w": 0.1176,
+            "h": 0.0055,
+            "at": 0.62
+          },
+          {
+            "x": 0.1499,
+            "y": 0.2307,
+            "w": 0.1373,
+            "h": 0.0055,
+            "at": 0.76
+          },
+          {
+            "x": 0.1501,
+            "y": 0.238,
+            "w": 0.1369,
+            "h": 0.0055,
+            "at": 0.9
+          }
+        ]
+      },
+      "visualBrief": "Emporia: reporter and marshal catch Van Ora",
+      "claimIds": [
+        "c-emp"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "id": "o02",
+      "type": "narration",
+      "narration": "For a few years around the turn of the century, this was a show. Hypnotists put people to sleep, buried them, and invited crowds to watch them dug up. This is how the papers covered it, and how one of them got caught.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2014636944.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Hypnotist poster, c.1900 (illustrative)",
+      "claimIds": [
+        "c-lon",
+        "c-stl",
+        "c-emp"
+      ]
+    },
+    {
+      "id": "t01",
+      "type": "title",
+      "sfx": "hit",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2014636868.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "Hypnotist poster, c.1900 (illustrative)",
+      "onScreenText": "BURIED IN A HYPNOTIC SLEEP"
+    },
+    {
+      "id": "b01",
+      "type": "narration",
+      "narration": "1896. The Royal Aquarium, in London. A hypnotized man is sealed up in a stout casket, and in front of the spectators, lowered into a grave nine feet deep.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-azrepublican-1896-08-28-p2.jpg",
+        "aspect": 1.526,
+        "from": {
+          "x": 0.186,
+          "y": 0.08,
+          "w": 0.17
+        },
+        "to": {
+          "x": 0.186,
+          "y": 0.115,
+          "w": 0.16
+        },
+        "highlights": [
+          {
+            "x": 0.1807,
+            "y": 0.0602,
+            "w": 0.1471,
+            "h": 0.0055,
+            "at": 0.05
+          },
+          {
+            "x": 0.1858,
+            "y": 0.069,
+            "w": 0.1573,
+            "h": 0.0055,
+            "at": 0.15
+          },
+          {
+            "x": 0.1862,
+            "y": 0.0749,
+            "w": 0.0977,
+            "h": 0.0055,
+            "at": 0.25
+          },
+          {
+            "x": 0.1867,
+            "y": 0.095,
+            "w": 0.1581,
+            "h": 0.0055,
+            "at": 0.35
+          },
+          {
+            "x": 0.1964,
+            "y": 0.1068,
+            "w": 0.1381,
+            "h": 0.0055,
+            "at": 0.45
+          },
+          {
+            "x": 0.187,
+            "y": 0.1131,
+            "w": 0.1576,
+            "h": 0.0055,
+            "at": 0.55
+          },
+          {
+            "x": 0.1871,
+            "y": 0.1191,
+            "w": 0.1573,
+            "h": 0.0055,
+            "at": 0.65
+          },
+          {
+            "x": 0.1875,
+            "y": 0.1257,
+            "w": 0.1576,
+            "h": 0.0055,
+            "at": 0.75
+          },
+          {
+            "x": 0.1984,
+            "y": 0.1317,
+            "w": 0.1347,
+            "h": 0.0055,
+            "at": 0.85
+          },
+          {
+            "x": 0.1505,
+            "y": 0.1382,
+            "w": 0.083,
+            "h": 0.0055,
+            "at": 0.95
+          }
+        ]
+      },
+      "visualBrief": "Arizona Republican: Hypnotized and Buried",
+      "claimIds": [
+        "c-lon"
+      ]
+    },
+    {
+      "id": "b02",
+      "type": "narration",
+      "narration": "A shaft ran from the lid to the surface, so that he could breathe, and so that spectators could look down at his face. At least seven feet of earth went on top. For six days, nobody disturbed it. On the seventh, he was dug up in front of a large crowd, apparently none the worse.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-azrepublican-1896-08-28-p2.jpg",
+        "aspect": 1.526,
+        "from": {
+          "x": 0.186,
+          "y": 0.15,
+          "w": 0.16
+        },
+        "to": {
+          "x": 0.186,
+          "y": 0.205,
+          "w": 0.15
+        },
+        "highlights": [
+          {
+            "x": 0.1916,
+            "y": 0.1434,
+            "w": 0.1489,
+            "h": 0.0055,
+            "at": 0.05
+          },
+          {
+            "x": 0.1875,
+            "y": 0.1496,
+            "w": 0.1576,
+            "h": 0.0055,
+            "at": 0.13
+          },
+          {
+            "x": 0.1876,
+            "y": 0.156,
+            "w": 0.1578,
+            "h": 0.0055,
+            "at": 0.21
+          },
+          {
+            "x": 0.1876,
+            "y": 0.1625,
+            "w": 0.1584,
+            "h": 0.0055,
+            "at": 0.3
+          },
+          {
+            "x": 0.1875,
+            "y": 0.1683,
+            "w": 0.1576,
+            "h": 0.0055,
+            "at": 0.38
+          },
+          {
+            "x": 0.1921,
+            "y": 0.1803,
+            "w": 0.1494,
+            "h": 0.0055,
+            "at": 0.46
+          },
+          {
+            "x": 0.1984,
+            "y": 0.1868,
+            "w": 0.1373,
+            "h": 0.0055,
+            "at": 0.54
+          },
+          {
+            "x": 0.1884,
+            "y": 0.193,
+            "w": 0.1573,
+            "h": 0.0055,
+            "at": 0.62
+          },
+          {
+            "x": 0.1921,
+            "y": 0.2053,
+            "w": 0.1505,
+            "h": 0.0055,
+            "at": 0.7
+          },
+          {
+            "x": 0.1884,
+            "y": 0.2112,
+            "w": 0.1573,
+            "h": 0.0055,
+            "at": 0.79
+          },
+          {
+            "x": 0.1883,
+            "y": 0.2178,
+            "w": 0.157,
+            "h": 0.0055,
+            "at": 0.87
+          },
+          {
+            "x": 0.1901,
+            "y": 0.2241,
+            "w": 0.1381,
+            "h": 0.0055,
+            "at": 0.95
+          }
+        ]
+      },
+      "visualBrief": "The air shaft; six days",
+      "claimIds": [
+        "c-lon"
+      ]
+    },
+    {
+      "id": "b03",
+      "type": "narration",
+      "narration": "The medical journal The Lancet was appalled. It is difficult to imagine a more revolting experiment than this. There can be no possible excuse, it said, for making these trances more horrible than they already are, by burying the man.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-azrepublican-1896-08-28-p2.jpg",
+        "aspect": 1.526,
+        "from": {
+          "x": 0.188,
+          "y": 0.24,
+          "w": 0.16
+        },
+        "to": {
+          "x": 0.188,
+          "y": 0.27,
+          "w": 0.15
+        },
+        "highlights": [
+          {
+            "x": 0.193,
+            "y": 0.2301,
+            "w": 0.1492,
+            "h": 0.0055,
+            "at": 0.05
+          },
+          {
+            "x": 0.1889,
+            "y": 0.2364,
+            "w": 0.1573,
+            "h": 0.0055,
+            "at": 0.16
+          },
+          {
+            "x": 0.1568,
+            "y": 0.2426,
+            "w": 0.0993,
+            "h": 0.0055,
+            "at": 0.27
+          },
+          {
+            "x": 0.1928,
+            "y": 0.2488,
+            "w": 0.1507,
+            "h": 0.0055,
+            "at": 0.39
+          },
+          {
+            "x": 0.2064,
+            "y": 0.2549,
+            "w": 0.1229,
+            "h": 0.0055,
+            "at": 0.5
+          },
+          {
+            "x": 0.1893,
+            "y": 0.2733,
+            "w": 0.1581,
+            "h": 0.0055,
+            "at": 0.61
+          },
+          {
+            "x": 0.2006,
+            "y": 0.2795,
+            "w": 0.1345,
+            "h": 0.0055,
+            "at": 0.72
+          },
+          {
+            "x": 0.1889,
+            "y": 0.2857,
+            "w": 0.1584,
+            "h": 0.0055,
+            "at": 0.84
+          },
+          {
+            "x": 0.1209,
+            "y": 0.2923,
+            "w": 0.0197,
+            "h": 0.0055,
+            "at": 0.95
+          }
+        ]
+      },
+      "visualBrief": "The Lancet: \"revolting\"",
+      "claimIds": [
+        "c-lancet"
+      ]
+    },
+    {
+      "id": "b04",
+      "type": "narration",
+      "narration": "And it asked the obvious question. Anything they wanted to test could have been done just as well by sealing him in the box, without burying him and digging him up again. Underground, it added, it is impossible to give him aid quickly, should he need it.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-azrepublican-1896-08-28-p2.jpg",
+        "aspect": 1.526,
+        "from": {
+          "x": 0.188,
+          "y": 0.31,
+          "w": 0.16
+        },
+        "to": {
+          "x": 0.188,
+          "y": 0.34,
+          "w": 0.15
+        },
+        "highlights": [
+          {
+            "x": 0.1938,
+            "y": 0.2981,
+            "w": 0.1492,
+            "h": 0.0055,
+            "at": 0.05
+          },
+          {
+            "x": 0.1897,
+            "y": 0.3043,
+            "w": 0.1573,
+            "h": 0.0055,
+            "at": 0.18
+          },
+          {
+            "x": 0.188,
+            "y": 0.3106,
+            "w": 0.1581,
+            "h": 0.0055,
+            "at": 0.31
+          },
+          {
+            "x": 0.1884,
+            "y": 0.3166,
+            "w": 0.1573,
+            "h": 0.0055,
+            "at": 0.44
+          },
+          {
+            "x": 0.1886,
+            "y": 0.3229,
+            "w": 0.1576,
+            "h": 0.0055,
+            "at": 0.56
+          },
+          {
+            "x": 0.1887,
+            "y": 0.3289,
+            "w": 0.1578,
+            "h": 0.0055,
+            "at": 0.69
+          },
+          {
+            "x": 0.1889,
+            "y": 0.3353,
+            "w": 0.1573,
+            "h": 0.0055,
+            "at": 0.82
+          },
+          {
+            "x": 0.1887,
+            "y": 0.3417,
+            "w": 0.1589,
+            "h": 0.0055,
+            "at": 0.95
+          }
+        ]
+      },
+      "visualBrief": "The Lancet: why bury him?",
+      "claimIds": [
+        "c-lancet"
+      ]
+    },
+    {
+      "id": "b05",
+      "type": "narration",
+      "narration": "Four years later, the act had crossed the Atlantic.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2014636869.jpg",
+        "motion": "pan-right"
+      },
+      "visualBrief": "Hypnotist stage poster, c.1900 (illustrative)",
+      "claimIds": [
+        "c-stl"
+      ]
+    },
+    {
+      "id": "b06",
+      "type": "narration",
+      "narration": "July, 1900. The St. Louis Republic. Buried three days and unharmed. Maud Matthews removed from her coffin at Lexington, Kentucky. Alive and well.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-stlrepublic-1900-07-13-p4.jpg",
+        "aspect": 1.3291,
+        "from": {
+          "x": 0.78,
+          "y": 0.07,
+          "w": 0.15
+        },
+        "to": {
+          "x": 0.78,
+          "y": 0.1,
+          "w": 0.14
+        },
+        "highlights": [
+          {
+            "x": 0.7734,
+            "y": 0.052,
+            "w": 0.1042,
+            "h": 0.0055,
+            "at": 0.1
+          },
+          {
+            "x": 0.8012,
+            "y": 0.0669,
+            "w": 0.0836,
+            "h": 0.0055,
+            "at": 0.26
+          },
+          {
+            "x": 0.7825,
+            "y": 0.0939,
+            "w": 0.1232,
+            "h": 0.0055,
+            "at": 0.42
+          },
+          {
+            "x": 0.7824,
+            "y": 0.1006,
+            "w": 0.1029,
+            "h": 0.0055,
+            "at": 0.58
+          },
+          {
+            "x": 0.7818,
+            "y": 0.1072,
+            "w": 0.0616,
+            "h": 0.0055,
+            "at": 0.74
+          },
+          {
+            "x": 0.7824,
+            "y": 0.1281,
+            "w": 0.1234,
+            "h": 0.0055,
+            "at": 0.9
+          }
+        ]
+      },
+      "visualBrief": "St. Louis Republic headline",
+      "claimIds": [
+        "c-stl"
+      ]
+    },
+    {
+      "id": "b07",
+      "type": "narration",
+      "narration": "She was sixteen. She had been buried for three days in a grave in Woodland Park, and was dug up in the presence of a thousand people. She stepped from her casket with a cheery Hello to the gravediggers.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-stlrepublic-1900-07-13-p4.jpg",
+        "aspect": 1.3291,
+        "from": {
+          "x": 0.782,
+          "y": 0.205,
+          "w": 0.14
+        },
+        "to": {
+          "x": 0.782,
+          "y": 0.225,
+          "w": 0.13
+        },
+        "highlights": [
+          {
+            "x": 0.7845,
+            "y": 0.1951,
+            "w": 0.1189,
+            "h": 0.0055,
+            "at": 0.05
+          },
+          {
+            "x": 0.7821,
+            "y": 0.1998,
+            "w": 0.1234,
+            "h": 0.0055,
+            "at": 0.2
+          },
+          {
+            "x": 0.7821,
+            "y": 0.2048,
+            "w": 0.1234,
+            "h": 0.0055,
+            "at": 0.35
+          },
+          {
+            "x": 0.7822,
+            "y": 0.2096,
+            "w": 0.1236,
+            "h": 0.0055,
+            "at": 0.5
+          },
+          {
+            "x": 0.7809,
+            "y": 0.2149,
+            "w": 0.1211,
+            "h": 0.0055,
+            "at": 0.65
+          },
+          {
+            "x": 0.7822,
+            "y": 0.2239,
+            "w": 0.1236,
+            "h": 0.0055,
+            "at": 0.8
+          },
+          {
+            "x": 0.7822,
+            "y": 0.2288,
+            "w": 0.1243,
+            "h": 0.0055,
+            "at": 0.95
+          }
+        ]
+      },
+      "visualBrief": "Maud Matthews, 16; a thousand people",
+      "claimIds": [
+        "c-stl"
+      ]
+    },
+    {
+      "id": "b08",
+      "type": "narration",
+      "narration": "The paper explained how it was done. On Monday morning she was put under hypnotic influence and placed in an ordinary coffin. It was lowered five feet into the ground. Dirt and stones went over it, and the earth was mounded up, to make the affair as realistic as possible. Then the burial party left.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-stlrepublic-1900-07-13-p4.jpg",
+        "aspect": 1.3291,
+        "from": {
+          "x": 0.782,
+          "y": 0.26,
+          "w": 0.14
+        },
+        "to": {
+          "x": 0.782,
+          "y": 0.285,
+          "w": 0.13
+        },
+        "highlights": [
+          {
+            "x": 0.7845,
+            "y": 0.2536,
+            "w": 0.1189,
+            "h": 0.0055,
+            "at": 0.05
+          },
+          {
+            "x": 0.7821,
+            "y": 0.2584,
+            "w": 0.1234,
+            "h": 0.0055,
+            "at": 0.14
+          },
+          {
+            "x": 0.7821,
+            "y": 0.263,
+            "w": 0.1234,
+            "h": 0.0055,
+            "at": 0.23
+          },
+          {
+            "x": 0.7821,
+            "y": 0.2679,
+            "w": 0.1234,
+            "h": 0.0055,
+            "at": 0.32
+          },
+          {
+            "x": 0.7822,
+            "y": 0.2725,
+            "w": 0.1236,
+            "h": 0.0055,
+            "at": 0.41
+          },
+          {
+            "x": 0.7821,
+            "y": 0.2777,
+            "w": 0.1234,
+            "h": 0.0055,
+            "at": 0.5
+          },
+          {
+            "x": 0.7822,
+            "y": 0.2821,
+            "w": 0.1234,
+            "h": 0.0055,
+            "at": 0.59
+          },
+          {
+            "x": 0.7823,
+            "y": 0.2871,
+            "w": 0.1236,
+            "h": 0.0055,
+            "at": 0.68
+          },
+          {
+            "x": 0.7821,
+            "y": 0.2919,
+            "w": 0.1238,
+            "h": 0.0055,
+            "at": 0.77
+          },
+          {
+            "x": 0.7818,
+            "y": 0.297,
+            "w": 0.1236,
+            "h": 0.0055,
+            "at": 0.86
+          },
+          {
+            "x": 0.758,
+            "y": 0.3019,
+            "w": 0.076,
+            "h": 0.0055,
+            "at": 0.95
+          }
+        ]
+      },
+      "visualBrief": "The burial",
+      "claimIds": [
+        "c-stl-how"
+      ]
+    },
+    {
+      "id": "b09",
+      "type": "narration",
+      "narration": "On the third day, the opening was advertised. The diggers lifted out the earth, spadeful by spadeful, while the crowd stood with bated breath. The lid was unscrewed. She lay in the same position as when buried, as though in a peaceful sleep. The man who had hypnotized her said a word or two in her ear, and instantly she awoke.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-stlrepublic-1900-07-13-p4.jpg",
+        "aspect": 1.3291,
+        "from": {
+          "x": 0.782,
+          "y": 0.31,
+          "w": 0.14
+        },
+        "to": {
+          "x": 0.782,
+          "y": 0.37,
+          "w": 0.13
+        },
+        "highlights": [
+          {
+            "x": 0.7845,
+            "y": 0.3067,
+            "w": 0.1193,
+            "h": 0.0055,
+            "at": 0.05
+          },
+          {
+            "x": 0.7822,
+            "y": 0.3119,
+            "w": 0.1239,
+            "h": 0.0055,
+            "at": 0.12
+          },
+          {
+            "x": 0.7808,
+            "y": 0.3219,
+            "w": 0.1217,
+            "h": 0.0055,
+            "at": 0.2
+          },
+          {
+            "x": 0.7844,
+            "y": 0.331,
+            "w": 0.1195,
+            "h": 0.0055,
+            "at": 0.27
+          },
+          {
+            "x": 0.7821,
+            "y": 0.3361,
+            "w": 0.1238,
+            "h": 0.0055,
+            "at": 0.35
+          },
+          {
+            "x": 0.7819,
+            "y": 0.3409,
+            "w": 0.1238,
+            "h": 0.0055,
+            "at": 0.42
+          },
+          {
+            "x": 0.7885,
+            "y": 0.3492,
+            "w": 0.1101,
+            "h": 0.0055,
+            "at": 0.5
+          },
+          {
+            "x": 0.7819,
+            "y": 0.3536,
+            "w": 0.1238,
+            "h": 0.0055,
+            "at": 0.57
+          },
+          {
+            "x": 0.7818,
+            "y": 0.3577,
+            "w": 0.1239,
+            "h": 0.0055,
+            "at": 0.65
+          },
+          {
+            "x": 0.7402,
+            "y": 0.3621,
+            "w": 0.0413,
+            "h": 0.0055,
+            "at": 0.72
+          },
+          {
+            "x": 0.7802,
+            "y": 0.3665,
+            "w": 0.1219,
+            "h": 0.0055,
+            "at": 0.8
+          },
+          {
+            "x": 0.7816,
+            "y": 0.3744,
+            "w": 0.1243,
+            "h": 0.0055,
+            "at": 0.87
+          },
+          {
+            "x": 0.7812,
+            "y": 0.3787,
+            "w": 0.1239,
+            "h": 0.0055,
+            "at": 0.95
+          }
+        ]
+      },
+      "visualBrief": "The opening of the grave",
+      "claimIds": [
+        "c-stl-open"
+      ]
+    },
+    {
+      "id": "b10",
+      "type": "narration",
+      "narration": "And it was not her first time. On the Fourth of July, she said, a Professor Leon had buried her for a day at Natural Bridge, in the Kentucky mountains, on a pleasure trip. And they do say, she added, I looked beautiful, laid out five feet below the surface of the earth.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-stlrepublic-1900-07-13-p4.jpg",
+        "aspect": 1.3291,
+        "from": {
+          "x": 0.781,
+          "y": 0.42,
+          "w": 0.14
+        },
+        "to": {
+          "x": 0.781,
+          "y": 0.475,
+          "w": 0.13
+        },
+        "highlights": [
+          {
+            "x": 0.783,
+            "y": 0.4161,
+            "w": 0.1189,
+            "h": 0.0055,
+            "at": 0.05
+          },
+          {
+            "x": 0.7807,
+            "y": 0.4202,
+            "w": 0.1236,
+            "h": 0.0055,
+            "at": 0.15
+          },
+          {
+            "x": 0.7808,
+            "y": 0.4251,
+            "w": 0.1239,
+            "h": 0.0055,
+            "at": 0.25
+          },
+          {
+            "x": 0.7807,
+            "y": 0.4295,
+            "w": 0.1236,
+            "h": 0.0055,
+            "at": 0.35
+          },
+          {
+            "x": 0.7808,
+            "y": 0.4335,
+            "w": 0.1238,
+            "h": 0.0055,
+            "at": 0.45
+          },
+          {
+            "x": 0.7807,
+            "y": 0.4376,
+            "w": 0.1239,
+            "h": 0.0055,
+            "at": 0.55
+          },
+          {
+            "x": 0.7806,
+            "y": 0.4419,
+            "w": 0.1238,
+            "h": 0.0055,
+            "at": 0.65
+          },
+          {
+            "x": 0.7806,
+            "y": 0.4799,
+            "w": 0.1245,
+            "h": 0.0055,
+            "at": 0.75
+          },
+          {
+            "x": 0.7805,
+            "y": 0.4839,
+            "w": 0.1247,
+            "h": 0.0055,
+            "at": 0.85
+          },
+          {
+            "x": 0.755,
+            "y": 0.488,
+            "w": 0.0737,
+            "h": 0.0055,
+            "at": 0.95
+          }
+        ]
+      },
+      "visualBrief": "\"I looked beautiful, laid out five feet below\"",
+      "claimIds": [
+        "c-stl-leon"
+      ]
+    },
+    {
+      "id": "b11",
+      "type": "narration",
+      "narration": "I did not feel it at all, she said. I know I was buried, for they told me so, and here is the coffin.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-stlrepublic-1900-07-13-p4.jpg",
+        "aspect": 1.3291,
+        "from": {
+          "x": 0.78,
+          "y": 0.505,
+          "w": 0.13
+        },
+        "to": {
+          "x": 0.78,
+          "y": 0.515,
+          "w": 0.12
+        },
+        "highlights": [
+          {
+            "x": 0.7792,
+            "y": 0.4925,
+            "w": 0.1221,
+            "h": 0.0055,
+            "at": 0.15
+          },
+          {
+            "x": 0.7802,
+            "y": 0.5166,
+            "w": 0.1241,
+            "h": 0.0055,
+            "at": 0.47
+          },
+          {
+            "x": 0.7801,
+            "y": 0.521,
+            "w": 0.1239,
+            "h": 0.0055,
+            "at": 0.8
+          }
+        ]
+      },
+      "visualBrief": "\"for they told me so\"",
+      "claimIds": [
+        "c-stl-leon"
+      ]
+    },
+    {
+      "id": "b12",
+      "type": "narration",
+      "narration": "Two years later, in Kansas, somebody checked.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2014636883.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "Poster: Barnum the hypnotist, 1900 (illustrative)",
+      "claimIds": [
+        "c-emp"
+      ]
+    },
+    {
+      "id": "b13",
+      "type": "narration",
+      "narration": "Smart trick. Wife buried. Hypnotist feeds her through air shaft. Professor Van Ora had buried his wife on Saturday night, in an alleged hypnotic sleep. She would remain, he said, in an uninterrupted sleep until Wednesday night at eight o'clock.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-mexicomo-1902-11-27-p8.jpg",
+        "aspect": 1.4229,
+        "from": {
+          "x": 0.15,
+          "y": 0.15,
+          "w": 0.14
+        },
+        "to": {
+          "x": 0.15,
+          "y": 0.245,
+          "w": 0.13
+        },
+        "highlights": [
+          {
+            "x": 0.1457,
+            "y": 0.1366,
+            "w": 0.0763,
+            "h": 0.0055,
+            "at": 0.05
+          },
+          {
+            "x": 0.1682,
+            "y": 0.1538,
+            "w": 0.1016,
+            "h": 0.0055,
+            "at": 0.15
+          },
+          {
+            "x": 0.1509,
+            "y": 0.1614,
+            "w": 0.0761,
+            "h": 0.0055,
+            "at": 0.25
+          },
+          {
+            "x": 0.1504,
+            "y": 0.1689,
+            "w": 0.049,
+            "h": 0.0055,
+            "at": 0.35
+          },
+          {
+            "x": 0.1499,
+            "y": 0.2307,
+            "w": 0.1373,
+            "h": 0.0055,
+            "at": 0.45
+          },
+          {
+            "x": 0.1501,
+            "y": 0.238,
+            "w": 0.1369,
+            "h": 0.0055,
+            "at": 0.55
+          },
+          {
+            "x": 0.1499,
+            "y": 0.2456,
+            "w": 0.1373,
+            "h": 0.0055,
+            "at": 0.65
+          },
+          {
+            "x": 0.1496,
+            "y": 0.2529,
+            "w": 0.1363,
+            "h": 0.0055,
+            "at": 0.75
+          },
+          {
+            "x": 0.1644,
+            "y": 0.2602,
+            "w": 0.1092,
+            "h": 0.0055,
+            "at": 0.85
+          },
+          {
+            "x": 0.1052,
+            "y": 0.2681,
+            "w": 0.0476,
+            "h": 0.0055,
+            "at": 0.95
+          }
+        ]
+      },
+      "visualBrief": "Mexico Missouri Message: \"Smart Trick\"",
+      "claimIds": [
+        "c-emp"
+      ]
+    },
+    {
+      "id": "b14",
+      "type": "narration",
+      "narration": "The box was thirty inches deep. And Van Ora had been going to restaurants at midnight, when there were no customers, buying milk and sandwiches, and passing them down the shaft. His wife would sit up in the box, and eat her lunch.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-mexicomo-1902-11-27-p8.jpg",
+        "aspect": 1.4229,
+        "from": {
+          "x": 0.15,
+          "y": 0.285,
+          "w": 0.14
+        },
+        "to": {
+          "x": 0.15,
+          "y": 0.31,
+          "w": 0.13
+        },
+        "highlights": [
+          {
+            "x": 0.1546,
+            "y": 0.2753,
+            "w": 0.1284,
+            "h": 0.0055,
+            "at": 0.05
+          },
+          {
+            "x": 0.1507,
+            "y": 0.2825,
+            "w": 0.1369,
+            "h": 0.0055,
+            "at": 0.16
+          },
+          {
+            "x": 0.1502,
+            "y": 0.2902,
+            "w": 0.138,
+            "h": 0.0055,
+            "at": 0.27
+          },
+          {
+            "x": 0.1583,
+            "y": 0.2974,
+            "w": 0.1214,
+            "h": 0.0055,
+            "at": 0.39
+          },
+          {
+            "x": 0.1507,
+            "y": 0.3047,
+            "w": 0.1378,
+            "h": 0.0055,
+            "at": 0.5
+          },
+          {
+            "x": 0.1505,
+            "y": 0.3121,
+            "w": 0.1373,
+            "h": 0.0055,
+            "at": 0.61
+          },
+          {
+            "x": 0.1498,
+            "y": 0.3196,
+            "w": 0.1359,
+            "h": 0.0055,
+            "at": 0.72
+          },
+          {
+            "x": 0.1499,
+            "y": 0.3269,
+            "w": 0.1365,
+            "h": 0.0055,
+            "at": 0.84
+          },
+          {
+            "x": 0.1338,
+            "y": 0.3345,
+            "w": 0.1035,
+            "h": 0.0055,
+            "at": 0.95
+          }
+        ]
+      },
+      "visualBrief": "Milk and sandwiches down the shaft",
+      "claimIds": [
+        "c-emp"
+      ]
+    },
+    {
+      "id": "b15",
+      "type": "narration",
+      "narration": "He had contracts in several Kansas towns, and claimed one at the St. Louis exposition. He will probably leave Kansas, the paper said, as the exposure will ruin his business.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-mexicomo-1902-11-27-p8.jpg",
+        "aspect": 1.4229,
+        "from": {
+          "x": 0.15,
+          "y": 0.35,
+          "w": 0.14
+        },
+        "to": {
+          "x": 0.15,
+          "y": 0.355,
+          "w": 0.13
+        },
+        "highlights": [
+          {
+            "x": 0.1548,
+            "y": 0.342,
+            "w": 0.128,
+            "h": 0.0055,
+            "at": 0.1
+          },
+          {
+            "x": 0.1558,
+            "y": 0.3493,
+            "w": 0.1276,
+            "h": 0.0055,
+            "at": 0.26
+          },
+          {
+            "x": 0.1506,
+            "y": 0.3567,
+            "w": 0.1371,
+            "h": 0.0055,
+            "at": 0.42
+          },
+          {
+            "x": 0.1506,
+            "y": 0.3639,
+            "w": 0.1371,
+            "h": 0.0055,
+            "at": 0.58
+          },
+          {
+            "x": 0.1505,
+            "y": 0.3715,
+            "w": 0.1373,
+            "h": 0.0055,
+            "at": 0.74
+          },
+          {
+            "x": 0.1546,
+            "y": 0.379,
+            "w": 0.0867,
+            "h": 0.0055,
+            "at": 0.9
+          }
+        ]
+      },
+      "visualBrief": "\"the exposure will ruin his business\"",
+      "claimIds": [
+        "c-emp"
+      ]
+    },
+    {
+      "id": "n01",
+      "type": "narration",
+      "narration": "Editor's note. None of these reports explains how the man in London, or Maud Matthews, went days without food. In London, the air shaft was in plain sight. In Lexington, the paper doesn't say whether there was one. The only burial in this story that anyone checked at midnight is the one in Kansas. And one small detail. In the paper's account, Maud Matthews was woken by the physician who hypnotized her. In her own words, he was Professor Leon.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-stlrepublic-1900-07-13-p4.jpg",
+        "aspect": 1.3291,
+        "from": {
+          "x": 0.782,
+          "y": 0.37,
+          "w": 0.13
+        },
+        "to": {
+          "x": 0.782,
+          "y": 0.375,
+          "w": 0.12
+        },
+        "highlights": [
+          {
+            "x": 0.7802,
+            "y": 0.3665,
+            "w": 0.1219,
+            "h": 0.0055,
+            "at": 0.6
+          },
+          {
+            "x": 0.7881,
+            "y": 0.3704,
+            "w": 0.1101,
+            "h": 0.0055,
+            "at": 0.7
+          }
+        ]
+      },
+      "visualBrief": "\"The physician who had hypnotized her\"",
+      "claimIds": [
+        "c-lon",
+        "c-stl-open",
+        "c-stl-leon",
+        "c-emp"
+      ]
+    },
+    {
+      "id": "e99",
+      "type": "title",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2014636875.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "Bitiş",
+      "onScreenText": "LATE EDITION"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "short-01",
+      "title": "1902: Caught Feeding His \"Hypnotized\" Buried Wife",
+      "hook": "1902: the \"hypnotized\" wife was eating sandwiches",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "o01"
+        },
+        {
+          "sceneId": "b14"
+        }
+      ]
+    },
+    {
+      "id": "short-02",
+      "title": "1900: Buried 3 Days, She Woke Up and Said \"Hello\"",
+      "hook": "1900: buried for three days, on purpose",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "b07"
+        },
+        {
+          "sceneId": "b09"
+        }
+      ]
+    },
+    {
+      "id": "short-03",
+      "title": "1896: Buried for 6 Days in a Hypnotic Trance",
+      "hook": "1896: nine feet underground, for six days",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "b01"
+        },
+        {
+          "sceneId": "b02"
+        }
+      ]
+    }
+  ]
+}

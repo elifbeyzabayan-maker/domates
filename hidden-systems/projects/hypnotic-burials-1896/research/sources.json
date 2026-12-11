@@ -1,0 +1,31 @@
+{
+  "sources": [
+    {
+      "id": "src-lon",
+      "url": "https://www.loc.gov/resource/sn84020558/1896-08-28/ed-1/?sp=2",
+      "title": "Arizona Republican (Phoenix), August 28, 1896, page 2",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1896-08-28",
+      "accessedAt": "2026-12-11",
+      "type": "news"
+    },
+    {
+      "id": "src-stl",
+      "url": "https://www.loc.gov/resource/sn84020274/1900-07-13/ed-1/?sp=4",
+      "title": "St. Louis Republic, July 13, 1900, page 4",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1900-07-13",
+      "accessedAt": "2026-12-11",
+      "type": "news"
+    },
+    {
+      "id": "src-emp",
+      "url": "https://www.loc.gov/resource/sn89067273/1902-11-27/ed-1/?sp=8",
+      "title": "Mexico Missouri Message, November 27, 1902, page 8",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1902-11-27",
+      "accessedAt": "2026-12-11",
+      "type": "news"
+    }
+  ]
+}

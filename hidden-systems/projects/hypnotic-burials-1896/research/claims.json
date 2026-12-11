@@ -1,0 +1,60 @@
+{
+  "claims": [
+    {
+      "id": "c-lon",
+      "text": "Arizona Republican, Aug 28, 1896 (citing the New York World): at a hypnotic exhibition at the Royal Aquarium in London, a hypnotized man was sealed in a stout casket and lowered into a grave nine feet deep before spectators; a shaft from an aperture in the lid to the surface allowed breathing and let spectators view his face; at least seven feet of earth were shoveled on; undisturbed six days; dug up on the seventh before a large crowd, apparently none the worse.",
+      "sourceIds": [
+        "src-lon"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-lancet",
+      "text": "The London Lancet: 'It is difficult to imagine a more revolting experiment than this... there can be no possible excuse for making them more horrible than they already are by burying the man'; any experiment could have been done equally well by sealing him in the box; it is impossible to give him aid quickly should he need it.",
+      "sourceIds": [
+        "src-lon"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-stl",
+      "text": "St. Louis Republic, July 13, 1900: 'Buried Three Days and Unharmed — Maud Matthews Removed From Her Coffin at Lexington, Ky., Alive and Well — Was in Hypnotic Sleep'; 16-year-old, buried three days in Woodland Park Cemetery, disinterred before a thousand persons; stepped from her casket with a cheery 'Hello!' to the gravediggers.",
+      "sourceIds": [
+        "src-stl"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-stl-how",
+      "text": "Put under hypnotic influence Monday morning, placed in an ordinary coffin, lowered five feet, dirt and stones thrown in, earth mounded over 'to make the affair as realistic as possible'; then the burial party left.",
+      "sourceIds": [
+        "src-stl"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-stl-open",
+      "text": "It was advertised the grave would be opened; diggers lifted earth spadeful by spadeful while the crowd stood with bated breath; she was in the same position as when buried, as though in a peaceful sleep; the physician who had hypnotized her uttered a word or two in her ear and she instantly awoke.",
+      "sourceIds": [
+        "src-stl"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-stl-leon",
+      "text": "Matthews said she had been buried before, on the Fourth of July at Natural Bridge in the Kentucky mountains, when Professor Leon buried her all day; 'they do say I looked beautiful, laid out five feet below the surface of the earth'; 'I did not feel it at all... I know I was buried, for they told me so, and here is the coffin.'",
+      "sourceIds": [
+        "src-stl"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-emp",
+      "text": "Mexico Missouri Message, Nov 27, 1902, 'Smart Trick — Wife Buried, Hypnotist Feeds Her Thru Air Shaft' (dispatch from Emporia, Kansas): a reporter and Night Marshal Low caught Prof. Van Ora passing food down an eight-inch air shaft to his wife, buried the previous Saturday night in an alleged hypnotic sleep, supposedly to remain asleep till Wednesday night at 8; box thirty inches deep; he bought milk and sandwiches at restaurants at midnight; she would sit up in the box and eat; he had contracts in several Kansas towns and claimed one at the St. Louis exposition; 'the exposure will ruin his business.'",
+      "sourceIds": [
+        "src-emp"
+      ],
+      "status": "supported"
+    }
+  ]
+}

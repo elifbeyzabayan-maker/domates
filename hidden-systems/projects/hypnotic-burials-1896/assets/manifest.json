@@ -1,0 +1,85 @@
+{
+  "assets": [
+    {
+      "file": "assets/images/loc-2014636883.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2014636883/",
+      "author": "Barnum.",
+      "license": "public-domain",
+      "depicts": "Barnum the hypnotist (1900) (Library of Congress)",
+      "attribution": "Barnum. / Library of Congress",
+      "notes": "kaynak: loc #2014636883; indirildi: 2026-12-11; hak durumu (kaynaktan): No known restrictions on publication.; dönemin hipnotizmacı afişi — anlatılan olayları göstermez (temsilî)"
+    },
+    {
+      "file": "assets/images/loc-2014636868.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2014636868/",
+      "author": "Donaldson Lith. Co.",
+      "license": "public-domain",
+      "depicts": "[Hypnotist and blindfolded woman with angels on stage] (1900-01-01) (Library of Congress)",
+      "attribution": "Donaldson Lith. Co. / Library of Congress",
+      "notes": "kaynak: loc #2014636868; indirildi: 2026-12-11; hak durumu (kaynaktan): No known restrictions on publication.; dönemin hipnotizmacı afişi — anlatılan olayları göstermez (temsilî)"
+    },
+    {
+      "file": "assets/images/loc-2014636869.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2014636869/",
+      "author": "Donaldson Lith. Co.",
+      "license": "public-domain",
+      "depicts": "[Hypnotist directing group of people to do unusual things: woman riding man, man playing broom like a guitar, two men embracing] (1900-01-01) (Library of Congress)",
+      "attribution": "Donaldson Lith. Co. / Library of Congress",
+      "notes": "kaynak: loc #2014636869; indirildi: 2026-12-11; hak durumu (kaynaktan): No known restrictions on publication.; dönemin hipnotizmacı afişi — anlatılan olayları göstermez (temsilî)"
+    },
+    {
+      "file": "assets/images/loc-2014636944.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2014636944/",
+      "author": "Winterburn Show Printing Co.",
+      "license": "public-domain",
+      "depicts": "Prof. Theodore Pull, the great German hypnotist and mind reader (1900-01-01) (Library of Congress)",
+      "attribution": "Winterburn Show Printing Co. / Library of Congress",
+      "notes": "kaynak: loc #2014636944; indirildi: 2026-12-11; hak durumu (kaynaktan): No known restrictions on publication.; dönemin hipnotizmacı afişi — anlatılan olayları göstermez (temsilî)"
+    },
+    {
+      "file": "assets/images/loc-2014636875.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2014636875/",
+      "author": "What Cheer Show Print.",
+      "license": "public-domain",
+      "depicts": "Coming! Aitken & Watson Mesmeric Co. will commence a series of entertainments in mesmerism! to be held in G.A.R. Hall, Attleboro, Mass. on Tuesday & Wednesday evenings, April 28 & 29, 1885. (1885) (Library of Congress)",
+      "attribution": "What Cheer Show Print. / Library of Congress",
+      "notes": "kaynak: loc #2014636875; indirildi: 2026-12-11; hak durumu (kaynaktan): No known restrictions on publication.; dönemin hipnotizmacı afişi — anlatılan olayları göstermez (temsilî)"
+    },
+    {
+      "file": "assets/images/loc-azrepublican-1896-08-28-p2.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn84020558/1896-08-28/ed-1/?sp=2",
+      "author": "Arizona Republican (Phoenix) (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: Arizona Republican (Phoenix), August 28, 1896, page 2",
+      "attribution": "Arizona Republican (Phoenix), August 28, 1896, page 2 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-11"
+    },
+    {
+      "file": "assets/images/loc-stlrepublic-1900-07-13-p4.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn84020274/1900-07-13/ed-1/?sp=4",
+      "author": "St. Louis Republic (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: St. Louis Republic, July 13, 1900, page 4",
+      "attribution": "St. Louis Republic, July 13, 1900, page 4 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-11"
+    },
+    {
+      "file": "assets/images/loc-mexicomo-1902-11-27-p8.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn89067273/1902-11-27/ed-1/?sp=8",
+      "author": "Mexico Missouri Message (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: Mexico Missouri Message, November 27, 1902, page 8",
+      "attribution": "Mexico Missouri Message, November 27, 1902, page 8 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-11"
+    },
+    {
+      "file": "assets/music/brahms-4-andante.mp3",
+      "sourceUrl": "https://archive.org/details/musopen-dvd",
+      "author": "Musopen (recording released to the public domain)",
+      "license": "public-domain",
+      "depicts": "Music recording: Brahms: Symphony No. 4, II. Andante moderato",
+      "attribution": "Brahms: Symphony No. 4, II — Musopen, public domain",
+      "notes": "Musopen DVD, Public Domain Mark 1.0"
+    }
+  ]
+}
