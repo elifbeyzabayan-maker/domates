@@ -26,6 +26,7 @@
 | Cuma 8 Oca | **Hipnotik uykuda gömülenler 1896–1902** — *Buried Alive in a "Hypnotic Sleep"…* (4:25) | Özgün | |
 | Çarş. 13 Oca | **Pekmez seli** — *30, 9, 11, 13* | Mini | 15 Ocak yıl dönümü haftası |
 | Cmt 16 Oca | **İçki Yasağı** — *The Day America Held a Funeral for Alcohol* | Mini | 16 Ocak, yasağın başladığı gün |
+| Cuma 22 Oca | **Waldorf hırsızı 1897** — *The Hotel Manager Who Stole Everything — and Knitted* | Özgün | |
 | 20 Oca sonrası | Houdini, Lizzie Borden (düzeltilmiş), Hava gemisi, Titanic | Mini | Her hafta 1 mini + 1 özgün |
 | 9–20 May 2027 | **Lindbergh** | Mini | 100. yıl dönümü (20 Mayıs 1927) |
 
