@@ -1,0 +1,22 @@
+{
+  "sources": [
+    {
+      "id": "src-kc",
+      "url": "https://www.loc.gov/resource/sn86063615/1897-10-03/ed-1/?sp=21",
+      "title": "Kansas City Journal, October 3, 1897, page 21",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1897-10-03",
+      "accessedAt": "2026-12-11",
+      "type": "news"
+    },
+    {
+      "id": "src-lc",
+      "url": "https://www.loc.gov/resource/2018270203/1897-11-12/ed-1/?sp=5",
+      "title": "Loup City Northwestern (Neb.), November 12, 1897, page 5",
+      "publisher": "Library of Congress, Chronicling America",
+      "publishedAt": "1897-11-12",
+      "accessedAt": "2026-12-11",
+      "type": "news"
+    }
+  ]
+}

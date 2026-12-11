@@ -1,0 +1,49 @@
+{
+  "assets": [
+    {
+      "file": "assets/images/loc-2016801904.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2016801904/",
+      "author": "Detroit Publishing Co., copyright claimant",
+      "license": "public-domain",
+      "depicts": "The Waldorf-Astoria, New York (1900-01-01) (Library of Congress)",
+      "attribution": "Detroit Publishing Co., copyright claimant / Library of Congress",
+      "notes": "kaynak: loc #2016801904; indirildi: 2026-12-11; hak durumu (kaynaktan): No known restrictions on publication.; 1900–1901 Waldorf-Astoria görünümü — 1897 olayını göstermez (temsilî)"
+    },
+    {
+      "file": "assets/images/loc-2002699564.jpg",
+      "sourceUrl": "https://www.loc.gov/item/2002699564/",
+      "author": "Library of Congress",
+      "license": "public-domain",
+      "depicts": "Waldorf Astoria, New York City (1901-01-01) (Library of Congress)",
+      "attribution": "Library of Congress / Library of Congress",
+      "notes": "kaynak: loc #2002699564; indirildi: 2026-12-11; hak durumu (kaynaktan): No known restrictions on publication.; 1900–1901 Waldorf-Astoria görünümü — 1897 olayını göstermez (temsilî)"
+    },
+    {
+      "file": "assets/images/loc-kcjournal-1897-10-03-p21.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/sn86063615/1897-10-03/ed-1/?sp=21",
+      "author": "Kansas City Journal (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: Kansas City Journal, October 3, 1897, page 21",
+      "attribution": "Kansas City Journal, October 3, 1897, page 21 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-11"
+    },
+    {
+      "file": "assets/images/loc-loupcity-1897-11-12-p5.jpg",
+      "sourceUrl": "https://www.loc.gov/resource/2018270203/1897-11-12/ed-1/?sp=5",
+      "author": "Loup City Northwestern (Neb.) (newspaper)",
+      "license": "public-domain",
+      "depicts": "Newspaper page: Loup City Northwestern (Neb.), November 12, 1897, page 5",
+      "attribution": "Loup City Northwestern (Neb.), November 12, 1897, page 5 — Library of Congress, Chronicling America",
+      "notes": "ABD 1930 öncesi yayın, kamu malı; indirildi: 2026-12-11"
+    },
+    {
+      "file": "assets/music/mozart-figaro-overture.mp3",
+      "sourceUrl": "https://archive.org/details/musopen-dvd",
+      "author": "Musopen (recording released to the public domain)",
+      "license": "public-domain",
+      "depicts": "Music recording: Mozart: The Marriage of Figaro, Overture",
+      "attribution": "Mozart: The Marriage of Figaro, Overture — Musopen, public domain",
+      "notes": "Musopen DVD, Public Domain Mark 1.0"
+    }
+  ]
+}

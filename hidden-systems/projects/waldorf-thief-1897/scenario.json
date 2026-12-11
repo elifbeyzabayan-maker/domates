@@ -1,0 +1,1143 @@
+{
+  "id": "waldorf-thief-1897",
+  "title": "The Hotel Manager Who Stole Everything — and Knitted",
+  "brand": "LATE EDITION",
+  "language": "en",
+  "voice": {
+    "provider": "kokoro",
+    "kokoroVoice": "bm_george",
+    "speed": 1.0,
+    "humanize": {
+      "enabled": false,
+      "engine": "auto"
+    }
+  },
+  "sound": {
+    "music": "documentary",
+    "sfx": true,
+    "musicFile": "assets/music/mozart-figaro-overture.mp3",
+    "musicLevelDb": -20,
+    "muteMusicScenes": [
+      "n01"
+    ],
+    "voiceFx": "none"
+  },
+  "look": {
+    "grade": "sepia",
+    "transition": "cut",
+    "captions": "on"
+  },
+  "scenes": [
+    {
+      "id": "o01",
+      "type": "narration",
+      "narration": "November, 1897. Just stole, for fun. Strangest thief on record is now in jail. Knitting stockings in a prison cell is the man who, a few days ago, was the assistant manager of the Hotel Waldorf, in New York.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-loupcity-1897-11-12-p5.jpg",
+        "aspect": 1.453,
+        "from": {
+          "x": 0.13,
+          "y": 0.075,
+          "w": 0.16
+        },
+        "to": {
+          "x": 0.13,
+          "y": 0.15,
+          "w": 0.15
+        },
+        "highlights": [
+          {
+            "x": 0.1284,
+            "y": 0.0533,
+            "w": 0.1461,
+            "h": 0.005,
+            "at": 0.05
+          },
+          {
+            "x": 0.1261,
+            "y": 0.0733,
+            "w": 0.1405,
+            "h": 0.005,
+            "at": 0.15
+          },
+          {
+            "x": 0.1257,
+            "y": 0.0797,
+            "w": 0.0752,
+            "h": 0.005,
+            "at": 0.25
+          },
+          {
+            "x": 0.1179,
+            "y": 0.1223,
+            "w": 0.1565,
+            "h": 0.005,
+            "at": 0.35
+          },
+          {
+            "x": 0.1608,
+            "y": 0.1308,
+            "w": 0.0701,
+            "h": 0.005,
+            "at": 0.45
+          },
+          {
+            "x": 0.1607,
+            "y": 0.1364,
+            "w": 0.0694,
+            "h": 0.005,
+            "at": 0.55
+          },
+          {
+            "x": 0.1608,
+            "y": 0.1425,
+            "w": 0.0701,
+            "h": 0.005,
+            "at": 0.65
+          },
+          {
+            "x": 0.1605,
+            "y": 0.1484,
+            "w": 0.0707,
+            "h": 0.005,
+            "at": 0.75
+          },
+          {
+            "x": 0.1606,
+            "y": 0.1538,
+            "w": 0.0701,
+            "h": 0.005,
+            "at": 0.85
+          },
+          {
+            "x": 0.1606,
+            "y": 0.1599,
+            "w": 0.0701,
+            "h": 0.005,
+            "at": 0.95
+          }
+        ]
+      },
+      "visualBrief": "Loup City Northwestern: \"Strangest thief on record\"",
+      "claimIds": [
+        "c-lc"
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "id": "o02",
+      "type": "narration",
+      "narration": "His name was John H. Staats. He had spent years as an assistant manager in New York's big hotels. And for a year, things had been disappearing from this one.",
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2016801904.jpg",
+        "motion": "zoom-in"
+      },
+      "visualBrief": "The Waldorf-Astoria, c.1900 (representative)",
+      "claimIds": [
+        "c-career",
+        "c-year"
+      ]
+    },
+    {
+      "id": "t01",
+      "type": "title",
+      "sfx": "hit",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2002699564.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "Waldorf-Astoria, 1901 (representative)",
+      "onScreenText": "THE THIEF WHO KNITTED"
+    },
+    {
+      "id": "b01",
+      "type": "narration",
+      "narration": "Staats was widely known in the hotel world. It was his job to see that nothing in the hotel ever showed signs of wear. He could send anything he pleased away from the hotel. His O.K. was all it took.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-kcjournal-1897-10-03-p21.jpg",
+        "aspect": 1.3758,
+        "from": {
+          "x": 0.117,
+          "y": 0.195,
+          "w": 0.14
+        },
+        "to": {
+          "x": 0.117,
+          "y": 0.36,
+          "w": 0.13
+        },
+        "highlights": [
+          {
+            "x": 0.1172,
+            "y": 0.1934,
+            "w": 0.1246,
+            "h": 0.005,
+            "at": 0.05
+          },
+          {
+            "x": 0.1172,
+            "y": 0.1969,
+            "w": 0.125,
+            "h": 0.005,
+            "at": 0.16
+          },
+          {
+            "x": 0.099,
+            "y": 0.2003,
+            "w": 0.0888,
+            "h": 0.005,
+            "at": 0.27
+          },
+          {
+            "x": 0.1194,
+            "y": 0.2039,
+            "w": 0.1202,
+            "h": 0.005,
+            "at": 0.39
+          },
+          {
+            "x": 0.1169,
+            "y": 0.3479,
+            "w": 0.1253,
+            "h": 0.005,
+            "at": 0.5
+          },
+          {
+            "x": 0.1169,
+            "y": 0.3514,
+            "w": 0.1253,
+            "h": 0.005,
+            "at": 0.61
+          },
+          {
+            "x": 0.1158,
+            "y": 0.3551,
+            "w": 0.1229,
+            "h": 0.005,
+            "at": 0.72
+          },
+          {
+            "x": 0.1262,
+            "y": 0.3585,
+            "w": 0.1071,
+            "h": 0.005,
+            "at": 0.84
+          },
+          {
+            "x": 0.117,
+            "y": 0.362,
+            "w": 0.1248,
+            "h": 0.005,
+            "at": 0.95
+          }
+        ]
+      },
+      "visualBrief": "KC Journal: his authority in the hotel",
+      "claimIds": [
+        "c-kc-role"
+      ]
+    },
+    {
+      "id": "b02",
+      "type": "narration",
+      "narration": "He was thirty-three, married, and lived by himself in a comfortably furnished room. In his habits, as far as they were known, he was apparently above suspicion.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-kcjournal-1897-10-03-p21.jpg",
+        "aspect": 1.3758,
+        "from": {
+          "x": 0.117,
+          "y": 0.37,
+          "w": 0.13
+        },
+        "to": {
+          "x": 0.117,
+          "y": 0.375,
+          "w": 0.12
+        },
+        "highlights": [
+          {
+            "x": 0.117,
+            "y": 0.3653,
+            "w": 0.1255,
+            "h": 0.005,
+            "at": 0.1
+          },
+          {
+            "x": 0.1168,
+            "y": 0.369,
+            "w": 0.1255,
+            "h": 0.005,
+            "at": 0.3
+          },
+          {
+            "x": 0.117,
+            "y": 0.3725,
+            "w": 0.1253,
+            "h": 0.005,
+            "at": 0.5
+          },
+          {
+            "x": 0.1156,
+            "y": 0.3763,
+            "w": 0.1229,
+            "h": 0.005,
+            "at": 0.7
+          },
+          {
+            "x": 0.1159,
+            "y": 0.3794,
+            "w": 0.0971,
+            "h": 0.005,
+            "at": 0.9
+          }
+        ]
+      },
+      "visualBrief": "KC Journal: above suspicion",
+      "claimIds": [
+        "c-kc-role"
+      ]
+    },
+    {
+      "id": "b03",
+      "type": "narration",
+      "narration": "But for a year, valuable articles had been missed from time to time. Then a rug disappeared from the Marie Antoinette room. The proprietor, Mr. Boldt, called in detectives. For three weeks, two of them did pretended tasks in the hotel, disguised as workmen.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-kcjournal-1897-10-03-p21.jpg",
+        "aspect": 1.3758,
+        "from": {
+          "x": 0.117,
+          "y": 0.39,
+          "w": 0.13
+        },
+        "to": {
+          "x": 0.117,
+          "y": 0.4,
+          "w": 0.12
+        },
+        "highlights": [
+          {
+            "x": 0.1192,
+            "y": 0.3828,
+            "w": 0.1202,
+            "h": 0.005,
+            "at": 0.05
+          },
+          {
+            "x": 0.1156,
+            "y": 0.3867,
+            "w": 0.1229,
+            "h": 0.005,
+            "at": 0.16
+          },
+          {
+            "x": 0.1265,
+            "y": 0.3899,
+            "w": 0.1061,
+            "h": 0.005,
+            "at": 0.27
+          },
+          {
+            "x": 0.1169,
+            "y": 0.3932,
+            "w": 0.125,
+            "h": 0.005,
+            "at": 0.39
+          },
+          {
+            "x": 0.1169,
+            "y": 0.3969,
+            "w": 0.125,
+            "h": 0.005,
+            "at": 0.5
+          },
+          {
+            "x": 0.1169,
+            "y": 0.4003,
+            "w": 0.1253,
+            "h": 0.005,
+            "at": 0.61
+          },
+          {
+            "x": 0.1169,
+            "y": 0.4038,
+            "w": 0.125,
+            "h": 0.005,
+            "at": 0.72
+          },
+          {
+            "x": 0.1168,
+            "y": 0.4073,
+            "w": 0.1251,
+            "h": 0.005,
+            "at": 0.84
+          },
+          {
+            "x": 0.0956,
+            "y": 0.411,
+            "w": 0.0828,
+            "h": 0.005,
+            "at": 0.95
+          }
+        ]
+      },
+      "visualBrief": "KC Journal: the missing rug; detectives disguised as workmen",
+      "claimIds": [
+        "c-year",
+        "c-detectives"
+      ]
+    },
+    {
+      "id": "b04",
+      "type": "narration",
+      "narration": "One Thursday morning, Staats was seen to slip into the basement storeroom with two bundles. He came out without them. When he went off duty, the detectives locked themselves in and opened the trunks. Hundreds upon hundreds of linen towels, napkins and sheets. Dozens after dozens of solid silver knives, forks and spoons.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-kcjournal-1897-10-03-p21.jpg",
+        "aspect": 1.3758,
+        "from": {
+          "x": 0.117,
+          "y": 0.42,
+          "w": 0.13
+        },
+        "to": {
+          "x": 0.117,
+          "y": 0.45,
+          "w": 0.12
+        },
+        "highlights": [
+          {
+            "x": 0.1193,
+            "y": 0.4143,
+            "w": 0.1204,
+            "h": 0.005,
+            "at": 0.05
+          },
+          {
+            "x": 0.1168,
+            "y": 0.4179,
+            "w": 0.1251,
+            "h": 0.005,
+            "at": 0.13
+          },
+          {
+            "x": 0.117,
+            "y": 0.4213,
+            "w": 0.1251,
+            "h": 0.005,
+            "at": 0.21
+          },
+          {
+            "x": 0.1169,
+            "y": 0.4246,
+            "w": 0.1253,
+            "h": 0.005,
+            "at": 0.3
+          },
+          {
+            "x": 0.1169,
+            "y": 0.4283,
+            "w": 0.1253,
+            "h": 0.005,
+            "at": 0.38
+          },
+          {
+            "x": 0.1168,
+            "y": 0.4315,
+            "w": 0.1251,
+            "h": 0.005,
+            "at": 0.46
+          },
+          {
+            "x": 0.1169,
+            "y": 0.4353,
+            "w": 0.125,
+            "h": 0.005,
+            "at": 0.54
+          },
+          {
+            "x": 0.1193,
+            "y": 0.4424,
+            "w": 0.1204,
+            "h": 0.005,
+            "at": 0.62
+          },
+          {
+            "x": 0.1171,
+            "y": 0.4456,
+            "w": 0.1248,
+            "h": 0.005,
+            "at": 0.7
+          },
+          {
+            "x": 0.1154,
+            "y": 0.4498,
+            "w": 0.1229,
+            "h": 0.005,
+            "at": 0.79
+          },
+          {
+            "x": 0.1154,
+            "y": 0.4532,
+            "w": 0.1229,
+            "h": 0.005,
+            "at": 0.87
+          },
+          {
+            "x": 0.1235,
+            "y": 0.4561,
+            "w": 0.1112,
+            "h": 0.005,
+            "at": 0.95
+          }
+        ]
+      },
+      "visualBrief": "KC Journal: the storeroom trunks",
+      "claimIds": [
+        "c-storeroom"
+      ]
+    },
+    {
+      "id": "b05",
+      "type": "narration",
+      "narration": "In his room, under the bed, they found two loaded revolvers, one of them gold-mounted. A rug from the Waldorf. A slungshot. A bottle of knockout drops. A brick, wrapped in paper. And in a drawer that was broken open, a set of burglar's tools.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-kcjournal-1897-10-03-p21.jpg",
+        "aspect": 1.3758,
+        "from": {
+          "x": 0.117,
+          "y": 0.485,
+          "w": 0.13
+        },
+        "to": {
+          "x": 0.117,
+          "y": 0.495,
+          "w": 0.12
+        },
+        "highlights": [
+          {
+            "x": 0.1296,
+            "y": 0.4807,
+            "w": 0.0992,
+            "h": 0.005,
+            "at": 0.05
+          },
+          {
+            "x": 0.1155,
+            "y": 0.4845,
+            "w": 0.1227,
+            "h": 0.005,
+            "at": 0.18
+          },
+          {
+            "x": 0.1298,
+            "y": 0.4876,
+            "w": 0.0995,
+            "h": 0.005,
+            "at": 0.31
+          },
+          {
+            "x": 0.1165,
+            "y": 0.4915,
+            "w": 0.125,
+            "h": 0.005,
+            "at": 0.44
+          },
+          {
+            "x": 0.1245,
+            "y": 0.4945,
+            "w": 0.109,
+            "h": 0.005,
+            "at": 0.56
+          },
+          {
+            "x": 0.117,
+            "y": 0.4981,
+            "w": 0.1251,
+            "h": 0.005,
+            "at": 0.69
+          },
+          {
+            "x": 0.1155,
+            "y": 0.5019,
+            "w": 0.1227,
+            "h": 0.005,
+            "at": 0.82
+          },
+          {
+            "x": 0.0769,
+            "y": 0.505,
+            "w": 0.0149,
+            "h": 0.005,
+            "at": 0.95
+          }
+        ]
+      },
+      "visualBrief": "KC Journal: under the bed",
+      "claimIds": [
+        "c-room"
+      ]
+    },
+    {
+      "id": "b06",
+      "type": "narration",
+      "narration": "And none of it, it seemed, had ever been used. He gathered a remarkable collection of the implements of the burglar that he never used, one paper wrote. He had sleeping potions that he did not administer. He stole merely to have the pleasure of stealing.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-loupcity-1897-11-12-p5.jpg",
+        "aspect": 1.453,
+        "from": {
+          "x": 0.127,
+          "y": 0.205,
+          "w": 0.15
+        },
+        "to": {
+          "x": 0.127,
+          "y": 0.235,
+          "w": 0.14
+        },
+        "highlights": [
+          {
+            "x": 0.1266,
+            "y": 0.1946,
+            "w": 0.1399,
+            "h": 0.005,
+            "at": 0.05
+          },
+          {
+            "x": 0.1265,
+            "y": 0.2002,
+            "w": 0.1405,
+            "h": 0.005,
+            "at": 0.16
+          },
+          {
+            "x": 0.1266,
+            "y": 0.206,
+            "w": 0.1403,
+            "h": 0.005,
+            "at": 0.27
+          },
+          {
+            "x": 0.1267,
+            "y": 0.2119,
+            "w": 0.1401,
+            "h": 0.005,
+            "at": 0.39
+          },
+          {
+            "x": 0.1267,
+            "y": 0.2177,
+            "w": 0.1401,
+            "h": 0.005,
+            "at": 0.5
+          },
+          {
+            "x": 0.1265,
+            "y": 0.2233,
+            "w": 0.1396,
+            "h": 0.005,
+            "at": 0.61
+          },
+          {
+            "x": 0.1266,
+            "y": 0.2292,
+            "w": 0.1407,
+            "h": 0.005,
+            "at": 0.72
+          },
+          {
+            "x": 0.1217,
+            "y": 0.2408,
+            "w": 0.1504,
+            "h": 0.005,
+            "at": 0.84
+          },
+          {
+            "x": 0.1241,
+            "y": 0.2467,
+            "w": 0.1452,
+            "h": 0.005,
+            "at": 0.95
+          }
+        ]
+      },
+      "visualBrief": "Loup City: tools he never used",
+      "claimIds": [
+        "c-lc-never"
+      ]
+    },
+    {
+      "id": "b07",
+      "type": "narration",
+      "narration": "Nothing had been sold, or pawned. He would take things home, decorate his little room with them for a while, then carry them back to the Waldorf, and lock them in the trunks.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-kcjournal-1897-10-03-p21.jpg",
+        "aspect": 1.3758,
+        "from": {
+          "x": 0.117,
+          "y": 0.54,
+          "w": 0.13
+        },
+        "to": {
+          "x": 0.117,
+          "y": 0.555,
+          "w": 0.12
+        },
+        "highlights": [
+          {
+            "x": 0.117,
+            "y": 0.5362,
+            "w": 0.1255,
+            "h": 0.005,
+            "at": 0.05
+          },
+          {
+            "x": 0.1172,
+            "y": 0.5399,
+            "w": 0.1253,
+            "h": 0.005,
+            "at": 0.16
+          },
+          {
+            "x": 0.1168,
+            "y": 0.5433,
+            "w": 0.1259,
+            "h": 0.005,
+            "at": 0.27
+          },
+          {
+            "x": 0.117,
+            "y": 0.5467,
+            "w": 0.125,
+            "h": 0.005,
+            "at": 0.39
+          },
+          {
+            "x": 0.1171,
+            "y": 0.5537,
+            "w": 0.1251,
+            "h": 0.005,
+            "at": 0.5
+          },
+          {
+            "x": 0.1158,
+            "y": 0.5584,
+            "w": 0.1229,
+            "h": 0.005,
+            "at": 0.61
+          },
+          {
+            "x": 0.1264,
+            "y": 0.5607,
+            "w": 0.1059,
+            "h": 0.005,
+            "at": 0.72
+          },
+          {
+            "x": 0.117,
+            "y": 0.5641,
+            "w": 0.125,
+            "h": 0.005,
+            "at": 0.84
+          },
+          {
+            "x": 0.111,
+            "y": 0.5675,
+            "w": 0.1133,
+            "h": 0.005,
+            "at": 0.95
+          }
+        ]
+      },
+      "visualBrief": "KC Journal: none sold nor pawned",
+      "claimIds": [
+        "c-unused"
+      ]
+    },
+    {
+      "id": "b08",
+      "type": "narration",
+      "narration": "And then there was the knitting. Staats told the detectives he had a fancy for knitting stockings, and spent most of his time in his room knitting. He would not say what he did with them. Three pairs of women's stockings were found in his room. Half finished.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-kcjournal-1897-10-03-p21.jpg",
+        "aspect": 1.3758,
+        "from": {
+          "x": 0.117,
+          "y": 0.51,
+          "w": 0.13
+        },
+        "to": {
+          "x": 0.117,
+          "y": 0.52,
+          "w": 0.12
+        },
+        "highlights": [
+          {
+            "x": 0.1195,
+            "y": 0.5083,
+            "w": 0.1204,
+            "h": 0.005,
+            "at": 0.08
+          },
+          {
+            "x": 0.1169,
+            "y": 0.512,
+            "w": 0.1253,
+            "h": 0.005,
+            "at": 0.22
+          },
+          {
+            "x": 0.117,
+            "y": 0.5153,
+            "w": 0.1248,
+            "h": 0.005,
+            "at": 0.37
+          },
+          {
+            "x": 0.117,
+            "y": 0.5189,
+            "w": 0.1251,
+            "h": 0.005,
+            "at": 0.52
+          },
+          {
+            "x": 0.117,
+            "y": 0.5224,
+            "w": 0.1251,
+            "h": 0.005,
+            "at": 0.66
+          },
+          {
+            "x": 0.117,
+            "y": 0.5258,
+            "w": 0.1251,
+            "h": 0.005,
+            "at": 0.8
+          },
+          {
+            "x": 0.0732,
+            "y": 0.5293,
+            "w": 0.038,
+            "h": 0.005,
+            "at": 0.95
+          }
+        ]
+      },
+      "visualBrief": "KC Journal: the knitting",
+      "claimIds": [
+        "c-knit"
+      ]
+    },
+    {
+      "id": "b09",
+      "type": "narration",
+      "narration": "Confessing his guilt, he sits in a cell and knits, one paper wrote, counting the stitches carefully.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-loupcity-1897-11-12-p5.jpg",
+        "aspect": 1.453,
+        "from": {
+          "x": 0.127,
+          "y": 0.5,
+          "w": 0.15
+        },
+        "to": {
+          "x": 0.127,
+          "y": 0.505,
+          "w": 0.14
+        },
+        "highlights": [
+          {
+            "x": 0.1273,
+            "y": 0.4957,
+            "w": 0.1392,
+            "h": 0.005,
+            "at": 0.2
+          },
+          {
+            "x": 0.1272,
+            "y": 0.5014,
+            "w": 0.1399,
+            "h": 0.005,
+            "at": 0.5
+          },
+          {
+            "x": 0.1273,
+            "y": 0.5071,
+            "w": 0.1396,
+            "h": 0.005,
+            "at": 0.8
+          }
+        ]
+      },
+      "visualBrief": "Loup City: knitting in his cell",
+      "claimIds": [
+        "c-lc-cell"
+      ]
+    },
+    {
+      "id": "b10",
+      "type": "narration",
+      "narration": "There was one more thing. The walls of his room were full of nail holes, too many to count. People in the house had heard him hammering nails in, and drawing them out again.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-loupcity-1897-11-12-p5.jpg",
+        "aspect": 1.453,
+        "from": {
+          "x": 0.126,
+          "y": 0.89,
+          "w": 0.15
+        },
+        "to": {
+          "x": 0.126,
+          "y": 0.9,
+          "w": 0.14
+        },
+        "highlights": [
+          {
+            "x": 0.1251,
+            "y": 0.8841,
+            "w": 0.1399,
+            "h": 0.005,
+            "at": 0.1
+          },
+          {
+            "x": 0.1245,
+            "y": 0.8899,
+            "w": 0.1388,
+            "h": 0.005,
+            "at": 0.3
+          },
+          {
+            "x": 0.125,
+            "y": 0.8955,
+            "w": 0.1396,
+            "h": 0.005,
+            "at": 0.5
+          },
+          {
+            "x": 0.1242,
+            "y": 0.9013,
+            "w": 0.1386,
+            "h": 0.005,
+            "at": 0.7
+          },
+          {
+            "x": 0.1258,
+            "y": 0.9069,
+            "w": 0.1405,
+            "h": 0.005,
+            "at": 0.9
+          }
+        ]
+      },
+      "visualBrief": "Loup City: nail holes in the walls",
+      "claimIds": [
+        "c-nails"
+      ]
+    },
+    {
+      "id": "b11",
+      "type": "narration",
+      "narration": "His confession, the paper said, was plainly not the whole truth. He said he had used the things to furnish a flat. The burglar's tools, he said airily, were mementoes of a Western trip. And the knockout drops were medicine to help him sleep. The doctor he named denied it.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-kcjournal-1897-10-03-p21.jpg",
+        "aspect": 1.3758,
+        "from": {
+          "x": 0.117,
+          "y": 0.575,
+          "w": 0.13
+        },
+        "to": {
+          "x": 0.117,
+          "y": 0.605,
+          "w": 0.12
+        },
+        "highlights": [
+          {
+            "x": 0.1196,
+            "y": 0.5711,
+            "w": 0.1206,
+            "h": 0.005,
+            "at": 0.05
+          },
+          {
+            "x": 0.117,
+            "y": 0.5747,
+            "w": 0.1248,
+            "h": 0.005,
+            "at": 0.14
+          },
+          {
+            "x": 0.117,
+            "y": 0.5778,
+            "w": 0.1253,
+            "h": 0.005,
+            "at": 0.23
+          },
+          {
+            "x": 0.116,
+            "y": 0.5819,
+            "w": 0.1229,
+            "h": 0.005,
+            "at": 0.32
+          },
+          {
+            "x": 0.1244,
+            "y": 0.585,
+            "w": 0.1103,
+            "h": 0.005,
+            "at": 0.41
+          },
+          {
+            "x": 0.1173,
+            "y": 0.5989,
+            "w": 0.1251,
+            "h": 0.005,
+            "at": 0.5
+          },
+          {
+            "x": 0.1173,
+            "y": 0.6023,
+            "w": 0.1251,
+            "h": 0.005,
+            "at": 0.59
+          },
+          {
+            "x": 0.1173,
+            "y": 0.6058,
+            "w": 0.1251,
+            "h": 0.005,
+            "at": 0.68
+          },
+          {
+            "x": 0.1175,
+            "y": 0.6094,
+            "w": 0.1251,
+            "h": 0.005,
+            "at": 0.77
+          },
+          {
+            "x": 0.1174,
+            "y": 0.6127,
+            "w": 0.125,
+            "h": 0.005,
+            "at": 0.86
+          },
+          {
+            "x": 0.1172,
+            "y": 0.6161,
+            "w": 0.1253,
+            "h": 0.005,
+            "at": 0.95
+          }
+        ]
+      },
+      "visualBrief": "KC Journal: \"plainly not the whole truth\"",
+      "claimIds": [
+        "c-excuses"
+      ]
+    },
+    {
+      "id": "n01",
+      "type": "narration",
+      "narration": "Editor's note. Even his name changed between papers. John H. Staats in one. Henry Staats in another, and a few paragraphs later in the same article, Stants. That same article says his room cost eleven dollars a month, and a few lines later, six. And we could not find a single report of what happened to him after November 1897. The last thing the papers tell us, he was knitting.",
+      "visual": {
+        "kind": "document",
+        "src": "assets/images/loc-loupcity-1897-11-12-p5.jpg",
+        "aspect": 1.453,
+        "from": {
+          "x": 0.127,
+          "y": 0.17,
+          "w": 0.15
+        },
+        "to": {
+          "x": 0.127,
+          "y": 0.17,
+          "w": 0.14
+        },
+        "highlights": [
+          {
+            "x": 0.1611,
+            "y": 0.1658,
+            "w": 0.0709,
+            "h": 0.005,
+            "at": 0.3
+          }
+        ]
+      },
+      "visualBrief": "Loup City: \"Henry Staats\"",
+      "claimIds": [
+        "c-names",
+        "c-lc"
+      ]
+    },
+    {
+      "id": "e99",
+      "type": "title",
+      "durationInSeconds": 4,
+      "visual": {
+        "kind": "image",
+        "src": "assets/images/loc-2016801904.jpg",
+        "motion": "zoom-out"
+      },
+      "visualBrief": "Bitiş",
+      "onScreenText": "LATE EDITION"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "short-01",
+      "title": "1897: The Hotel Thief Who Knitted Stockings",
+      "hook": "1897: the hotel manager who knitted in jail",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "o01"
+        },
+        {
+          "sceneId": "b08"
+        }
+      ]
+    },
+    {
+      "id": "short-02",
+      "title": "1897: What Detectives Found Under the Hotel Manager's Bed",
+      "hook": "1897: under the hotel manager's bed...",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "b04"
+        },
+        {
+          "sceneId": "b05"
+        }
+      ]
+    },
+    {
+      "id": "short-03",
+      "title": "He Stole Everything — and Used None of It (1897)",
+      "hook": "He stole for a year. He never used any of it.",
+      "layout": "center-crop",
+      "segments": [
+        {
+          "sceneId": "b06"
+        },
+        {
+          "sceneId": "b07"
+        }
+      ]
+    }
+  ]
+}

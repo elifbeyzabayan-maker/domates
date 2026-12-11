@@ -1,0 +1,117 @@
+{
+  "claims": [
+    {
+      "id": "c-lc",
+      "text": "Loup City Northwestern, Nov 12, 1897: 'Just Stole for Fun — Strangest Thief on Record Is Now in Jail'; 'Knitting stockings in a prison cell is the man who, a few days ago, was the assistant manager of the Hotel Waldorf in New York — Henry Staats.'",
+      "sourceIds": [
+        "src-lc"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-career",
+      "text": "He had been assistant manager at the Hotel Normandie for nine years, at the Sturtevant about four years, held responsible positions in other large hotels, and had been assistant manager of the Waldorf for about two years.",
+      "sourceIds": [
+        "src-lc"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-year",
+      "text": "Kansas City Journal, Oct 3, 1897: 'For a year valuable articles have been missed from time to time from the Waldorf'; a rug was missing from the Marie Antoinette room.",
+      "sourceIds": [
+        "src-kc"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-kc-role",
+      "text": "Staats, widely known in the hotel world, was to see that nothing in the hotel showed signs of wear; he could send anything he pleased away from the hotel, his 'O.K.' recognized as authoritative; 33 years old, a wife but no children, lived by himself in a comfortably furnished room; apparently above suspicion.",
+      "sourceIds": [
+        "src-kc"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-detectives",
+      "text": "Mr. Boldt sought the aid of detectives, and for three weeks two men disguised as workmen did pretended tasks in the hotel.",
+      "sourceIds": [
+        "src-kc"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-storeroom",
+      "text": "On Thursday morning Staats was seen to enter the basement storeroom with two bundles and come out without them; detectives opened the trunks and boxes: hundreds upon hundreds of linen towels, napkins and sheets; dozens after dozens of solid silver knives, forks and spoons.",
+      "sourceIds": [
+        "src-kc"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-room",
+      "text": "Under the bed in his room: two loaded revolvers (one gold-mounted), a Waldorf rug, a slung-shot, a bottle of knockout drops and a brick wrapped in paper; in a drawer broken open, a set of burglar's tools.",
+      "sourceIds": [
+        "src-kc"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-lc-never",
+      "text": "Loup City: 'He gathered a remarkable collection of implements of the burglar that he never used. He had sleeping potions that he did not administer'; 'the man who stole merely to have the pleasure of stealing.'",
+      "sourceIds": [
+        "src-lc"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-unused",
+      "text": "KC Journal: the information failed to show Staats made any use of the stolen property; none was sold nor pawned; he took articles home for a time, then placed them in the trunks and boxes in the Waldorf storeroom.",
+      "sourceIds": [
+        "src-kc"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-knit",
+      "text": "Staats told the detectives he had a fancy for knitting stockings and spent most of his time in his room knitting; he would not say what he did with them; three pairs of women's hose, half finished, were found in his room.",
+      "sourceIds": [
+        "src-kc"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-lc-cell",
+      "text": "Loup City: 'Confessing his guilt, he sits in a cell and knits, counting the stitches carefully.'",
+      "sourceIds": [
+        "src-lc"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-nails",
+      "text": "Loup City: the walls of his room had nail holes so many they were not readily counted; people in the house heard him hammering nails and drawing them.",
+      "sourceIds": [
+        "src-lc"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-excuses",
+      "text": "KC Journal: the confession 'is plainly not the whole truth'; he said he used the articles to furnish a flat; said the tools were mementoes of a Western trip and the knockout drops were prescribed medicine to induce sleep — denied by the doctor he named.",
+      "sourceIds": [
+        "src-kc"
+      ],
+      "status": "supported"
+    },
+    {
+      "id": "c-names",
+      "text": "Name given as John H. Staats (KC Journal), Henry Staats and John H. Stants (Loup City); Loup City gives his room's rent as $11 a month and then as $6 a month. No later report of the case's outcome was found in Chronicling America searches.",
+      "sourceIds": [
+        "src-kc",
+        "src-lc"
+      ],
+      "status": "supported"
+    }
+  ]
+}
